@@ -1,0 +1,13 @@
+dist/
+.private/
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+node_modules/
+*.sqlite*
+.DS_Store
+test-results/
+*.tar.gz
+__pycache__/

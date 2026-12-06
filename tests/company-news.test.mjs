@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { openDB } from '../scripts/db.mjs';
+import { initCore } from '../src/core.js';
+import { updateCompanyNews, companyNewsApi } from '../src/company-news.js';
+
+test('公司新闻的日期、重复、每日计划、失败回退及站主隔离',async t=>{
+  const DB=openDB(':memory:'); t.after(()=>DB.close()); await initCore(DB);
+  const env={DB},watch=[{symbol:"NVDA",name:"英伟达"},{symbol:"AMD",name:"AMD"}];
+  const begin=Date.parse("2026-11-17T20:59:00Z");
+  const story={title:"公司公布季度业绩",summary:"发布了最新一季的研究数据。",datePrecision:"instant",publishedAt:"2026-11-17T20:00:00Z",publisher:"测试新闻室",symbols:["NVDA"],url:"https://example.invalid/earnings"};
+  let calls=0;
+  const collect=async()=>{calls++;return {items:[story,{...story,url:story.url+'?utm_source=source',symbols:['AMD']},{...story,title:"新的投资",datePrecision:'day',publishedAt:'2026-11-17',url:'https://example.invalid/project'},{...story,url:story.url+'/english',title:"English only"},{...story,title:"未来消息",url:story.url+'/future',publishedAt:'2027-01-30T11:00:00Z'}]};};
+  const run=(now,scheduled,extra={})=>updateCompanyNews(env,'jack',watch,{now,collect,scheduled,...extra});
+  assert.equal((await run(begin,true)).skipped,true);
+  const first=await run(begin+60000,true);
+  assert.equal(first.items.length,2); assert.deepEqual(first.items[0].symbols,['NVDA','AMD']);
+  assert.equal(first.items[1].precision,'date'); assert.equal(first.items[1].publishedAt,'2026-11-17');
+  assert.equal((await run(begin+180000,true)).skipped,true);
+  await run(begin+90000,false); assert.equal(calls,1);
+  await run(begin+180000,false); assert.equal(calls,2);
+  const failed=await run(begin+300000,false,{collect:async()=>{throw Error('暂时无法访问来源');}});
+  assert.equal(failed.status,'failed');assert.ok(failed.lastSuccess);assert.equal(failed.items.length,2);
+  await run(begin+86400000+60000,true);assert.equal(calls,3);
+  const u='https://example.invalid/api/markets/company-news';
+  const other=await (await companyNewsApi(new Request(u),env,'other',watch)).json();
+  assert.equal(other.items.length,0); assert.equal(other.lastSuccess,null);
+  const save=await companyNewsApi(new Request(u,{method:'POST',body:JSON.stringify({action:'schedule',time:'09:00'})}),env,'jack',watch);assert.equal(save.status,200);
+  assert.equal((await (await companyNewsApi(new Request(u+'?schedule=1'),env,'jack',watch)).json()).time,'09:00');
+});
