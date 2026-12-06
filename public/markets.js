@@ -1,6 +1,5 @@
 import { renderCompanyNews } from "./company-news.js";
 import { renderClosingPrices } from "./closing-prices.js";
-import { mountResearchPanel, researchPanel } from "./web-research.js";
 import {dailyCount,dailyMarkup,iexCredit} from "./watch-eod.js";
 import {quoteSummary,attemptNote,candles} from "./quote-view.js";
 import { historyPanel, bindHistoryImport } from "./trade-history.js";
@@ -293,7 +292,7 @@ function detail(root, ctx, b) {
     () => renderMarkets(root, ctx, "stocks", i.symbol),
   );
 }
-function watch(root, ctx, b, focusResearch = false) {
+function watch(root, ctx, b) {
   const e = ctx.esc;
   root.innerHTML =
     '<div class="mk"><a href="#stocks">← 关注公司动态</a><div class="page-head"><h1>股票行情与研究</h1><button class="primary" data-add-focus>＋ 添加股票</button></div>' +
@@ -307,7 +306,6 @@ function watch(root, ctx, b, focusResearch = false) {
     "<div data-list></div>" + iexCredit(b.items) + "</section>" +
     block("全部同步", sourceStatus(b.provider) +
       '<div class="weod-actions"><button type="button" data-eod-sync>同步全名单日终数据</button><p data-eod-feedback role="status" aria-live="polite"></p></div>') +
-    researchPanel +
     block(
       "管理名单",
       form(
@@ -357,7 +355,6 @@ function watch(root, ctx, b, focusResearch = false) {
         "</p>",
     ) +
     "</div>";
-  mountResearchPanel(root, ctx, focusResearch);
   const sync = root.querySelector("[data-eod-sync]");
   const feedback = root.querySelector("[data-eod-feedback]");
   sync.onclick = async () => {
