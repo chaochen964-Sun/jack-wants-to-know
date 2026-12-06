@@ -383,6 +383,127 @@ export const themes = {
           "name": "Alphabet",
           "role": "观察",
           "why": "既是 AI 模型公司，也向 SpaceX 租用算力。"
+        },
+        {
+          "symbol": "TSM",
+          "name": "台积电",
+          "role": "观察",
+          "why": "代工几乎所有高端 AI 芯片。"
+        },
+        {
+          "symbol": "AVGO",
+          "name": "博通",
+          "role": "受损",
+          "why": "定制 AI 芯片和网络芯片，12 月 4 日随 AI 板块下跌。"
+        },
+        {
+          "symbol": "ASML",
+          "name": "阿斯麦",
+          "role": "观察",
+          "why": "造芯片必需的光刻机，几乎独家供应。"
+        },
+        {
+          "symbol": "MU",
+          "name": "美光科技",
+          "role": "观察",
+          "why": "AI 服务器需要的高带宽内存（HBM）。"
+        },
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "role": "观察",
+          "why": "11 月 19 日在纳斯达克上市的 AI 模型公司。"
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave",
+          "role": "观察",
+          "why": "出租 GPU 算力的云公司，借债扩张较多。"
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius",
+          "role": "观察",
+          "why": "同类 AI 算力云服务商。"
+        },
+        {
+          "symbol": "VRT",
+          "name": "Vertiv",
+          "role": "观察",
+          "why": "数据中心的供电和散热设备。"
+        },
+        {
+          "symbol": "ANET",
+          "name": "Arista Networks",
+          "role": "观察",
+          "why": "数据中心交换机和网络。"
+        },
+        {
+          "symbol": "DELL",
+          "name": "戴尔科技",
+          "role": "观察",
+          "why": "组装和销售 AI 服务器。"
+        },
+        {
+          "symbol": "SMCI",
+          "name": "超微电脑",
+          "role": "观察",
+          "why": "AI 服务器厂商，过去有财报延迟的历史。"
+        }
+      ]
+    },
+    {
+      "id": "ai-power",
+      "title": "AI 用电：电力与核能",
+      "summary": "AI 数据中心非常耗电，市场因此追捧能稳定供电的公司：核电、天然气发电、燃料电池和电网设备。它们原本是「慢公司」，现在跟着 AI 情绪一起大起大落。",
+      "tickers": [
+        {
+          "symbol": "CEG",
+          "name": "Constellation Energy",
+          "role": "观察",
+          "why": "美国最大的核电运营商，和科技公司签长期供电合同。"
+        },
+        {
+          "symbol": "VST",
+          "name": "Vistra",
+          "role": "观察",
+          "why": "核电加天然气发电，在德州电力市场。"
+        },
+        {
+          "symbol": "NRG",
+          "name": "NRG Energy",
+          "role": "观察",
+          "why": "发电和零售电力公司。"
+        },
+        {
+          "symbol": "GEV",
+          "name": "GE Vernova",
+          "role": "观察",
+          "why": "燃气轮机和电网设备，订单排到数年后。"
+        },
+        {
+          "symbol": "BE",
+          "name": "Bloom Energy",
+          "role": "观察",
+          "why": "燃料电池，可以在数据中心旁边直接发电。"
+        },
+        {
+          "symbol": "NEE",
+          "name": "NextEra Energy",
+          "role": "观察",
+          "why": "美国最大的可再生能源公司之一。"
+        },
+        {
+          "symbol": "SO",
+          "name": "Southern Company",
+          "role": "观察",
+          "why": "美国东南部的传统电力公司，数据中心用电需求上升。"
+        },
+        {
+          "symbol": "AEP",
+          "name": "American Electric Power",
+          "role": "观察",
+          "why": "输电网络规模很大的电力公司。"
         }
       ]
     },
@@ -427,6 +548,434 @@ export const themes = {
           "name": "Coles",
           "role": "观察",
           "why": "超市属于必需消费，加息时通常相对抗跌。"
+        }
+      ]
+    },
+    {
+      "id": "leveraged-etfs",
+      "title": "杠杆与反向 ETF",
+      "summary": "这些 ETF 每天放大或反向跟踪一个指数，适合非常短期的交易。持有越久，越可能因为每日重置而偏离预期，详见学院「反向 ETF 损耗」一课。",
+      "articles": [
+        "sbit-2026-12-04"
+      ],
+      "tickers": [
+        {
+          "symbol": "TQQQ",
+          "name": "三倍做多纳斯达克 100",
+          "role": "观察",
+          "why": "纳指 100 每天涨 1%，它目标涨约 3%。"
+        },
+        {
+          "symbol": "SOXL",
+          "name": "三倍做多半导体",
+          "role": "观察",
+          "why": "跟踪半导体指数的 3 倍。"
+        },
+        {
+          "symbol": "SOXS",
+          "name": "三倍做空半导体",
+          "role": "反向",
+          "why": "半导体指数跌 1%，它目标涨约 3%。"
+        },
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币",
+          "role": "反向",
+          "why": "比特币跌，它涨。"
+        },
+        {
+          "symbol": "ETHD",
+          "name": "两倍做空以太坊",
+          "role": "反向",
+          "why": "以太坊跌，它涨。"
+        },
+        {
+          "symbol": "QQQ",
+          "name": "纳斯达克 100 ETF",
+          "role": "观察",
+          "why": "不加杠杆的对照组。"
+        },
+        {
+          "symbol": "SMH",
+          "name": "半导体 ETF",
+          "role": "观察",
+          "why": "不加杠杆的半导体一篮子。"
+        }
+      ]
+    },
+    {
+      "id": "small-cap-growth",
+      "title": "小盘成长股与新兴科技",
+      "summary": "市值小、故事性强的公司：量子计算、卫星、机器人、自动驾驶、AI 软件。很多还没有稳定盈利，股价对情绪和利率特别敏感，一天涨跌两成并不少见。",
+      "tickers": [
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "role": "观察",
+          "why": "离子阱量子计算。"
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST SpaceMobile",
+          "role": "观察",
+          "why": "卫星直连普通手机。"
+        },
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines",
+          "role": "观察",
+          "why": "登月着陆器和航天服务。"
+        },
+        {
+          "symbol": "APLD",
+          "name": "Applied Digital",
+          "role": "观察",
+          "why": "为 AI 建设和出租数据中心。"
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound AI",
+          "role": "观察",
+          "why": "语音 AI，用于汽车和餐厅点餐。"
+        },
+        {
+          "symbol": "BBAI",
+          "name": "BigBear.ai",
+          "role": "观察",
+          "why": "面向政府和国防的 AI 分析。"
+        },
+        {
+          "symbol": "SERV",
+          "name": "Serve Robotics",
+          "role": "观察",
+          "why": "人行道送餐机器人。"
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行",
+          "role": "观察",
+          "why": "自动驾驶出租车。"
+        },
+        {
+          "symbol": "AUR",
+          "name": "Aurora Innovation",
+          "role": "观察",
+          "why": "自动驾驶卡车。"
+        },
+        {
+          "symbol": "CRNC",
+          "name": "Cerence",
+          "role": "观察",
+          "why": "车载语音助手。"
+        },
+        {
+          "symbol": "INDI",
+          "name": "indie Semiconductor",
+          "role": "观察",
+          "why": "汽车辅助驾驶芯片。"
+        },
+        {
+          "symbol": "SHLS",
+          "name": "Shoals Technologies",
+          "role": "观察",
+          "why": "太阳能电站的电气连接设备。"
+        },
+        {
+          "symbol": "SOFI",
+          "name": "SoFi",
+          "role": "观察",
+          "why": "网上银行和个人贷款。"
+        },
+        {
+          "symbol": "TOST",
+          "name": "Toast",
+          "role": "观察",
+          "why": "餐厅收银和管理系统。"
+        },
+        {
+          "symbol": "PAYO",
+          "name": "Payoneer",
+          "role": "观察",
+          "why": "跨境收付款。"
+        },
+        {
+          "symbol": "GRAB",
+          "name": "Grab",
+          "role": "观察",
+          "why": "东南亚打车、外卖和支付。"
+        },
+        {
+          "symbol": "HIMS",
+          "name": "Hims & Hers",
+          "role": "观察",
+          "why": "线上看诊和减重药。"
+        },
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体科技集团",
+          "role": "观察",
+          "why": "Truth Social 母公司，股价主要受政治新闻影响。"
+        }
+      ]
+    },
+    {
+      "id": "china-adr",
+      "title": "中概股",
+      "summary": "在美国上市的中国公司。除了业绩，还受中美关系、关税、中国刺激政策和人民币汇率影响，常常整体一起涨跌。",
+      "tickers": [
+        {
+          "symbol": "BABA",
+          "name": "阿里巴巴",
+          "role": "观察",
+          "why": "电商和云计算。"
+        },
+        {
+          "symbol": "PDD",
+          "name": "拼多多",
+          "role": "观察",
+          "why": "拼多多和海外 Temu。"
+        },
+        {
+          "symbol": "JD",
+          "name": "京东",
+          "role": "观察",
+          "why": "自营电商和物流。"
+        },
+        {
+          "symbol": "BIDU",
+          "name": "百度",
+          "role": "观察",
+          "why": "搜索和 AI 大模型、自动驾驶。"
+        },
+        {
+          "symbol": "NTES",
+          "name": "网易",
+          "role": "观察",
+          "why": "游戏。"
+        },
+        {
+          "symbol": "TME",
+          "name": "腾讯音乐",
+          "role": "观察",
+          "why": "在线音乐。"
+        },
+        {
+          "symbol": "BILI",
+          "name": "哔哩哔哩",
+          "role": "观察",
+          "why": "视频社区和游戏。"
+        },
+        {
+          "symbol": "LI",
+          "name": "理想汽车",
+          "role": "观察",
+          "why": "电动车。"
+        },
+        {
+          "symbol": "EDU",
+          "name": "新东方",
+          "role": "观察",
+          "why": "教育培训。"
+        },
+        {
+          "symbol": "YMM",
+          "name": "满帮",
+          "role": "观察",
+          "why": "货车运力匹配平台。"
+        },
+        {
+          "symbol": "ZTO",
+          "name": "中通快递",
+          "role": "观察",
+          "why": "快递。"
+        },
+        {
+          "symbol": "YUMC",
+          "name": "百胜中国",
+          "role": "观察",
+          "why": "肯德基和必胜客在中国的运营商。"
+        }
+      ]
+    },
+    {
+      "id": "blue-chips",
+      "title": "大盘蓝筹与消费",
+      "summary": "业务成熟、现金流稳定的大公司。市场恐慌或利率上升时，资金常从高估值科技股转到这里避险；反过来科技股大涨时，它们可能显得「不动」。",
+      "tickers": [
+        {
+          "symbol": "BRK-B",
+          "name": "伯克希尔·哈撒韦",
+          "role": "观察",
+          "why": "巴菲特的公司，持有大量现金和保险业务。"
+        },
+        {
+          "symbol": "WMT",
+          "name": "沃尔玛",
+          "role": "观察",
+          "why": "零售龙头，经济差时也有人买。"
+        },
+        {
+          "symbol": "COST",
+          "name": "Costco",
+          "role": "观察",
+          "why": "会员制仓储超市。"
+        },
+        {
+          "symbol": "KO",
+          "name": "可口可乐",
+          "role": "观察",
+          "why": "典型的防守型消费股，派息稳定。"
+        },
+        {
+          "symbol": "PG",
+          "name": "宝洁",
+          "role": "观察",
+          "why": "日用品。"
+        },
+        {
+          "symbol": "MCD",
+          "name": "麦当劳",
+          "role": "观察",
+          "why": "快餐，看低收入消费者的状况。"
+        },
+        {
+          "symbol": "TJX",
+          "name": "TJX",
+          "role": "观察",
+          "why": "折扣服装零售。"
+        },
+        {
+          "symbol": "NKE",
+          "name": "耐克",
+          "role": "观察",
+          "why": "运动品牌，近年业绩调整中。"
+        },
+        {
+          "symbol": "DIS",
+          "name": "迪士尼",
+          "role": "观察",
+          "why": "乐园、流媒体和电影。"
+        },
+        {
+          "symbol": "NFLX",
+          "name": "奈飞",
+          "role": "观察",
+          "why": "流媒体。"
+        },
+        {
+          "symbol": "TTWO",
+          "name": "Take-Two",
+          "role": "观察",
+          "why": "游戏公司，《GTA》开发商。"
+        },
+        {
+          "symbol": "HD",
+          "name": "家得宝",
+          "role": "观察",
+          "why": "家装零售，受房贷利率影响。"
+        },
+        {
+          "symbol": "TMUS",
+          "name": "T-Mobile",
+          "role": "观察",
+          "why": "美国电信运营商。"
+        },
+        {
+          "symbol": "UNH",
+          "name": "联合健康",
+          "role": "观察",
+          "why": "美国最大医疗保险公司。"
+        },
+        {
+          "symbol": "LLY",
+          "name": "礼来",
+          "role": "观察",
+          "why": "减重药和糖尿病药。"
+        },
+        {
+          "symbol": "JNJ",
+          "name": "强生",
+          "role": "观察",
+          "why": "医药和医疗器械。"
+        },
+        {
+          "symbol": "ABBV",
+          "name": "艾伯维",
+          "role": "观察",
+          "why": "制药，派息较高。"
+        },
+        {
+          "symbol": "ABNB",
+          "name": "爱彼迎",
+          "role": "观察",
+          "why": "短租平台。"
+        },
+        {
+          "symbol": "BKNG",
+          "name": "Booking",
+          "role": "观察",
+          "why": "在线订酒店和机票。"
+        },
+        {
+          "symbol": "UBER",
+          "name": "优步",
+          "role": "观察",
+          "why": "打车和外卖。"
+        },
+        {
+          "symbol": "DASH",
+          "name": "DoorDash",
+          "role": "观察",
+          "why": "外卖平台。"
+        }
+      ]
+    },
+    {
+      "id": "energy-materials",
+      "title": "能源、资源与工业",
+      "summary": "油价、金价、铜价和经济周期决定这些公司的利润。它们常和澳股的资源股一起看。",
+      "tickers": [
+        {
+          "symbol": "XOM",
+          "name": "埃克森美孚",
+          "role": "观察",
+          "why": "石油天然气，看油价。"
+        },
+        {
+          "symbol": "CVX",
+          "name": "雪佛龙",
+          "role": "观察",
+          "why": "石油天然气，看油价。"
+        },
+        {
+          "symbol": "NEM",
+          "name": "纽蒙特",
+          "role": "观察",
+          "why": "全球最大金矿公司，看金价。"
+        },
+        {
+          "symbol": "SCCO",
+          "name": "南方铜业",
+          "role": "观察",
+          "why": "铜矿，铜是电网和数据中心的重要材料。"
+        },
+        {
+          "symbol": "CAT",
+          "name": "卡特彼勒",
+          "role": "观察",
+          "why": "工程机械，也卖数据中心发电机。"
+        },
+        {
+          "symbol": "LIN",
+          "name": "林德",
+          "role": "观察",
+          "why": "工业气体。"
+        },
+        {
+          "symbol": "PLD",
+          "name": "安博",
+          "role": "观察",
+          "why": "物流仓库地产。"
         }
       ]
     }

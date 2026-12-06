@@ -5,7 +5,7 @@ const zone = "Australia/Brisbane";
 const dateFormat = new Intl.DateTimeFormat("en-CA", {timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit"});
 const timeFormat = new Intl.DateTimeFormat("en-GB", {timeZone:zone,hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
 const at = ms => ms ? new Date(ms).toISOString() : null;
-const eligibleIex = i => i.currency === "USD" && ["NASDAQ","NYSE"].includes(i.exchange);
+const eligibleIex = i => i.currency === "USD" && ["NASDAQ","NYSE","NYSEARCA"].includes(i.exchange);
 const runTime = schedule => schedule?.enabled ? schedule.time : "18:30";
 const statusRow = (db,owner) => db.prepare("SELECT * FROM portable_mk_watch_eod_sync WHERE owner=?").bind(owner).first();
 

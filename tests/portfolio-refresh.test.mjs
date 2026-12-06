@@ -14,7 +14,7 @@ async function fixture(t,options={}) {
     return marketsApi(new Request("https://example.invalid"+path,body===undefined?{}:{method:"POST",body:JSON.stringify(body)}),env,path,owner);
   }
   await api("watchlist");
-  const entries=[["a","QQQ",3],["b","QQQ",4],["a","BHP.AX",1],["a","AAPL",0],["gone","AMD",4]].map(([account,symbol,quantity],i)=>({
+  const entries=[["a","VTI",3],["b","VTI",4],["a","BHP.AX",1],["a","AAPL",0],["gone","AMD",4]].map(([account,symbol,quantity],i)=>({
     account,symbol,quantity,price:2,fee:0,kind:"opening",date:"2026-10-01",sequence:i,currency:symbol.endsWith(".AX")?"AUD":"USD"
   }));
   const book=JSON.stringify({watch:[],accounts:[{id:"a",alias:"hidden-one"},{id:"b",alias:"hidden-two"}],entries,events:[],historyReports:[{note:"private-old-record"}]});
@@ -27,7 +27,7 @@ test("due at 14:30 Brisbane, no entitlement or inferred positions, manual dedup 
   assert.equal((await tickPortfolio(env,{now:new Date(when.getTime()-60000)})).status,"never");
   const r=await tickPortfolio(env);
   assert.equal(r.status,"failed");assert.equal(r.missing,2);assert.equal(r.total,2);
-  assert.deepEqual(r.rows.map(x=>x.symbol).sort(),["BHP.AX","QQQ"]);
+  assert.deepEqual(r.rows.map(x=>x.symbol).sort(),["BHP.AX","VTI"]);
   assert.equal(noFetch.mock.calls.length,0);
   assert.doesNotMatch(JSON.stringify(r),/hidden-|private-old-record|quantity|basis/);
   assert.equal((await tickPortfolio(env)).skipped,true);
@@ -41,16 +41,16 @@ test("off-watchlist identity resolves once; stale/source failure retain EOD; acq
   let fail=false;
   const fetch=t.mock.method(globalThis,"fetch",async url=>{
     const u=new URL(url), s=u.searchParams.get("symbol");
-    assert.equal(u.hostname,"api.twelvedata.com");assert.match(s,/^(QQQ|BHP)$/);
+    assert.equal(u.hostname,"api.twelvedata.com");assert.match(s,/^(VTI|BHP)$/);
     if(fail)return Response.json({code:429,status:"error"});
-    if(u.pathname==="/symbol_search")return Response.json({data:[{symbol:"QQQ",country:"United States",currency:"USD",mic_code:"XNGS"}]});
+    if(u.pathname==="/symbol_search")return Response.json({data:[{symbol:"VTI",country:"United States",currency:"USD",mic_code:"XNGS"}]});
     assert.equal(u.pathname,"/eod");
-    return Response.json({symbol:s,currency:s==="QQQ"?"USD":"AUD",mic_code:s==="QQQ"?"XNGS":"XASX",datetime:"2026-11-17",close:8});
+    return Response.json({symbol:s,currency:s==="VTI"?"USD":"AUD",mic_code:s==="VTI"?"XNGS":"XASX",datetime:"2026-11-17",close:8});
   });
   const r=await tickPortfolio(env); assert.equal(r.status,"done");assert.equal(r.updated,2);assert.equal(fetch.mock.calls.length,3);
   assert.ok(r.rows.every(row=>row.tradeDate==="2026-11-17" && row.source==="Twelve Data"));
   const p=await (await api("portfolio")).json();
-  assert.deepEqual(p.positions.filter(row=>row.symbol==="QQQ").map(x=>x.marketValue),[24,32]);
+  assert.deepEqual(p.positions.filter(row=>row.symbol==="VTI").map(x=>x.marketValue),[24,32]);
   assert.equal(p.refresh.lastSuccess,r.finishedAt);
   fail=true;t.mock.timers.setTime(Date.parse("2026-11-19T04:30:00Z"));
   const old=await tickPortfolio(env); assert.equal(old.stale,2);assert.equal(old.history.length,2);assert.equal(old.lastSuccess,r.finishedAt);

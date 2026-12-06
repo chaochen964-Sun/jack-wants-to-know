@@ -23,7 +23,7 @@ test("private watchlist, optimistic edits, account isolation, idempotent ledger,
   try {
     assert.equal((await call("watchlist", undefined, "")).status, 401);
     let w = (await call("watchlist")).data;
-    assert.equal(w.items.length, 21);
+    assert.equal(w.items.length, 60);
     assert.equal(
       w.items.every((i) => i.quote === null),
       true,
@@ -33,7 +33,7 @@ test("private watchlist, optimistic edits, account isolation, idempotent ledger,
         await call("watchlist", {
           version: 0,
           action: "add",
-          symbol: "QQQ",
+          symbol: "IONQ",
           exchange: "NASDAQ",
         })
       ).status,
@@ -41,7 +41,7 @@ test("private watchlist, optimistic edits, account isolation, idempotent ledger,
     );
     assert.equal(
       (await call("watchlist", undefined, "separate")).data.items.length,
-      21,
+      60,
     );
     assert.equal(
       (await call("account", { version: 0, holder: "测试", alias: "过期" }))
