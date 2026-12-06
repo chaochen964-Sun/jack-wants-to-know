@@ -28,3 +28,10 @@ test("公开版首页带只读标记，去掉登录框，并设置安全响应�
   assert.match(headers, /frame-ancestors 'none'/);
   assert.match(headers, /script-src 'self'/);
 });
+
+test("Cloudflare 配置只发布 dist 静态文件，不带服务器脚本", () => {
+  const raw = fs.readFileSync(new URL("../wrangler.jsonc", import.meta.url), "utf8").replace(/^\s*\/\/.*$/gm, "");
+  const cfg = JSON.parse(raw);
+  assert.equal(cfg.assets.directory, "./dist");
+  assert.equal(cfg.main, undefined);
+});
