@@ -2,6 +2,9 @@ import { icon } from "./icons.js";
 import { editorial, checked } from "./editorial.js";
 
 const $ = (s) => document.querySelector(s);
+// The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
+export const PUBLIC = document.querySelector('meta[name="jack-mode"]')?.content === "public";
+const publicRoutes = new Set(["home", "article", "academy", "search", "markets", "calendar", "themes", "glossary"]);
 export const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -11,6 +14,7 @@ export const esc = (s) =>
       ],
   );
 export async function api(path, data) {
+  if (PUBLIC) throw Object.assign(Error("公开版只提供阅读，不连接私人工作台。"), { status: 404 });
   let r;
   try {
     r = await fetch(path, {
@@ -77,6 +81,10 @@ const groups = [
     ],
   ],
 ];
+if (PUBLIC) {
+  for (const g of groups) g[1] = g[1].filter(([id]) => publicRoutes.has(id));
+  groups.splice(0, groups.length, ...groups.filter((g) => g[1].length));
+}
 let session = null,
   loginMode = "site",
   chatContext = null,
@@ -124,7 +132,9 @@ const ctx = {
     chatContext = null;
   },
   login: showLogin,
+  publicMode: PUBLIC,
 };
+if (PUBLIC) document.documentElement.classList.add("public-mode");
 function menu(open) {
   document.body.classList.toggle("menu-open", open);
   $("#curtain").hidden = !open;
@@ -155,7 +165,7 @@ $("#nav").innerHTML = groups
 $("#mobile-nav").innerHTML =
   [
     ["home", "home", "头条"],
-    ["stocks", "stocks", "公司动态"],
+    PUBLIC ? ["markets", "layers", "市场"] : ["stocks", "stocks", "公司动态"],
     ["academy", "book", "学院"],
     ["search", "search", "搜索"],
   ]
@@ -182,7 +192,7 @@ $("#more-nav").onclick = () =>
 $("#curtain").onclick = () => menu(false);
 $("#nav").onclick = () => menu(false);
 $("#search-top").innerHTML =
-  icon("search", 16) + "<span>搜索工作台</span><kbd>⌘ K</kbd>";
+  icon("search", 16) + "<span>" + (PUBLIC ? "搜索全站" : "搜索工作台") + "</span><kbd>⌘ K</kbd>";
 $("#search-top").onclick = () => go("search");
 document.addEventListener("keydown", (e) => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
@@ -192,6 +202,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") menu(false);
 });
 async function check() {
+  if (PUBLIC) return;
   try {
     session = await api("/api/session");
     // Quote auto-check UI retired at the owner’s request.
@@ -282,11 +293,11 @@ function locked(root) {
 }
 function headlineCard(lead, emptyMessage, readError) {
   if (!lead) return '<section class="panel"><h2>新闻头条</h2><p>' + esc(emptyMessage) + '</p></section>';
-  const label = readError ? "上次读取的报道" : fmt(lead.publishedAt) === fmt(null) ? "今日报道" : "最近报道";
+  const label = readError ? "上次读取的报道" : !lead.publishedAt ? "最新专题" : fmt(lead.publishedAt) === fmt(null) ? "今日报道" : "最近报道";
   return '<a class="hero" href="#' + esc(lead.path) + '"><div class="hero-top"><span>' +
     esc(label) + '</span><span>' + esc(lead.group) + '</span></div><h2 class="hero-title">' + esc(lead.title) +
     '</h2><p class="hero-summary">' + esc(lead.summary) + '</p><div class="hero-meta"><span>' + esc(lead.source) +
-    '</span><time datetime="' + esc(lead.publishedAt) + '">' + esc(lead.date) + '</time>' + icon("arrow", 16) + '</div></a>';
+    '</span>' + (lead.publishedAt ? '<time datetime="' + esc(lead.publishedAt) + '">' + esc(lead.date) + '</time>' : '<span>' + esc(lead.date) + '</span>') + icon("arrow", 16) + '</div></a>';
 }
 let refreshHomeOnReturn;
 async function home(root) {
@@ -303,7 +314,7 @@ async function home(root) {
     '<section class="panel"><div class="panel-heading"><h2>' +
     icon("news") +
     "资讯速览</h2>" +
-    link("archive", "资料库") +
+    (PUBLIC ? "" : link("archive", "资料库")) +
     '</div><div class="tabs" aria-label="资讯分类">' +
     [
       ["all", "全部"],
@@ -323,8 +334,11 @@ async function home(root) {
       )
       .join("") +
     '</div><div id="feed"></div><div class="pale" data-home-status></div></section></div>' +
-    '<aside class="side-col"><section class="panel"><div class="panel-heading"><h2>关注公司</h2>' +
-    link("stocks", "公司动态") + '</div><p>查看关注公司的最新报道与研究。</p>' + link("stocks/quotes", "查看收盘行情") + '</section>' +
+    '<aside class="side-col">' + (PUBLIC
+      ? '<section class="panel"><div class="panel-heading"><h2>看懂市场</h2></div><p>股债汇商品一周快照、接下来的大事、热门主题和金融术语。</p>' +
+        link("markets", "市场总览") + link("calendar", "事件日历") + link("themes", "主题地图") + link("glossary", "术语词典") + '</section>'
+      : '<section class="panel"><div class="panel-heading"><h2>关注公司</h2>' +
+        link("stocks", "公司动态") + '</div><p>查看关注公司的最新报道与研究。</p>' + link("stocks/quotes", "查看收盘行情") + '</section>') +
     '<section class="study-card"><svg class="study-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">' +
     Array.from(
       { length: 8 },
@@ -362,6 +376,7 @@ async function home(root) {
     '</a><a class="row-link" href="#updates">报告更新记录' +
     icon("chev", 15) +
     "</a></section></aside></div>";
+  if (PUBLIC) root.querySelector(".side-col > section:last-child")?.remove();
   const output = root.querySelector("#feed");
   function show() {
     const live = (feed?.items || []).map(adapt);
@@ -404,7 +419,7 @@ async function home(root) {
       reading = false;
     }
     if (!root.isConnected) return;
-    const lead = feed?.headline ? adapt(feed.headline) : null;
+    const lead = feed?.headline ? adapt(feed.headline) : PUBLIC ? publicFeed()[0] : null;
     const emptyMessage = readError || (session ? "最近 72 小时内暂无符合头条条件的已保存中文报道。" : "登录私人工作台后可阅读已保存的新闻头条。");
     root.querySelector("[data-home-headline]").innerHTML = headlineCard(lead, emptyMessage, readError);
     root.querySelector("[data-home-status]").textContent = readError || (feed?.lastSuccess
@@ -442,13 +457,13 @@ async function articles(root, id) {
     esc(a.title) +
     '</h1><p class="deck">' +
     gloss(a.summary, esc, seen) +
-    '</p><div class="button-row"><button class="primary inline-button" data-ask>' +
+    "</p>" + (PUBLIC ? "" : '<div class="button-row"><button class="primary inline-button" data-ask>' +
     icon("spark") +
     "问 AI</button><button data-save>" +
     icon("bookmark", 15) +
     " " +
     (saved.includes(id) ? "已收藏" : "收藏") +
-    "</button></div>" +
+    "</button></div>") +
     a.parts
       .map(([t, p, sources = []]) => {
         const links = sources.map(([label, url]) =>
@@ -477,6 +492,7 @@ async function articles(root, id) {
       ? '<p class="pale"><a href="https://commons.wikimedia.org/wiki/File:Story_Bridge_Panorama.jpg" target="_blank" rel="noreferrer">查看布里斯班故事桥的公开资料照</a></p>'
       : "") +
     "</article>";
+  if (PUBLIC) return;
   root.querySelector("[data-ask]").onclick = () =>
     ask(
       a.title,
@@ -502,7 +518,7 @@ async function search(root, q) {
   const { academySearch } = await import("./academy.js");
   root.innerHTML =
     head("全站搜索") +
-    '<section class="panel narrow"><label class="field">搜索课程、公司、编辑文章和历史报告<input class="search-field" maxlength="100" type="search" placeholder="例如：ETF、英伟达、布里斯班"></label><div class="results" aria-live="polite"></div></section>';
+    '<section class="panel narrow"><label class="field">' + (PUBLIC ? "搜索课程和编辑文章" : "搜索课程、公司、编辑文章和历史报告") + '<input class="search-field" maxlength="100" type="search" placeholder="例如：ETF、英伟达、布里斯班"></label><div class="results" aria-live="polite"></div></section>';
   const input = root.querySelector("input"),
     box = root.querySelector(".results");
   const [m, f] = await Promise.all([
@@ -594,7 +610,7 @@ async function route() {
   } catch {
     sub = "";
   }
-  const routeName = names[r] ? r : "home";
+  const routeName = names[r] && (!PUBLIC || publicRoutes.has(r)) ? r : "home";
   const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes" : routeName;
   const n = names[navName];
   document.title = n.title + " · 杰克想知道";
@@ -674,5 +690,5 @@ window.addEventListener("pageshow", e => {
 // Quote auto-check lifecycle retired; saved data is retained.
 await check();
 await route();
-if ("serviceWorker" in navigator)
+if ("serviceWorker" in navigator && !PUBLIC)
   navigator.serviceWorker.register("/sw.js").catch(() => {});

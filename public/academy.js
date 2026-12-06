@@ -826,6 +826,9 @@ const clean = (raw) => ({
 });
 
 export async function renderAcademy(root, ctx, id = "") {
+  const offlineNote = ctx.publicMode
+    ? "公开版可以阅读和试做，不保存学习记录。"
+    : "学习记录未连接。可以阅读和试做，登录后可保存进度。";
   const section = document.createElement("section");
   section.className = "ac";
   root.replaceChildren(section);
@@ -861,7 +864,7 @@ export async function renderAcademy(root, ctx, id = "") {
         (!checked
           ? "读取学习记录中…"
           : !writable
-            ? "学习记录未连接。可以阅读和试做，登录后可保存进度。"
+            ? offlineNote
             : ""),
     ) +
     "</p>";
@@ -1239,7 +1242,7 @@ export async function renderAcademy(root, ctx, id = "") {
     button.setAttribute("aria-pressed", String(saved));
     message = writable
       ? ""
-      : "学习记录未连接。可以阅读和试做，登录后可保存进度。";
+      : offlineNote;
     messageUpdate();
   } else {
     const searchWasFocused =
