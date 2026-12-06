@@ -1,5 +1,5 @@
 import { portfolioSession } from "./portfolio-refresh.js";
-import { cacheIexBars, readIexManifest, readPublicEod } from "./public-eod.js";
+import { cacheIexBars, readIexManifest, readPublicEod, PRIOR_CLOSE_SQL } from "./public-eod.js";
 
 const zone = "Australia/Brisbane";
 const dateFormat = new Intl.DateTimeFormat("en-CA", {timeZone:zone,year:"numeric",month:"2-digit",day:"2-digit"});
@@ -116,7 +116,7 @@ export async function syncWatchEod(db,owner,book,scheduled,perm,refreshLicensed,
       const bar=licensedEodBar(await refreshLicensed(item,entitlement));
       if(!validBar(bar,item,portfolioSession(now,item.exchange==="ASX").completed))
         throw Error("本次没有可核实的已收盘记录。");
-      await db.prepare("INSERT INTO portable_mk_watch_licensed_eod(owner,symbol,data) VALUES(?,?,?) ON CONFLICT(owner,symbol) DO UPDATE SET data=excluded.data,issue=NULL WHERE data IS NULL OR json_extract(excluded.data,'$.date')>=json_extract(data,'$.date')")
+      await db.prepare("INSERT INTO portable_mk_watch_licensed_eod(owner,symbol,data) VALUES(?,?,?) ON CONFLICT(owner,symbol) DO UPDATE SET data=" + PRIOR_CLOSE_SQL("json_extract(portable_mk_watch_licensed_eod.data,'$.date')", "portable_mk_watch_licensed_eod") + ",issue=NULL WHERE data IS NULL OR json_extract(excluded.data,'$.date')>=json_extract(data,'$.date')")
         .bind(owner,item.symbol,JSON.stringify({...bar,entitlement})).run();
       successful=true;
     } catch (error) {

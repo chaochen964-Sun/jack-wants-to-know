@@ -1,3 +1,13 @@
+// Keeps the previous session's close on a newer bar so the page can show the day's change.
+// In an upsert, table-qualified columns refer to the stored row before the update.
+export const PRIOR_CLOSE_SQL = (oldDay, table = "portable_mk_public_eod") =>
+  "CASE WHEN " + oldDay + " IS NOT NULL AND json_extract(excluded.data,'$.date')>" + oldDay +
+  " AND json_extract(" + table + ".data,'$.close') IS NOT NULL" +
+  " THEN json_set(excluded.data,'$.priorClose',json_extract(" + table + ".data,'$.close'),'$.priorDate'," + oldDay + ")" +
+  " WHEN json_extract(excluded.data,'$.date')=" + oldDay +
+  " AND json_extract(" + table + ".data,'$.priorClose') IS NOT NULL" +
+  " THEN json_set(excluded.data,'$.priorClose',json_extract(" + table + ".data,'$.priorClose'),'$.priorDate',json_extract(" + table + ".data,'$.priorDate'))" +
+  " ELSE excluded.data END";
 const base = "https://vibistic-hq.github.io/vibistic-iex-data/v1/";
 const sources = {
   iex: "IEX · Vibistic",
@@ -187,7 +197,7 @@ export async function cacheIexBars(db, owner, items, m) {
           const q = normalizeIex(await readJson(sourceURL(i.symbol)), i, m);
           return db
             .prepare(
-              "INSERT INTO portable_mk_public_eod(owner,symbol,tradeDay,data,checked,issue) VALUES(?,?,?,?,?,NULL) ON CONFLICT(owner,symbol) DO UPDATE SET tradeDay=excluded.tradeDay,data=excluded.data,checked=excluded.checked,issue=NULL WHERE portable_mk_public_eod.tradeDay IS NULL OR (excluded.tradeDay>=portable_mk_public_eod.tradeDay AND excluded.checked>=coalesce(portable_mk_public_eod.checked,''))",
+              "INSERT INTO portable_mk_public_eod(owner,symbol,tradeDay,data,checked,issue) VALUES(?,?,?,?,?,NULL) ON CONFLICT(owner,symbol) DO UPDATE SET tradeDay=excluded.tradeDay,data=" + PRIOR_CLOSE_SQL("portable_mk_public_eod.tradeDay") + ",checked=excluded.checked,issue=NULL WHERE portable_mk_public_eod.tradeDay IS NULL OR (excluded.tradeDay>=portable_mk_public_eod.tradeDay AND excluded.checked>=coalesce(portable_mk_public_eod.checked,''))",
             )
             .bind(owner, i.symbol, q.date, JSON.stringify(q), m.generatedAt);
         } catch (err) {
