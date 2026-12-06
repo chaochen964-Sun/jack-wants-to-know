@@ -1071,8 +1071,8 @@ dialog::backdrop {
     color: var(--ink);
   }
   .mobile-brand img {
-    width: 23px;
-    height: 23px;
+    width: 30px;
+    height: 30px;
   }
 }
 
