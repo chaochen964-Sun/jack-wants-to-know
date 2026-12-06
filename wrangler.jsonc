@@ -1,0 +1,10 @@
+// Cloudflare Workers：只发布 npm run build:public 生成的 dist/ 静态文件。
+// 没有 "main" 脚本，所以不会运行任何服务器代码，也没有 /api 或登录。
+{
+  "name": "jack-wants-to-know",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "none"
+  }
+}

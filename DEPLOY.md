@@ -12,7 +12,15 @@ npm run build:public   # 生成 dist/
 python3 -m http.server 8788 --directory dist   # 打开 http://127.0.0.1:8788 预览
 ```
 
-## 第一次在 Cloudflare 设置（只需一次）
+## Cloudflare Workers（当前使用）
+
+仓库里的 `wrangler.jsonc` 只发布 `dist/` 静态文件，没有服务器脚本。项目设置：
+
+- Build command：`npm run build:public`
+- Deploy command：`npx wrangler deploy`
+- 在项目的 **Settings → Domains & Routes**（或 **Domains** 标签）打开 Production 的 `workers.dev` 开关，网址是 `https://jack-wants-to-know.<账户子域>.workers.dev`。Preview 开关可以保持关闭。
+
+## 另一种方式：Cloudflare Pages（只需一次）
 
 1. 注册或登录 Cloudflare，进入 **Workers & Pages → Create → Pages → Connect to Git**。
 2. 授权 GitHub，选择仓库 `jack-wants-to-know`，生产分支选 `main`。
