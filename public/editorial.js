@@ -1,5 +1,187 @@
 export const editorial = [
   {
+    id: "nvidia-10q-2026-12-05",
+    group: "关注公司",
+    section: "tech",
+    title: "英伟达推迟提交季报 10-Q，披露财务内控「重大缺陷」",
+    summary: "英伟达通知美国 SEC 将晚交第三季度 10-Q，理由是董事会对黄仁勋的独立调查尚未结束，并披露两项财务报告内部控制重大缺陷。消息前后两天股价大跌。公司称此前已发布的财务报表没有因此出现错报。",
+    source: "StockAnalysis、南华早报等报道",
+    date: "2026-12-05",
+    checked: "2026-12-06（布里斯班）",
+    event: "美国当地 12 月 4 日提交延期通知；补交期限约为 12 月 9 日",
+    published: "相关报道发布于美国当地 12 月 4–5 日",
+    url: "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+    parts: [
+      [
+        "发生了什么？",
+        "英伟达 11 月 17 日已公布第三季度业绩，但一直没有同步提交正式季报 10-Q。据报道，公司向 SEC 提交延期通知，计划在延长期内（约 12 月 9 日）补交。原因是董事会 11 月 8 日启动的独立调查仍在进行，调查涉及黄仁勋与一家公司前高管的关系、与员工的关系，以及可能的出口管制问题。",
+        [
+          ["StockAnalysis 报道", "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"],
+          ["南华早报报道", "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"],
+        ],
+      ],
+      [
+        "「重大缺陷」是什么意思？",
+        "这是审计术语，指内部控制有漏洞，可能导致财报出错而没被及时发现，并不等于已经做假账。据报道，英伟达列出的两项缺陷与管理层「基调」和高管未按规定申报关系有关，公司称以往财报没有因此错报。若到 1 月财年末仍未整改，审计师可能对内控有效性出具否定意见。",
+      ],
+      [
+        "股价怎么反应？",
+        "据 24/7 Wall St. 等报道，12 月 4 日英伟达收跌约 7.8%，单日市值蒸发逾 2,800 亿美元，当天还叠加了「OpenAI 收入增长停滞」的报道，博通、甲骨文和 AMD 一同走低；延期通知发布后盘后又跌约 3.7%。同一周黄仁勋在参议院就对华芯片出口作证，也受到两党批评。",
+        [
+          ["24/7 Wall St. 报道", "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/"],
+        ],
+      ],
+      [
+        "接下来看什么？",
+        "一是 10-Q 能否按期补交、调查是否有新发现；二是公司如何整改内控。这些属于公司治理与信息披露问题，与芯片需求本身是两回事，要分开理解。本文只整理公开报道，不构成投资建议。",
+      ],
+    ],
+  },
+  {
+    id: "crypto-liquidation-2026-12-05",
+    group: "科技与市场",
+    section: "tech",
+    title: "比特币跌破 4.2 万美元，杠杆仓位两天爆仓逾 70 亿美元",
+    summary: "继 12 月 3 日的量子安全警告后，比特币继续急跌，12 月 5 日一度跌破 42,000 美元。据 CoinGlass 数据，两天内加密市场被强制平仓的金额超过 70 亿美元，多数是押注上涨的多头。市场情绪指数跌到历史极低。",
+    source: "CryptoSlate、Benzinga（引用 CoinGlass）",
+    date: "2026-12-05",
+    checked: "2026-12-06（布里斯班）",
+    event: "美国当地 12 月 4–5 日",
+    published: "相关报道发布于 12 月 5–6 日",
+    url: "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+    parts: [
+      [
+        "「爆仓」是什么？",
+        "用借来的钱放大下注（加杠杆）时，价格朝不利方向走到一定程度，交易所会自动强制卖出你的仓位，这就是爆仓或强平。强平本身又会造成更多卖单，把价格继续往下压，形成连锁反应。",
+      ],
+      [
+        "这次跌了多少？",
+        "据报道，比特币 12 月 3 日还在 59,000 美元以上，12 月 5 日一度跌破 42,000 美元，最低报约 41,700 美元，随后反弹到 44,000 多。各家统计的 24 小时爆仓额在 36 亿至 43 亿美元之间，其中多头约占八成半。不同来源的截取时间不同，数字有出入。",
+        [
+          ["CryptoSlate 报道", "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"],
+          ["Benzinga 报道", "https://www.benzinga.com/crypto/26/12/63900762/crypto-fear-and-greed-index-has-hit-all-time-low-as-liquidations-hit-4-billion"],
+          ["CoinGlass 行情页", "https://www.coinglass.com/currencies/BTC"],
+        ],
+      ],
+      [
+        "为什么会跌这么急？",
+        "报道提到几层原因：12 月 2–3 日美国和澳洲机构就后量子密码发出升级提醒；随后有一则涉及 OpenAI 研究的传闻，OpenAI 科学家已否认；过去三个月比特币基金累计流出逾 80 亿美元。哪个因素占多大比重，现有数据无法量化。",
+      ],
+      [
+        "这跟我们有什么关系？",
+        "加密货币下跌会波及相关股票，比如 Coinbase、Strategy（MSTR）等，也会推高反向比特币 ETF（见本站 SBIT 一文）。最大的教训是杠杆：价格只要短时间剧烈波动，加杠杆的仓位就可能被清零。",
+      ],
+    ],
+  },
+  {
+    id: "pq-stocks-2026-12-04",
+    group: "科技与市场",
+    section: "tech",
+    title: "抗量子与网络安全股大涨，加密相关股票同期重挫",
+    summary: "美国国家安全局等机构呼吁加快后量子密码迁移后，网络安全龙头和做抗量子芯片的小公司股价大涨，中国香港和 A 股的同类股票也跟涨；与此同时 Coinbase 和 Strategy 等加密相关股大跌。",
+    source: "Yahoo Finance、南华早报等",
+    date: "2026-12-04",
+    checked: "2026-12-06（布里斯班）",
+    event: "美国当地 12 月 3–4 日；港股和 A 股为 12 月 4 日",
+    published: "相关报道发布于 12 月 3–5 日",
+    url: "https://finance.yahoo.com/markets/stocks/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html",
+    parts: [
+      [
+        "哪些股票涨了？",
+        "据报道，12 月 3 日 Palo Alto Networks、CrowdStrike、Cloudflare、Zscaler 等网络安全股单日涨约 13%–14%。专做后量子安全芯片的 SEALSQ（LAES）当天涨约 40%，11 月 27 日至 12 月 4 日累计涨逾一倍；Arqit Quantum（ARQQ）涨约四成。量子计算股 IonQ、D-Wave、Rigetti 也跟涨，IonQ 约 9%。",
+        [
+          ["Yahoo Finance 报道", "https://finance.yahoo.com/markets/stocks/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html"],
+          ["网络安全股报道", "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html"],
+        ],
+      ],
+      [
+        "亚洲市场呢？",
+        "南华早报报道，12 月 4 日香港和内地的后量子概念股大涨，起因同样是比特币因安全担忧下跌。",
+        [["南华早报报道", "https://www.scmp.com/business/china-business/article/3376820/post-quantum-stocks-soar-hong-kong-mainland-after-security-concerns-spark-bitcoin-rout"]],
+      ],
+      [
+        "哪些股票被波及下跌？",
+        "据报道，11 月 27 日至 12 月 4 日，Coinbase 跌约 14.7%，大量持有比特币的 Strategy 跌约 21%。它们的业务或资产直接与加密货币价格挂钩。",
+      ],
+      [
+        "要注意什么？",
+        "这是典型的「主题交易」：消息一出，资金涌向名字沾边的股票，但不少小公司还没有后量子业务的实际收入，涨得快也可能跌得快。各家报道的涨幅数字有出入，以交易所数据为准。本文不构成投资建议。",
+      ],
+    ],
+  },
+  {
+    id: "sbit-2026-12-04",
+    group: "科技与市场",
+    section: "tech",
+    title: "比特币跌、它反而涨：反向 ETF SBIT 一周涨约四成",
+    summary: "ProShares UltraShort Bitcoin ETF（SBIT）的设计是每天跑出比特币指数涨跌幅的 -2 倍。比特币这周大跌，SBIT 一周涨约 42%，12 月 4 日创 52 周新高。这类产品只适合非常短期使用，长期持有会被「损耗」。",
+    source: "ProShares、StockAnalysis、ETF Action",
+    date: "2026-12-04",
+    checked: "2026-12-06（布里斯班）",
+    event: "美国当地 12 月 4 日收盘",
+    published: "ETF Action 周报发布于 12 月 6 日前后",
+    url: "https://www.proshares.com/our-etfs/leveraged-and-inverse/sbit",
+    parts: [
+      [
+        "SBIT 是什么？",
+        "它是一只「两倍反向」比特币 ETF：比特币指数某天跌 5%，它的目标是当天涨约 10%；比特币涨 5%，它就跌约 10%（未计费用）。它通过掉期和期货实现，不是直接卖空比特币。管理费约 0.95%。",
+        [["ProShares 产品页", "https://www.proshares.com/our-etfs/leveraged-and-inverse/sbit"]],
+      ],
+      [
+        "这周表现如何？",
+        "据 StockAnalysis，SBIT 12 月 4 日收于约 79.60 美元，当天涨 14.6%；CNBC 显示当天创下 52 周新高 82.78 美元。ETF Action 周报把它列为本周涨幅最大的基金之一，一周涨约 42%。",
+        [
+          ["StockAnalysis 行情", "https://stockanalysis.com/etf/sbit/"],
+          ["CNBC 行情", "https://www.cnbc.com/quotes/SBIT"],
+        ],
+      ],
+      [
+        "为什么说不适合长期持有？",
+        "「-2 倍」只对单日成立。行情来回震荡时，每天重新调整杠杆会让净值慢慢被侵蚀：比如比特币先跌 10% 再涨 11.1% 回到原点，SBIT 却会是亏损的。持有越久、波动越大，与「-2 倍」的偏差越大。",
+      ],
+      [
+        "一句话总结",
+        "SBIT 的大涨是比特币暴跌的镜像，不代表它是好的长期投资。本文只解释产品原理，不构成投资建议。",
+      ],
+    ],
+  },
+  {
+    id: "spacex-lockup-2026-12-08",
+    group: "关注公司",
+    section: "tech",
+    title: "SpaceX 12 月 8 日迎来上市后最大一批股票解禁",
+    summary: "SpaceX（SPCX）6 月上市满 180 天，多家追踪网站估计 12 月 8 日将有约 8 亿股老股可以卖出。解禁不等于一定被抛售，但通常会给股价带来压力。谷歌每月向 SpaceX 支付约 9.2 亿美元租用算力，是它的重要收入来源。",
+    source: "上市锁定期追踪网站、Bloomberg 等",
+    date: "2026-12-08",
+    checked: "2026-12-06（布里斯班）",
+    event: "解禁日一般计为 12 月 8 日，个别网站写 12 月 9 日",
+    published: "以 SpaceX 招股书为准",
+    url: "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX",
+    parts: [
+      [
+        "什么是「解禁」？",
+        "公司上市时，早期股东和员工通常承诺一段时间内不卖股票，这叫锁定期。锁定期结束（解禁）后，这些低成本的老股可以卖出，市场上可卖的股票突然增多。",
+      ],
+      [
+        "这次有多少？",
+        "多数追踪网站按 6 月 11 日的招股书推算，12 月 8 日解禁约 7.98 亿股；也有网站估计若 8 月的提前解禁条件已触发，这次只有约 3.28 亿股。马斯克本人的股份要到 2027 年 6 月才解禁。各网站数字不完全一致，应以招股书为准。",
+        [["锁定期日程整理", "https://edgrapi.com/blog/spacex-lockup-expiration"]],
+      ],
+      [
+        "谷歌和 SpaceX 的算力合同",
+        "据 Bloomberg 6 月报道，谷歌以每月约 9.2 亿美元租用 SpaceX 约 11 万块英伟达 GPU，合同期从 2026 年 10 月到 2029 年 6 月，总额约 300 亿美元，但在交付条件不满足时谷歌可以减少付款。11 月 30 日 Alphabet A 类股收涨 7.35%，报道将其归因于马斯克称谷歌想租更多算力、摩根士丹利将其列入首选等，「加租」一说尚无正式公告。",
+        [
+          ["Bloomberg 报道", "https://www.bloomberg.com/news/articles/2026-06-05/google-buying-computing-from-spacex-in-920-million-a-month-deal"],
+          ["Yahoo Finance 报道", "https://finance.yahoo.com/sectors/technology/articles/google-rents-spacex-ai-supercomputers-170329841.html"],
+        ],
+      ],
+      [
+        "关于「特斯拉与 SpaceX 合并」",
+        "网上有 3.4 万亿美元合并的传闻，但目前没有找到任何正式公告或可靠报道证实，先当作传闻看待。本文不构成投资建议。",
+      ],
+    ],
+  },
+  {
     id: "post-quantum-2026-12-03",
     group: "科技与市场",
     section: "tech",
