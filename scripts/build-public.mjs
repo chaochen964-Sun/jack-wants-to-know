@@ -30,7 +30,9 @@ export function publicIndex(html) {
   const out = html
     .replace("<head>", '<head>\n    <meta name="jack-mode" content="public" />')
     .replace(/<meta name="description" content="[^"]*" \/>/, '<meta name="description" content="杰克想知道：中文编辑专题、市场总览、事件日历与股票学院。" />')
-    .replace(/<dialog id="login"><\/dialog>\n?\s*/, "");
+    .replace(/<dialog id="login"><\/dialog>\n?\s*/, "")
+    // Relative paths let the same files work at a domain root or inside a hosted sub-path.
+    .replace(/(href|src)="\/(?!\/)/g, '$1="');
   if (!out.includes('content="public"')) throw Error("index.html 结构变了，无法标记公开版。");
   return out;
 }
