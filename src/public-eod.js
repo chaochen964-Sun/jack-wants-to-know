@@ -95,7 +95,7 @@ export function normalizeIex(file, item, manifest) {
     file.symbol !== symbolAtSource(item.symbol) ||
     file.asOf !== manifest.asOf ||
     item.currency !== "USD" ||
-    !["NASDAQ", "NYSE"].includes(item.exchange)
+    !["NASDAQ", "NYSE", "NYSEARCA"].includes(item.exchange)
   )
     throw Error("来源的代码、市场或发布批次不匹配。");
   if (file.coverage === "sparse")
@@ -243,7 +243,7 @@ export async function syncPublicEod(
     return summary(db, owner, watch, 0, row?.asOf || null, true);
   }
   const items = watch.filter(
-    (i) => ["NYSE", "NASDAQ"].includes(i.exchange) && i.currency === "USD",
+    (i) => ["NYSE", "NASDAQ", "NYSEARCA"].includes(i.exchange) && i.currency === "USD",
   );
   if (!items.length) return summary(db, owner, watch, 0, null, true);
   let m;
