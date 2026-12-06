@@ -1075,3 +1075,9 @@ dialog::backdrop {
     height: 23px;
   }
 }
+
+/* 公开只读版：隐藏需要登录的操作 */
+.public-mode .ac-actions,
+.public-mode [data-tab="saved"],
+.public-mode [data-tab="wrong"],
+.public-mode .rail-end { display: none; }
