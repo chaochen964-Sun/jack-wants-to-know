@@ -15,7 +15,7 @@ export const dist = path.join(root, "dist");
 export const files = [
   "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "academy.js",
   "style.css", "academy.css", "markets.css",
-  "logo.png", "favicon-64.png", "icon-192.png", "icon-512.png", "press-maskable-512.png", "press-touch-180.png",
+  "logo.png", "favicon-64.png", "icon-192.png", "icon-512.png", "press-maskable-512.png", "press-touch-180.png", "apple-touch-icon.png",
 ];
 
 export const headers = `/*
