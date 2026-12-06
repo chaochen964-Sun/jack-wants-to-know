@@ -17,6 +17,16 @@ function sourceLink(raw, label, esc) {
   return esc(label);
 }
 
+export const BIG_MOVE = 5;
+// Change against the previous saved close. Returns null unless both closes are real and ordered.
+export function priceMove(bar) {
+  if (!bar || !Number.isFinite(bar.close) || !Number.isFinite(bar.priorClose) || bar.priorClose <= 0) return null;
+  if (typeof bar.priorDate !== "string" || !(bar.priorDate < bar.date)) return null;
+  const pct = (bar.close / bar.priorClose - 1) * 100;
+  return { pct, priorDate: bar.priorDate, big: Math.abs(pct) >= BIG_MOVE };
+}
+const pctText = (pct) => (pct > 0 ? "+" : "") + pct.toFixed(2) + "%";
+
 function barFor(item) {
   const bar = item.eod;
   if (!bar?.date || (item.expectedDate && bar.date > item.expectedDate)) return null;
@@ -51,8 +61,11 @@ function priceRow(item, esc) {
     return '<td data-price="' + key + '">' +
       (Number.isFinite(value) ? prices.format(value) : '<span class="close-missing" aria-label="暂无数据">—</span>') + '</td>';
   }).join("");
+  const move = stale ? null : priceMove(bar);
+  const change = '<td data-price="change"' + (move ? ' class="' + (move.pct >= 0 ? 'close-up' : 'close-down') + (move.big ? ' close-big' : '') +
+    '" title="较 ' + esc(move.priorDate) + ' 收盘">' + pctText(move.pct) : '>' + '<span class="close-missing" aria-label="暂无前一收盘价，无法计算涨跌">—</span>') + '</td>';
   return '<tr data-close-symbol="' + esc(symbol) + '"><th scope="row"><a href="#research/' +
-    encodeURIComponent(symbol) + '">' + esc(symbol) + '</a>' + name + '</th>' + numeric +
+    encodeURIComponent(symbol) + '">' + esc(symbol) + '</a>' + name + '</th>' + numeric + change +
     '<td class="close-meta">' + time + (stale ? ' <span class="close-prior">' + (item.expectedDate ? '较早交易日' : '休市日历待核实') + '</span>' : '') +
     (detail.length ? '<small>' + detail.join(' · ') + '</small>' : '') + '</td></tr>';
 }
@@ -71,13 +84,49 @@ export function closingTables(items, esc) {
     const target = dates.length === 1 ? ' · 最近已收盘交易日 ' + esc(dates[0]) : '';
     return '<section class="panel close-group"><header><h2>' + esc(name) + '</h2><p>' + rows.length + ' 只' + target +
       '</p></header><table aria-label="' + esc(name) + '日终行情"><thead><tr><th scope="col">股票</th>' +
-      fields.map(([,label]) => '<th scope="col">' + label + '</th>').join('') +
+      fields.map(([,label]) => '<th scope="col">' + label + '</th>').join('') + '<th scope="col">涨跌</th>' +
       '<th scope="col" class="close-meta">交易日与来源</th></tr></thead><tbody>' +
       rows.map(i => priceRow(i, esc)).join('') + '</tbody></table></section>';
   });
   const rendered = items.map(item => ({eod:barFor(item)}));
   const credit = iexCredit(rendered);
   return sections.join('') + (credit ? '<aside class="close-attribution"><p>IEX 数据仅覆盖该场所常规时段成交，按拆股调整，收盘后延迟公布。全美市场的高低价和收盘价可能不同。</p>' + credit + '</aside>' : '');
+}
+
+export function bigMoves(items) {
+  return items.flatMap((item) => {
+    const bar = barFor(item);
+    const stale = bar && (item.stale || (item.expectedDate && bar.date < item.expectedDate));
+    const move = stale ? null : priceMove(bar);
+    return move?.big ? [{ symbol: String(item.symbol), name: item.name, date: bar.date, ...move }] : [];
+  }).sort((a, b) => Math.abs(b.pct) - Math.abs(a.pct));
+}
+const DAY = 86400000;
+// Company stories published from the previous close's date through two days after the move.
+export function storiesFor(move, stories) {
+  const from = Date.parse(move.priorDate + "T00:00:00Z"), to = Date.parse(move.date + "T00:00:00Z") + 2 * DAY;
+  return stories.filter((s) => s.symbols?.includes(move.symbol) && Date.parse(s.publishedAt) >= from &&
+    Date.parse(s.publishedAt) < to).slice(0, 3);
+}
+export function movesPanel(moves, stories, esc) {
+  if (!moves.length) return "";
+  return '<section class="panel close-moves"><header><h2>大幅变动（' + BIG_MOVE + '% 以上）与同期报道</h2>' +
+    '<p>同期报道只是可能的线索，不等于涨跌原因；也可能是大盘或行业一起动。</p></header>' +
+    moves.map((m) => {
+      const found = storiesFor(m, stories);
+      const search = 'https://news.google.com/search?q=' + encodeURIComponent(m.symbol + ' stock ' + m.date) + '&hl=zh-CN';
+      return '<article class="close-move"><h3><a href="#research/' + encodeURIComponent(m.symbol) + '">' + esc(m.symbol) + '</a>' +
+        (m.name && m.name !== m.symbol ? ' <small>' + esc(m.name) + '</small>' : '') +
+        ' <span class="' + (m.pct >= 0 ? 'close-up' : 'close-down') + '">' + pctText(m.pct) + '</span>' +
+        ' <small>' + esc(m.priorDate) + ' → ' + esc(m.date) + '</small></h3>' +
+        (found.length ? '<ul>' + found.map((s) => {
+          let url = '';
+          try { const u = new URL(s.url); if (u.protocol === 'https:') url = u.href; } catch {}
+          return '<li>' + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.title) + ' ↗</a>' : esc(s.title)) +
+            ' <small>' + esc(s.source || '') + '</small></li>';
+        }).join('') + '</ul>' : '<p class="pale">已保存的公司动态里没有同期报道。可先在「关注公司动态」更新新闻。</p>') +
+        '<p class="pale"><a href="' + esc(search) + '" target="_blank" rel="noopener noreferrer">搜索当天新闻 ↗</a></p></article>';
+    }).join('') + '</section>';
 }
 
 export async function renderClosingPrices(root, ctx) {
@@ -97,6 +146,12 @@ export async function renderClosingPrices(root, ctx) {
       const result = await ctx.api(endpoint, refresh ? {} : undefined);
       if (!root.isConnected) return;
       body.innerHTML = closingTables(result.items, ctx.esc);
+      const moves = bigMoves(result.items);
+      if (moves.length) {
+        let stories = [];
+        try { stories = (await ctx.api("/api/markets/company-news")).items || []; } catch { /* Moves still show without stories. */ }
+        if (root.isConnected) body.insertAdjacentHTML("afterbegin", movesPanel(moves, stories, ctx.esc));
+      }
       const details = [];
       if (result.schedule?.time) details.push('每日 ' + result.schedule.time + ' 起检查');
       if (result.lastAttempt && Number.isFinite(Date.parse(result.lastAttempt))) details.push('上次检查 ' + brisbane.format(new Date(result.lastAttempt)));

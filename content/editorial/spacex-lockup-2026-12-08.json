@@ -1,0 +1,54 @@
+{
+  "id": "spacex-lockup-2026-12-08",
+  "group": "关注公司",
+  "section": "tech",
+  "title": "SpaceX 12 月 8 日迎来上市后最大一批股票解禁",
+  "summary": "SpaceX（SPCX）6 月上市满 180 天，多家追踪网站估计 12 月 8 日将有约 8 亿股老股可以卖出。解禁不等于一定被抛售，但通常会给股价带来压力。谷歌每月向 SpaceX 支付约 9.2 亿美元租用算力，是它的重要收入来源。",
+  "source": "上市锁定期追踪网站、Bloomberg 等",
+  "date": "2026-12-08",
+  "checked": "2026-12-06（布里斯班）",
+  "event": "解禁日一般计为 12 月 8 日，个别网站写 12 月 9 日",
+  "published": "以 SpaceX 招股书为准",
+  "url": "https://en.wikipedia.org/wiki/Initial_public_offering_of_SpaceX",
+  "parts": [
+    [
+      "什么是「解禁」？",
+      "公司上市时，早期股东和员工通常承诺一段时间内不卖股票，这叫锁定期。锁定期结束（解禁）后，这些低成本的老股可以卖出，市场上可卖的股票突然增多。"
+    ],
+    [
+      "这次有多少？",
+      "多数追踪网站按 6 月 11 日的招股书推算，12 月 8 日解禁约 7.98 亿股；也有网站估计若 8 月的提前解禁条件已触发，这次只有约 3.28 亿股。马斯克本人的股份要到 2027 年 6 月才解禁。各网站数字不完全一致，应以招股书为准。",
+      [
+        [
+          "锁定期日程整理",
+          "https://edgrapi.com/blog/spacex-lockup-expiration"
+        ]
+      ]
+    ],
+    [
+      "谷歌和 SpaceX 的算力合同",
+      "据 Bloomberg 6 月报道，谷歌以每月约 9.2 亿美元租用 SpaceX 约 11 万块英伟达 GPU，合同期从 2026 年 10 月到 2029 年 6 月，总额约 300 亿美元，但在交付条件不满足时谷歌可以减少付款。11 月 30 日 Alphabet A 类股收涨 7.35%，报道将其归因于马斯克称谷歌想租更多算力、摩根士丹利将其列入首选等，「加租」一说尚无正式公告。",
+      [
+        [
+          "Bloomberg 报道",
+          "https://www.bloomberg.com/news/articles/2026-06-05/google-buying-computing-from-spacex-in-920-million-a-month-deal"
+        ],
+        [
+          "Yahoo Finance 报道",
+          "https://finance.yahoo.com/sectors/technology/articles/google-rents-spacex-ai-supercomputers-170329841.html"
+        ]
+      ]
+    ],
+    [
+      "关于「特斯拉与 SpaceX 合并」",
+      "网上有 3.4 万亿美元合并的传闻，但目前没有找到任何正式公告或可靠报道证实，先当作传闻看待。本文不构成投资建议。"
+    ]
+  ],
+  "themes": [
+    "ipo-lockup"
+  ],
+  "lessons": [
+    "news",
+    "orders"
+  ]
+}

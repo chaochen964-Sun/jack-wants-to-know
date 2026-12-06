@@ -52,6 +52,15 @@ const groups = [
     ],
   ],
   [
+    "看懂市场",
+    [
+      ["markets", "layers", "市场总览"],
+      ["calendar", "calendar", "事件日历"],
+      ["themes", "pin", "主题地图"],
+      ["glossary", "news", "术语词典"],
+    ],
+  ],
+  [
     "投资研究",
     [
       ["stocks", "stocks", "关注公司动态"],
@@ -416,6 +425,14 @@ async function articles(root, id) {
   }
   let saved = session ? (await api("/api/state/bookmarks")).value || [] : [];
   const checkedOn = esc(a.checked || checked);
+  const [{ gloss }, { themes }, { lessons }] = await Promise.all([
+    import("./insights.js"), import("./insights-data.js"), import("./academy.js"),
+  ]);
+  const seen = new Set();
+  const themeLinks = (a.themes || []).map((t) => themes.themes.find((x) => x.id === t)).filter(Boolean)
+    .map((t) => '<a href="#themes/' + esc(t.id) + '">' + esc(t.title) + "</a>");
+  const lessonLinks = (a.lessons || []).map((l) => lessons.find((x) => x.id === l)).filter(Boolean)
+    .map((l) => '<li><a href="#academy/' + esc(l.id) + '">' + esc(l.title) + "</a> <small>" + esc(l.topic) + "</small></li>");
   root.innerHTML =
     '<article class="panel article"><div class="feed-meta"><span class="tag">' +
     esc(a.group) +
@@ -424,7 +441,7 @@ async function articles(root, id) {
     "</div><h1>" +
     esc(a.title) +
     '</h1><p class="deck">' +
-    esc(a.summary) +
+    gloss(a.summary, esc, seen) +
     '</p><div class="button-row"><button class="primary inline-button" data-ask>' +
     icon("spark") +
     "问 AI</button><button data-save>" +
@@ -437,10 +454,12 @@ async function articles(root, id) {
         const links = sources.map(([label, url]) =>
           '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(label) + '</a>'
         );
-        return "<section><h2>" + esc(t) + "</h2><p>" + esc(p) + "</p>" +
+        return "<section><h2>" + esc(t) + "</h2><p>" + gloss(p, esc, seen) + "</p>" +
           (links.length ? '<p class="pale">' + links.join(" · ") + "</p>" : "") + "</section>";
       })
       .join("") +
+    (lessonLinks.length ? '<section class="article-lessons"><h2>读懂这篇需要的课</h2><ul>' + lessonLinks.join("") + "</ul></section>" : "") +
+    (themeLinks.length ? '<p class="pale">所属主题：' + themeLinks.join("、") + "</p>" : "") +
     "<section><h2>来源与时间</h2><p>事件或资料日期　" +
     a.event +
     "<br>来源发布日期　" +
@@ -598,6 +617,8 @@ async function route() {
     else if (routeName === "academy")
       await (await import("./academy.js")).renderAcademy(root, ctx, sub);
     else if (routeName === "search") await search(root, sub);
+    else if (["markets", "calendar", "themes", "glossary"].includes(routeName))
+      await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
     else if (!session) locked(root);
     else if (routeName === "saved") {
       const v = (await api("/api/state/bookmarks")).value || [];

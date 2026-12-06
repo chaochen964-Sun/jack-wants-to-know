@@ -1,0 +1,67 @@
+{
+  "note": "主题地图把同一件事牵动的股票放在一起看。「受益」「受损」只描述报道中的同期走势，不代表以后还会这样，也不构成投资建议。",
+  "themes": [
+    {
+      "id": "post-quantum",
+      "title": "量子安全（后量子密码）",
+      "summary": "美澳安全机构 12 月初呼吁加快把加密算法换成能抵御量子计算机的新标准。市场把它理解成：网络安全公司有新生意，而依赖现有签名算法的比特币有长期风险。",
+      "articles": ["post-quantum-2026-12-03", "pq-stocks-2026-12-04"],
+      "tickers": [
+        { "symbol": "LAES", "name": "SEALSQ", "role": "受益", "why": "做后量子安全芯片，一周涨逾一倍；小公司，波动极大。" },
+        { "symbol": "ARQQ", "name": "Arqit Quantum", "role": "受益", "why": "量子加密概念股，12 月 3 日涨约四成。" },
+        { "symbol": "CRWD", "name": "CrowdStrike", "role": "受益", "why": "网络安全龙头，同日涨约 13%–14%。" },
+        { "symbol": "PANW", "name": "Palo Alto Networks", "role": "受益", "why": "同上，安全预算可能增加的预期。" },
+        { "symbol": "NET", "name": "Cloudflare", "role": "受益", "why": "已有约 73% 真人流量使用后量子加密，被视为先行者。" },
+        { "symbol": "ZS", "name": "Zscaler", "role": "受益", "why": "网络安全股同步上涨。" },
+        { "symbol": "COIN", "name": "Coinbase", "role": "受损", "why": "业务与加密货币交易量和价格挂钩，一周跌约 15%。" },
+        { "symbol": "MSTR", "name": "Strategy", "role": "受损", "why": "大量持有比特币，一周跌约 21%。" },
+        { "symbol": "SBIT", "name": "ProShares UltraShort Bitcoin", "role": "反向", "why": "每天做比特币涨跌幅的 −2 倍，比特币跌它就涨。" }
+      ]
+    },
+    {
+      "id": "crypto-deleveraging",
+      "title": "加密货币去杠杆",
+      "summary": "很多人借钱押注比特币上涨。价格急跌时，交易所会强制平掉保证金不够的仓位，卖单又把价格往下砸，形成连环爆仓。",
+      "articles": ["crypto-liquidation-2026-12-05", "sbit-2026-12-04"],
+      "tickers": [
+        { "symbol": "MSTR", "name": "Strategy", "role": "受损", "why": "股价相当于放大版的比特币。" },
+        { "symbol": "COIN", "name": "Coinbase", "role": "受损", "why": "币价跌时交易者亏损，但爆仓期交易量反而可能放大，影响要分开看。" },
+        { "symbol": "SBIT", "name": "ProShares UltraShort Bitcoin", "role": "反向", "why": "一周涨约 42%；但长期持有会有「波动损耗」。" }
+      ]
+    },
+    {
+      "id": "ai-infrastructure",
+      "title": "AI 基建与芯片",
+      "summary": "过去两年股市最大的主线。12 月 4 日一则「OpenAI 收入增长放缓」的报道加上英伟达的治理问题，让整条产业链一起下跌——说明市场对 AI 投入能否回本非常敏感。",
+      "articles": ["nvidia-10q-2026-12-05"],
+      "tickers": [
+        { "symbol": "NVDA", "name": "英伟达", "role": "受损", "why": "12 月 4 日跌约 7.8%，10-Q 延期和内控缺陷是公司自身问题。" },
+        { "symbol": "AMD", "name": "AMD", "role": "受损", "why": "同属 AI 芯片，随板块下跌。" },
+        { "symbol": "ORCL", "name": "甲骨文", "role": "受损", "why": "大量建设 AI 数据中心，收入依赖 OpenAI 等客户。" },
+        { "symbol": "ALAB", "name": "Astera Labs", "role": "观察", "why": "做数据中心连接芯片，属于同一产业链。" },
+        { "symbol": "MSFT", "name": "微软", "role": "观察", "why": "OpenAI 的主要投资者和云服务商。" },
+        { "symbol": "GOOGL", "name": "Alphabet", "role": "观察", "why": "既是 AI 模型公司，也向 SpaceX 租用算力。" }
+      ]
+    },
+    {
+      "id": "ipo-lockup",
+      "title": "新股解禁",
+      "summary": "公司上市后，员工和早期投资者的股票通常要锁定约 180 天。到期那天能卖的股票一下子变多，股价常在之前就承压。",
+      "articles": ["spacex-lockup-2026-12-08"],
+      "tickers": [
+        { "symbol": "SPCX", "name": "SpaceX", "role": "观察", "why": "12 月 8 日约 8 亿股解禁。" }
+      ]
+    },
+    {
+      "id": "australia-rates-resources",
+      "title": "澳洲利率与资源股",
+      "summary": "澳洲央行 11 月加息到 4.85%，12 月 8 日再议。澳股以银行和矿业为主，铁矿石价格、中国需求和澳元会一起影响 BHP 这类公司。",
+      "articles": ["rba"],
+      "tickers": [
+        { "symbol": "BHP.AX", "name": "BHP", "role": "观察", "why": "铁矿石和铜是主要收入，近期矿业股领涨澳股。" },
+        { "symbol": "WES.AX", "name": "Wesfarmers", "role": "观察", "why": "零售集团，利率上升会压缩家庭消费。" },
+        { "symbol": "COL.AX", "name": "Coles", "role": "观察", "why": "超市属于必需消费，加息时通常相对抗跌。" }
+      ]
+    }
+  ]
+}

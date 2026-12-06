@@ -1,0 +1,107 @@
+// Builds the browser modules from the editable files in content/.
+//   content/editorial/<id>.json   one editorial article per file
+//   content/editorial/_order.json { checked, order: [ids] } — display order
+//   content/markets/*.json        overview, calendar, themes, glossary
+// Run `npm run content` after editing content/, then commit both.
+// `npm test` fails when the generated files are out of date.
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { lessons } from "../public/academy.js";
+
+const root = fileURLToPath(new URL("../", import.meta.url));
+const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
+const https = (u) => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
+const text = (v) => typeof v === "string" && v.trim().length > 0;
+const day = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v));
+
+function check(ok, message) {
+  if (!ok) throw Error("内容校验失败：" + message);
+}
+
+export function loadContent() {
+  const { checked, order } = read("content/editorial/_order.json");
+  const files = fs.readdirSync(path.join(root, "content/editorial")).filter((f) => f.endsWith(".json") && !f.startsWith("_"));
+  const byId = new Map(files.map((f) => [f.replace(/\.json$/, ""), read("content/editorial/" + f)]));
+  check(order.length === byId.size && order.every((id) => byId.has(id)), "_order.json 必须正好列出每一篇专题");
+  const editorial = order.map((id) => byId.get(id));
+  const markets = Object.fromEntries(
+    ["overview", "calendar", "themes", "glossary"].map((k) => [k, read("content/markets/" + k + ".json")]),
+  );
+  return { checked, editorial, ...markets };
+}
+
+export function validate(c) {
+  const ids = new Set();
+  for (const a of c.editorial) {
+    check(text(a.id) && !ids.has(a.id), "专题编号缺失或重复 " + a.id);
+    ids.add(a.id);
+    for (const k of ["group", "section", "title", "summary", "source", "date"]) check(text(a[k]), a.id + " 缺少 " + k);
+    check(https(a.url), a.id + " 原文链接需为 https");
+    check(Array.isArray(a.parts) && a.parts.length > 0, a.id + " 缺少正文");
+    for (const [q, p, links = []] of a.parts) {
+      check(text(q) && text(p), a.id + " 有空段落");
+      for (const [label, url] of links) check(text(label) && https(url), a.id + " 引用链接无效 " + url);
+    }
+  }
+  for (const g of c.overview.groups) {
+    check(text(g.id) && text(g.title), "总览分组缺少编号或标题");
+    for (const i of g.items) {
+      check(text(i.name) && text(i.value) && day(i.asOf) && text(i.source), "总览 " + (i.name || "?") + " 缺少名称、数值、日期或来源");
+      check(https(i.url), "总览 " + i.name + " 来源链接需为 https");
+    }
+  }
+  for (const e of c.calendar.events) {
+    check(day(e.date) && text(e.title) && text(e.kind) && text(e.source), "日历事件字段不全 " + (e.title || "?"));
+    check(https(e.url), "日历 " + e.title + " 来源链接需为 https");
+    check(typeof e.confirmed === "boolean", "日历 " + e.title + " 需注明是否已确认");
+  }
+  const themeIds = new Set();
+  for (const t of c.themes.themes) {
+    check(text(t.id) && !themeIds.has(t.id) && text(t.title) && text(t.summary), "主题字段不全 " + (t.id || "?"));
+    themeIds.add(t.id);
+    for (const a of t.articles || []) check(ids.has(a), "主题 " + t.id + " 引用了不存在的专题 " + a);
+    for (const s of t.tickers) check(text(s.symbol) && ["受益", "受损", "反向", "观察"].includes(s.role) && text(s.why), "主题 " + t.id + " 的股票 " + s.symbol + " 字段不全");
+  }
+  for (const a of c.editorial) for (const t of a.themes || []) check(themeIds.has(t), a.id + " 引用了不存在的主题 " + t);
+  const lessonIds = new Set(lessons.map((l) => l.id));
+  const lessonRefs = [
+    ...c.editorial.map((a) => [a.id, a.lessons]),
+    ...c.overview.groups.flatMap((g) => g.items.map((i) => ["总览 " + i.name, i.lessons])),
+    ...c.calendar.events.map((e) => ["日历 " + e.title, e.lessons]),
+    ...c.glossary.terms.map((g) => ["词典 " + g.term, g.lesson && [g.lesson]]),
+  ];
+  for (const [where, list] of lessonRefs) for (const l of list || []) check(lessonIds.has(l), where + " 引用了不存在的课程 " + l);
+  for (const [where, list] of [
+    ...c.overview.groups.flatMap((g) => g.items.map((i) => ["总览 " + i.name, i.articles])),
+    ...c.calendar.events.map((e) => ["日历 " + e.title, e.articles]),
+  ]) for (const a of list || []) check(ids.has(a), where + " 引用了不存在的专题 " + a);
+  const terms = new Set();
+  for (const g of c.glossary.terms) {
+    check(text(g.term) && !terms.has(g.term) && text(g.short), "词典条目不全或重复 " + (g.term || "?"));
+    terms.add(g.term);
+  }
+  return c;
+}
+
+const banner = "// 由 scripts/build-content.mjs 根据 content/ 生成，请勿直接修改。改 content/ 后运行 npm run content。\n";
+export function render(c) {
+  return {
+    "public/editorial.js":
+      banner +
+      "export const editorial = " + JSON.stringify(c.editorial, null, 2) + ";\n" +
+      "export const checked = " + JSON.stringify(c.checked) + ";\n",
+    "public/insights-data.js":
+      banner +
+      "export const overview = " + JSON.stringify(c.overview, null, 2) + ";\n" +
+      "export const calendar = " + JSON.stringify(c.calendar, null, 2) + ";\n" +
+      "export const themes = " + JSON.stringify(c.themes, null, 2) + ";\n" +
+      "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n",
+  };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const out = render(validate(loadContent()));
+  for (const [file, body] of Object.entries(out)) fs.writeFileSync(path.join(root, file), body);
+  console.log("已生成 " + Object.keys(out).join("、"));
+}
