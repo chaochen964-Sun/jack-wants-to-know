@@ -1,0 +1,53 @@
+{
+  "id": "crypto-liquidation-2026-12-05",
+  "group": "科技与市场",
+  "section": "tech",
+  "title": "比特币跌破 4.2 万美元，杠杆仓位两天爆仓逾 70 亿美元",
+  "summary": "继 12 月 3 日的量子安全警告后，比特币继续急跌，12 月 5 日一度跌破 42,000 美元。据 CoinGlass 数据，两天内加密市场被强制平仓的金额超过 70 亿美元，多数是押注上涨的多头。市场情绪指数跌到历史极低。",
+  "source": "CryptoSlate、Benzinga（引用 CoinGlass）",
+  "date": "2026-12-05",
+  "checked": "2026-12-06（布里斯班）",
+  "event": "美国当地 12 月 4–5 日",
+  "published": "相关报道发布于 12 月 5–6 日",
+  "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
+  "parts": [
+    [
+      "「爆仓」是什么？",
+      "用借来的钱放大下注（加杠杆）时，价格朝不利方向走到一定程度，交易所会自动强制卖出你的仓位，这就是爆仓或强平。强平本身又会造成更多卖单，把价格继续往下压，形成连锁反应。"
+    ],
+    [
+      "这次跌了多少？",
+      "据报道，比特币 12 月 3 日还在 59,000 美元以上，12 月 5 日一度跌破 42,000 美元，最低报约 41,700 美元，随后反弹到 44,000 多。各家统计的 24 小时爆仓额在 36 亿至 43 亿美元之间，其中多头约占八成半。不同来源的截取时间不同，数字有出入。",
+      [
+        [
+          "CryptoSlate 报道",
+          "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
+        ],
+        [
+          "Benzinga 报道",
+          "https://www.benzinga.com/crypto/26/12/63900762/crypto-fear-and-greed-index-has-hit-all-time-low-as-liquidations-hit-4-billion"
+        ],
+        [
+          "CoinGlass 行情页",
+          "https://www.coinglass.com/currencies/BTC"
+        ]
+      ]
+    ],
+    [
+      "为什么会跌这么急？",
+      "报道提到几层原因：12 月 2–3 日美国和澳洲机构就后量子密码发出升级提醒；随后有一则涉及 OpenAI 研究的传闻，OpenAI 科学家已否认；过去三个月比特币基金累计流出逾 80 亿美元。哪个因素占多大比重，现有数据无法量化。"
+    ],
+    [
+      "这跟我们有什么关系？",
+      "加密货币下跌会波及相关股票，比如 Coinbase、Strategy（MSTR）等，也会推高反向比特币 ETF（见本站 SBIT 一文）。最大的教训是杠杆：价格只要短时间剧烈波动，加杠杆的仓位就可能被清零。"
+    ]
+  ],
+  "themes": [
+    "crypto-deleveraging",
+    "post-quantum"
+  ],
+  "lessons": [
+    "liquidation",
+    "perpetuals"
+  ]
+}
