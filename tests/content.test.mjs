@@ -40,3 +40,28 @@ test("日历按布里斯班日期分开未来和过去，主题与总览可渲�
   assert.match(m.themesHtml(data.themes, esc, "post-quantum"), /SBIT[\s\S]*反向|反向[\s\S]*SBIT/);
   assert.match(m.overviewHtml(data.overview, {}, esc), /标普 500/);
 });
+
+test("每日涨跌榜：校验格式，渲染涨跌两栏、公司介绍和 AI 分析", async () => {
+  const good = loadContent();
+  const clone = () => structuredClone(good);
+  const board = (c) => c.movers.boards[0];
+  let c = clone(); board(c).gainers.push(...board(c).gainers.slice(0, 1)); assert.throws(() => validate(c), /最多 5 只/);
+  c = clone(); board(c).gainers[0].change = "8.3%"; assert.throws(() => validate(c), /涨跌幅格式/);
+  c = clone(); board(c).losers[0].change = "+9.5%"; assert.throws(() => validate(c), /涨跌幅格式/);
+  c = clone(); board(c).gainers[0].kind = "股票"; assert.throws(() => validate(c), /公司\/基金/);
+  c = clone(); board(c).gainers[0].sources = []; assert.throws(() => validate(c), /来源/);
+  c = clone(); board(c).losers[0].sources[0][1] = "http://example.com"; assert.throws(() => validate(c), /来源链接无效/);
+  c = clone(); board(c).gainers[0].themes = ["no-such-theme"]; assert.throws(() => validate(c), /不存在的主题/);
+
+  const m = await import("../public/insights.js");
+  const data = await import("../public/insights-data.js");
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
+  const html = m.moversHtml(data.movers, esc);
+  assert.ok(html.indexOf("涨幅前五") < html.indexOf("跌幅前五"));
+  assert.match(html, /是什么/);
+  assert.match(html, /AI 分析/);
+  assert.equal((html.match(/class="mv-item"/g) || []).length, data.movers.boards.reduce((n, b) => n + b.gainers.length + b.losers.length, 0));
+  const evil = { note: "", boards: [{ ...data.movers.boards[0], gainers: [{ ...data.movers.boards[0].gainers[0], name: "<img src=x>" }], losers: [] }] };
+  assert.doesNotMatch(m.moversHtml(evil, esc), /<img/);
+  assert.ok(m.pages.some(([id]) => id === "movers"));
+});

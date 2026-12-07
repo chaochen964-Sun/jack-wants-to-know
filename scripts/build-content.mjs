@@ -1,7 +1,7 @@
 // Builds the browser modules from the editable files in content/.
 //   content/editorial/<id>.json   one editorial article per file
 //   content/editorial/_order.json { checked, order: [ids] } — display order
-//   content/markets/*.json        overview, calendar, themes, glossary
+//   content/markets/*.json        overview, calendar, themes, glossary, movers (daily top 5 gainers/losers)
 // Run `npm run content` after editing content/, then commit both.
 // `npm test` fails when the generated files are out of date.
 import fs from "node:fs";
@@ -26,7 +26,7 @@ export function loadContent() {
   check(order.length === byId.size && order.every((id) => byId.has(id)), "_order.json 必须正好列出每一篇专题");
   const editorial = order.map((id) => byId.get(id));
   const markets = Object.fromEntries(
-    ["overview", "calendar", "themes", "glossary"].map((k) => [k, read("content/markets/" + k + ".json")]),
+    ["overview", "calendar", "themes", "glossary", "movers"].map((k) => [k, read("content/markets/" + k + ".json")]),
   );
   return { checked, editorial, ...markets };
 }
@@ -76,6 +76,22 @@ export function validate(c) {
     ...c.overview.groups.flatMap((g) => g.items.map((i) => ["总览 " + i.name, i.articles])),
     ...c.calendar.events.map((e) => ["日历 " + e.title, e.articles]),
   ]) for (const a of list || []) check(ids.has(a), where + " 引用了不存在的专题 " + a);
+  for (const b of c.movers.boards) {
+    check(text(b.id) && text(b.title) && text(b.universe) && day(b.session) && text(b.summary) && text(b.source), "涨跌榜 " + (b.id || "?") + " 缺少名称、范围、交易日、分析或来源");
+    check(https(b.url), "涨跌榜 " + b.id + " 来源链接需为 https");
+    for (const [side, list, sign] of [["gainers", b.gainers, /^\+/], ["losers", b.losers, /^[−-]/]]) {
+      check(Array.isArray(list) && list.length <= 5, "涨跌榜 " + b.id + " 的 " + side + " 最多 5 只");
+      for (const m of list) {
+        const where = "涨跌榜 " + b.id + " " + (m.symbol || "?");
+        check(text(m.symbol) && text(m.name) && ["公司", "基金"].includes(m.kind) && text(m.about) && text(m.why), where + " 缺少代码、名称、类型（公司/基金）、介绍或分析");
+        check(typeof m.change === "string" && sign.test(m.change) && /%$/.test(m.change), where + " 涨跌幅格式应为 +8.3% 或 −8.3%");
+        check(Array.isArray(m.sources) && m.sources.length > 0, where + " 至少需要一个来源");
+        for (const [label, url] of m.sources) check(text(label) && https(url), where + " 来源链接无效 " + url);
+        for (const t of m.themes || []) check(themeIds.has(t), where + " 引用了不存在的主题 " + t);
+        for (const a of m.articles || []) check(ids.has(a), where + " 引用了不存在的专题 " + a);
+      }
+    }
+  }
   const terms = new Set();
   for (const g of c.glossary.terms) {
     check(text(g.term) && !terms.has(g.term) && text(g.short), "词典条目不全或重复 " + (g.term || "?"));
@@ -96,7 +112,8 @@ export function render(c) {
       "export const overview = " + JSON.stringify(c.overview, null, 2) + ";\n" +
       "export const calendar = " + JSON.stringify(c.calendar, null, 2) + ";\n" +
       "export const themes = " + JSON.stringify(c.themes, null, 2) + ";\n" +
-      "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n",
+      "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n" +
+      "export const movers = " + JSON.stringify(c.movers, null, 2) + ";\n",
   };
 }
 

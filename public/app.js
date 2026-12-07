@@ -4,7 +4,7 @@ import { editorial, checked } from "./editorial.js";
 const $ = (s) => document.querySelector(s);
 // The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
 export const PUBLIC = document.querySelector('meta[name="jack-mode"]')?.content === "public";
-const publicRoutes = new Set(["home", "article", "academy", "search", "markets", "calendar", "themes", "glossary"]);
+const publicRoutes = new Set(["home", "article", "academy", "search", "markets", "movers", "calendar", "themes", "glossary"]);
 export const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -59,6 +59,7 @@ const groups = [
     "看懂市场",
     [
       ["markets", "layers", "市场总览"],
+      ["movers", "signal", "每日涨跌榜"],
       ["calendar", "calendar", "事件日历"],
       ["themes", "pin", "主题地图"],
       ["glossary", "news", "术语词典"],
@@ -335,8 +336,8 @@ async function home(root) {
       .join("") +
     '</div><div id="feed"></div><div class="pale" data-home-status></div></section></div>' +
     '<aside class="side-col">' + (PUBLIC
-      ? '<section class="panel"><div class="panel-heading"><h2>看懂市场</h2></div><p>股债汇商品一周快照、接下来的大事、热门主题和金融术语。</p>' +
-        link("markets", "市场总览") + link("calendar", "事件日历") + link("themes", "主题地图") + link("glossary", "术语词典") + '</section>'
+      ? '<section class="panel"><div class="panel-heading"><h2>看懂市场</h2></div><p>股债汇商品快照、每日涨跌前五、接下来的大事、热门主题和金融术语。</p>' +
+        link("markets", "市场总览") + link("movers", "每日涨跌榜") + link("calendar", "事件日历") + link("themes", "主题地图") + link("glossary", "术语词典") + '</section>'
       : '<section class="panel"><div class="panel-heading"><h2>关注公司</h2>' +
         link("stocks", "公司动态") + '</div><p>查看关注公司的最新报道与研究。</p>' + link("stocks/quotes", "查看收盘行情") + '</section>') +
     '<section class="study-card"><svg class="study-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">' +
@@ -633,7 +634,7 @@ async function route() {
     else if (routeName === "academy")
       await (await import("./academy.js")).renderAcademy(root, ctx, sub);
     else if (routeName === "search") await search(root, sub);
-    else if (["markets", "calendar", "themes", "glossary"].includes(routeName))
+    else if (["markets", "movers", "calendar", "themes", "glossary"].includes(routeName))
       await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
     else if (!session) locked(root);
     else if (routeName === "saved") {
