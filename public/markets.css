@@ -295,6 +295,19 @@
 .in-roles li { margin: 0 0 .5rem; }
 .in-roles small { display: block; color: var(--muted); }
 .in-focus { outline: 2px solid var(--gold); }
+.mv-summary { background: var(--paper, #faf7f0); border-left: 3px solid var(--gold); padding: .5rem .75rem; margin: .5rem 0 1rem; }
+.mv-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; }
+.mv-cols h3 { margin: 0 0 .5rem; font-size: 1rem; }
+.mv-list { list-style: none; padding: 0; margin: 0; }
+.mv-item { border-top: 1px solid var(--line); padding: .6rem 0; }
+.mv-item:first-child { border-top: 0; }
+.mv-item p { margin: .3rem 0; }
+.mv-head { display: flex; align-items: baseline; gap: .5rem; }
+.mv-head h4 { margin: 0; font-size: 1rem; flex: 1; font-weight: 500; }
+.mv-rank { color: var(--muted); font-size: .85rem; min-width: 1rem; }
+.mv-change { font-weight: 600; font-size: 1.05rem; white-space: nowrap; }
+.mv-label { display: inline-block; font-size: .75rem; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 .3rem; margin-right: .4rem; }
+.mv-ai { color: var(--gold); border-color: var(--gold); }
 .in-glossary div { padding: .5rem 0; border-top: 1px solid var(--line); }
 .in-glossary dt { font-weight: 600; }
 .in-glossary dd { margin: .2rem 0 0; }

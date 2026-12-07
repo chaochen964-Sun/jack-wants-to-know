@@ -1,9 +1,10 @@
-// 「看懂市场」：市场总览、事件日历、主题地图与术语词典。内容来自 content/markets，由 npm run content 生成。
-import { overview, calendar, themes, glossary } from "./insights-data.js";
+// 「看懂市场」：市场总览、每日涨跌榜、事件日历、主题地图与术语词典。内容来自 content/markets，由 npm run content 生成。
+import { overview, calendar, themes, glossary, movers } from "./insights-data.js";
 import { editorial } from "./editorial.js";
 
 export const pages = [
   ["markets", "市场总览"],
+  ["movers", "涨跌榜"],
   ["calendar", "事件日历"],
   ["themes", "主题地图"],
   ["glossary", "术语词典"],
@@ -81,6 +82,35 @@ export function themesHtml(data, esc, focus = "") {
       "</section>").join("");
 }
 
+const themeTitle = new Map(themes.themes.map((t) => [t.id, t.title]));
+function moverHtml(m, rank, esc) {
+  const dir = /^[−-]/.test(m.change) ? "in-down" : "in-up";
+  const links = [
+    ...(m.themes || []).filter((id) => themeTitle.has(id)).map((id) => '<a href="#themes/' + esc(id) + '">主题：' + esc(themeTitle.get(id)) + "</a>"),
+    ...(m.articles || []).filter((id) => titleOf.has(id)).map((id) => '<a href="#article/' + esc(id) + '">专题：' + esc(titleOf.get(id)) + "</a>"),
+  ];
+  return '<li class="mv-item"><div class="mv-head"><span class="mv-rank">' + rank + "</span><h4><b>" + out(quoteUrl(m.symbol), m.symbol, esc) + "</b> " + esc(m.name) +
+    ' <span class="tag">' + esc(m.kind) + '</span></h4><span class="mv-change ' + dir + '">' + esc(m.change) + "</span></div>" +
+    '<p><span class="mv-label">是什么</span>' + esc(m.about) + "</p>" +
+    '<p><span class="mv-label mv-ai">AI 分析</span>' + esc(m.why) + "</p>" +
+    '<p class="in-source">' + m.sources.map(([label, url]) => out(url, label, esc)).join(" · ") + "</p>" +
+    (links.length ? '<p class="in-links">' + links.join("") + "</p>" : "") + "</li>";
+}
+export function moversHtml(data, esc, focus = "") {
+  const boards = data.boards;
+  return '<p class="in-note">' + esc(data.note) + "</p>" +
+    (boards.length > 1 ? '<nav class="in-chips" aria-label="市场">' + boards.map((b) => '<a href="#movers/' + esc(b.id) + '"' + (b.id === focus ? ' aria-current="true"' : "") + ">" + esc(b.title) + "</a>").join("") + "</nav>" : "") +
+    (boards.length ? "" : '<section class="panel"><p>还没有整理好的涨跌榜。</p></section>') +
+    boards.map((b) =>
+      '<section class="panel mv-board' + (b.id === focus ? " in-focus" : "") + '" id="movers-' + esc(b.id) + '"><h2>' + esc(b.title) + "</h2>" +
+      '<p class="in-source">交易日 <time datetime="' + esc(b.session) + '">' + esc(b.session) + "</time>" + (b.sessionLabel ? "（" + esc(b.sessionLabel) + "）" : "") +
+      " · 范围：" + esc(b.universe) + (b.index ? " · " + esc(b.index) : "") + " · " + out(b.url, "核对：" + b.source, esc) + "</p>" +
+      '<p class="mv-summary">' + esc(b.summary) + "</p>" +
+      '<div class="mv-cols">' + [["涨幅前五", b.gainers, "in-up"], ["跌幅前五", b.losers, "in-down"]].map(([label, list, cls]) =>
+        '<div><h3 class="' + cls + '">' + label + "</h3>" + (list.length ? '<ol class="mv-list">' + list.map((m, i) => moverHtml(m, i + 1, esc)).join("") + "</ol>" : '<p class="pale">暂无。</p>') + "</div>").join("") +
+      "</div></section>").join("");
+}
+
 export function glossaryHtml(data, lessonTitles, esc) {
   const terms = data.terms.slice().sort((a, b) => a.term.localeCompare(b.term, "zh-CN"));
   return '<p class="in-note">文章里出现这些词时会加虚线，鼠标停留或点按即可看解释。</p><section class="panel"><dl class="in-glossary">' +
@@ -113,15 +143,18 @@ export async function renderInsights(root, ctx, page, sub = "") {
     '<a href="#' + id + '"' + (id === page ? ' aria-current="page"' : "") + ">" + label + "</a>").join("") + "</nav>";
   const intro = {
     markets: ["市场总览", "股、债、汇、商品、加密货币各看一眼：数值是多少，为什么动。"],
+    movers: ["每日涨跌榜", "每个交易日涨得最多、跌得最多的 5 家公司或基金：它们是做什么的，AI 分析为什么会这样。"],
     calendar: ["事件日历", "未来几天会影响市场的会议、数据和公司事件，时间已换算成布里斯班时间。"],
     themes: ["主题地图", "同一件事会让哪些股票一起涨、一起跌，或者反着走。"],
     glossary: ["术语词典", "新闻里常见的金融词，一句话讲明白。"],
   }[page];
   const body = page === "markets" ? overviewHtml(overview, lessonTitles, esc)
+    : page === "movers" ? moversHtml(movers, esc, sub)
     : page === "calendar" ? calendarHtml(calendar, lessonTitles, esc)
     : page === "themes" ? themesHtml(themes, esc, sub)
     : glossaryHtml(glossary, lessonTitles, esc);
   root.innerHTML = '<div class="insights"><header class="page-head"><div><h1>' + intro[0] + '</h1><p class="muted">' + intro[1] +
     "</p></div></header>" + tabs + body + '<p class="pale in-foot">只整理公开资料，不构成投资建议。</p></div>';
   if (page === "themes" && sub) root.querySelector("#theme-" + CSS.escape(sub))?.scrollIntoView({ block: "start" });
+  if (page === "movers" && sub) root.querySelector("#movers-" + CSS.escape(sub))?.scrollIntoView({ block: "start" });
 }
