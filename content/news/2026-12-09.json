@@ -145,6 +145,48 @@
           "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/"
         ]
       ]
+    },
+    {
+      "id": "anthropic-claude-cryptography-ban-2026-12-09",
+      "time": "2026-12-09T04:24:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "COIN",
+        "MSTR",
+        "MARA"
+      ],
+      "title": "Anthropic 禁止用 Claude 研究破解主流加密算法，加密股跌幅收窄",
+      "summary": "Anthropic 周二更新使用政策，禁止用 Claude 开发破解广泛使用的加密算法的新方法，或求解这些算法安全性所依赖的数学难题，理由是 AI 数学能力快速提升；新安全措施已在 Opus 5.5、Fable 5.2、Mythos 5.2 上生效，预计影响不到 0.006% 的会话。消息公布后 Coinbase、Strategy、MARA 跌幅收窄，比特币回升到约 4.76 万美元（上周六一度跌至约 4.1 万美元）。",
+      "sources": [
+        [
+          "The Block",
+          "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592"
+        ],
+        [
+          "Yahoo Finance 直播",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+        ],
+        [
+          "Bloomberg",
+          "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography"
+        ]
+      ]
+    },
+    {
+      "id": "meta-muse-ember-1-1-price-cut-2026-12-09",
+      "time": "2026-12-09T03:21:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "META"
+      ],
+      "title": "Meta 发布更聪明更便宜的 Muse Ember 1.1，降价约三成挑战 OpenAI 和 Anthropic",
+      "summary": "Meta 推出 Muse Ember 1.1，在 Artificial Analysis 智能指数上得 41 分（初版 36 分）。Meta 估计每个任务成本从约 0.14 美元降到 0.08 美元，并降价 30%：12 月 15 日前免费，之后每百万输入 token 0.07 美元、输出 0.35 美元，AI 模型价格战继续升温。",
+      "sources": [
+        [
+          "Yahoo Finance 直播",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+        ]
+      ]
     }
   ]
 }
