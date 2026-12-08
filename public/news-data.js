@@ -205,6 +205,41 @@ export const news = [
     ]
   },
   {
+    "id": "treasury-yields-oil-2026-12-08",
+    "time": "2026-12-08T20:25:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "美债收益率继续走高：10 年期约 5.02%，油价连跌四天",
+    "summary": "美联储周三议息结束前，市场普遍预期再加息 25 个基点，美债收益率上行：2 年期约 4.82%，10 年期约 5.02%，30 年期约 5.38%。油价连续第四个交易日下跌，布伦特原油早盘跌约 0.6% 至约 89.3 美元，WTI 约 81 美元，霍尔木兹海峡航运担忧限制了跌幅。",
+    "sources": [
+      [
+        "Eurasia Business News",
+        "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-rebound-48k-2026-12-08",
+    "time": "2026-12-08T21:50:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH"
+    ],
+    "title": "比特币小幅反弹至约 4.8 万美元，但一周仍跌约两成",
+    "summary": "据 CoinGecko 行情，比特币约 47,850 美元，24 小时涨约 1.1%，但 7 天前还在约 61,000 美元，一周跌约 20%。以太坊约 1,460 美元，24 小时跌约 1%。加密市场仍跟着科技股和加息预期走弱。",
+    "sources": [
+      [
+        "CoinGecko",
+        "https://www.coingecko.com/en/coins/bitcoin"
+      ],
+      [
+        "Eurasia Business News",
+        "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+      ]
+    ]
+  },
+  {
     "id": "tesla-spacex-talks-end-2026-12-07",
     "time": "2026-12-07",
     "sector": "general",
