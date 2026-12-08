@@ -5,7 +5,6 @@ import { editorial } from "./editorial.js";
 export const pages = [
   ["markets", "市场总览"],
   ["movers", "涨跌榜"],
-  ["calendar", "事件日历"],
 ];
 
 const today = () =>
@@ -133,7 +132,7 @@ export function gloss(text, esc, seen = new Set(), terms = glossary.terms) {
 export async function renderInsights(root, ctx, page, sub = "") {
   const lessonTitles = {};
   const esc = ctx.esc;
-  const tabs = '<nav class="in-tabs" aria-label="看懂市场">' + pages.map(([id, label]) =>
+  const tabs = page === "calendar" ? "" : '<nav class="in-tabs" aria-label="市场">' + pages.map(([id, label]) =>
     '<a href="#' + id + '"' + (id === page ? ' aria-current="page"' : "") + ">" + label + "</a>").join("") + "</nav>";
   const intro = {
     markets: ["市场总览", "股、债、汇、商品、加密货币各看一眼：数值是多少，为什么动。"],

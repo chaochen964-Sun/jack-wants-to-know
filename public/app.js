@@ -1,6 +1,5 @@
 import { icon } from "./icons.js";
 import { editorial } from "./editorial.js";
-import { sectors } from "./news-data.js";
 
 const $ = (s) => document.querySelector(s);
 // The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
@@ -50,21 +49,16 @@ const groups = [
   [
     "资讯中心",
     [
-      ["home", "home", "今日头条"],
+      ["home", "news", "今日新闻"],
       ["news", "globe", "澳洲与国际"],
       ["policy", "policy", "政策与生活"],
       ["tech", "chip", "AI 与科技"],
     ],
   ],
   [
-    "板块新闻",
-    sectors.map(([id, title]) => ["sector/" + id, id === "ai" ? "chip" : id === "world" ? "globe" : "news", title]),
-  ],
-  [
     "看懂市场",
     [
-      ["markets", "layers", "市场总览"],
-      ["movers", "signal", "每日涨跌榜"],
+      ["markets", "layers", "市场"],
       ["calendar", "calendar", "事件日历"],
     ],
   ],
@@ -100,7 +94,8 @@ const names = Object.fromEntries(
 Object.assign(names, {
   article: { group: "资讯中心", title: "专题阅读" },
   brief: { group: "资讯中心", title: "新闻" },
-  sector: { group: "板块新闻", title: "板块新闻" },
+  sector: { group: "资讯中心", title: "今日新闻" },
+  movers: { group: "看懂市场", title: "每日涨跌榜" },
   search: { group: "工作台", title: "全站搜索" },
   updates: { group: "工作台", title: "报告更新" },
   saved: { group: "学习与工具", title: "收藏文章" },
@@ -169,10 +164,9 @@ $("#nav").innerHTML = groups
   .join("");
 $("#mobile-nav").innerHTML =
   [
-    ["home", "home", "头条"],
-    ["sector/ai", "chip", "半导体AI"],
+    ["home", "news", "今日新闻"],
     ["markets", "layers", "市场"],
-    ["movers", "signal", "涨跌"],
+    ["calendar", "calendar", "事件日历"],
   ]
     .map(
       ([id, ic, t]) =>
@@ -186,14 +180,9 @@ $("#mobile-nav").innerHTML =
         t +
         "</span></a>",
     )
-    .join("") +
-  '<button id="more-nav">' +
-  icon("more") +
-  "<span>更多</span></button>";
+    .join("");
 $("#menu").innerHTML = icon("menu");
 $("#menu").onclick = () => menu(!document.body.classList.contains("menu-open"));
-$("#more-nav").onclick = () =>
-  menu(!document.body.classList.contains("menu-open"));
 $("#curtain").onclick = () => menu(false);
 $("#nav").onclick = () => menu(false);
 $("#search-top").innerHTML =
@@ -297,15 +286,15 @@ function locked(root) {
   root.querySelector("button").onclick = showLogin;
 }
 let refreshHomeOnReturn;
-async function home(root) {
-  const { frontHtml } = await import("./front.js");
+// 今日新闻：打开网站的第一页，默认是半导体与 AI，上面的标签切换板块。
+async function home(root, sector = "ai") {
+  const { sectorHtml } = await import("./front.js");
   let lastRead = Date.now();
-  root.innerHTML = frontHtml(esc);
-  // The page is static content; redraw when the app comes back after a while so the date stays right.
+  root.innerHTML = sectorHtml(sector, esc);
   refreshHomeOnReturn = () => {
     if (root.isConnected && Date.now() - lastRead >= 60000) {
       lastRead = Date.now();
-      root.innerHTML = frontHtml(esc);
+      root.innerHTML = sectorHtml(sector, esc);
     }
   };
 }
@@ -462,13 +451,13 @@ async function search(root, q) {
   await run();
   input.focus();
 }
-// 「返回」：站内点进来的回到上一页；直接打开链接的回到今日头条。
+// 「返回」：站内点进来的回到上一页；直接打开链接的回到今日新闻。
 let visited = 0;
 function backBar() {
   const bar = document.createElement("div");
   bar.className = "backbar";
   bar.innerHTML = '<button type="button" data-back aria-label="返回上一页">' + icon("arrow", 16) + "<span>返回</span></button>" +
-    '<a href="#home" aria-label="关闭，回到今日头条">' + icon("close", 16) + "<span>今日头条</span></a>";
+    '<a href="#home" aria-label="关闭，回到今日新闻">' + icon("close", 16) + "<span>今日新闻</span></a>";
   bar.querySelector("[data-back]").onclick = () => (visited > 1 && history.length > 1 ? history.back() : go("home"));
   return bar;
 }
@@ -484,7 +473,8 @@ async function route() {
     sub = "";
   }
   const routeName = names[r] && (!PUBLIC || publicRoutes.has(r)) ? r : "home";
-  const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes" : routeName === "sector" && names["sector/" + sub] ? "sector/" + sub : routeName;
+  const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes"
+    : routeName === "sector" ? "home" : routeName === "movers" ? "markets" : routeName;
   const n = names[navName];
   document.title = n.title + " · 杰克想知道";
   $("#crumb-group").textContent = n.group;
@@ -497,7 +487,7 @@ async function route() {
   });
   const root = document.createElement("div");
   root.className = "section-shell";
-  if (routeName === "home") $("#content").replaceChildren(root);
+  if (!["article", "brief", "search"].includes(routeName)) $("#content").replaceChildren(root);
   else $("#content").replaceChildren(backBar(), root);
   visited++;
   window.scrollTo(0, 0);
@@ -506,7 +496,7 @@ async function route() {
     if (routeName === "home") await home(root);
     else if (routeName === "article") await articles(root, sub);
     else if (routeName === "brief") root.innerHTML = (await import("./front.js")).newsHtml(sub, esc);
-    else if (routeName === "sector") root.innerHTML = (await import("./front.js")).sectorHtml(sub, esc);
+    else if (routeName === "sector") await home(root, sub);
     else if (routeName === "search") await search(root, sub);
     else if (["markets", "movers", "calendar"].includes(routeName))
       await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
