@@ -83,6 +83,37 @@ export const news = [
     ]
   },
   {
+    "id": "asia-chips-rebound-2026-12-08",
+    "time": "2026-12-08T17:23:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "MU"
+    ],
+    "title": "亚洲芯片股反弹：东京电子涨 5.4%，软银涨 7.5%，韩国综指涨 2%",
+    "summary": "隔夜美股芯片股大跌后，周二亚洲市场芯片设备和 AI 相关股回升：东京电子涨 5.4%、软银集团涨 7.5%、SK 海力士涨 2.9%、三星电子涨 0.8%，存储厂铠侠跌 2%。日经 225 涨 0.7% 至 60,012 点，韩国综指涨 2% 至 5,328 点，台股加权指数涨 0.2%。美股期货小幅走高，市场在等周三美联储议息。",
+    "sources": [
+      [
+        "AP（KSAT 转载）：Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+        "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+      ]
+    ]
+  },
+  {
+    "id": "china-nov-exports-japan-gdp-2026-12-08",
+    "time": "2026-12-08T15:10:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "中国 11 月出口同比增 30.2%，日本三季度 GDP 下修至年化 -0.8%",
+    "summary": "美联社报道，中国 11 月出口同比增长 30.2%，今年贸易顺差接近 2025 年约 1.2 万亿美元的纪录。日本三季度 GDP 修正为年化萎缩 0.8%，初值为 -0.1%。美元兑日元在 160.4 附近，美国 10 年期国债收益率约 5.00%。",
+    "sources": [
+      [
+        "AP（KSAT 转载）：Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+        "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+      ]
+    ]
+  },
+  {
     "id": "tesla-spacex-talks-end-2026-12-07",
     "time": "2026-12-07",
     "sector": "general",
