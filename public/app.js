@@ -169,10 +169,11 @@ $("#nav").innerHTML = groups
   .join("");
 $("#mobile-nav").innerHTML =
   [
-    ["home", "home", "头条"],
     ["sector/ai", "chip", "半导体AI"],
+    ["home", "home", "头条"],
     ["markets", "layers", "市场"],
     ["movers", "signal", "涨跌"],
+    ["calendar", "calendar", "日历"],
   ]
     .map(
       ([id, ic, t]) =>
@@ -186,14 +187,9 @@ $("#mobile-nav").innerHTML =
         t +
         "</span></a>",
     )
-    .join("") +
-  '<button id="more-nav">' +
-  icon("more") +
-  "<span>更多</span></button>";
+    .join("");
 $("#menu").innerHTML = icon("menu");
 $("#menu").onclick = () => menu(!document.body.classList.contains("menu-open"));
-$("#more-nav").onclick = () =>
-  menu(!document.body.classList.contains("menu-open"));
 $("#curtain").onclick = () => menu(false);
 $("#nav").onclick = () => menu(false);
 $("#search-top").innerHTML =

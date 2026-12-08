@@ -56,3 +56,11 @@ test("导航不再有主题地图、术语词典和股票学院，子页面有�
   assert.match(app, /backBar\(\)/);
   assert.match(app, /history\.back\(\)/);
 });
+
+test("手机底栏：半导体AI 在最前，头条第二，最后是事件日历", () => {
+  const app = fs.readFileSync(new URL("../public/app.js", import.meta.url), "utf8");
+  const bar = app.slice(app.indexOf('$("#mobile-nav").innerHTML'), app.indexOf('$("#menu").innerHTML'));
+  const order = [...bar.matchAll(/\["([\w/]+)", "\w+", "[^"]+"\]/g)].map((m) => m[1]);
+  assert.deepEqual(order, ["sector/ai", "home", "markets", "movers", "calendar"]);
+  assert.doesNotMatch(bar, /更多/);
+});
