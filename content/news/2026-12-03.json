@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": "post-quantum-2026-12-03",
+      "time": "2026-12-03",
+      "tag": "科技",
+      "tickers": [
+        "BTC"
+      ],
+      "title": "澳洲催促加快后量子密码升级，比特币一度跌逾一成",
+      "summary": "澳洲建议机构年底前完善迁移计划。12 月 3 日布里斯班晚间，比特币近 24 小时跌约 13.3%。企业已在部署新加密方案，市场数据尚不足以说明投资者把钱转向了哪些代币。",
+      "sources": [
+        [
+          "澳大利亚网络安全中心",
+          "https://www.cyber.gov.au/blog/acting-now-on-post-quantum-cryptography"
+        ]
+      ],
+      "body": [
+        [
+          "澳洲建议机构先做什么？",
+          "澳大利亚网络安全中心建议机构现在着手实施，并在 2026 年底前完善后量子密码迁移计划。第一步是盘点哪些系统依赖现有密码算法，优先保护关键系统和需要保密多年的数据。今天被截存的加密资料，未来仍可能有价值。采购或更新产品时，也要确认供应商能否更换算法。年底这个节点指的是完善计划，整个系统的升级还要分阶段进行。"
+        ],
+        [
+          "美国机构和密码学专家如何判断风险？",
+          "美国当地时间 12 月 2 日，国家网络总监办公室、国家安全局和网络安全与基础设施安全局敦促加快迁移。三机构认为，近期人工智能研究尚未对相关密码系统构成迫在眉睫的广泛威胁。Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联署支持加快升级。密码学专家组评估，Anthropic 公布的方法距离实际攻破现行相关标准仍很远。",
+          [
+            [
+              "美国三机构声明",
+              "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+            ],
+            [
+              "八家企业联合声明",
+              "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+            ],
+            [
+              "密码学专家组评估",
+              "https://cirg.org/statements/1/"
+            ]
+          ]
+        ],
+        [
+          "哪些服务已经用上了新算法？",
+          "后量子密码可以在现有计算机上运行。Cloudflare 12 月 1 日称，进入其网络的真人用户流量中，73% 已使用后量子加密。另一个数字衡量的是网站后端：9 月 29 日，Cloudflare 连接的源服务器中约 15% 使用混合方案。两项统计的对象和日期均不同。AWS 则在 10 月 26 日宣布，其密钥管理服务已支持后量子密钥封装机制 ML-KEM。",
+          [
+            [
+              "Cloudflare 用户流量",
+              "https://blog.cloudflare.com/pq-is-still-safe/"
+            ],
+            [
+              "Cloudflare 源服务器统计",
+              "https://blog.cloudflare.com/post-quantum-visibility/"
+            ],
+            [
+              "AWS 产品公告",
+              "https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/"
+            ]
+          ]
+        ],
+        [
+          "12 月 3 日晚，三种币跌了多少？",
+          "布里斯班时间 12 月 3 日晚 11 点多查阅 CoinLore 时，比特币（BTC）约 52,005 美元，过去 24 小时跌 13.29%。以太坊（ETH）约 1,526 美元，跌 9.25%。Solana（SOL）约 63.89 美元，跌 11.73%。三组数据均为当晚滚动快照，各币更新时间略有差异。下方行情页会继续更新。",
+          [
+            [
+              "比特币行情",
+              "https://www.coinlore.com/coin/bitcoin"
+            ],
+            [
+              "以太坊行情",
+              "https://www.coinlore.com/coin/ethereum"
+            ],
+            [
+              "Solana 行情",
+              "https://www.coinlore.com/coin/solana"
+            ]
+          ]
+        ],
+        [
+          "能从下跌判断钱流向了哪里吗？",
+          "比特币在声明前已有明显跌势。CoinLore 的 11 月 2 日和 30 日收盘价分别为 76,824 和 59,646 美元，区间跌约 22.4%。据 Farside，美国现货比特币 ETF 在 11 月 17 日至 12 月 1 日连续十个交易日合计净流出约 41.8 亿美元，12 月 2 日转为净流入约 1.90 亿美元。安全声明发布后抛售加剧，但这些数据无法单独量出消息造成的跌幅，也无法追踪卖出资金是否流向所谓「抗量子币」。",
+          [
+            [
+              "比特币历史日线",
+              "https://www.coinlore.com/coin/90/historical-data"
+            ],
+            [
+              "Farside 每日 ETF 资金流",
+              "https://farside.co.uk/btc/"
+            ],
+            [
+              "路透市场报道",
+              "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+            ]
+          ]
+        ],
+        [
+          "比特币与以太坊的升级到了哪一步？",
+          "比特币的 BIP 360 和 BIP 361 仍是草案。以太坊已在共识层开发测试网上迭代新签名方案。研究员 Justin Drake 提出 2028 年 12 月的目标，以太坊基金会 11 月 23 日披露的内部期限仍是 2029 年。测试、提案和目标日期各自说明研发进度，两条主网完成迁移的日期尚未确定。",
+          [
+            [
+              "比特币提案目录",
+              "https://github.com/bitcoin/bips"
+            ],
+            [
+              "以太坊基金会进展",
+              "https://blog.ethereum.org/2026/11/23/pqai-0"
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -1,124 +1,113 @@
-// Builds the browser modules from the editable files in content/.
-//   content/editorial/<id>.json   one editorial article per file
-//   content/editorial/_order.json { checked, order: [ids] } — display order
-//   content/markets/*.json        overview, calendar, themes, glossary, movers (daily top 5 gainers/losers)
-// Run `npm run content` after editing content/, then commit both.
-// `npm test` fails when the generated files are out of date.
+// 把 content/ 里的 JSON 校验后生成 public/data.js。改完 content/ 运行 `npm run content`，再一起提交。
+//   content/news/<布里斯班日期>.json   { items: [新闻] }，每小时追加
+//   content/summaries/<美东交易日>.json 当日市场总结，美股收盘后一份
+//   content/calendar.json               事件日历
+// `npm test` 会检查 public/data.js 是否过期。
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { lessons } from "../public/academy.js";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const https = (u) => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
 const text = (v) => typeof v === "string" && v.trim().length > 0;
 const day = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v));
+// 新闻时间：布里斯班日期，或带时区的时间，例如 2026-12-08T07:00:00+10:00
+const time = (v) => day(v) || (typeof v === "string" && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?(Z|[+-]\d{2}:\d{2})$/.test(v) && !isNaN(Date.parse(v)));
+export const TAGS = ["科技", "公司", "宏观", "加密", "市场"];
 
 function check(ok, message) {
   if (!ok) throw Error("内容校验失败：" + message);
 }
+const jsonFiles = (dir) =>
+  fs.readdirSync(path.join(root, dir)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+
+// 用于排序：只有日期的新闻排在当天带时间的新闻之后。
+export const sortKey = (t) => (t.length === 10 ? t + "T00:00:00+10:00" : t);
 
 export function loadContent() {
-  const { checked, order } = read("content/editorial/_order.json");
-  const files = fs.readdirSync(path.join(root, "content/editorial")).filter((f) => f.endsWith(".json") && !f.startsWith("_"));
-  const byId = new Map(files.map((f) => [f.replace(/\.json$/, ""), read("content/editorial/" + f)]));
-  check(order.length === byId.size && order.every((id) => byId.has(id)), "_order.json 必须正好列出每一篇专题");
-  const editorial = order.map((id) => byId.get(id));
-  const markets = Object.fromEntries(
-    ["overview", "calendar", "themes", "glossary", "movers"].map((k) => [k, read("content/markets/" + k + ".json")]),
-  );
-  return { checked, editorial, ...markets };
+  const news = jsonFiles("content/news").flatMap((f) => read("content/news/" + f).items.map((i) => ({ ...i, file: f.slice(0, 10) })));
+  const summaries = jsonFiles("content/summaries").map((f) => ({ ...read("content/summaries/" + f), file: f.slice(0, 10) }));
+  return { news, summaries, calendar: read("content/calendar.json") };
+}
+
+function sources(list, where) {
+  check(Array.isArray(list) && list.length > 0, where + " 至少需要一个来源");
+  for (const s of list) check(Array.isArray(s) && text(s[0]) && https(s[1]), where + " 来源链接需为 https：" + s?.[1]);
+}
+function figure(i, where) {
+  check(text(i.name) && text(i.source) && (text(i.value) || text(i.change)), where + " " + (i.name || "?") + " 缺少名称、数值或来源");
+  check(https(i.url), where + " " + i.name + " 来源链接需为 https");
 }
 
 export function validate(c) {
   const ids = new Set();
-  for (const a of c.editorial) {
-    check(text(a.id) && !ids.has(a.id), "专题编号缺失或重复 " + a.id);
-    ids.add(a.id);
-    for (const k of ["group", "section", "title", "summary", "source", "date"]) check(text(a[k]), a.id + " 缺少 " + k);
-    check(https(a.url), a.id + " 原文链接需为 https");
-    check(Array.isArray(a.parts) && a.parts.length > 0, a.id + " 缺少正文");
-    for (const [q, p, links = []] of a.parts) {
-      check(text(q) && text(p), a.id + " 有空段落");
-      for (const [label, url] of links) check(text(label) && https(url), a.id + " 引用链接无效 " + url);
+  for (const n of c.news) {
+    check(text(n.id) && !ids.has(n.id), "新闻编号缺失或重复 " + n.id);
+    ids.add(n.id);
+    check(time(n.time), n.id + " 时间格式应为 2026-12-08 或 2026-12-08T07:00:00+10:00");
+    check(TAGS.includes(n.tag), n.id + " 的 tag 只能是 " + TAGS.join("、"));
+    check(text(n.title) && text(n.summary), n.id + " 缺少标题或摘要");
+    check(!n.tickers || (Array.isArray(n.tickers) && n.tickers.every(text)), n.id + " tickers 应为代码列表");
+    sources(n.sources, n.id);
+    for (const [q, p, links = []] of n.body || []) {
+      check(text(q) && text(p), n.id + " 正文有空段落");
+      for (const [label, url] of links) check(text(label) && https(url), n.id + " 正文引用链接无效 " + url);
     }
   }
-  for (const g of c.overview.groups) {
-    check(text(g.id) && text(g.title), "总览分组缺少编号或标题");
-    for (const i of g.items) {
-      check(text(i.name) && text(i.value) && day(i.asOf) && text(i.source), "总览 " + (i.name || "?") + " 缺少名称、数值、日期或来源");
-      check(https(i.url), "总览 " + i.name + " 来源链接需为 https");
+  for (const s of c.summaries) {
+    const w = "总结 " + s.file;
+    check(day(s.date) && s.date === s.file, w + " 的 date 必须和文件名一致");
+    check(text(s.headline) && text(s.analysis), w + " 缺少标题或 AI 分析");
+    check(Array.isArray(s.indices) && s.indices.length > 0, w + " 缺少指数");
+    for (const i of s.indices) figure(i, w + " 指数");
+    if (s.tech) {
+      check(text(s.tech.summary) && Array.isArray(s.tech.items), w + " 科技板块缺少概述或列表");
+      for (const i of s.tech.items) {
+        check(text(i.name) && text(i.change) && text(i.note) && text(i.source) && https(i.url), w + " 科技板块 " + (i.symbol || i.name || "?") + " 字段不全或链接不是 https");
+      }
     }
+    for (const i of s.other || []) figure(i, w + " 其他市场");
+    if (s.movers) {
+      const m = s.movers;
+      check(text(m.universe) && text(m.source) && https(m.url), w + " 涨跌榜缺少范围或来源");
+      for (const [side, list, sign] of [["gainers", m.gainers, /^\+/], ["losers", m.losers, /^[−-]/]]) {
+        check(Array.isArray(list) && list.length <= 5, w + " 涨跌榜 " + side + " 最多 5 只");
+        for (const x of list) {
+          const at = w + " 涨跌榜 " + (x.symbol || "?");
+          check(text(x.symbol) && text(x.name) && ["公司", "基金"].includes(x.kind) && text(x.about) && text(x.why), at + " 缺少代码、名称、类型（公司/基金）、介绍或分析");
+          check(typeof x.change === "string" && sign.test(x.change) && /%$/.test(x.change), at + " 涨跌幅格式应为 +8.3% 或 −8.3%");
+          sources(x.sources, at);
+        }
+      }
+    }
+    sources(s.sources || [[s.indices[0].source, s.indices[0].url]], w);
   }
   for (const e of c.calendar.events) {
     check(day(e.date) && text(e.title) && text(e.kind) && text(e.source), "日历事件字段不全 " + (e.title || "?"));
     check(https(e.url), "日历 " + e.title + " 来源链接需为 https");
     check(typeof e.confirmed === "boolean", "日历 " + e.title + " 需注明是否已确认");
   }
-  const themeIds = new Set();
-  for (const t of c.themes.themes) {
-    check(text(t.id) && !themeIds.has(t.id) && text(t.title) && text(t.summary), "主题字段不全 " + (t.id || "?"));
-    themeIds.add(t.id);
-    for (const a of t.articles || []) check(ids.has(a), "主题 " + t.id + " 引用了不存在的专题 " + a);
-    for (const s of t.tickers) check(text(s.symbol) && ["受益", "受损", "反向", "观察"].includes(s.role) && text(s.why), "主题 " + t.id + " 的股票 " + s.symbol + " 字段不全");
-  }
-  for (const a of c.editorial) for (const t of a.themes || []) check(themeIds.has(t), a.id + " 引用了不存在的主题 " + t);
-  const lessonIds = new Set(lessons.map((l) => l.id));
-  const lessonRefs = [
-    ...c.editorial.map((a) => [a.id, a.lessons]),
-    ...c.overview.groups.flatMap((g) => g.items.map((i) => ["总览 " + i.name, i.lessons])),
-    ...c.calendar.events.map((e) => ["日历 " + e.title, e.lessons]),
-    ...c.glossary.terms.map((g) => ["词典 " + g.term, g.lesson && [g.lesson]]),
-  ];
-  for (const [where, list] of lessonRefs) for (const l of list || []) check(lessonIds.has(l), where + " 引用了不存在的课程 " + l);
-  for (const [where, list] of [
-    ...c.overview.groups.flatMap((g) => g.items.map((i) => ["总览 " + i.name, i.articles])),
-    ...c.calendar.events.map((e) => ["日历 " + e.title, e.articles]),
-  ]) for (const a of list || []) check(ids.has(a), where + " 引用了不存在的专题 " + a);
-  for (const b of c.movers.boards) {
-    check(text(b.id) && text(b.title) && text(b.universe) && day(b.session) && text(b.summary) && text(b.source), "涨跌榜 " + (b.id || "?") + " 缺少名称、范围、交易日、分析或来源");
-    check(https(b.url), "涨跌榜 " + b.id + " 来源链接需为 https");
-    for (const [side, list, sign] of [["gainers", b.gainers, /^\+/], ["losers", b.losers, /^[−-]/]]) {
-      check(Array.isArray(list) && list.length <= 5, "涨跌榜 " + b.id + " 的 " + side + " 最多 5 只");
-      for (const m of list) {
-        const where = "涨跌榜 " + b.id + " " + (m.symbol || "?");
-        check(text(m.symbol) && text(m.name) && ["公司", "基金"].includes(m.kind) && text(m.about) && text(m.why), where + " 缺少代码、名称、类型（公司/基金）、介绍或分析");
-        check(typeof m.change === "string" && sign.test(m.change) && /%$/.test(m.change), where + " 涨跌幅格式应为 +8.3% 或 −8.3%");
-        check(Array.isArray(m.sources) && m.sources.length > 0, where + " 至少需要一个来源");
-        for (const [label, url] of m.sources) check(text(label) && https(url), where + " 来源链接无效 " + url);
-        for (const t of m.themes || []) check(themeIds.has(t), where + " 引用了不存在的主题 " + t);
-        for (const a of m.articles || []) check(ids.has(a), where + " 引用了不存在的专题 " + a);
-      }
-    }
-  }
-  const terms = new Set();
-  for (const g of c.glossary.terms) {
-    check(text(g.term) && !terms.has(g.term) && text(g.short), "词典条目不全或重复 " + (g.term || "?"));
-    terms.add(g.term);
-  }
   return c;
 }
 
 const banner = "// 由 scripts/build-content.mjs 根据 content/ 生成，请勿直接修改。改 content/ 后运行 npm run content。\n";
 export function render(c) {
+  const news = c.news
+    .map(({ file, ...n }) => n)
+    .sort((a, b) => Date.parse(sortKey(b.time)) - Date.parse(sortKey(a.time)) || a.id.localeCompare(b.id));
+  const summaries = c.summaries.map(({ file, ...s }) => s).sort((a, b) => b.date.localeCompare(a.date));
   return {
-    "public/editorial.js":
+    "public/data.js":
       banner +
-      "export const editorial = " + JSON.stringify(c.editorial, null, 2) + ";\n" +
-      "export const checked = " + JSON.stringify(c.checked) + ";\n",
-    "public/insights-data.js":
-      banner +
-      "export const overview = " + JSON.stringify(c.overview, null, 2) + ";\n" +
-      "export const calendar = " + JSON.stringify(c.calendar, null, 2) + ";\n" +
-      "export const themes = " + JSON.stringify(c.themes, null, 2) + ";\n" +
-      "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n" +
-      "export const movers = " + JSON.stringify(c.movers, null, 2) + ";\n",
+      "export const news = " + JSON.stringify(news, null, 2) + ";\n" +
+      "export const summaries = " + JSON.stringify(summaries, null, 2) + ";\n" +
+      "export const calendar = " + JSON.stringify(c.calendar, null, 2) + ";\n",
   };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = render(validate(loadContent()));
   for (const [file, body] of Object.entries(out)) fs.writeFileSync(path.join(root, file), body);
-  console.log("已生成 " + Object.keys(out).join("、"));
+  console.log("已生成 " + Object.keys(out).join("、") + "（新闻 " + loadContent().news.length + " 条）");
 }

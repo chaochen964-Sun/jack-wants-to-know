@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "label": "美东周一收盘，即布里斯班周二早上 7 点",
+  "headline": "科技股再遭抛售：芯片和特斯拉拖累纳指跌 1.5%",
+  "analysis": "AI 分析：这一天的跌幅集中在科技板块。英伟达推迟季报、披露内控问题，让芯片股整体承压；特斯拉与 SpaceX 合并谈判破裂，特斯拉单日跌超一成。再加上市场在等周三的美联储决议、10 年期美债收益率仍在 5% 左右，高估值的科技成长股最容易被卖。",
+  "indices": [
+    { "name": "标普 500", "value": "7,222.54", "change": "−1.02%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+    { "name": "纳斯达克综指", "value": "23,826.04", "change": "−1.49%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+    { "name": "道琼斯", "value": "50,420.61", "change": "−0.67%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" }
+  ],
+  "tech": {
+    "summary": "科技是当天最弱的板块。Yahoo Finance 追踪的 62 只芯片股里 60 只下跌，盘中合计市值蒸发超过 6000 亿美元。",
+    "items": [
+      { "symbol": "NVDA", "name": "英伟达", "change": "−5.72%", "note": "推迟提交第三季度 10-Q，公司称 CEO 黄仁勋和一名前高管的行为暴露出财务内控「重大缺陷」。收于 130.87 美元。", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+      { "symbol": "TSLA", "name": "特斯拉", "change": "−10.36%", "note": "与 SpaceX 的合并谈判因估值谈不拢而终止。收于 368.12 美元。", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/technology/articles/spacex-tesla-end-merger-talks-134330303.html" },
+      { "symbol": "MU", "name": "美光", "change": "约 −8%（盘中）", "note": "存储芯片跟随芯片板块下跌，报道中的跌幅为盘中数字。", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+      { "symbol": "AMD", "name": "AMD", "change": "约 −5%（盘中）", "note": "随芯片板块下跌。", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+      { "symbol": "AVGO", "name": "博通", "change": "约 −3%（盘中）", "note": "随芯片板块下跌。", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" }
+    ]
+  },
+  "other": [
+    { "name": "10 年期美债收益率", "value": "约 5.00%", "change": "−0.02", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" },
+    { "name": "布伦特原油", "value": "约 90.6 美元/桶（午盘）", "change": "−1.1%", "source": "美联社（CP24 转载）", "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/" },
+    { "name": "比特币", "value": "约 47,400 美元", "change": "约 +2.7%", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html" }
+  ],
+  "sources": [
+    ["Yahoo Finance 收盘直播", "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"],
+    ["美联社（CP24 转载）", "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"]
+  ]
+}
