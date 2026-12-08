@@ -38,6 +38,15 @@
           "why": "跌幅小于纳指，传统行业受科技股抛售的影响较轻。",
           "source": "Yahoo Finance 收盘直播",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+        },
+        {
+          "name": "费城半导体指数 SOX",
+          "value": "未查到收盘点位",
+          "change": "−3.96%",
+          "asOf": "2026-12-07",
+          "why": "芯片股全面下跌：伯恩斯坦下调美光评级、称存储芯片价格接近见顶，加上英伟达推迟季报，存储和 AI 芯片一起被卖。",
+          "source": "NewsPim 全球市场报告（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/4E172845630B16DF2D045BFE8968D97B"
         }
       ]
     },
@@ -49,10 +58,10 @@
           "name": "美国 10 年期国债收益率",
           "value": "约 5.00%",
           "asOf": "2026-12-07",
-          "why": "仍在 5% 附近。市场在等 12 月 10 日（布里斯班时间）的美联储决议，高利率压着高估值科技股。",
-          "source": "Yahoo Finance 收盘直播",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
-          "change": "−0.02"
+          "why": "基本没动，仍在 5% 附近。市场已几乎完全押注美联储本周三加息 25 个基点，高利率继续压着高估值科技股。",
+          "source": "InfoQuanta 隔夜市场报告（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/1844C611D459C70A4C304D7A034CED23",
+          "change": "约 −1 个基点"
         }
       ]
     },
@@ -62,12 +71,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.6586",
-          "change": "周跌约 1%",
-          "asOf": "2026-12-04",
-          "why": "澳元走弱时，用澳元计算的美股持仓会「多赚」一点；反过来也成立。",
-          "source": "据报道；澳洲储备银行汇率表可核对",
-          "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
+          "value": "约 0.6580",
+          "change": "+0.12%",
+          "asOf": "2026-12-07",
+          "why": "美元走软，澳元小涨，但仍在一年低点附近。澳洲储备银行周二按兵不动，澳元随后又走弱。",
+          "source": "FXStreet（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/75B6B3E0FE36FB11EE7D0ACF8BA08E54"
         }
       ]
     },
@@ -77,20 +86,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 90.6 美元/桶",
-          "change": "−1.1%（午盘）",
+          "value": "89.89 美元/桶",
+          "change": "−1.90%",
           "asOf": "2026-12-07",
-          "why": "美联社报道的美东午盘价格。",
-          "source": "美联社（CP24 转载）",
-          "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+          "why": "2 月布伦特合约结算价。市场担心全球原油供应过剩，油价连续走低。",
+          "source": "TradingKey 收盘回顾（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/7D53775D5735BC74A76EB392FB03BA1D"
         },
         {
           "name": "黄金",
-          "value": "约 3,650–3,800 美元/盎司",
-          "asOf": "2026-12-04",
-          "why": "当天各家报道方向都不一致（有的跌 2%，有的涨 0.6%），说明快照时点很重要；以交易所结算价为准。",
-          "source": "Trading Economics",
-          "url": "https://tradingeconomics.com/commodity/gold"
+          "value": "约 3,780–3,806 美元/盎司",
+          "asOf": "2026-12-07",
+          "why": "COMEX 期货涨约 0.6% 到 3,805.7 美元；现货报约 3,780 美元。从近期低点继续回升，市场在等美联储决议。",
+          "source": "InfoQuanta 隔夜市场报告（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/1844C611D459C70A4C304D7A034CED23",
+          "change": "期货约 +0.6%"
         }
       ]
     },
@@ -100,12 +110,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 47,400 美元",
-          "change": "约 +2.7%",
+          "value": "约 47,200–48,000 美元",
+          "change": "约 +3.6%",
           "asOf": "2026-12-07",
-          "why": "上周跌破 4.2 万美元后企稳反弹。",
-          "source": "Yahoo Finance 收盘直播",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+          "why": "周末一度跌破 4.2 万美元后反弹，带动 Coinbase 等加密股上涨。比特币 24 小时交易，各家快照时点不同。",
+          "source": "BabyPips 市场回顾（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/BDAA864DBD31B84FB47C51803946B670"
         }
       ]
     }
