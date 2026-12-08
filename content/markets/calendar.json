@@ -17,19 +17,20 @@
       ]
     },
     {
-      "date": "2026-12-09",
-      "title": "英伟达补交第三季度 10-Q 的延期截止日（约）",
+      "date": "2026-12-10",
+      "title": "英伟达补交第三季度 10-Q 的截止时间",
       "kind": "个股",
-      "why": "看能否按期交、董事会调查有无新发现。逾期可能引来交易所和 SEC 的进一步要求。",
-      "source": "据报道的 SEC 延期通知",
-      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
-      "confirmed": false,
+      "why": "美东周三下午 5:30 截止。看能否按期交、董事会调查有无新发现；逾期可能引来交易所和 SEC 的进一步要求。",
+      "source": "Yahoo Finance（Proactive）本周看点",
+      "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
+      "confirmed": true,
       "articles": [
         "nvidia-10q-2026-12-05"
       ],
       "tickers": [
         "NVDA"
-      ]
+      ],
+      "brisbane": "早上 7:30"
     },
     {
       "date": "2026-12-10",
@@ -50,6 +51,79 @@
       "source": "美国劳工统计局发布日程",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-10",
+      "brisbane": "早上（美东周三收盘后）",
+      "title": "博通、Adobe 发布季度财报",
+      "kind": "财报",
+      "why": "博通是 AI 定制芯片和网络芯片的代表，财报会被拿来检验 AI 数据中心订单有没有放慢；Adobe 看 AI 软件变现。",
+      "source": "Yahoo Finance（Proactive）本周看点",
+      "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
+      "confirmed": true,
+      "tickers": [
+        "AVGO",
+        "ADBE"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "brisbane": "时间未公布（美东 12 月 10 日）",
+      "title": "黄仁勋出席众议院情报委员会闭门听证",
+      "kind": "个股",
+      "why": "英伟达近期的内控问题和出口管制争议还在发酵，听证后的消息可能影响英伟达和整个芯片板块。",
+      "source": "NewsMax（路透社）收盘报道",
+      "url": "https://app.bigdata.com/documents/E076463C0137BFCCABE4F12000F08737",
+      "confirmed": false,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "brisbane": "早上（美东周一收盘后）",
+      "title": "甲骨文发布季度财报",
+      "kind": "财报",
+      "why": "甲骨文的云合同很大一部分来自 OpenAI，财报会被拿来判断 AI 数据中心投资是否放缓。",
+      "source": "Earnings Whispers 财报日程",
+      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "confirmed": true,
+      "tickers": [
+        "ORCL"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "brisbane": "晚上 11:30",
+      "title": "美国 11 月 PPI 生产者物价",
+      "kind": "数据",
+      "why": "批发环节的通胀，和 CPI 一起影响市场对美联储继续加息的判断。",
+      "source": "PYE Markets 日程（引用劳工统计局）",
+      "url": "https://proveyouredge.com/earnings",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-16",
+      "brisbane": "晚上 11:30",
+      "title": "美国 11 月零售销售",
+      "kind": "数据",
+      "why": "看假日季消费强不强。消费太强会推高加息预期，太弱则引发衰退担忧。",
+      "source": "PYE Markets 日程（引用人口普查局）",
+      "url": "https://proveyouredge.com/earnings",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-18",
+      "brisbane": "早上（美东周四收盘后）",
+      "title": "美光发布季度财报",
+      "kind": "财报",
+      "why": "伯恩斯坦刚说内存价格接近见顶，美光的指引会直接检验这个说法，影响闪迪、SK 海力士等整个存储板块。",
+      "source": "Earnings Whispers 财报日程",
+      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "confirmed": true,
+      "tickers": [
+        "MU"
+      ]
     },
     {
       "date": "2026-12-31",

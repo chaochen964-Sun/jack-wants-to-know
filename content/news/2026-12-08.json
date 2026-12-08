@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "close-memory-chips-2026-12-08",
+      "time": "2026-12-08T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "SNDK",
+        "MU",
+        "NVDA",
+        "GEV"
+      ],
+      "lead": true,
+      "title": "收盘要点：费城半导体指数跌 3.96%，存储芯片股被「价格见顶」论砸低",
+      "summary": "美东周一收盘，标普 500 跌 1.02%。伯恩斯坦下调美光评级、称内存价格 6 到 12 个月内见顶，闪迪跌 11.35% 居标普 500 跌幅首位，美光跌 6.73%；摩根大通称 AI 资本开支接近顶点，GE Vernova 跌 6.85%。11 个板块里只有通信服务上涨，Meta 涨近 4%。",
+      "sources": [
+        [
+          "路透社收盘报道（MarketScreener）",
+          "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422"
+        ],
+        [
+          "NewsPim 全球市场报告（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/4E172845630B16DF2D045BFE8968D97B"
+        ]
+      ]
+    },
+    {
       "id": "chip-selloff-close-2026-12-08",
       "time": "2026-12-08T07:00:00+10:00",
       "sector": "ai",
