@@ -1147,19 +1147,18 @@ dialog::backdrop {
   top: 0;
   z-index: 5;
   display: flex;
+  flex-wrap: wrap;
   gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
   padding: 10px 0;
   margin-bottom: 4px;
   background: var(--paper);
   border-bottom: 1px solid var(--line);
 }
-.np-tabs::-webkit-scrollbar { display: none; }
 .np-tabs a {
   flex: none;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 5px;
   padding: 7px 14px;
   border: 1px solid var(--line);
@@ -1173,6 +1172,17 @@ dialog::backdrop {
 .np-tabs a:hover { text-decoration: none; border-color: var(--gold); }
 .np-tabs a[aria-current="page"] { background: var(--ink); border-color: var(--ink); color: var(--card); }
 .np-tabs small { font-size: 11px; opacity: 0.65; font-weight: 600; }
+/* 手机上 8 个板块排成两排，每排 4 个，不用横拉 */
+@media (max-width: 600px) {
+  .np-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .np-tabs a { min-width: 0; padding: 7px 2px; font-size: 13px; gap: 3px; letter-spacing: -0.2px; }
+  .np-tabs small { font-size: 10px; }
+  .np-tab-and { display: none; }
+}
+@media (max-width: 360px) {
+  .np-tabs { gap: 4px; }
+  .np-tabs a { font-size: 12px; gap: 2px; letter-spacing: -0.4px; }
+}
 .np-meta {
   display: flex;
   flex-wrap: wrap;
