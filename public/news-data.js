@@ -83,6 +83,45 @@ export const news = [
     ]
   },
   {
+    "id": "asia-chip-rebound-kospi-2026-12-08",
+    "time": "2026-12-08T17:07:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "TSM"
+    ],
+    "title": "亚洲芯片股止跌反弹：韩国综指涨 2%，SK 海力士涨 2.9%",
+    "summary": "周二韩国综指低开 2.1% 后收复失地，收在 5,328.41 点，涨 2.00%；SK 海力士收涨 2.92%，三星电子收涨 0.81%。台股加权指数在前一天大跌后小涨 0.23%，收 38,976.81 点；美联社报道日经指数午后约涨 0.2%，美股期货回升。周一英伟达因推迟提交季报跌 5.7%，带动全球芯片股下挫。",
+    "sources": [
+      [
+        "Seoul Economic Daily",
+        "https://en.sedaily.com/market/2026/12/08/kospi-reclaims-5300-as-chip-rebound-lifts-battery-stocks"
+      ],
+      [
+        "Focus Taiwan",
+        "https://focustaiwan.tw/business/202612080008"
+      ],
+      [
+        "AP via ClickOnDetroit",
+        "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+      ]
+    ]
+  },
+  {
+    "id": "china-november-trade-2026-12-08",
+    "time": "2026-12-08T13:15:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "中国 11 月出口同比增 30.2%，前 11 个月顺差约 1.16 万亿美元",
+    "summary": "中国海关周二公布，11 月出口同比增长 30.2%，略低于预期，10 月为 35.2%；进口增长 41.8%，当月贸易顺差 1,175 亿美元。1–11 月顺差约 1.16 万亿美元，全年有望超过去年接近 1.2 万亿美元的纪录，贸易摩擦话题可能再升温。",
+    "sources": [
+      [
+        "AP via ABC News",
+        "https://abcnews.com/Business/wireStory/chinas-trade-surplus-edges-closer-years-record-november-138743614"
+      ]
+    ]
+  },
+  {
     "id": "tesla-spacex-talks-end-2026-12-07",
     "time": "2026-12-07",
     "sector": "general",
