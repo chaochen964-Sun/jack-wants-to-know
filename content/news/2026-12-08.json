@@ -303,6 +303,42 @@
           "https://news.apps.myallies.com/story/206416/pre-market-market-movers-tesla-cogent-biosciences-and-uber-face-declines-while"
         ]
       ]
+    },
+    {
+      "id": "microsoft-ai-safety-law-2026-12-08",
+      "time": "2026-12-08T22:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "MSFT"
+      ],
+      "title": "微软呼吁国会 2027 年上半年通过 AI 安全法，允许政府叫停危险模型发布",
+      "summary": "微软总裁布拉德·史密斯要求国会在 2027 年上半年两党合作通过「全面」的 AI 安全立法：最前沿模型发布前须接受政府测试，政府可叫停或推迟太危险的模型，并限制能破解加密等高危能力。微软还提议云服务商对申请前沿级算力的客户做类似银行的「了解你的客户」核查，成本主要落在数据中心运营商身上。",
+      "sources": [
+        [
+          "GeekWire",
+          "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+        ],
+        [
+          "Yahoo Finance",
+          "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html"
+        ]
+      ]
+    },
+    {
+      "id": "micron-stifel-target-cut-2026-12-08",
+      "time": "2026-12-08T22:48:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "MU"
+      ],
+      "title": "Stifel 把美光目标价从 1500 美元砍到 1000 美元，但维持买入",
+      "summary": "Stifel 分析师 Brian Chin 将美光目标价下调约 33%，从 1500 美元降到 1000 美元，评级仍为买入。存储芯片股近期受「价格见顶」担忧打压，此前 BNP Paribas 等也已下调评级或目标价。",
+      "sources": [
+        [
+          "Yahoo Finance 实时",
+          "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+        ]
+      ]
     }
   ]
 }
