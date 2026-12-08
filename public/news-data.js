@@ -385,6 +385,26 @@ export const news = [
     ]
   },
   {
+    "id": "broadcom-earnings-preview-2026-12-09",
+    "time": "2026-12-09T07:34:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AVGO"
+    ],
+    "title": "博通周三盘后发财报：公司此前指引 AI 芯片收入约 217 亿美元，股价五天跌约 8.7%",
+    "summary": "博通将在美东周三（布里斯班周四早上）收盘后公布财季报告。公司此前给出的指引是总收入约 348 亿美元、AI 半导体收入约 217 亿美元（同比增两倍多），毛利率约 73%，低于去年的约 78%。市场担心 AI 开支能否持续和利润率变薄，股价过去五个交易日跌约 8.7%，周二小涨约 0.6%。",
+    "sources": [
+      [
+        "JournalArta",
+        "https://journalarta.com/en/2026/12/09/broadcom-stock-steadies-near-312-a-day-before-its-21-7-billion-ai-revenue-test/"
+      ],
+      [
+        "Morningstar",
+        "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
