@@ -229,6 +229,66 @@
           "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
         ]
       ]
+    },
+    {
+      "id": "us-close-software-rally-fed-eve-2026-12-09",
+      "time": "2026-12-09T07:19:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "TSLA",
+        "CRWD",
+        "PLTR",
+        "MSFT"
+      ],
+      "title": "美股收盘：软件股带动反弹，纳指涨 0.84%，但芯片指数三连跌、英伟达基本持平",
+      "summary": "美联储议息会议首日，道指涨 318 点（+0.63%）至 50738.80，标普 500 涨 0.48%，纳指涨 0.84%，结束三连跌。CrowdStrike 涨约 7%、Palantir 涨约 4%、微软涨约 3%；费城半导体指数跌 0.65%，英伟达收盘基本持平（各家报道在跌 0.8% 到涨 0.4% 之间），特斯拉再跌约 1%–2%。市场等待周三利率决议，期货定价约 95% 概率加息 25 个基点。",
+      "sources": [
+        [
+          "JBizNews",
+          "https://jbiznews.com/dow-gains-318-points-as-fed-opens-two-day-meeting/"
+        ],
+        [
+          "TipRanks",
+          "https://www.tipranks.com/news/u-s-stocks-close-higher-and-snap-losing-streak"
+        ]
+      ]
+    },
+    {
+      "id": "synopsys-q4-backlog-record-2026-12-09",
+      "time": "2026-12-09T07:29:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "SNPS"
+      ],
+      "title": "新思科技季报：订单积压一季增 30 多亿美元至创纪录约 140 亿，盘后涨约 6%",
+      "summary": "芯片设计软件龙头新思科技第四财季营收 26.12 亿美元（去年同期 22.55 亿），非 GAAP 每股收益 4.42 美元。公司给出 2027 财年营收 111–112 亿美元、非 GAAP 每股收益 19.04–19.12 美元的指引。股价盘后涨约 6.4% 至约 447 美元，正常交易时段已涨 5.1%。",
+      "sources": [
+        [
+          "Synopsys 新闻稿",
+          "https://www.prnewswire.com/news-releases/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026-302960900.html"
+        ],
+        [
+          "The Company Chronicle",
+          "https://thecompanychronicle.com/story/synopsys-q4-backlog-14-billion-up-3-billion-design-ip-margin-33-percent-stock-jumps-december-8-2026"
+        ]
+      ]
+    },
+    {
+      "id": "lululemon-q3-weak-guidance-footwear-exit-2026-12-09",
+      "time": "2026-12-09T07:26:00+10:00",
+      "sector": "general",
+      "tickers": [
+        "LULU"
+      ],
+      "title": "Lululemon 季报后盘后跌约 7%：第四季指引低于预期，明年上半年退出鞋类",
+      "summary": "Lululemon 第三季营收 23.43 亿美元，同比降 9%，略高于预期的 23.1 亿；每股收益 1.74 美元，含 0.56 美元关税退款。第四季营收指引 30.3–31.3 亿美元，低于分析师平均预期 32.5 亿，公司还宣布 2027 年上半年停止卖鞋，第四季计提 3000–3500 万美元费用。股价盘后跌约 6.7% 至约 89.7 美元。",
+      "sources": [
+        [
+          "AskTraders",
+          "https://www.asktraders.com/analysis/lululemon-stock-falls-on-weak-guidance-and-footwear-exit/"
+        ]
+      ]
     }
   ]
 }
