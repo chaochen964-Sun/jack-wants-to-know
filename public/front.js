@@ -50,7 +50,7 @@ export function sectorHtml(id, esc, now = new Date()) {
     (latest ? "，最新 " + esc(when(latest.time)) : "") + "</span></p></header>" +
     '<nav class="np-tabs" aria-label="板块">' + sectors.map(([s, t]) => {
       const n = all.filter((i) => i.sector === s).length;
-      return '<a href="#sector/' + esc(s) + '"' + (s === id ? ' aria-current="page"' : "") + ">" + esc(t) + (n ? "<small>" + n + "</small>" : "") + "</a>";
+      return '<a href="#sector/' + esc(s) + '"' + (s === id ? ' aria-current="page"' : "") + ">" + esc(t).replace("与", '<span class="np-tab-and">与</span>') + (n ? "<small>" + n + "</small>" : "") + "</a>";
     }).join("") + "</nav>" +
     '<section class="np-list">' + (list.length ? list.map((i) => line(i, esc, true)).join("") : '<p class="pale np-empty">这个板块最近没有新消息。</p>') + "</section>" +
     '<p class="pale np-foot">只整理公开报道，不构成投资建议。</p></div>';
