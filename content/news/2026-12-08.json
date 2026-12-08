@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "chip-selloff-close-2026-12-08",
+      "time": "2026-12-08T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "AVGO",
+        "INTC"
+      ],
+      "title": "美股收盘：芯片股领跌，纳指跌 1.49%，英伟达跌 5.7%",
+      "summary": "美东周一收盘，标普 500 跌 1.02%，纳斯达克跌 1.49%，道指跌 0.67%。英伟达因推迟提交季报、披露内控「重大缺陷」继续下跌，收跌 5.72%；美光盘中跌约 8%，AMD、英特尔盘中跌约 5%。市场还在等本周三的美联储议息结果。",
+      "sources": [
+        [
+          "Yahoo Finance 收盘直播",
+          "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+        ],
+        [
+          "美联社（CP24 转载）午盘报道",
+          "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
+        ]
+      ],
+      "lead": true
+    },
+    {
+      "id": "fed-hike-week-ahead-2026-12-08",
+      "time": "2026-12-08T01:41:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "本周美联储议息：期货定价 96% 概率再加息 25 个基点",
+      "summary": "美联储周三（布里斯班周四清晨）公布利率决议，主席沃什会后召开记者会。据 Yahoo Finance 转载的 Proactive 报道，利率期货显示再加息 25 个基点的概率约 96%，市场更关心点阵图是否暗示 2027 年继续收紧。周四还有 11 月 CPI，预期整体通胀年率回落到 3.6%、核心升到 2.9%。",
+      "sources": [
+        [
+          "Yahoo Finance（Proactive）：Week ahead",
+          "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html"
+        ]
+      ]
+    },
+    {
+      "id": "ai-week-broadcom-nvidia-2026-12-08",
+      "time": "2026-12-08T01:41:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "AVGO",
+        "NVDA",
+        "ADBE"
+      ],
+      "title": "芯片股本周看点：博通周三财报，英伟达 10-Q 同日到期",
+      "summary": "博通和 Adobe 都在美东周三发财报。英伟达推迟的第三季度 10-Q 须在美东周三下午 5:30 前提交；黄仁勋周四还要出席众议院情报委员会的闭门听证。报道引用 XTB 分析师的话说，VIX 已在 21 以上，波动可能持续。",
+      "sources": [
+        [
+          "Yahoo Finance（Proactive）：Week ahead",
+          "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html"
+        ]
+      ]
+    }
+  ]
+}

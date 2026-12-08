@@ -1,7 +1,7 @@
 // 由 scripts/build-content.mjs 根据 content/ 生成，请勿直接修改。改 content/ 后运行 npm run content。
 export const overview = {
-  "asOf": "2026-12-05",
-  "note": "以下是每周整理的收盘快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+  "asOf": "2026-12-07",
+  "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
       "id": "equities",
@@ -9,36 +9,36 @@ export const overview = {
       "items": [
         {
           "name": "标普 500",
-          "value": "7,297.07",
-          "change": "−1.47%",
-          "asOf": "2026-12-04",
-          "why": "芯片和 AI 基建股领跌：英伟达披露 10-Q 延期，叠加「OpenAI 收入增长放缓」的报道。",
-          "source": "Portfolio Terminal 收盘汇总",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026",
+          "value": "7,222.54",
+          "change": "−1.02%",
+          "asOf": "2026-12-07",
+          "why": "芯片股领跌：英伟达推迟季报、披露内控问题，特斯拉与 SpaceX 合并谈判破裂单日跌超一成。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
           "articles": [
             "nvidia-10q-2026-12-05"
           ]
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "24,186.78",
-          "change": "−2.37%",
-          "asOf": "2026-12-04",
-          "why": "科技股权重高，英伟达单日跌约 7.8%，博通、甲骨文、AMD 同跌。",
-          "source": "CEO Economy 收盘报道",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-04",
+          "value": "23,826.04",
+          "change": "−1.49%",
+          "asOf": "2026-12-07",
+          "why": "科技权重高。Yahoo Finance 追踪的 62 只芯片股里 60 只下跌，英伟达跌 5.72%。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
           "articles": [
             "nvidia-10q-2026-12-05"
           ]
         },
         {
-          "name": "澳股 ASX 200",
-          "value": "9,161.9",
-          "change": "周涨 3.72%",
-          "asOf": "2026-12-04",
-          "why": "矿业和能源股带动连涨，与美股科技股的跌势分化。",
-          "source": "Swingfolio 澳股周报",
-          "url": "https://swingfolio.com/daily/2026-12-05/weekend"
+          "name": "道琼斯工业指数",
+          "value": "50,420.61",
+          "change": "−0.67%",
+          "asOf": "2026-12-07",
+          "why": "跌幅小于纳指，传统行业受科技股抛售的影响较轻。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
         }
       ]
     },
@@ -48,28 +48,12 @@ export const overview = {
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 5.01%",
-          "asOf": "2026-12-04",
-          "why": "收益率在 5% 以上，意味着「无风险」回报很高，会压低高估值成长股的吸引力。下周有美联储议息和 CPI。",
-          "source": "据报道；美国财政部每日收益率表可核对",
-          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
-          "lessons": [
-            "rates-stocks"
-          ]
-        },
-        {
-          "name": "澳洲央行现金利率目标",
-          "value": "4.85%",
-          "asOf": "2026-11-03",
-          "why": "11 月从 4.60% 加息到 4.85%。12 月 8 日再开会。",
-          "source": "澳洲储备银行公告",
-          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-30.html",
-          "articles": [
-            "rba"
-          ],
-          "lessons": [
-            "rates-stocks"
-          ]
+          "value": "约 5.00%",
+          "asOf": "2026-12-07",
+          "why": "仍在 5% 附近。市场在等 12 月 10 日（布里斯班时间）的美联储决议，高利率压着高估值科技股。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+          "change": "−0.02"
         }
       ]
     },
@@ -84,10 +68,7 @@ export const overview = {
           "asOf": "2026-12-04",
           "why": "澳元走弱时，用澳元计算的美股持仓会「多赚」一点；反过来也成立。",
           "source": "据报道；澳洲储备银行汇率表可核对",
-          "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
-          "lessons": [
-            "fx"
-          ]
+          "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html"
         }
       ]
     },
@@ -96,27 +77,13 @@ export const overview = {
       "title": "大宗商品",
       "items": [
         {
-          "name": "铁矿石",
-          "value": "约 92.58 美元/吨",
-          "change": "周涨约 2.1%",
-          "asOf": "2026-12-04",
-          "why": "铁矿石是 BHP 等澳洲矿企的主要收入来源，也影响澳元。",
-          "source": "Market Index",
-          "url": "https://www.marketindex.com.au/iron-ore",
-          "lessons": [
-            "commodities-asx"
-          ]
-        },
-        {
-          "name": "WTI 原油",
-          "value": "约 82–84 美元/桶",
-          "asOf": "2026-12-04",
-          "why": "据报道已连续五周下跌，库存增加。各数据源的收盘时点不同，数字有差异。",
-          "source": "Investing.com 历史数据",
-          "url": "https://www.investing.com/commodities/crude-oil-historical-data",
-          "lessons": [
-            "futures"
-          ]
+          "name": "布伦特原油",
+          "value": "约 90.6 美元/桶",
+          "change": "−1.1%（午盘）",
+          "asOf": "2026-12-07",
+          "why": "美联社报道的美东午盘价格。",
+          "source": "美联社（CP24 转载）",
+          "url": "https://www.cp24.com/news/money/2026/12/07/market-turmoil-hits-tech-again-as-nasdaq-slides-17-and-tesla-tumbles-10/"
         },
         {
           "name": "黄金",
@@ -124,10 +91,7 @@ export const overview = {
           "asOf": "2026-12-04",
           "why": "当天各家报道方向都不一致（有的跌 2%，有的涨 0.6%），说明快照时点很重要；以交易所结算价为准。",
           "source": "Trading Economics",
-          "url": "https://tradingeconomics.com/commodity/gold",
-          "lessons": [
-            "futures"
-          ]
+          "url": "https://tradingeconomics.com/commodity/gold"
         }
       ]
     },
@@ -137,20 +101,12 @@ export const overview = {
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 42,500 美元",
-          "change": "一度跌破 42,000",
-          "asOf": "2026-12-05",
-          "why": "量子安全担忧加上杠杆多头被强平，两天爆仓超过 70 亿美元，创 2024 年初以来新低。",
-          "source": "CoinGecko（实时价格）",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "articles": [
-            "crypto-liquidation-2026-12-05",
-            "sbit-2026-12-04"
-          ],
-          "lessons": [
-            "liquidation",
-            "perpetuals"
-          ]
+          "value": "约 47,400 美元",
+          "change": "约 +2.7%",
+          "asOf": "2026-12-07",
+          "why": "上周跌破 4.2 万美元后企稳反弹。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
         }
       ]
     }
@@ -159,22 +115,6 @@ export const overview = {
 export const calendar = {
   "note": "时间都换算成布里斯班时间（全年 UTC+10，不实行夏令时）。「待确认」表示日期来自估算或第三方追踪，官方尚未确认。",
   "events": [
-    {
-      "date": "2026-12-08",
-      "brisbane": "下午 1:30",
-      "title": "澳洲央行议息结果",
-      "kind": "利率",
-      "why": "11 月刚加息到 4.85%。再加息会影响房贷、澳元和银行股。",
-      "source": "澳洲储备银行会议日程",
-      "url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
-      "confirmed": true,
-      "articles": [
-        "rba"
-      ],
-      "lessons": [
-        "rates-stocks"
-      ]
-    },
     {
       "date": "2026-12-08",
       "title": "SpaceX（SPCX）上市 180 天，大批老股解禁",
@@ -213,10 +153,7 @@ export const calendar = {
       "why": "纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。",
       "source": "美联储 FOMC 日程",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "confirmed": true,
-      "lessons": [
-        "rates-stocks"
-      ]
+      "confirmed": true
     },
     {
       "date": "2026-12-10",
@@ -226,10 +163,7 @@ export const calendar = {
       "why": "通胀高于预期通常推高收益率、压低成长股；低于预期则相反。",
       "source": "美国劳工统计局发布日程",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "confirmed": true,
-      "lessons": [
-        "rates-stocks"
-      ]
+      "confirmed": true
     },
     {
       "date": "2026-12-31",
@@ -505,7 +439,8 @@ export const themes = {
           "role": "观察",
           "why": "输电网络规模很大的电力公司。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "ipo-lockup",
@@ -527,9 +462,7 @@ export const themes = {
       "id": "australia-rates-resources",
       "title": "澳洲利率与资源股",
       "summary": "澳洲央行 11 月加息到 4.85%，12 月 8 日再议。澳股以银行和矿业为主，铁矿石价格、中国需求和澳元会一起影响 BHP 这类公司。",
-      "articles": [
-        "rba"
-      ],
+      "articles": [],
       "tickers": [
         {
           "symbol": "BHP.AX",
@@ -716,7 +649,8 @@ export const themes = {
           "role": "观察",
           "why": "Truth Social 母公司，股价主要受政治新闻影响。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "china-adr",
@@ -795,7 +729,8 @@ export const themes = {
           "role": "观察",
           "why": "肯德基和必胜客在中国的运营商。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "blue-chips",
@@ -928,7 +863,8 @@ export const themes = {
           "role": "观察",
           "why": "外卖平台。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "energy-materials",
@@ -977,7 +913,8 @@ export const themes = {
           "role": "观察",
           "why": "物流仓库地产。"
         }
-      ]
+      ],
+      "articles": []
     }
   ]
 };

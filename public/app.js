@@ -1,10 +1,11 @@
 import { icon } from "./icons.js";
-import { editorial, checked } from "./editorial.js";
+import { editorial } from "./editorial.js";
+import { sectors } from "./news-data.js";
 
 const $ = (s) => document.querySelector(s);
 // The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
 export const PUBLIC = document.querySelector('meta[name="jack-mode"]')?.content === "public";
-const publicRoutes = new Set(["home", "article", "academy", "search", "markets", "movers", "calendar", "themes", "glossary"]);
+const publicRoutes = new Set(["home", "article", "brief", "sector", "search", "markets", "movers", "calendar"]);
 export const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -56,13 +57,15 @@ const groups = [
     ],
   ],
   [
+    "板块新闻",
+    sectors.map(([id, title]) => ["sector/" + id, id === "ai" ? "chip" : id === "world" ? "globe" : "news", title]),
+  ],
+  [
     "看懂市场",
     [
       ["markets", "layers", "市场总览"],
       ["movers", "signal", "每日涨跌榜"],
       ["calendar", "calendar", "事件日历"],
-      ["themes", "pin", "主题地图"],
-      ["glossary", "news", "术语词典"],
     ],
   ],
   [
@@ -77,13 +80,12 @@ const groups = [
   [
     "学习与工具",
     [
-      ["academy", "book", "股票学院"],
       ["archive", "archive", "周报与资料库"],
     ],
   ],
 ];
 if (PUBLIC) {
-  for (const g of groups) g[1] = g[1].filter(([id]) => publicRoutes.has(id));
+  for (const g of groups) g[1] = g[1].filter(([id]) => publicRoutes.has(id.split("/")[0]));
   groups.splice(0, groups.length, ...groups.filter((g) => g[1].length));
 }
 let session = null,
@@ -97,6 +99,8 @@ const names = Object.fromEntries(
 );
 Object.assign(names, {
   article: { group: "资讯中心", title: "专题阅读" },
+  brief: { group: "资讯中心", title: "新闻" },
+  sector: { group: "板块新闻", title: "板块新闻" },
   search: { group: "工作台", title: "全站搜索" },
   updates: { group: "工作台", title: "报告更新" },
   saved: { group: "学习与工具", title: "收藏文章" },
@@ -166,9 +170,9 @@ $("#nav").innerHTML = groups
 $("#mobile-nav").innerHTML =
   [
     ["home", "home", "头条"],
-    PUBLIC ? ["markets", "layers", "市场"] : ["stocks", "stocks", "公司动态"],
-    ["academy", "book", "学院"],
-    ["search", "search", "搜索"],
+    ["sector/ai", "chip", "半导体AI"],
+    ["markets", "layers", "市场"],
+    ["movers", "signal", "涨跌"],
   ]
     .map(
       ([id, ic, t]) =>
@@ -292,146 +296,18 @@ function locked(root) {
     '<section class="panel narrow"><h1>私人工作台</h1><p>登录后可以查看个人资料、保存学习记录和更新报告。</p><button class="primary">登录</button></section>';
   root.querySelector("button").onclick = showLogin;
 }
-function headlineCard(lead, emptyMessage, readError) {
-  if (!lead) return '<section class="panel"><h2>新闻头条</h2><p>' + esc(emptyMessage) + '</p></section>';
-  const label = readError ? "上次读取的报道" : !lead.publishedAt ? "最新专题" : fmt(lead.publishedAt) === fmt(null) ? "今日报道" : "最近报道";
-  return '<a class="hero" href="#' + esc(lead.path) + '"><div class="hero-top"><span>' +
-    esc(label) + '</span><span>' + esc(lead.group) + '</span></div><h2 class="hero-title">' + esc(lead.title) +
-    '</h2><p class="hero-summary">' + esc(lead.summary) + '</p><div class="hero-meta"><span>' + esc(lead.source) +
-    '</span>' + (lead.publishedAt ? '<time datetime="' + esc(lead.publishedAt) + '">' + esc(lead.date) + '</time>' : '<span>' + esc(lead.date) + '</span>') + icon("arrow", 16) + '</div></a>';
-}
 let refreshHomeOnReturn;
 async function home(root) {
-  let feed = null, readError = "", lastRead = 0, reading = false, category = "all";
-  const dateOptions = { year: "numeric", month: "long", day: "numeric", weekday: "long" };
-  root.innerHTML =
-    '<div class="page-head"><div><h1>今日头条</h1><div class="subdate">' +
-    icon("calendar", 15) +
-    '<span data-home-day></span>' +
-    '<span>·</span>布里斯班</div></div><div class="home-clock">' +
-    icon("clock", 16) +
-    "<b data-home-clock></b><small>布里斯班时间</small></div></div>" +
-    '<div class="home-grid"><div class="main-col"><div data-home-headline><p class="waiting">正在读取已保存的头条…</p></div>' +
-    '<section class="panel"><div class="panel-heading"><h2>' +
-    icon("news") +
-    "资讯速览</h2>" +
-    (PUBLIC ? "" : link("archive", "资料库")) +
-    '</div><div class="tabs" aria-label="资讯分类">' +
-    [
-      ["all", "全部"],
-      ["news", "澳洲与国际"],
-      ["policy", "政策生活"],
-      ["tech", "AI 科技"],
-    ]
-      .map(
-        ([k, t]) =>
-          '<button data-tab="' +
-          k +
-          '" aria-pressed="' +
-          (k === "all") +
-          '">' +
-          t +
-          "</button>",
-      )
-      .join("") +
-    '</div><div id="feed"></div><div class="pale" data-home-status></div></section></div>' +
-    '<aside class="side-col">' + (PUBLIC
-      ? '<section class="panel"><div class="panel-heading"><h2>看懂市场</h2></div><p>股债汇商品快照、每日涨跌前五、接下来的大事、热门主题和金融术语。</p>' +
-        link("markets", "市场总览") + link("movers", "每日涨跌榜") + link("calendar", "事件日历") + link("themes", "主题地图") + link("glossary", "术语词典") + '</section>'
-      : '<section class="panel"><div class="panel-heading"><h2>关注公司</h2>' +
-        link("stocks", "公司动态") + '</div><p>查看关注公司的最新报道与研究。</p>' + link("stocks/quotes", "查看收盘行情") + '</section>') +
-    '<section class="study-card"><svg class="study-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">' +
-    Array.from(
-      { length: 8 },
-      (_, i) =>
-        '<path d="M' +
-        (13 + i * 5) +
-        " " +
-        (94 - i * 3) +
-        "L" +
-        (61 + i * 5) +
-        " " +
-        (66 - i * 3) +
-        "L" +
-        (122 + i * 5) +
-        " " +
-        (88 - i * 3) +
-        "M" +
-        (13 + i * 5) +
-        " " +
-        (94 - i * 3) +
-        'v7l48-28 61 22" stroke="currentColor" stroke-width="1.1"/>',
-    ).join("") +
-    "</svg>" +
-    icon("book", 27) +
-    "<h2>股票学院</h2><p>" +
-    '从认识股票，到读懂财报与风险。</p><a href="#academy">进入学习' +
-    icon("arrow", 15) +
-    "</a></section>" +
-    '<section class="panel"><div class="panel-heading"><h2>' +
-    icon("bookmark") +
-    '研究工具</h2></div><a class="row-link" href="#stocks">关注公司' +
-    icon("chev", 15) +
-    '</a><a class="row-link" href="#saved">收藏文章' +
-    icon("chev", 15) +
-    '</a><a class="row-link" href="#updates">报告更新记录' +
-    icon("chev", 15) +
-    "</a></section></aside></div>";
-  if (PUBLIC) root.querySelector(".side-col > section:last-child")?.remove();
-  const output = root.querySelector("#feed");
-  function show() {
-    const live = (feed?.items || []).map(adapt);
-    const feedItems = [...live, ...publicFeed().slice(1)].filter(
-      (v, i, a) => a.findIndex((x) => x.url === v.url) === i,
-    );
-    const items = feedItems.filter(
-      (x) =>
-        (category === "all" && (!feed?.headline || x.url !== feed.headline.url)) ||
-        x.section === category ||
-        (category === "policy" && x.section === "property"),
-    );
-    output.innerHTML =
-      items.slice(0, 6).map(feedCard).join("") ||
-      '<p class="empty">这个分类尚无已保存报道。</p>';
-  }
-  root.querySelectorAll("[data-tab]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        root
-          .querySelectorAll("[data-tab]")
-          .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-        category = b.dataset.tab;
-        show();
-      }),
-  );
-  async function readFeed() {
-    if (reading) return;
-    reading = true;
-    lastRead = Date.now();
-    root.querySelector("[data-home-day]").textContent = fmt(null, dateOptions);
-    root.querySelector("[data-home-clock]").textContent = fmt(null, {hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
-    try {
-      feed = session ? await api("/api/reports/home") : null;
-      readError = "";
-    } catch (err) {
-      if (err.status === 401 || err.status === 403) feed = null;
-      readError = err.message || "暂时无法读取新闻日报。";
-    } finally {
-      reading = false;
-    }
-    if (!root.isConnected) return;
-    const lead = feed?.headline ? adapt(feed.headline) : PUBLIC ? publicFeed()[0] : null;
-    const emptyMessage = readError || (session ? "最近 72 小时内暂无符合头条条件的已保存中文报道。" : "登录私人工作台后可阅读已保存的新闻头条。");
-    root.querySelector("[data-home-headline]").innerHTML = headlineCard(lead, emptyMessage, readError);
-    root.querySelector("[data-home-status]").textContent = readError || (feed?.lastSuccess
-      ? "报告上次成功更新 " + fmt(feed.lastSuccess, {dateStyle:"short",timeStyle:"short"})
-      : "编辑资料核查于 " + checked);
-    show();
-  }
+  const { frontHtml } = await import("./front.js");
+  let lastRead = Date.now();
+  root.innerHTML = frontHtml(esc);
+  // The page is static content; redraw when the app comes back after a while so the date stays right.
   refreshHomeOnReturn = () => {
-    if (root.isConnected && Date.now() - lastRead >= 60000) void readFeed();
+    if (root.isConnected && Date.now() - lastRead >= 60000) {
+      lastRead = Date.now();
+      root.innerHTML = frontHtml(esc);
+    }
   };
-  await readFeed();
 }
 async function articles(root, id) {
   const a = editorial.find((a) => a.id === id);
@@ -440,19 +316,15 @@ async function articles(root, id) {
     return;
   }
   let saved = session ? (await api("/api/state/bookmarks")).value || [] : [];
-  const checkedOn = esc(a.checked || checked);
-  const [{ gloss }, { themes }, { lessons }] = await Promise.all([
-    import("./insights.js"), import("./insights-data.js"), import("./academy.js"),
-  ]);
+  const checkedOn = esc(a.checked || a.date);
+  const { gloss } = await import("./insights.js");
+  const { sectorName } = await import("./front.js");
   const seen = new Set();
-  const themeLinks = (a.themes || []).map((t) => themes.themes.find((x) => x.id === t)).filter(Boolean)
-    .map((t) => '<a href="#themes/' + esc(t.id) + '">' + esc(t.title) + "</a>");
-  const lessonLinks = (a.lessons || []).map((l) => lessons.find((x) => x.id === l)).filter(Boolean)
-    .map((l) => '<li><a href="#academy/' + esc(l.id) + '">' + esc(l.title) + "</a> <small>" + esc(l.topic) + "</small></li>");
   root.innerHTML =
-    '<article class="panel article"><div class="feed-meta"><span class="tag">' +
-    esc(a.group) +
-    "</span>编辑专题 · 资料核查 " +
+    '<article class="panel article"><div class="feed-meta"><a class="tag" href="#sector/' +
+    esc(a.sector) + '">' +
+    esc(sectorName[a.sector] || a.group) +
+    "</a>编辑专题 · 资料核查 " +
     checkedOn +
     "</div><h1>" +
     esc(a.title) +
@@ -474,8 +346,6 @@ async function articles(root, id) {
           (links.length ? '<p class="pale">' + links.join(" · ") + "</p>" : "") + "</section>";
       })
       .join("") +
-    (lessonLinks.length ? '<section class="article-lessons"><h2>读懂这篇需要的课</h2><ul>' + lessonLinks.join("") + "</ul></section>" : "") +
-    (themeLinks.length ? '<p class="pale">所属主题：' + themeLinks.join("、") + "</p>" : "") +
     "<section><h2>来源与时间</h2><p>事件或资料日期　" +
     a.event +
     "<br>来源发布日期　" +
@@ -489,9 +359,6 @@ async function articles(root, id) {
     " 原文 " +
     icon("external", 14) +
     "</a></section>" +
-    (id === "bridge"
-      ? '<p class="pale"><a href="https://commons.wikimedia.org/wiki/File:Story_Bridge_Panorama.jpg" target="_blank" rel="noreferrer">查看布里斯班故事桥的公开资料照</a></p>'
-      : "") +
     "</article>";
   if (PUBLIC) return;
   root.querySelector("[data-ask]").onclick = () =>
@@ -516,10 +383,10 @@ async function articles(root, id) {
   };
 }
 async function search(root, q) {
-  const { academySearch } = await import("./academy.js");
+  const { feed } = await import("./front.js");
   root.innerHTML =
     head("全站搜索") +
-    '<section class="panel narrow"><label class="field">' + (PUBLIC ? "搜索课程和编辑文章" : "搜索课程、公司、编辑文章和历史报告") + '<input class="search-field" maxlength="100" type="search" placeholder="例如：ETF、英伟达、布里斯班"></label><div class="results" aria-live="polite"></div></section>';
+    '<section class="panel narrow"><label class="field">' + (PUBLIC ? "搜索新闻和专题" : "搜索新闻、公司、专题和历史报告") + '<input class="search-field" maxlength="100" type="search" placeholder="例如：英伟达、NVDA、比特币"></label><div class="results" aria-live="polite"></div></section>';
   const input = root.querySelector("input"),
     box = root.querySelector(".results");
   const [m, f] = await Promise.all([
@@ -534,20 +401,15 @@ async function search(root, q) {
       box.innerHTML = '<p class="empty">输入关键词开始搜索。</p>';
       return;
     }
-    const news = [...publicFeed(), ...(f?.items || []).map(adapt)].filter((a) =>
-      [a.title, a.summary, a.originalTitle, a.originalSummary, a.group, a.source]
+    const news = [...feed(), ...(f?.items || []).map(adapt)].filter((a) =>
+      [a.title, a.summary, a.originalTitle, a.originalSummary, a.group, a.source, ...(a.tickers || [])]
         .join(" ")
         .toLowerCase()
         .includes(term),
     );
     const rows = [
 
-      ...news.map((x) => [x.path, x.title, x.group]),
-      ...academySearch(term).map((x) => [
-        "academy/" + x.id,
-        x.title,
-        "股票学院",
-      ]),
+      ...news.map((x) => [x.path, x.title, x.kind || x.group]),
       ...(m?.items || [])
         .filter((x) =>
           [x.name, x.symbol].join(" ").toLowerCase().includes(term),
@@ -600,6 +462,16 @@ async function search(root, q) {
   await run();
   input.focus();
 }
+// 「返回」：站内点进来的回到上一页；直接打开链接的回到今日头条。
+let visited = 0;
+function backBar() {
+  const bar = document.createElement("div");
+  bar.className = "backbar";
+  bar.innerHTML = '<button type="button" data-back aria-label="返回上一页">' + icon("arrow", 16) + "<span>返回</span></button>" +
+    '<a href="#home" aria-label="关闭，回到今日头条">' + icon("close", 16) + "<span>今日头条</span></a>";
+  bar.querySelector("[data-back]").onclick = () => (visited > 1 && history.length > 1 ? history.back() : go("home"));
+  return bar;
+}
 async function route() {
   refreshHomeOnReturn = null;
   menu(false);
@@ -612,7 +484,7 @@ async function route() {
     sub = "";
   }
   const routeName = names[r] && (!PUBLIC || publicRoutes.has(r)) ? r : "home";
-  const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes" : routeName;
+  const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes" : routeName === "sector" && names["sector/" + sub] ? "sector/" + sub : routeName;
   const n = names[navName];
   document.title = n.title + " · 杰克想知道";
   $("#crumb-group").textContent = n.group;
@@ -625,16 +497,18 @@ async function route() {
   });
   const root = document.createElement("div");
   root.className = "section-shell";
-  $("#content").replaceChildren(root);
+  if (routeName === "home") $("#content").replaceChildren(root);
+  else $("#content").replaceChildren(backBar(), root);
+  visited++;
   window.scrollTo(0, 0);
   root.innerHTML = '<p class="waiting">正在读取…</p>';
   try {
     if (routeName === "home") await home(root);
     else if (routeName === "article") await articles(root, sub);
-    else if (routeName === "academy")
-      await (await import("./academy.js")).renderAcademy(root, ctx, sub);
+    else if (routeName === "brief") root.innerHTML = (await import("./front.js")).newsHtml(sub, esc);
+    else if (routeName === "sector") root.innerHTML = (await import("./front.js")).sectorHtml(sub, esc);
     else if (routeName === "search") await search(root, sub);
-    else if (["markets", "movers", "calendar", "themes", "glossary"].includes(routeName))
+    else if (["markets", "movers", "calendar"].includes(routeName))
       await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
     else if (!session) locked(root);
     else if (routeName === "saved") {
@@ -648,7 +522,6 @@ async function route() {
           .join("") || "<p>尚未收藏编辑文章。</p>") +
         '<div class="button-row">' +
         link("archive", "报告收藏") +
-        link("academy", "课程收藏") +
         "</div></section>";
     } else if (routeName === "portfolio") {
       go("stocks");

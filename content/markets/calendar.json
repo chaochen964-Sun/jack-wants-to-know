@@ -1,11 +1,65 @@
 {
   "note": "时间都换算成布里斯班时间（全年 UTC+10，不实行夏令时）。「待确认」表示日期来自估算或第三方追踪，官方尚未确认。",
   "events": [
-    { "date": "2026-12-08", "brisbane": "下午 1:30", "title": "澳洲央行议息结果", "kind": "利率", "why": "11 月刚加息到 4.85%。再加息会影响房贷、澳元和银行股。", "source": "澳洲储备银行会议日程", "url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html", "confirmed": true, "articles": ["rba"], "lessons": ["rates-stocks"] },
-    { "date": "2026-12-08", "title": "SpaceX（SPCX）上市 180 天，大批老股解禁", "kind": "个股", "why": "约 8 亿股可能可以卖出。解禁不等于一定抛售，但常带来股价压力。", "source": "专题整理的公开追踪", "url": "https://stockanalysis.com/stocks/spcx/", "confirmed": false, "articles": ["spacex-lockup-2026-12-08"], "tickers": ["SPCX"] },
-    { "date": "2026-12-09", "title": "英伟达补交第三季度 10-Q 的延期截止日（约）", "kind": "个股", "why": "看能否按期交、董事会调查有无新发现。逾期可能引来交易所和 SEC 的进一步要求。", "source": "据报道的 SEC 延期通知", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/", "confirmed": false, "articles": ["nvidia-10q-2026-12-05"], "tickers": ["NVDA"] },
-    { "date": "2026-12-10", "brisbane": "清晨 5:00", "title": "美联储议息结果与经济预测", "kind": "利率", "why": "纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。", "source": "美联储 FOMC 日程", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "confirmed": true, "lessons": ["rates-stocks"] },
-    { "date": "2026-12-10", "brisbane": "晚上 11:30", "title": "美国 11 月 CPI 通胀数据", "kind": "数据", "why": "通胀高于预期通常推高收益率、压低成长股；低于预期则相反。", "source": "美国劳工统计局发布日程", "url": "https://www.bls.gov/schedule/news_release/cpi.htm", "confirmed": true, "lessons": ["rates-stocks"] },
-    { "date": "2026-12-31", "brisbane": "清晨 5:00", "title": "美联储 12 月会议纪要", "kind": "利率", "why": "纽约时间 12 月 30 日下午 2 点发布，看官员内部对加息或降息的分歧。", "source": "美联储 FOMC 日程", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm", "confirmed": true }
+    {
+      "date": "2026-12-08",
+      "title": "SpaceX（SPCX）上市 180 天，大批老股解禁",
+      "kind": "个股",
+      "why": "约 8 亿股可能可以卖出。解禁不等于一定抛售，但常带来股价压力。",
+      "source": "专题整理的公开追踪",
+      "url": "https://stockanalysis.com/stocks/spcx/",
+      "confirmed": false,
+      "articles": [
+        "spacex-lockup-2026-12-08"
+      ],
+      "tickers": [
+        "SPCX"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "英伟达补交第三季度 10-Q 的延期截止日（约）",
+      "kind": "个股",
+      "why": "看能否按期交、董事会调查有无新发现。逾期可能引来交易所和 SEC 的进一步要求。",
+      "source": "据报道的 SEC 延期通知",
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+      "confirmed": false,
+      "articles": [
+        "nvidia-10q-2026-12-05"
+      ],
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "brisbane": "清晨 5:00",
+      "title": "美联储议息结果与经济预测",
+      "kind": "利率",
+      "why": "纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。",
+      "source": "美联储 FOMC 日程",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-10",
+      "brisbane": "晚上 11:30",
+      "title": "美国 11 月 CPI 通胀数据",
+      "kind": "数据",
+      "why": "通胀高于预期通常推高收益率、压低成长股；低于预期则相反。",
+      "source": "美国劳工统计局发布日程",
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "清晨 5:00",
+      "title": "美联储 12 月会议纪要",
+      "kind": "利率",
+      "why": "纽约时间 12 月 30 日下午 2 点发布，看官员内部对加息或降息的分歧。",
+      "source": "美联储 FOMC 日程",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "confirmed": true
+    }
   ]
 }
