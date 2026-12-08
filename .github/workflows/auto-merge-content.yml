@@ -1,26 +1,23 @@
-# 定时任务（每小时新闻、美股收盘更新）开的内容 PR：测试通过后由 GitHub 自动合并到 main。
-# Ruby 2026-12-08 同意。只处理本仓库 claude/news-* 和 claude/close-* 分支的 PR，
-# 而且只允许改 content/ 和由它生成的三个文件；其他 PR 照常人工审核。
-name: 内容 PR 自动合并
+# 定时任务（每小时新闻、美股收盘更新）推送的内容分支：测试通过后由 GitHub 直接合并到 main。
+# Ruby 2026-12-08 同意自动合并；同日要求不要再收到通知邮件，所以不再开 PR（PR 会给作者发邮件），
+# 改为任务只推送分支，这里检查后推到 main 并删除分支。
+# 只处理 claude/news-* 和 claude/close-* 分支，而且只允许改 content/ 和由它生成的三个文件；
+# 其他改动照常走 PR 人工审核。
+name: 内容自动发布
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened]
-    branches: [main]
+  push:
+    branches: ["claude/news-*", "claude/close-*"]
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
-  group: auto-merge-content
+  group: auto-publish-content
   cancel-in-progress: false
 
 jobs:
-  test-and-merge:
-    if: >-
-      github.event.pull_request.head.repo.full_name == github.repository &&
-      (startsWith(github.head_ref, 'claude/news-') || startsWith(github.head_ref, 'claude/close-'))
+  test-and-publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,15 +28,20 @@ jobs:
           node-version: 24
       - name: 只允许改内容和生成文件
         run: |
-          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          changed=$(git diff --name-only "$(git merge-base origin/main HEAD)" HEAD)
           echo "$changed"
           if echo "$changed" | grep -vqE '^(content/|public/(editorial|insights-data|news-data)\.js$)'; then
-            echo "改动了内容以外的文件，不自动合并，需要人工审核。"
+            echo "改动了内容以外的文件，不自动发布，需要开 PR 人工审核。"
             exit 1
           fi
+      - name: 合入最新 main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit origin/main
       - run: npm test
       - run: npm run build:public
-      - name: 合并到 main
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh pr merge "${{ github.event.pull_request.number }}" --merge --repo "${{ github.repository }}"
+      - name: 推到 main 并删除分支
+        run: |
+          git push origin HEAD:main
+          git push origin --delete "${GITHUB_REF_NAME}"
