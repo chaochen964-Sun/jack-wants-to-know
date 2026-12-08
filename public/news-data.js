@@ -12,7 +12,6 @@ export const news = [
       "LRCX",
       "MRVL"
     ],
-    "lead": true,
     "title": "美股开盘：芯片股领涨反弹，英伟达早盘涨约 1.6%，三大指数小幅走高",
     "summary": "周一大跌后，美东时间周二早盘 AI 和芯片股带头反弹：英伟达涨约 1.6%，Meta 涨约 2%，拉姆研究、迈威尔走强；早盘标普 500、道指、纳指各涨约 0.15%–0.2%，罗素 2000 小盘股反而跌约 1.7%。英伟达 10-Q 和博通财报都在周三，美联储同日公布利率决议，市场普遍预期加息 25 个基点。",
     "sources": [
@@ -288,6 +287,35 @@ export const news = [
       [
         "AskTraders",
         "https://www.asktraders.com/analysis/lululemon-stock-falls-on-weak-guidance-and-footwear-exit/"
+      ]
+    ]
+  },
+  {
+    "id": "us-close-movers-2026-12-09",
+    "time": "2026-12-09T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "MSFT",
+      "CHTR",
+      "APP",
+      "SMCI"
+    ],
+    "lead": true,
+    "title": "收盘快讯：软件股撑起大盘，标普 500 涨 0.48%，费城半导体指数跌 0.65%、英伟达连跌五天",
+    "summary": "标普 500 收 7,257.08 点（+0.48%），纳指 +0.84%，道指 +0.63%。领涨的是软件和网络安全股：Charter 涨 11.5%、AppLovin 涨 11.4%、Fortinet 涨 9.6%；AutoZone 因国际同店销售不及预期跌 6.7% 领跌。费城半导体指数跌 0.65% 至 8,933.82，英伟达约 −0.6%，Super Micro 因英伟达律师证词跌 3.2%。周三美联储议息，市场几乎完全押注加息 25 个基点。",
+    "sources": [
+      [
+        "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
+        "https://app.bigdata.com/documents/BB65C9C0DF9E7032A975775A61A14C6B"
+      ],
+      [
+        "Barchart 收盘报道（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/4A7C46CFBB90C7D81EBB7A17819D40BD"
+      ],
+      [
+        "News1：费城半导体指数收盘（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/DEC8EA082A3B854909C2B493E2B3CC58"
       ]
     ]
   },

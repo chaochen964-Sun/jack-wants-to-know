@@ -30,7 +30,7 @@
       "tickers": [
         "NVDA"
       ],
-      "brisbane": "早上 7:30"
+      "brisbane": "早上 8:30"
     },
     {
       "date": "2026-12-10",
@@ -113,6 +113,16 @@
       "confirmed": true
     },
     {
+      "date": "2026-12-17",
+      "brisbane": "晚上 11:15",
+      "title": "欧洲央行议息",
+      "kind": "利率",
+      "why": "欧洲央行首席经济学家已为加息 25 个基点铺路，市场定价约 98%。欧美同时加息会推高全球债券收益率，压估值高的科技股。",
+      "source": "MT Newswires 外汇早报（经 Bigdata.com）",
+      "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
+      "confirmed": true
+    },
+    {
       "date": "2026-12-18",
       "brisbane": "早上（美东周四收盘后）",
       "title": "美光发布季度财报",
@@ -124,6 +134,16 @@
       "tickers": [
         "MU"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "brisbane": "中午前后（时间未公布）",
+      "title": "日本央行议息结果",
+      "kind": "利率",
+      "why": "日元兑美元在 160 附近。日本央行若收紧政策、日元走强，可能引发套利交易平仓，曾多次带动美国科技股急跌。",
+      "source": "MT Newswires 外汇早报（经 Bigdata.com）",
+      "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
+      "confirmed": true
     },
     {
       "date": "2026-12-31",
