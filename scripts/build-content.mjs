@@ -2,6 +2,7 @@
 //   content/editorial/<id>.json   one editorial article per file
 //   content/editorial/_order.json { checked, order: [ids] } — display order
 //   content/markets/*.json        overview, calendar, themes, glossary, movers (daily top 5 gainers/losers)
+//   content/news/<date>.json      { items: [...] } short hourly news, one file per Brisbane day
 // Run `npm run content` after editing content/, then commit both.
 // `npm test` fails when the generated files are out of date.
 import fs from "node:fs";
@@ -13,6 +14,19 @@ const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
 const https = (u) => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
 const text = (v) => typeof v === "string" && v.trim().length > 0;
+// News and editorial articles are filed under one of these sectors (按板块分新闻). "ai" is the main focus.
+export const sectors = [
+  ["ai", "半导体与 AI"],
+  ["world", "宏观与国际"],
+  ["power", "电力与周边"],
+  ["crypto", "加密与网安"],
+  ["finance", "金融"],
+  ["uschina", "美中股"],
+  ["growth", "潜力股"],
+  ["general", "综合"],
+];
+const sectorIds = new Set(sectors.map(([id]) => id));
+const when = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2})?(Z|[+-]\d{2}:\d{2}))?$/.test(v) && !isNaN(Date.parse(v));
 const day = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !isNaN(Date.parse(v));
 
 function check(ok, message) {
@@ -28,7 +42,13 @@ export function loadContent() {
   const markets = Object.fromEntries(
     ["overview", "calendar", "themes", "glossary", "movers"].map((k) => [k, read("content/markets/" + k + ".json")]),
   );
-  return { checked, editorial, ...markets };
+  const newsDir = path.join(root, "content/news");
+  const news = (fs.existsSync(newsDir) ? fs.readdirSync(newsDir) : [])
+    .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+    .sort()
+    .reverse()
+    .flatMap((f) => read("content/news/" + f).items.map((i) => ({ ...i, file: f.slice(0, 10) })));
+  return { checked, editorial, news, ...markets };
 }
 
 export function validate(c) {
@@ -39,10 +59,26 @@ export function validate(c) {
     for (const k of ["group", "section", "title", "summary", "source", "date"]) check(text(a[k]), a.id + " 缺少 " + k);
     check(https(a.url), a.id + " 原文链接需为 https");
     check(Array.isArray(a.parts) && a.parts.length > 0, a.id + " 缺少正文");
+    check(sectorIds.has(a.sector), a.id + " 的板块 sector 必须是 " + [...sectorIds].join("/"));
     for (const [q, p, links = []] of a.parts) {
       check(text(q) && text(p), a.id + " 有空段落");
       for (const [label, url] of links) check(text(label) && https(url), a.id + " 引用链接无效 " + url);
     }
+  }
+  for (const n of c.news || []) {
+    const where = "新闻 " + (n.id || "?");
+    check(text(n.id) && !ids.has(n.id), where + " 编号缺失或与其他新闻、专题重复");
+    ids.add(n.id);
+    check(when(n.time) && n.time.slice(0, 10) <= n.file, where + " 的 time 需为日期或带时区的时间，且不晚于文件日期");
+    check(sectorIds.has(n.sector), where + " 的板块 sector 必须是 " + [...sectorIds].join("/"));
+    check(text(n.title) && text(n.summary), where + " 缺少标题或摘要");
+    check(Array.isArray(n.sources) && n.sources.length > 0, where + " 至少需要一个来源");
+    for (const [label, url] of n.sources) check(text(label) && https(url), where + " 来源链接无效 " + url);
+    for (const [q, p, links = []] of n.body || []) {
+      check(text(q) && text(p), where + " 正文有空段落");
+      for (const [label, url] of links) check(text(label) && https(url), where + " 正文引用链接无效 " + url);
+    }
+    for (const t of n.tickers || []) check(text(t), where + " 股票代码为空");
   }
   for (const g of c.overview.groups) {
     check(text(g.id) && text(g.title), "总览分组缺少编号或标题");
@@ -114,6 +150,10 @@ export function render(c) {
       "export const themes = " + JSON.stringify(c.themes, null, 2) + ";\n" +
       "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n" +
       "export const movers = " + JSON.stringify(c.movers, null, 2) + ";\n",
+    "public/news-data.js":
+      banner +
+      "export const sectors = " + JSON.stringify(sectors) + ";\n" +
+      "export const news = " + JSON.stringify((c.news || []).map(({ file, ...n }) => n), null, 2) + ";\n",
   };
 }
 

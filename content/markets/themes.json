@@ -260,7 +260,8 @@
           "role": "观察",
           "why": "输电网络规模很大的电力公司。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "ipo-lockup",
@@ -282,9 +283,7 @@
       "id": "australia-rates-resources",
       "title": "澳洲利率与资源股",
       "summary": "澳洲央行 11 月加息到 4.85%，12 月 8 日再议。澳股以银行和矿业为主，铁矿石价格、中国需求和澳元会一起影响 BHP 这类公司。",
-      "articles": [
-        "rba"
-      ],
+      "articles": [],
       "tickers": [
         {
           "symbol": "BHP.AX",
@@ -471,7 +470,8 @@
           "role": "观察",
           "why": "Truth Social 母公司，股价主要受政治新闻影响。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "china-adr",
@@ -550,7 +550,8 @@
           "role": "观察",
           "why": "肯德基和必胜客在中国的运营商。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "blue-chips",
@@ -683,7 +684,8 @@
           "role": "观察",
           "why": "外卖平台。"
         }
-      ]
+      ],
+      "articles": []
     },
     {
       "id": "energy-materials",
@@ -732,7 +734,8 @@
           "role": "观察",
           "why": "物流仓库地产。"
         }
-      ]
+      ],
+      "articles": []
     }
   ]
 }

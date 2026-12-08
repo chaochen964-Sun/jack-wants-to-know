@@ -36,7 +36,7 @@ test("日历按布里斯班日期分开未来和过去，主题与总览可渲�
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, "");
   const cal = m.calendarHtml(data.calendar, {}, esc, "2026-12-09");
   assert.ok(cal.indexOf("美联储议息") < cal.indexOf("已经过去"));
-  assert.ok(cal.indexOf("澳洲央行议息") > cal.indexOf("已经过去"));
+  assert.ok(cal.indexOf("SpaceX") > cal.indexOf("已经过去"));
   assert.match(m.themesHtml(data.themes, esc, "post-quantum"), /SBIT[\s\S]*反向|反向[\s\S]*SBIT/);
   assert.match(m.overviewHtml(data.overview, {}, esc), /标普 500/);
 });

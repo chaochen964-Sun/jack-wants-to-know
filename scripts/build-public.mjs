@@ -1,5 +1,5 @@
 // Builds the public read-only site into dist/ for static hosting (Cloudflare Pages).
-// Only reading pages are included: editorial articles, 看懂市场, 股票学院 and search over them.
+// Only reading pages are included: 今日头条 front page, sector news, editorial articles, 看懂市场 and search over them.
 // No server code, database, login, editor, watchlist or listings data is copied.
 //   Cloudflare Pages: build command `npm run build:public`, output directory `dist`.
 import fs from "node:fs";
@@ -13,8 +13,8 @@ export const dist = path.join(root, "dist");
 
 // Every file a public page can load. Private modules (markets.js, reports.js …) are deliberately absent.
 export const files = [
-  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "academy.js",
-  "style.css", "academy.css", "markets.css",
+  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "front.js", "news-data.js",
+  "style.css", "markets.css",
   "logo.png", "favicon-64.png", "icon-192.png", "icon-512.png", "press-maskable-512.png", "press-touch-180.png", "apple-touch-icon.png",
 ];
 
@@ -29,7 +29,7 @@ export const headers = `/*
 export function publicIndex(html) {
   const out = html
     .replace("<head>", '<head>\n    <meta name="jack-mode" content="public" />')
-    .replace(/<meta name="description" content="[^"]*" \/>/, '<meta name="description" content="杰克想知道：中文编辑专题、市场总览、事件日历与股票学院。" />')
+    .replace(/<meta name="description" content="[^"]*" \/>/, '<meta name="description" content="杰克想知道：美股与科技新闻、市场总览、涨跌榜与事件日历。" />')
     .replace(/<dialog id="login"><\/dialog>\n?\s*/, "");
   if (!out.includes('content="public"')) throw Error("index.html 结构变了，无法标记公开版。");
   return out;
