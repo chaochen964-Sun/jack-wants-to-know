@@ -4,10 +4,10 @@
 
 | 文件 | 生成到 | 页面 |
 | --- | --- | --- |
-| `news/<布里斯班日期>.json` | `public/news-data.js` | 首页报纸版各板块、`#brief/<id>` 新闻全文、`#sector/<板块>`（每小时更新） |
+| `news/<布里斯班日期>.json` | `public/news-data.js` | 第一页「今日新闻」（默认半导体与 AI，`#sector/<板块>` 切换）、`#brief/<id>` 新闻全文（每小时更新） |
 | `editorial/<id>.json` | `public/editorial.js` | 专题，和新闻一起按板块显示，`#article/<id>` |
 | `editorial/_order.json` | 同上 | 专题的显示顺序和整体核查日期 |
-| `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览，首页也显示（每个美股交易日收盘后更新） |
+| `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览（每个美股交易日收盘后更新） |
 | `markets/calendar.json` | 同上 | `#calendar` 事件日历 |
 | `markets/themes.json` | 同上 | 主题地图页面已下线，数据保留供涨跌榜和专题引用 |
 | `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源 |
@@ -47,7 +47,7 @@
 ```
 
 - 文件名是布里斯班日期；`time` 写新闻发布时间（带 +10:00），不知道具体时间就只写日期。
-- `lead: true` 表示适合做今日头条；首页取最近两天里标了 lead 的最新一条，没有就用最新一条。
+- `lead: true` 标记当天最重要的一条（目前页面按时间排序，不单独突出）。
 - `body` 可选。每条至少一个 https 来源。同一事件有新进展就新写一条，不改旧的。超过 30 天的新闻文件可以删除。
 
 ## 规则
