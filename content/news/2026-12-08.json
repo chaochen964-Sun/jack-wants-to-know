@@ -259,6 +259,50 @@
           "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
         ]
       ]
+    },
+    {
+      "id": "iran-tankers-mines-bessent-2026-12-08",
+      "time": "2026-12-08T12:13:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "伊朗称霍尔木兹海峡多艘油轮触雷起火，美财长今晚就对伊经济施压开发布会",
+      "summary": "伊朗革命卫队称三艘走「未经授权航道」的油轮在霍尔木兹海峡触雷爆炸起火，伊朗海军另称一艘油轮触雷，路透暂无法核实。据 UKMTO 数据，本月已有至少 6 起商船遇袭，11 月约 30 起。美国财长贝森特定于美东时间周二 9:30（布里斯班周三 0:30）就「Operation Economic Outcast」对伊经济施压行动开发布会，他此前称伊朗月底前将失去全部石油收入；布伦特原油约 89–91 美元。",
+      "sources": [
+        [
+          "AsiaOne / Reuters",
+          "https://www.asiaone.com/asia/iran-says-four-oil-tankers-hit-mines-caught-fire-strait-hormuz"
+        ],
+        [
+          "The Defense Post",
+          "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
+        ],
+        [
+          "APA",
+          "https://en.apa.az/america/bessent-to-hold-press-conference-on-us-economic-pressure-campaign-against-iran-540810"
+        ],
+        [
+          "Newsquawk",
+          "https://stocknow.ai/en/breaking-news/rkf31bll7c6pf15msxn8uoiu/newsquawk-daily-us-opening-news-8th-december-2026"
+        ]
+      ]
+    },
+    {
+      "id": "uber-lyft-downgrade-comcast-upgrade-2026-12-08",
+      "time": "2026-12-08T20:05:00+10:00",
+      "sector": "general",
+      "tickers": [
+        "UBER",
+        "LYFT",
+        "CMCSA"
+      ],
+      "title": "盘前评级变动：Uber、Lyft 遭 MoffettNathanson 下调，康卡斯特获 Wolfe 上调",
+      "summary": "MoffettNathanson 以增长放缓、盈利预期承压为由下调 Uber 和 Lyft 评级，两股盘前走低。Wolfe Research 看好 NBCUniversal 即将分拆，上调康卡斯特评级，股价盘前涨超 1%。",
+      "sources": [
+        [
+          "MyAllies News",
+          "https://news.apps.myallies.com/story/206416/pre-market-market-movers-tesla-cogent-biosciences-and-uber-face-declines-while"
+        ]
+      ]
     }
   ]
 }
