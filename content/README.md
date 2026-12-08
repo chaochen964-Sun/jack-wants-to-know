@@ -1,28 +1,40 @@
 # 内容目录
 
-网站的编辑内容都放在这里，改完运行 `npm run content` 重新生成前端文件，然后一起提交。`npm test` 会检查生成文件是否过期。
+改完运行 `npm run content` 生成 `public/data.js`，和内容一起提交。`npm test` 会检查生成文件是否过期。
 
-| 文件 | 生成到 | 页面 |
+| 文件 | 页面 | 更新频率 |
 | --- | --- | --- |
-| `editorial/<id>.json` | `public/editorial.js` | 首页专题、`#article/<id>` |
-| `editorial/_order.json` | 同上 | 专题的显示顺序和整体核查日期 |
-| `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览 |
-| `markets/calendar.json` | 同上 | `#calendar` 事件日历 |
-| `markets/themes.json` | 同上 | `#themes` 主题地图 |
-| `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源 |
-| `markets/glossary.json` | 同上 | `#glossary` 术语词典，以及专题正文里的虚线提示 |
+| `news/<布里斯班日期>.json` | `#news` 股票新闻（首页） | 每小时 |
+| `summaries/<美东交易日>.json` | `#summary` 当日市场总结 | 每个美股交易日收盘后 |
+| `calendar.json` | `#calendar` 事件日历 | 需要时 |
 
-## 规则
+## 新闻 `news/2026-12-08.json`
 
-- 每个数值、事件都要有日期和 https 来源；第三方估算的日期写 `"confirmed": false`。
-- 专题可加 `themes`（主题编号）和 `lessons`（股票学院课程编号），构建时会检查引用是否存在。
-- 主题里的股票角色只能是「受益」「受损」「反向」「观察」，描述报道中的同期走势，不写买卖建议。
-- 涨跌榜只取指数成分股（美股用标普 500、澳股用 ASX 200），涨跌幅照抄公开收盘汇总；`why` 是 AI 根据当天报道的分析，查不到原因就写「没有查到公司自身的消息」，不编造。
-- 不放个人持仓、Slack 原文、账户或联系方式。挂牌数据走 `scripts/import-entries.mjs`，不放在这里。
+```json
+{ "items": [ {
+  "id": "tesla-spacex-talks-end-2026-12-07",
+  "time": "2026-12-08T07:00:00+10:00",
+  "tag": "公司",
+  "tickers": ["TSLA"],
+  "title": "一句话标题",
+  "summary": "两三句：发生了什么、数字、影响。",
+  "sources": [["来源名", "https://..."]],
+  "body": [["小标题", "段落", [["来源名", "https://..."]]]]
+} ] }
+```
 
-## 自动更新与部署
+- 文件名是新闻的布里斯班日期。`time` 写带时区的时间（不知道具体时间就只写日期）。
+- `tag` 只能是：科技、公司、宏观、加密、市场。`body` 可选，有 `body` 的新闻会有全文页。
+- 新闻只收和股票有关的：个股、板块（科技优先）、利率汇率、商品、加密。每条至少一个 https 来源。
+- 同一事件有新进展时，新写一条，不改旧的。超过 30 天的新闻文件可以删除。
 
-1. **内容更新**：每周在分支里改 `content/` → `npm run content` → `npm test` → PR。将来可以用定时任务自动起草这个 PR，由人审核合并。
-2. **公开只读站**：已实现，见 `DEPLOY.md`。`npm run build:public` 生成 `dist/`，只含专题、看懂市场和学院，不带登录、不带编辑接口。
-3. **受保护的编辑端**：挂牌录入、关注名单、新闻刷新放在单独的受保护入口，独立凭据，不和公开站共用。
-4. 在以上设计确认前，`npm start` 只作本机预览，不直接部署到公网。
+## 当日市场总结 `summaries/2026-12-07.json`
+
+文件名和 `date` 是美东交易日。字段：`label`、`headline`、`analysis`（以「AI 分析：」开头）、`indices`（标普 500、纳指、道指等，`name/value/change/source/url`）、`tech`（`summary` + `items`：`symbol/name/change/note/source/url`）、`movers`（标普 500 涨跌前五，每只 `symbol/name/kind(公司|基金)/change/about/why/sources`）、`other`（美债收益率、原油、黄金、比特币等）、`sources`。
+
+- 涨跌幅格式 `+8.3%` / `−8.3%`；盘中数字要注明「盘中」。来源说法不一致时写区间或「约」。
+- `why` 是 AI 根据当天报道的分析；查不到原因就写「没有查到公司自身的消息」，不编造。
+
+## 日历 `calendar.json`
+
+每个事件：`date`、`brisbane`（可选，布里斯班时间）、`title`、`kind`、`why`、`source`、`url`、`confirmed`、`tickers`（可选）。
