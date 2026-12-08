@@ -190,6 +190,48 @@ export const news = [
     ]
   },
   {
+    "id": "jpmorgan-dark-web-claim-banks-slide-2026-12-09",
+    "time": "2026-12-09T04:20:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JPM"
+    ],
+    "title": "摩根大通跌至半年低点：网传暗网出售其数据库，银行称未发现证据",
+    "summary": "网上有帖子称黑客论坛在出售摩根大通数据库访问权限，涉及超过 27 亿条记录，消息未经证实。摩根大通回应称「没有发现任何证据表明这是真的」。股价盘中最多跌约 3% 至 305.38 美元，创 6 月以来新低；KBW 银行指数盘中跌约 1.2%，连跌第四天。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9245249/jpmorgan-jpm-shares-slip-on-unverified-report-of-possible-data-breach"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9245381/jpm-stock-hits-intraday-low-as-major-us-banks-slide"
+      ],
+      [
+        "Benzinga / Longbridge",
+        "https://longbridge.com/en/news/308111971"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-46k-lags-altcoins-2026-12-09",
+    "time": "2026-12-09T04:41:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "COIN",
+      "MSTR"
+    ],
+    "title": "比特币再跌回约 4.6 万美元，自 11 月底累计跌约 22%，跑输其他币",
+    "summary": "雅虎财经午后报道，比特币在约 4.6 万美元附近，自 11 月底以来累计下跌约 22%，跌幅大于以太坊（约 15%）、XRP（约 17%）和 Solana（约 19%）。市场仍在消化加密行业为应对未来量子计算威胁而升级密码学的担忧。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
