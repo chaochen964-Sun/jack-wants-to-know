@@ -129,6 +129,22 @@
           "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
         ]
       ]
+    },
+    {
+      "id": "nvidia-form4-huang-trusts-correction-2026-12-09",
+      "time": "2026-12-08T21:46:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "英伟达承认此前 SEC 文件有误：更正黄仁勋约 260 亿美元持股的信托安排",
+      "summary": "据《财富》援引《纽约时报》报道，英伟达提交更正披露，承认原先的 Form 4 内部人持股文件有错，新文件写明黄仁勋通过此前未披露的信托和有限责任公司持有约 260 亿美元股票。公司发言人称原 Form 4 有错误、已更正。这发生在英伟达 10-Q 未按时提交、股价周一跌 5.72% 之后，文章未说两件事是否有关。",
+      "sources": [
+        [
+          "Fortune",
+          "https://fortune.com/2026/12/08/nvidia-sec-filings-jensen-huang-26-billion-tax-strategy/"
+        ]
+      ]
     }
   ]
 }
