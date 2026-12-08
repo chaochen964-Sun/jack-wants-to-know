@@ -1,6 +1,7 @@
 # 公开只读版部署（Cloudflare Pages）
 
-网站只有三个页面：股票新闻、当日市场总结、事件日历。纯静态文件，没有服务器代码、数据库或登录。
+公开版只有阅读页面：今日头条（编辑专题）、看懂市场四页、股票学院和站内搜索。
+不含服务器代码、数据库、登录、编辑端、关注名单或挂牌资料，也不会请求 `/api`。
 
 ## 本机检查
 
@@ -8,7 +9,7 @@
 npm run content        # 改了 content/ 之后
 npm test
 npm run build:public   # 生成 dist/
-npm start             # 打开 http://127.0.0.1:8788 预览
+python3 -m http.server 8788 --directory dist   # 打开 http://127.0.0.1:8788 预览
 ```
 
 ## Cloudflare Workers（当前使用）
@@ -36,3 +37,4 @@ npm start             # 打开 http://127.0.0.1:8788 预览
 - `robots.txt` 和 `X-Robots-Tag: noindex` 让搜索引擎不收录，只有拿到链接的人会访问。想公开被搜到时再去掉。
 - `_headers` 设置了内容安全策略：只允许加载本站的脚本和样式，禁止被其他网站嵌入。
 - 想只给特定朋友看，可以在 Cloudflare 的 **Zero Trust → Access** 给这个地址加邮箱验证（50 人以内免费）。
+- 私人工作台（`npm start`）仍然只在本机运行，不部署。

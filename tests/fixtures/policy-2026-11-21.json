@@ -1,0 +1,32 @@
+{
+  "section": "policy",
+  "kind": "daily",
+  "date": "2026-11-21",
+  "version": 1,
+  "generatedAt": "2026-11-20T21:28:31.781Z",
+  "cutoff": "2026-11-20T21:28:29.421Z",
+  "count": 1,
+  "issues": [
+    "布里斯班市议会 · HTTP 404",
+    "澳洲内政部 · 内政部计划口径或页面格式已变更"
+  ],
+  "items": [
+    {
+      "id": "cb11d047c444e5084efd3b4f",
+      "url": "https://minister.homeaffairs.gov.au/TonyBurke/Pages/migration-reform-end-rorts-bring-skills-australia-needs-strong-economy.aspx",
+      "source": "澳洲内政部长",
+      "region": "澳洲全国",
+      "section": "policy",
+      "title": "内政部长公布技术移民优先审理改革方向",
+      "summary": "该公告提出更新第 119 号部长指令，在技术移民审理中优先考虑医疗、建筑、教育等行业。",
+      "status": "已公布改革方向",
+      "audience": "技术移民申请人和相关用人单位",
+      "effectiveDate": "本公告未列出统一实施日期",
+      "checkedAt": "2026-11-20T21:28:29.421Z",
+      "publishedAt": "2026-09-17",
+      "datePrecision": "day",
+      "eventDate": "2026-09-17",
+      "uncertainty": "公告描述当日公布的方向。具体申请应核对其后发布的指令、适用行业与生效日期。"
+    }
+  ]
+}
