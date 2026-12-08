@@ -1,0 +1,45 @@
+# 定时任务（每小时新闻、美股收盘更新）开的内容 PR：测试通过后由 GitHub 自动合并到 main。
+# Ruby 2026-12-08 同意。只处理本仓库 claude/news-* 和 claude/close-* 分支的 PR，
+# 而且只允许改 content/ 和由它生成的三个文件；其他 PR 照常人工审核。
+name: 内容 PR 自动合并
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: auto-merge-content
+  cancel-in-progress: false
+
+jobs:
+  test-and-merge:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (startsWith(github.head_ref, 'claude/news-') || startsWith(github.head_ref, 'claude/close-'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 只允许改内容和生成文件
+        run: |
+          changed=$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")
+          echo "$changed"
+          if echo "$changed" | grep -vqE '^(content/|public/(editorial|insights-data|news-data)\.js$)'; then
+            echo "改动了内容以外的文件，不自动合并，需要人工审核。"
+            exit 1
+          fi
+      - run: npm test
+      - run: npm run build:public
+      - name: 合并到 main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge "${{ github.event.pull_request.number }}" --merge --repo "${{ github.repository }}"
