@@ -317,6 +317,71 @@
           "https://app.bigdata.com/documents/DEC8EA082A3B854909C2B493E2B3CC58"
         ]
       ]
+    },
+    {
+      "id": "smci-megaspeed-indictment-2026-12-09",
+      "time": "2026-12-09T07:34:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "SMCI",
+        "NVDA"
+      ],
+      "title": "美国扩大 AI 服务器走私中国案：起诉书新增 Megaspeed 相关人士，Super Micro 盘后反弹",
+      "summary": "美国检方公布替代起诉书，指控一名替新加坡云公司 Megaspeed 办事的中国电子公司 CEO 与 Super Micro 联合创始人等人绕过合规，把约 25 亿美元的英伟达 AI 服务器运往中国。Super Micro 本身未被起诉，公司称早在 2025 年 2 月就拦下 Megaspeed、对方从来不是客户。股价白天跌约 5%，盘后回升约 4%–5%。",
+      "sources": [
+        [
+          "Benzinga：Super Micro 回应起诉书（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/5946F160D43F6D83F8F945D77D078B61"
+        ],
+        [
+          "ABBO News：起诉书细节（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/0FF3B98CDB3A76BCA0266DFCD5DB93EB"
+        ]
+      ]
+    },
+    {
+      "id": "avav-q2-beat-2026-12-09",
+      "time": "2026-12-09T07:12:00+10:00",
+      "sector": "growth",
+      "tickers": [
+        "AVAV"
+      ],
+      "title": "无人机公司 AeroVironment 季报大超预期并上调全年指引，盘后涨 10%–13%",
+      "summary": "AeroVironment 第二财季营收 5.495 亿美元（同比增 16%），调整后每股收益 0.89 美元，远高于预期的约 0.42 美元；订单 12 亿美元，在手资金订单创纪录 20 亿美元，同比增 80%。公司把 2027 财年营收指引上调到 21.75 亿–22.75 亿美元、每股收益 3.50–3.82 美元。股价今年以来跌约 57%，盘后涨约 10%–13%。",
+      "sources": [
+        [
+          "The Fly：AeroVironment 季报（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/D58CCFD5FB6E3D4E90AD88EB60C81A15"
+        ],
+        [
+          "MT Newswires：上调指引（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/536866D2B757B5CDDB625EAC241861FE"
+        ],
+        [
+          "Yahoo Finance / Investing.com（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/54012D4BAF14F02753EB00409A863CBF"
+        ]
+      ]
+    },
+    {
+      "id": "citi-consent-orders-2026-12-09",
+      "time": "2026-12-09T05:31:00+10:00",
+      "sector": "finance",
+      "tickers": [
+        "C"
+      ],
+      "title": "金融时报：监管机构年底前不解除花旗的整改令，花旗跌约 2%–3%",
+      "summary": "据《金融时报》，美联储和货币监理署本月告诉花旗，进展还不够在年底前解除 2020 年起的整改令，要先修好监管数据报送问题。花旗称决定权在监管方，但公司已取得重大进展。整改令限制花旗做大型收购，消息出来后股价尾盘跌约 2%–3%。",
+      "sources": [
+        [
+          "The Fly 转述金融时报（经 Bigdata.com）",
+          "https://app.bigdata.com/documents/D73C326FD05BEE9EE625579D5CB239F5"
+        ],
+        [
+          "路透（US News 转载，经 Bigdata.com）",
+          "https://app.bigdata.com/documents/4507152332C474C0136E3E5280231BEE"
+        ]
+      ]
     }
   ]
 }
