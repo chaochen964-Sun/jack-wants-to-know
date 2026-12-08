@@ -83,6 +83,37 @@ export const news = [
     ]
   },
   {
+    "id": "us-futures-nvda-rebound-2026-12-08",
+    "time": "2026-12-08T19:01:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "SOXX"
+    ],
+    "title": "美股期货回升：英伟达盘前涨约 1.9%，有望结束四连跌",
+    "summary": "周二欧洲早盘，纳指 100 期货涨 0.7%、标普 500 期货涨 0.5%，芯片股 ETF 涨约 2%。英伟达隔夜交易涨约 1.9%，此前因黄仁勋风波和季报延迟连跌四天。美国 10 年期国债收益率升 2 个基点至 5.01%，市场等待周三美联储议息结果。",
+    "sources": [
+      [
+        "Bloomberg via swissinfo.ch",
+        "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies,-oil-dips:-markets-wrap/92503536"
+      ]
+    ]
+  },
+  {
+    "id": "munich-re-stanchart-cyberattacks-2026-12-08",
+    "time": "2026-12-08T19:01:00+10:00",
+    "sector": "crypto",
+    "tickers": [],
+    "title": "多家金融机构遭网络攻击：慕尼黑再保险关闭全部对外系统，渣打恢复网银",
+    "summary": "慕尼黑再保险发现旗下多个业务实体遭网络攻击，作为预防措施在全球关闭所有面向互联网的系统。渣打银行在网络攻击导致长时间中断后正逐步恢复网上银行服务。大型金融机构接连出事，网络安全板块值得留意。",
+    "sources": [
+      [
+        "Bloomberg via swissinfo.ch",
+        "https://www.swissinfo.ch/eng/nasdaq-futures-rise-as-ai-trade-steadies,-oil-dips:-markets-wrap/92503536"
+      ]
+    ]
+  },
+  {
     "id": "tesla-spacex-talks-end-2026-12-07",
     "time": "2026-12-07",
     "sector": "general",
