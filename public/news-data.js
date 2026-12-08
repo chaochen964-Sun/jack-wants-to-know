@@ -57,6 +57,42 @@ export const news = [
     ]
   },
   {
+    "id": "chips-fade-trump-nvidia-2026-12-09",
+    "time": "2026-12-09T01:42:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "MU",
+      "SOXX"
+    ],
+    "title": "芯片股反弹没撑住：英伟达转跌约 1%，特朗普发帖力挺英伟达",
+    "summary": "美东时间周二上午芯片股早盘的反弹很快回吐：英伟达一度转跌约 1%，四个交易日累计跌约 16%；半导体 ETF SOXX 跌约 1.1%，美光跌约 2%。特朗普转发参议员克鲁兹的话支持黄仁勋，称英伟达「是（曾是！）世界上最重要的公司之一」，市场仍在等周三的英伟达 10-Q、博通财报和美联储决议。",
+    "sources": [
+      [
+        "Yahoo Finance：Nvidia stock wavers after 4-day losing streak as Trump defends company",
+        "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
+      ]
+    ]
+  },
+  {
+    "id": "bessent-iran-sanctions-baranskyi-2026-12-09",
+    "time": "2026-12-09T02:36:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "美财长贝森特宣布新一轮对伊朗制裁，称未来 100 天将是「清算」",
+    "summary": "贝森特周二在发布会上宣布制裁前乌克兰议员、现为俄罗斯籍的维克托·巴兰斯基及其网络，指其通过隐藏船东、改旗换名帮伊朗运输数亿美元石油；两艘分别悬挂香港和尼加拉瓜旗的油轮被列为冻结财产。自 8 月 24 日启动「经济弃儿行动」以来，美财政部已制裁 250 多个对象；更新的执法指引定于 12 月 15 日发布。",
+    "sources": [
+      [
+        "Al-Monitor：Bessent vows 'reckoning' for Iran as sanctions push enters new phase",
+        "https://www.al-monitor.com/originals/2026/12/bessent-vows-reckoning-iran-sanctions-push-enters-new-phase"
+      ],
+      [
+        "IUX24：Bessent Says Iran Economy Collapsing Under Sanctions",
+        "https://www.iux24.com/news/us-treasury-secretary-scott-bessent-says-iran-economy-is-collapsing-under-new-sanctions-20261208/"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
