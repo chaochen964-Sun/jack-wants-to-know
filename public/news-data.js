@@ -93,6 +93,45 @@ export const news = [
     ]
   },
   {
+    "id": "nvidia-teter-transcript-2026-12-09",
+    "time": "2026-12-09T02:10:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "英伟达总法律顾问证词公布：称第一时间告知黄仁勋 Megaspeed 断供，与黄的说法矛盾",
+    "summary": "众议院委员会公布英伟达总法律顾问 Tim Teter 的闭门证词笔录：他说 2025 年 10 月下令停止向新加坡客户 Megaspeed 供货后「马上」告诉了黄仁勋，而黄 12 月 1 日对议员说自己是「过了很久」才知道。Teter 还承认合规团队没有逐一核实每颗芯片，不能排除小规模转运。英伟达上周五、周一分别跌近 8% 和近 6%，黄仁勋 12 月 10 日还要出席众议院情报委员会闭门会议。",
+    "sources": [
+      [
+        "The Boston Report",
+        "https://thebostonreport.com/2026/12/08/nvidia-falls-teter-testimony-contradicts-huang-megaspeed"
+      ],
+      [
+        "Bloomberg Law（12 月 3 日背景）",
+        "https://news.bloomberglaw.com/federal-contracting/nvidias-top-lawyer-heads-into-lawmakers-grilling-on-compliance"
+      ]
+    ]
+  },
+  {
+    "id": "us-midday-tesla-comcast-2026-12-09",
+    "time": "2026-12-09T03:10:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "TSLA",
+      "CMCSA",
+      "CSCO",
+      "COGT"
+    ],
+    "title": "美股午盘：三大指数小幅走低，特斯拉续跌约 3%，康卡斯特和思科涨约 7%",
+    "summary": "截至美东上午 11:31，标普 500 跌 0.18% 至约 7210 点，道指跌 0.13%，纳指基本持平，10 年期美债收益率约 5.01%。特斯拉在与 SpaceX 合并告吹、周一大跌约 10% 后继续下跌约 3.3%，报约 356 美元；康卡斯特涨约 7%，思科涨约 6.8%，Cogent Biosciences 因 FDA 可能推迟审批跌约 29%。市场在等周三美联储议息结果。",
+    "sources": [
+      [
+        "The Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
