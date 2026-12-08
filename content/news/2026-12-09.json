@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "us-open-chips-rebound-2026-12-09",
+      "time": "2026-12-09T00:30:00+10:00",
+      "sector": "ai",
+      "tickers": ["NVDA", "META", "AVGO", "LRCX", "MRVL"],
+      "lead": true,
+      "title": "美股开盘：芯片股领涨反弹，英伟达早盘涨约 1.6%，三大指数小幅走高",
+      "summary": "周一大跌后，美东时间周二早盘 AI 和芯片股带头反弹：英伟达涨约 1.6%，Meta 涨约 2%，拉姆研究、迈威尔走强；早盘标普 500、道指、纳指各涨约 0.15%–0.2%，罗素 2000 小盘股反而跌约 1.7%。英伟达 10-Q 和博通财报都在周三，美联储同日公布利率决议，市场普遍预期加息 25 个基点。",
+      "sources": [
+        ["Charles Schwab：Tech Leads Rebound Effort Ahead of Likely Fed Hike", "https://www.schwab.com/learn/story/stock-market-update-open"],
+        ["Yahoo Finance 实时博客（12 月 8 日）", "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"]
+      ]
+    },
+    {
+      "id": "us-trade-deficit-productivity-2026-12-09",
+      "time": "2026-12-09T00:30:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "美国 10 月贸易逆差扩大到 1203 亿美元，三季度生产率上修至 4.9%",
+      "summary": "周二公布的数据显示，美国 10 月贸易逆差跳升到 1203 亿美元；三季度非农生产率从 3.6% 上修到 4.9%，单位劳动力成本下降 2%。NFIB 小企业乐观指数跌到两年低点，亚特兰大联储 GDPNow 对本季度增速的估计约 3.1%。",
+      "sources": [
+        ["Charles Schwab：Tech Leads Rebound Effort Ahead of Likely Fed Hike", "https://www.schwab.com/learn/story/stock-market-update-open"]
+      ]
+    },
+    {
+      "id": "strategy-bitcoin-underwater-2026-12-09",
+      "time": "2026-12-08T21:00:00+10:00",
+      "sector": "crypto",
+      "tickers": ["MSTR"],
+      "title": "比特币跌破成本线：Strategy 持币账面浮亏超过 200 亿美元",
+      "summary": "Strategy（原 MicroStrategy）持有比特币的平均成本约 7.5 万美元一枚，而比特币现在约 4.75 万美元，账面浮亏超过 200 亿美元。公司约有 45 亿美元现金，每年利息和优先股股息支出约 15 亿美元。",
+      "sources": [
+        ["Yahoo Finance 实时博客（12 月 8 日）", "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"]
+      ]
+    }
+  ]
+}
