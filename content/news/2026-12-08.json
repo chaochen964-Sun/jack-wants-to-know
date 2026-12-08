@@ -142,6 +142,66 @@
           "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
         ]
       ]
+    },
+    {
+      "id": "nvda-board-10q-delay-2026-12-08",
+      "time": "2026-12-08T17:48:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "英伟达部分董事想再推迟季报，周三提交期限前仍有变数",
+      "summary": "据 Semafor 报道，英伟达部分董事希望先把财报和内控问题彻底查清，宁可错过美东周三（12 月 9 日）的 10-Q 提交期限；财务团队仍计划周三提交，但文件尚未定稿。可能的改动包括扩大风险和内控披露，甚至重新分类与新加坡客户 Megaspeed 相关的收入。若再逾期将违反 SEC 规则，可能限制融资和回购；英伟达周一收跌 5.7%，隔夜交易一度涨约 1.7%。",
+      "sources": [
+        [
+          "StockAnalysis（转述 Semafor）",
+          "https://stockanalysis.com/news/nvidia-directors-weigh-further-10-q-delay/"
+        ],
+        [
+          "Investing.com",
+          "https://ca.investing.com/news/economy-news/nvidia-filing-uncertainty-fed-decision-and-oil-prices--whats-moving-markets-5001006"
+        ]
+      ]
+    },
+    {
+      "id": "hegseth-shutdown-ukraine-europe-2026-12-08",
+      "time": "2026-12-08T12:09:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "华尔街日报：若政府停摆，五角大楼拟停止援乌并从欧洲撤出数千美军",
+      "summary": "《华尔街日报》援引一份未签署的备忘录草案报道，如果国会在 12 月 11 日前没通过拨款，国防部长赫格塞斯可能暂停对乌克兰的全部支持（包括情报、后勤和弹药），并从欧洲撤出数千名美军。美军目前在欧洲约 7.8 万至 8 万人。两党僵持的焦点之一是对伊朗军事行动的拨款。",
+      "sources": [
+        [
+          "Seoul Economic Daily",
+          "https://en.sedaily.com/world/2026/12/08/hegseth-to-halt-all-ukraine-aid-if-budget-talks-fail"
+        ],
+        [
+          "Yahoo News（转述 WSJ）",
+          "https://www.yahoo.com/news/politics/articles/hegseth-plans-halt-ukraine-aid-001510756.html"
+        ]
+      ]
+    },
+    {
+      "id": "us-stocks-23-hour-trading-2026-12-08",
+      "time": "2026-12-08",
+      "sector": "finance",
+      "tickers": [
+        "NDAQ",
+        "ICE",
+        "CBOE"
+      ],
+      "title": "美股进入每天 23 小时交易：纳斯达克和 NYSE Arca 本周开启夜盘",
+      "summary": "纳斯达克从美东 12 月 6 日周日晚 9 点起开设夜盘（晚 9 点到次日凌晨 3:55），加上日盘后每周 5 天、每天交易约 23 小时；NYSE Arca 和 Cboe EDGX 也推出夜间交易，纽交所主板时间不变。所有交易所上市的股票和 ETF 都可在夜间交易，期权和期货时间不变。本周是第一个完整的夜盘交易周。",
+      "sources": [
+        [
+          "StockTitan",
+          "https://www.stocktitan.net/articles/nasdaq-23-hour-trading-night-session-december-2026"
+        ],
+        [
+          "Investing.com",
+          "https://ca.investing.com/news/economy-news/nvidia-filing-uncertainty-fed-decision-and-oil-prices--whats-moving-markets-5001006"
+        ]
+      ]
     }
   ]
 }
