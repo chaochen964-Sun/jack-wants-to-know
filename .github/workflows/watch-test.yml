@@ -1,0 +1,22 @@
+# 临时：在 PR 分支上试跑抓收盘价，结果提交回这个分支。合并前删掉。
+name: 试跑每日看盘
+on:
+  push:
+    branches: ["claude/daily-watch"]
+    paths: ["scripts/fetch-watch.mjs", ".github/workflows/watch-test.yml", "content/watch/list.json"]
+permissions:
+  contents: write
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/fetch-watch.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/watch
+          git diff --cached --quiet || (git commit -m "试跑：抓收盘价" && git push origin HEAD:claude/daily-watch)

@@ -1,0 +1,679 @@
+{
+  "note": "杰克的 IBKR 自选列表，按板块分。只放代码和名称，不放持仓。改名单就改这个文件。",
+  "sectors": [
+    {
+      "id": "ai",
+      "title": "半导体与 AI",
+      "items": [
+        {
+          "symbol": "AAPL",
+          "name": "苹果"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "亚马逊"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "谷歌 Alphabet"
+        },
+        {
+          "symbol": "META",
+          "name": "Meta"
+        },
+        {
+          "symbol": "MSFT",
+          "name": "微软"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "英伟达"
+        },
+        {
+          "symbol": "PLTR",
+          "name": "Palantir"
+        },
+        {
+          "symbol": "SPCX",
+          "name": "SPCX"
+        },
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉"
+        },
+        {
+          "symbol": "BABA",
+          "name": "阿里巴巴"
+        },
+        {
+          "symbol": "TSM",
+          "name": "台积电"
+        },
+        {
+          "symbol": "AVGO",
+          "name": "博通"
+        },
+        {
+          "symbol": "ANT",
+          "name": "ANT"
+        },
+        {
+          "symbol": "SOXS",
+          "name": "三倍做空半导体 ETF"
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD 超威"
+        },
+        {
+          "symbol": "SMH",
+          "name": "半导体 ETF"
+        },
+        {
+          "symbol": "SOXL",
+          "name": "三倍做多半导体 ETF"
+        },
+        {
+          "symbol": "QQQ",
+          "name": "纳斯达克 100 ETF"
+        },
+        {
+          "symbol": "TQQQ",
+          "name": "三倍做多纳指 100 ETF"
+        },
+        {
+          "symbol": "MU",
+          "name": "美光"
+        },
+        {
+          "symbol": "SNDK",
+          "name": "闪迪"
+        },
+        {
+          "symbol": "INTC",
+          "name": "英特尔"
+        },
+        {
+          "symbol": "DELL",
+          "name": "戴尔"
+        },
+        {
+          "symbol": "MRVL",
+          "name": "迈威尔"
+        },
+        {
+          "symbol": "ASML",
+          "name": "阿斯麦"
+        },
+        {
+          "symbol": "ANET",
+          "name": "Arista 网络"
+        },
+        {
+          "symbol": "VRT",
+          "name": "维谛技术"
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius"
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave"
+        },
+        {
+          "symbol": "ORCL",
+          "name": "甲骨文"
+        },
+        {
+          "symbol": "SMCI",
+          "name": "超微电脑"
+        },
+        {
+          "symbol": "ALAB",
+          "name": "Astera Labs"
+        },
+        {
+          "symbol": "CRDO",
+          "name": "Credo"
+        },
+        {
+          "symbol": "ARM",
+          "name": "Arm"
+        },
+        {
+          "symbol": "SKHY",
+          "name": "SKHY"
+        },
+        {
+          "symbol": "IBM",
+          "name": "IBM"
+        },
+        {
+          "symbol": "SNPS",
+          "name": "新思科技"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "title": "电力与周边",
+      "items": [
+        {
+          "symbol": "VST",
+          "name": "Vistra 维斯特拉"
+        },
+        {
+          "symbol": "CEG",
+          "name": "星座能源"
+        },
+        {
+          "symbol": "GEV",
+          "name": "GE Vernova"
+        },
+        {
+          "symbol": "BE",
+          "name": "Bloom 能源"
+        },
+        {
+          "symbol": "NRG",
+          "name": "NRG 能源"
+        },
+        {
+          "symbol": "SO",
+          "name": "南方电力"
+        },
+        {
+          "symbol": "LITE",
+          "name": "Lumentum"
+        },
+        {
+          "symbol": "APH",
+          "name": "安费诺"
+        },
+        {
+          "symbol": "CSCO",
+          "name": "思科"
+        },
+        {
+          "symbol": "COHR",
+          "name": "Coherent 高意"
+        },
+        {
+          "symbol": "SMCI",
+          "name": "超微电脑"
+        },
+        {
+          "symbol": "AEP",
+          "name": "美国电力"
+        },
+        {
+          "symbol": "NEE",
+          "name": "新纪元能源"
+        },
+        {
+          "symbol": "EQIX",
+          "name": "Equinix"
+        }
+      ]
+    },
+    {
+      "id": "crypto",
+      "title": "加密与网安",
+      "items": [
+        {
+          "symbol": "BTC",
+          "name": "比特币",
+          "market": "crypto"
+        },
+        {
+          "symbol": "ETH",
+          "name": "以太坊",
+          "market": "crypto"
+        },
+        {
+          "symbol": "BITX",
+          "name": "两倍做多比特币 ETF"
+        },
+        {
+          "symbol": "BITU",
+          "name": "两倍做多比特币 ETF（ProShares）"
+        },
+        {
+          "symbol": "BITI",
+          "name": "做空比特币 ETF"
+        },
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币 ETF"
+        },
+        {
+          "symbol": "S",
+          "name": "SentinelOne"
+        },
+        {
+          "symbol": "OKTA",
+          "name": "Okta"
+        },
+        {
+          "symbol": "PANW",
+          "name": "派拓网络"
+        },
+        {
+          "symbol": "ZS",
+          "name": "Zscaler"
+        },
+        {
+          "symbol": "CRWD",
+          "name": "CrowdStrike"
+        },
+        {
+          "symbol": "FTNT",
+          "name": "飞塔"
+        },
+        {
+          "symbol": "NET",
+          "name": "Cloudflare"
+        },
+        {
+          "symbol": "ETHD",
+          "name": "两倍做空以太坊 ETF"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "title": "金融",
+      "items": [
+        {
+          "symbol": "JPM",
+          "name": "摩根大通"
+        },
+        {
+          "symbol": "BAC",
+          "name": "美国银行"
+        },
+        {
+          "symbol": "GS",
+          "name": "高盛"
+        },
+        {
+          "symbol": "V",
+          "name": "Visa"
+        },
+        {
+          "symbol": "MA",
+          "name": "万事达"
+        },
+        {
+          "symbol": "AXP",
+          "name": "美国运通"
+        },
+        {
+          "symbol": "BRK.B",
+          "name": "伯克希尔 B"
+        },
+        {
+          "symbol": "BLK",
+          "name": "贝莱德"
+        },
+        {
+          "symbol": "SPGI",
+          "name": "标普全球"
+        },
+        {
+          "symbol": "CME",
+          "name": "芝商所"
+        },
+        {
+          "symbol": "MS",
+          "name": "摩根士丹利"
+        },
+        {
+          "symbol": "WFC",
+          "name": "富国银行"
+        },
+        {
+          "symbol": "BX",
+          "name": "黑石"
+        },
+        {
+          "symbol": "SCHW",
+          "name": "嘉信理财"
+        },
+        {
+          "symbol": "IBKR",
+          "name": "盈透证券"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "title": "综合",
+      "items": [
+        {
+          "symbol": "ABNB",
+          "name": "爱彼迎"
+        },
+        {
+          "symbol": "DASH",
+          "name": "DoorDash"
+        },
+        {
+          "symbol": "UBER",
+          "name": "优步"
+        },
+        {
+          "symbol": "BKNG",
+          "name": "Booking"
+        },
+        {
+          "symbol": "KO",
+          "name": "可口可乐"
+        },
+        {
+          "symbol": "TTWO",
+          "name": "Take-Two"
+        },
+        {
+          "symbol": "TJX",
+          "name": "TJX"
+        },
+        {
+          "symbol": "DIS",
+          "name": "迪士尼"
+        },
+        {
+          "symbol": "COST",
+          "name": "好市多"
+        },
+        {
+          "symbol": "MCD",
+          "name": "麦当劳"
+        },
+        {
+          "symbol": "NKE",
+          "name": "耐克"
+        },
+        {
+          "symbol": "WMT",
+          "name": "沃尔玛"
+        },
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体"
+        },
+        {
+          "symbol": "HD",
+          "name": "家得宝"
+        },
+        {
+          "symbol": "LLY",
+          "name": "礼来"
+        },
+        {
+          "symbol": "JNJ",
+          "name": "强生"
+        },
+        {
+          "symbol": "XOM",
+          "name": "埃克森美孚"
+        },
+        {
+          "symbol": "CAT",
+          "name": "卡特彼勒"
+        },
+        {
+          "symbol": "LIN",
+          "name": "林德"
+        },
+        {
+          "symbol": "PLD",
+          "name": "普洛斯"
+        },
+        {
+          "symbol": "TMUS",
+          "name": "T-Mobile"
+        },
+        {
+          "symbol": "UNH",
+          "name": "联合健康"
+        },
+        {
+          "symbol": "SCCO",
+          "name": "南方铜业"
+        },
+        {
+          "symbol": "NFLX",
+          "name": "奈飞"
+        },
+        {
+          "symbol": "PG",
+          "name": "宝洁"
+        },
+        {
+          "symbol": "ABBV",
+          "name": "艾伯维"
+        },
+        {
+          "symbol": "CVX",
+          "name": "雪佛龙"
+        },
+        {
+          "symbol": "BA",
+          "name": "波音"
+        },
+        {
+          "symbol": "DAL",
+          "name": "达美航空"
+        },
+        {
+          "symbol": "DPZ",
+          "name": "达美乐"
+        },
+        {
+          "symbol": "UAL",
+          "name": "联合航空"
+        },
+        {
+          "symbol": "AVAV",
+          "name": "AeroVironment"
+        }
+      ]
+    },
+    {
+      "id": "asx",
+      "title": "澳股",
+      "items": [
+        {
+          "symbol": "BHP",
+          "name": "必和必拓",
+          "market": "ASX"
+        },
+        {
+          "symbol": "WES",
+          "name": "威斯法默",
+          "market": "ASX"
+        },
+        {
+          "symbol": "COL",
+          "name": "Coles",
+          "market": "ASX"
+        },
+        {
+          "symbol": "WOW",
+          "name": "Woolworths",
+          "market": "ASX"
+        },
+        {
+          "symbol": "TLS",
+          "name": "澳洲电信",
+          "market": "ASX"
+        },
+        {
+          "symbol": "RIO",
+          "name": "力拓（纽交所）"
+        },
+        {
+          "symbol": "CBA",
+          "name": "澳联邦银行",
+          "market": "ASX"
+        },
+        {
+          "symbol": "MQG",
+          "name": "麦格理",
+          "market": "ASX"
+        },
+        {
+          "symbol": "CSL",
+          "name": "CSL",
+          "market": "ASX"
+        },
+        {
+          "symbol": "GMG",
+          "name": "古德曼",
+          "market": "ASX"
+        },
+        {
+          "symbol": "QAN",
+          "name": "澳航",
+          "market": "ASX"
+        },
+        {
+          "symbol": "XRO",
+          "name": "Xero",
+          "market": "ASX"
+        },
+        {
+          "symbol": "ALL",
+          "name": "Aristocrat",
+          "market": "ASX"
+        }
+      ]
+    },
+    {
+      "id": "uschina",
+      "title": "美中股",
+      "items": [
+        {
+          "symbol": "BABA",
+          "name": "阿里巴巴"
+        },
+        {
+          "symbol": "PDD",
+          "name": "拼多多"
+        },
+        {
+          "symbol": "LI",
+          "name": "理想汽车"
+        },
+        {
+          "symbol": "JD",
+          "name": "京东"
+        },
+        {
+          "symbol": "BIDU",
+          "name": "百度"
+        },
+        {
+          "symbol": "NTES",
+          "name": "网易"
+        },
+        {
+          "symbol": "BILI",
+          "name": "哔哩哔哩"
+        },
+        {
+          "symbol": "TME",
+          "name": "腾讯音乐"
+        },
+        {
+          "symbol": "YUMC",
+          "name": "百胜中国"
+        },
+        {
+          "symbol": "ZTO",
+          "name": "中通快递"
+        },
+        {
+          "symbol": "EDU",
+          "name": "新东方"
+        },
+        {
+          "symbol": "YMM",
+          "name": "满帮"
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "title": "潜力股",
+      "items": [
+        {
+          "symbol": "IONQ",
+          "name": "IonQ"
+        },
+        {
+          "symbol": "SOFI",
+          "name": "SoFi"
+        },
+        {
+          "symbol": "TOST",
+          "name": "Toast"
+        },
+        {
+          "symbol": "APLD",
+          "name": "Applied Digital"
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST 太空移动"
+        },
+        {
+          "symbol": "CRNC",
+          "name": "Cerence"
+        },
+        {
+          "symbol": "INDI",
+          "name": "indie 半导体"
+        },
+        {
+          "symbol": "BBAI",
+          "name": "BigBear.ai"
+        },
+        {
+          "symbol": "SERV",
+          "name": "Serve 机器人"
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound"
+        },
+        {
+          "symbol": "GRAB",
+          "name": "Grab"
+        },
+        {
+          "symbol": "PAYO",
+          "name": "Payoneer"
+        },
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines"
+        },
+        {
+          "symbol": "HIMS",
+          "name": "Hims & Hers"
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行"
+        },
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels"
+        }
+      ]
+    }
+  ]
+}
