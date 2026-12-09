@@ -1218,8 +1218,13 @@ dialog::backdrop {
 .np-empty { margin: 18px 0; }
 .np-foot { text-align: center; margin-top: 18px; }
 /* 今日新闻按日期分组，往日的新闻留在下面 */
-.np-day { margin: 34px 0 6px; padding: 8px 0 6px; font-size: 17px; font-weight: 700; letter-spacing: .04em; color: var(--ink); border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); }
-.np-list > .np-day:first-child { margin-top: 14px; }
+.np-daybox { margin: 22px 0 0; }
+.np-list > .np-daybox:first-child { margin-top: 14px; }
+.np-day { display: flex; align-items: baseline; gap: 10px; padding: 8px 0 6px; font-size: 17px; font-weight: 700; letter-spacing: .04em; color: var(--ink); border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); cursor: pointer; list-style: none; }
+.np-day::-webkit-details-marker { display: none; }
+.np-day small { font-size: 13px; font-weight: 400; color: var(--muted); }
+.np-day::after { content: "展开 ▾"; margin-left: auto; font-size: 13px; font-weight: 400; color: var(--muted); }
+.np-daybox[open] > .np-day::after { content: "收起 ▴"; }
 .np-days { display: flex; gap: 8px; align-items: center; overflow-x: auto; margin: 12px 0 0; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
 .np-days span { white-space: nowrap; font-size: 13px; color: var(--muted); }
 .np-days button { white-space: nowrap; font: inherit; font-size: 14px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; }

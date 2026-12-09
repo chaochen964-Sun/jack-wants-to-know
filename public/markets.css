@@ -326,8 +326,8 @@
 .in-day > summary { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; cursor: pointer; list-style: none; padding: .5rem 0; }
 .in-day > summary::-webkit-details-marker { display: none; }
 .in-day > summary h2 { margin: 0; font-size: 1.1rem; white-space: nowrap; }
-.in-day > summary::after { content: "展开"; font-size: .85rem; color: var(--muted, #666); white-space: nowrap; }
-.in-day[open] > summary::after { content: "收起"; }
+.in-day > summary::after { content: "展开 ▾"; font-size: .85rem; color: var(--muted, #666); white-space: nowrap; }
+.in-day[open] > summary::after { content: "收起 ▴"; }
 .in-day-sp { margin-left: auto; font-size: .9rem; color: var(--muted, #666); white-space: nowrap; }
 .in-latest { display: inline-block; margin-right: .5rem; padding: .05rem .45rem; font-size: .75rem; border-radius: 4px; background: var(--ink); color: #fff; vertical-align: middle; }
 .in-sub { margin: 1rem 0 .5rem; font-size: 1rem; letter-spacing: .05em; color: var(--muted, #666); scroll-margin-top: 3.5rem; }

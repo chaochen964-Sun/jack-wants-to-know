@@ -106,6 +106,8 @@ test("今日新闻按布里斯班日期分组，往日新闻留在下面", async
   assert.equal(dayHeading("2026-12-08", "2026-12-09"), "12月8日 周二");
   const html = sectorHtml("ai", esc, new Date("2026-12-09T03:00:00Z"));
   assert.match(html, /data-day="2026-12-09" aria-current="true">今天<\/button><button type="button" data-day="2026-12-08">昨天/);
-  const today = html.indexOf("今天 · 12月9日"), before = html.indexOf(">12月8日 周二<");
+  const today = html.indexOf("<span>今天 · 12月9日"), before = html.indexOf("<span>12月8日 周二</span>");
   assert.ok(today > 0 && before > today, "今天在上，前一天在下");
+  assert.match(html, /<details class="np-daybox" data-day-target="2026-12-09" open>/);
+  assert.match(html, /<details class="np-daybox" data-day-target="2026-12-08">/, "往日折叠");
 });

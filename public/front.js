@@ -58,14 +58,17 @@ function newsDayChips(list, esc, today) {
   return '<nav class="np-days" aria-label="按日期看"><span>往日新闻</span>' + days.map((d, i) =>
     '<button type="button" data-day="' + esc(d) + '"' + (i ? "" : ' aria-current="true"') + ">" + esc(dayChipLabel(d, today)) + "</button>").join("") + "</nav>";
 }
+// 每天一块，可以折叠：最新的一天展开，往日的折叠在下面，点日期展开。
 function byDay(list, esc, today) {
-  let last = "";
-  return list.map((i) => {
+  const groups = [];
+  for (const i of list) {
     const d = dayOf(i.time);
-    const head = d !== last ? '<h2 class="np-day" data-day-target="' + esc(d) + '">' + esc(dayHeading(d, today)) + "</h2>" : "";
-    last = d;
-    return head + line(i, esc, true);
-  }).join("");
+    if (groups.at(-1)?.[0] !== d) groups.push([d, []]);
+    groups.at(-1)[1].push(i);
+  }
+  return groups.map(([d, items], n) =>
+    '<details class="np-daybox" data-day-target="' + esc(d) + '"' + (n ? "" : " open") + '><summary class="np-day"><span>' + esc(dayHeading(d, today)) +
+    '</span><small>' + items.length + " 条</small></summary>" + items.map((i) => line(i, esc, true)).join("") + "</details>").join("");
 }
 
 export function sectorHtml(id, esc, now = new Date()) {
