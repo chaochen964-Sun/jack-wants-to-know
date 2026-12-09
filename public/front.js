@@ -1,5 +1,5 @@
 // 今日新闻：按板块分的新闻（打开网站的第一页，默认半导体与 AI），以及新闻全文页。
-// 新闻来自 content/news（每小时）和 content/editorial（专题），由 npm run content 生成。
+// 新闻来自 content/news（每天一次）和 content/editorial（专题），由 npm run content 生成。
 import { news, sectors } from "./news-data.js";
 import { editorial } from "./editorial.js";
 
@@ -77,7 +77,7 @@ export function sectorHtml(id, esc, now = new Date()) {
   const list = all.filter((i) => i.sector === id);
   const latest = all.find((i) => i.time.length > 10);
   const date = new Intl.DateTimeFormat("zh-CN", { timeZone: TZ, month: "long", day: "numeric", weekday: "long" }).format(now);
-  return '<div class="np np-today"><header class="np-masthead"><h1>今日新闻</h1><p class="np-kicker"><span>' + esc(date) + "</span><span>每小时更新" +
+  return '<div class="np np-today"><header class="np-masthead"><h1>今日新闻</h1><p class="np-kicker"><span>' + esc(date) + "</span><span>每天早上更新" +
     (latest ? "，最新 " + esc(when(latest.time)) : "") + "</span></p></header>" +
     '<nav class="np-tabs" aria-label="板块">' + sectors.map(([s, t]) => {
       const n = all.filter((i) => i.sector === s).length;

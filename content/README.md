@@ -4,7 +4,7 @@
 
 | 文件 | 生成到 | 页面 |
 | --- | --- | --- |
-| `news/<布里斯班日期>.json` | `public/news-data.js` | 第一页「今日新闻」（默认半导体与 AI，`#sector/<板块>` 切换）、`#brief/<id>` 新闻全文（每小时更新） |
+| `news/<布里斯班日期>.json` | `public/news-data.js` | 第一页「今日新闻」（默认半导体与 AI，`#sector/<板块>` 切换）、`#brief/<id>` 新闻全文（每天布里斯班早上更新） |
 | `editorial/<id>.json` | `public/editorial.js` | 专题，和新闻一起按板块显示，`#article/<id>` |
 | `editorial/_order.json` | 同上 | 专题的显示顺序和整体核查日期 |
 | `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览（每个美股交易日收盘后更新） |
@@ -31,7 +31,7 @@
 
 只收美股和与美股有关的国际要闻，不收澳洲本地生活新闻。
 
-数量：每个板块每天都要有新闻。每小时一轮按 8 个板块逐个搜，每轮通常 8–15 条，每个板块有新消息就至少 1 条；半导体与 AI 最多。标题写清公司和数字，摘要三四句：发生了什么、关键数字、市场反应、为什么重要。重要新闻加 `body`。
+数量：每个板块每天都要有新闻。每天布里斯班早上一轮（美股收盘后），覆盖过去 24 小时，8 个板块逐个搜，通常 30–45 条：半导体与 AI 约 8–12 条，其余每个板块约 3–5 条。标题写清公司和数字，摘要三四句：发生了什么、关键数字、市场反应、为什么重要。重要新闻加 `body`。
 
 ## 新闻 `news/2026-12-08.json`
 
@@ -63,7 +63,7 @@
 
 ## 自动更新与部署
 
-1. **内容更新**：定时任务每小时写新闻（`content/news/`），每个美股交易日收盘后更新市场总览、美股涨跌榜和事件日历。`overview.json`、`movers.json` 只放最新一天；改完运行 `npm run content`，它会把这一天存进 `markets/history/`，提交时要一起提交（`npm test` 会检查）。都是分支 → `npm run content` → `npm test` → PR → 合并。
+1. **内容更新**：定时任务每天早上写新闻（`content/news/`），每个美股交易日收盘后更新市场总览、美股涨跌榜和事件日历。`overview.json`、`movers.json` 只放最新一天；改完运行 `npm run content`，它会把这一天存进 `markets/history/`，提交时要一起提交（`npm test` 会检查）。都是分支 → `npm run content` → `npm test` → PR → 合并。
 2. **公开只读站**：已实现，见 `DEPLOY.md`。`npm run build:public` 生成 `dist/`，只含专题、看懂市场和学院，不带登录、不带编辑接口。
 3. **受保护的编辑端**：挂牌录入、关注名单、新闻刷新放在单独的受保护入口，独立凭据，不和公开站共用。
 4. 在以上设计确认前，`npm start` 只作本机预览，不直接部署到公网。
