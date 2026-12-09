@@ -16,10 +16,11 @@ test("新闻和专题都要有合法板块，新闻要有来源和时间", () =>
   c = clone(); c.news.push({ ...c.news[0] }); assert.throws(() => validate(c), /重复/);
 });
 
-test("今日新闻：默认半导体与 AI，可切换板块，没有今日头条报纸版", async () => {
+test("新闻：默认半导体与 AI，可切换板块，没有今日头条报纸版", async () => {
   const f = await import("../public/front.js");
   const html = f.sectorHtml("ai", esc, new Date("2026-12-08T06:00:00Z"));
-  assert.match(html, /今日新闻/);
+  assert.match(html, /<h1>新闻<\/h1>/);
+  assert.match(html, /每天早上和收盘价一起更新/);
   assert.match(html, /href="#sector\/ai" aria-current="page"/);
   for (const [id] of (await import("../public/news-data.js")).sectors) assert.ok(html.includes('#sector/' + id), "缺少板块 " + id);
   assert.equal(f.sectorHtml("nope", esc), f.sectorHtml("ai", esc));
@@ -46,7 +47,7 @@ test("新闻全文页转义内容，链接只放 https", async () => {
   const f = await import("../public/front.js");
   const { news } = await import("../public/news-data.js");
   assert.match(f.newsHtml(news[0].id, esc), /来源/);
-  assert.match(f.newsHtml("no-such-news", esc), /回到今日新闻/);
+  assert.match(f.newsHtml("no-such-news", esc), /回到新闻/);
   assert.doesNotMatch(f.sectorHtml("ai", esc), /<script/);
 });
 
@@ -57,11 +58,11 @@ test("导航不再有主题地图、术语词典和股票学院，子页面有�
   assert.match(app, /history\.back\(\)/);
 });
 
-test("手机底栏只有今日新闻、市场、事件日历；侧边菜单没有板块列表", () => {
+test("手机底栏是看盘、市场、新闻、日历；侧边菜单没有板块列表", () => {
   const app = fs.readFileSync(new URL("../public/app.js", import.meta.url), "utf8");
   const bar = app.slice(app.indexOf('$("#mobile-nav").innerHTML'), app.indexOf('$("#menu").innerHTML'));
   const order = [...bar.matchAll(/\["([\w/]+)", "\w+", "[^"]+"\]/g)].map((m) => m[1]);
-  assert.deepEqual(order, ["home", "markets", "calendar"]);
+  assert.deepEqual(order, ["home", "markets", "sector", "calendar"]);
   assert.doesNotMatch(bar, /更多/);
   assert.doesNotMatch(app, /"板块新闻",\s*\n\s*sectors/);
   assert.doesNotMatch(app, /\["movers", "signal"/);

@@ -13,7 +13,7 @@ export const dist = path.join(root, "dist");
 
 // Every file a public page can load. Private modules (markets.js, reports.js …) are deliberately absent.
 export const files = [
-  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "market-history.js", "front.js", "news-data.js", "clocks.js",
+  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "market-history.js", "front.js", "news-data.js", "clocks.js", "watch.js", "watch-data.js",
   "style.css", "markets.css",
   "logo.png", "favicon-64.png", "icon-192.png", "icon-512.png", "press-maskable-512.png", "press-touch-180.png", "apple-touch-icon.png",
 ];
@@ -43,6 +43,9 @@ export function build() {
   fs.rmSync(dist, { recursive: true, force: true });
   fs.mkdirSync(dist);
   for (const f of files) fs.copyFileSync(from(f), path.join(dist, f));
+  // 每只股票的详情数据（一年日线 + 公司资料），详情页打开时才读取。
+  fs.mkdirSync(path.join(dist, "watch"));
+  for (const f of fs.readdirSync(from("watch"))) if (f.endsWith(".json")) fs.copyFileSync(from("watch/" + f), path.join(dist, "watch", f));
   fs.writeFileSync(path.join(dist, "index.html"), publicIndex(fs.readFileSync(from("index.html"), "utf8")));
   const manifest = JSON.parse(fs.readFileSync(from("manifest.webmanifest"), "utf8"));
   manifest.description = "杰克想知道 · 公开阅读版";

@@ -1,0 +1,42 @@
+# 每日看盘：美股收盘后抓自选名单里每只股票的开高低收，生成页面数据，测试通过后直接推到 main。
+# 美股冬令时 21:00（世界时）收盘、夏令时 20:00 收盘，所以每个美股交易日跑两次（第二次没有新数据就不提交）。
+# 布里斯班时间大约早上 7:40 和 8:40。只改 content/watch/ 和生成文件，不开 PR、不发邮件。
+name: 每日看盘收盘价
+
+on:
+  schedule:
+    - cron: "40 21 * * 1-5"
+    - cron: "40 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-publish-content
+  cancel-in-progress: false
+
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: 抓收盘价
+        run: node scripts/fetch-watch.mjs
+      - run: npm run content
+      - run: npm test
+      - name: 提交并推送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/watch public
+          if git diff --cached --quiet; then echo "没有新数据。"; exit 0; fi
+          git commit -m "每日看盘：更新收盘价 $(date -u +%F)"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && exit 0
+            sleep 10
+          done
+          exit 1

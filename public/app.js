@@ -5,7 +5,7 @@ import { editorial } from "./editorial.js";
 const $ = (s) => document.querySelector(s);
 // The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
 export const PUBLIC = document.querySelector('meta[name="jack-mode"]')?.content === "public";
-const publicRoutes = new Set(["home", "article", "brief", "sector", "search", "markets", "movers", "calendar"]);
+const publicRoutes = new Set(["home", "watch", "stock", "article", "brief", "sector", "search", "markets", "movers", "calendar"]);
 export const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -48,19 +48,20 @@ export async function api(path, data) {
 }
 const groups = [
   [
-    "资讯中心",
+    "每日",
     [
-      ["home", "news", "今日新闻"],
-      ["news", "globe", "澳洲与国际"],
-      ["policy", "policy", "政策与生活"],
-      ["tech", "chip", "AI 与科技"],
+      ["home", "stocks", "每日看盘"],
+      ["markets", "layers", "市场"],
+      ["sector", "news", "新闻"],
+      ["calendar", "calendar", "事件日历"],
     ],
   ],
   [
-    "看懂市场",
+    "资讯中心",
     [
-      ["markets", "layers", "市场"],
-      ["calendar", "calendar", "事件日历"],
+      ["news", "globe", "澳洲与国际"],
+      ["policy", "policy", "政策与生活"],
+      ["tech", "chip", "AI 与科技"],
     ],
   ],
   [
@@ -94,9 +95,10 @@ const names = Object.fromEntries(
 );
 Object.assign(names, {
   article: { group: "资讯中心", title: "专题阅读" },
-  brief: { group: "资讯中心", title: "新闻" },
-  sector: { group: "资讯中心", title: "今日新闻" },
-  movers: { group: "看懂市场", title: "每日涨跌榜" },
+  watch: { group: "每日", title: "每日看盘" },
+  stock: { group: "每日看盘", title: "股票详情" },
+  brief: { group: "新闻", title: "新闻" },
+  movers: { group: "每日", title: "市场" },
   search: { group: "工作台", title: "全站搜索" },
   updates: { group: "工作台", title: "报告更新" },
   saved: { group: "学习与工具", title: "收藏文章" },
@@ -165,9 +167,10 @@ $("#nav").innerHTML = groups
   .join("");
 $("#mobile-nav").innerHTML =
   [
-    ["home", "news", "今日新闻"],
+    ["home", "stocks", "看盘"],
     ["markets", "layers", "市场"],
-    ["calendar", "calendar", "事件日历"],
+    ["sector", "news", "新闻"],
+    ["calendar", "calendar", "日历"],
   ]
     .map(
       ([id, ic, t]) =>
@@ -288,7 +291,13 @@ function locked(root) {
   root.querySelector("button").onclick = showLogin;
 }
 let refreshHomeOnReturn;
-// 今日新闻：打开网站的第一页，默认是半导体与 AI，上面的标签切换板块。
+// 每日看盘：打开网站的第一页，默认半导体与 AI，上面的标签切换板块，下面的日期看往日收盘。
+async function watchPage(root, sub = "") {
+  const { watchHtml } = await import("./watch.js");
+  const [sector = "ai", day = ""] = sub.split("/");
+  root.innerHTML = watchHtml(sector, esc, day);
+}
+// 新闻：默认是半导体与 AI，上面的标签切换板块。
 async function home(root, sector = "ai") {
   const { sectorHtml, bindDays } = await import("./front.js");
   let lastRead = Date.now();
@@ -455,13 +464,13 @@ async function search(root, q) {
   await run();
   input.focus();
 }
-// 「返回」：站内点进来的回到上一页；直接打开链接的回到今日新闻。
+// 「返回」：站内点进来的回到上一页；直接打开链接的回到每日看盘。
 let visited = 0;
 function backBar() {
   const bar = document.createElement("div");
   bar.className = "backbar";
   bar.innerHTML = '<button type="button" data-back aria-label="返回上一页">' + icon("arrow", 16) + "<span>返回</span></button>" +
-    '<a href="#home" aria-label="关闭，回到今日新闻">' + icon("close", 16) + "<span>今日新闻</span></a>";
+    '<a href="#home" aria-label="关闭，回到每日看盘">' + icon("close", 16) + "<span>每日看盘</span></a>";
   bar.querySelector("[data-back]").onclick = () => (visited > 1 && history.length > 1 ? history.back() : go("home"));
   return bar;
 }
@@ -478,7 +487,7 @@ async function route() {
   }
   const routeName = names[r] && (!PUBLIC || publicRoutes.has(r)) ? r : "home";
   const navName = routeName === "stocks" && sub === "quotes" ? "stocks/quotes"
-    : routeName === "sector" ? "home" : routeName === "movers" ? "markets" : routeName;
+    : routeName === "brief" ? "sector" : ["watch", "stock"].includes(routeName) ? "home" : routeName === "movers" ? "markets" : routeName;
   const n = names[navName];
   document.title = n.title + " · 杰克想知道";
   $("#crumb-group").textContent = n.group;
@@ -491,16 +500,17 @@ async function route() {
   });
   const root = document.createElement("div");
   root.className = "section-shell";
-  if (!["article", "brief", "search"].includes(routeName)) $("#content").replaceChildren(root);
+  if (!["article", "brief", "search", "stock"].includes(routeName)) $("#content").replaceChildren(root);
   else $("#content").replaceChildren(backBar(), root);
   visited++;
   window.scrollTo(0, 0);
   root.innerHTML = '<p class="waiting">正在读取…</p>';
   try {
-    if (routeName === "home") await home(root);
+    if (routeName === "home" || routeName === "watch") await watchPage(root, sub);
+    else if (routeName === "stock") await (await import("./watch.js")).renderStock(root, esc, sub);
     else if (routeName === "article") await articles(root, sub);
     else if (routeName === "brief") root.innerHTML = (await import("./front.js")).newsHtml(sub, esc);
-    else if (routeName === "sector") await home(root, sub);
+    else if (routeName === "sector") await home(root, sub || "ai");
     else if (routeName === "search") await search(root, sub);
     else if (["markets", "movers", "calendar"].includes(routeName))
       await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
