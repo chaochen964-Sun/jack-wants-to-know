@@ -20,7 +20,7 @@
       "date": "2026-12-10",
       "title": "英伟达补交第三季度 10-Q 的截止时间",
       "kind": "个股",
-      "why": "美东周三下午 5:30 截止。看能否按期交、董事会调查有无新发现；逾期可能引来交易所和 SEC 的进一步要求。",
+      "why": "已在截止前提交（SEC 文件 12 月 9 日）。美东周三下午 5:30 截止。看能否按期交、董事会调查有无新发现；逾期可能引来交易所和 SEC 的进一步要求。",
       "source": "Yahoo Finance（Proactive）本周看点",
       "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
       "confirmed": true,
@@ -37,7 +37,7 @@
       "brisbane": "清晨 5:00",
       "title": "美联储议息结果与经济预测",
       "kind": "利率",
-      "why": "纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。",
+      "why": "已公布：加息 25 个基点到 4.00%–4.25%，点阵图显示 2027 年再加两次。纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。",
       "source": "美联储 FOMC 日程",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "confirmed": true
@@ -78,6 +78,29 @@
       "tickers": [
         "NVDA"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "brisbane": "早上（美东周四收盘后）",
+      "title": "好市多（Costco）发布季度财报",
+      "kind": "财报",
+      "why": "美国消费的风向标，看会员续费率和假日季销售；也在自选名单里。",
+      "source": "Barchart 收盘报道里的财报日程（经 Bigdata.com）",
+      "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
+      "confirmed": true,
+      "tickers": [
+        "COST"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "brisbane": "下午 3:01（美东周六 0:01）",
+      "title": "美国政府临时拨款到期，可能停摆",
+      "kind": "政策",
+      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。",
+      "source": "阿纳多卢通讯社（经 Bigdata.com）",
+      "url": "https://app.bigdata.com/documents/7E447DFB170D4878A2841E5588E2E93F",
+      "confirmed": true
     },
     {
       "date": "2026-12-15",
@@ -144,6 +167,19 @@
       "source": "MT Newswires 外汇早报（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-18",
+      "brisbane": "早上（美东周四收盘后）",
+      "title": "耐克发布季度财报",
+      "kind": "财报",
+      "why": "看中国市场和关税对利润的影响；在自选名单里。",
+      "source": "Earnings Whispers 财报日程",
+      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "confirmed": true,
+      "tickers": [
+        "NKE"
+      ]
     },
     {
       "date": "2026-12-31",

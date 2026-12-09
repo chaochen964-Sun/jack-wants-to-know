@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,257.08",
-          "change": "+0.48%",
-          "asOf": "2026-12-08",
-          "why": "软件和网络安全股带动反弹，微软涨约 4%；但芯片股继续走弱，英伟达连跌第五天。市场在等周三美联储议息结果。",
+          "value": "7,258.07",
+          "change": "+0.01%",
+          "asOf": "2026-12-09",
+          "why": "美联储加息 25 个基点并暗示明年再加两次，标普盘中一度跌 1.4%；鲍威尔的继任者沃什在发布会上说通胀「高但没有恶化」，指数尾盘收复全部跌幅，几乎平收。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/BB65C9C0DF9E7032A975775A61A14C6B"
+          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "24,026.10",
-          "change": "+0.84%",
-          "asOf": "2026-12-08",
-          "why": "结束连跌。Datadog、Fortinet、AppLovin 等软件和安全股大涨，抵消了 AMD、美光等芯片股的下跌。",
+          "value": "24,063.38",
+          "change": "+0.16%",
+          "asOf": "2026-12-09",
+          "why": "芯片股大涨（美光 +11%、英伟达 +2.3%）抵消了微软、特斯拉和软件、网络安全股的下跌；纳指 100 涨 0.60%。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/BB65C9C0DF9E7032A975775A61A14C6B"
+          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,738.80",
-          "change": "+0.63%",
-          "asOf": "2026-12-08",
-          "why": "涨 318 点，结束三连跌；IBM 涨超 6%、微软涨约 4% 领涨成分股。",
-          "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/BB65C9C0DF9E7032A975775A61A14C6B"
+          "value": "50,735.17",
+          "change": "−0.01%",
+          "asOf": "2026-12-09",
+          "why": "盘中一度跌近 600 点，收盘只跌 3.63 点；Salesforce 跌 4.7% 领跌成分股，银行和零售股在加息后走弱。",
+          "source": "路透社收盘报道（Fidelity，经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/493A1A3A9BB4C81ADA318DFA53F6BEC9"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "8,933.82",
-          "change": "−0.65%",
-          "asOf": "2026-12-08",
-          "why": "大盘反弹时芯片股没跟上：英伟达跌约 0.6%、连跌五天，AMD 跌 2.35%、美光跌约 2%，只有博通和 SK 海力士 ADR 上涨。市场仍担心 AI 投资回报和出口管制收紧。",
+          "value": "9,228.14",
+          "change": "+3.29%",
+          "asOf": "2026-12-09",
+          "why": "美光因《芯片法案》回购限制到期大涨 11%，SK 海力士 ADR 涨 4.7%，AMD、迈威尔、闪迪涨超 4%；长期美债收益率下降也帮了高估值芯片股。",
           "source": "News1 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/DEC8EA082A3B854909C2B493E2B3CC58"
+          "url": "https://app.bigdata.com/documents/D7B74E0F6EB42AA2F7CAEEAB5EA322F5"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 5.01%",
-          "asOf": "2026-12-08",
-          "why": "股市走强、油价上涨让债券小幅下跌；但 3 季度生产率上修、10 年期国债拍卖需求强，限制了收益率上行。市场几乎 100% 押注周三加息 25 个基点。",
+          "value": "约 4.93%",
+          "asOf": "2026-12-09",
+          "why": "美联储暗示明年再加息 50 个基点，市场认为会压低经济增长和通胀，长期债券反而上涨；11 月成屋销售跌到 3.49 百万套，接近历史最低，也推低收益率。2 年和 10 年期利差收窄到约 13 个基点。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4A7C46CFBB90C7D81EBB7A17819D40BD",
-          "change": "约 +1 个基点"
+          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
+          "change": "约 −9 个基点"
         }
       ]
     },
@@ -65,12 +65,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.6576",
-          "change": "−0.08%",
-          "asOf": "2026-12-08",
-          "why": "澳洲储备银行周二按兵不动后，澳元一度跌到 0.6550 附近的一年低点，之后基本横盘；美元整体偏强。",
-          "source": "Stooq 日线数据",
-          "url": "https://stooq.com/q/d/?s=audusd"
+          "value": "约 0.66",
+          "change": "约 +0.3%",
+          "asOf": "2026-12-09",
+          "why": "美联储决议后美元回吐早盘涨幅，澳元小幅回升；仍在一年低位附近。（精确收盘价未查到，涨幅来自 FMP 快照）",
+          "source": "FMP 行情快照（经 Bigdata.com 市场概览）",
+          "url": "https://bigdata.com"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "90.75 美元/桶",
-          "change": "+0.96%",
-          "asOf": "2026-12-08",
-          "why": "2 月合约结算价，结束三连跌。也门胡塞武装无人机袭击沙特天然气设施、美国再制裁伊朗运油网络，中东供应担忧又起。",
-          "source": "道琼斯数据（Morningstar，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/10F7A53DAE040E40CDC366D63245E27E"
+          "value": "89.70 美元/桶",
+          "change": "−1.16%",
+          "asOf": "2026-12-09",
+          "why": "美国能源信息署数据显示原油、汽油、柴油库存增幅都超预期，布油收在两周多来最低；霍尔木兹海峡的袭船事件给油价托底。",
+          "source": "路透社油价收盘报道（Business Times，经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/77BF464E019CA17F3587A22BF65A17D9"
         },
         {
           "name": "黄金",
-          "value": "3,797.10 美元/盎司",
-          "asOf": "2026-12-08",
-          "why": "2 月 COMEX 期货涨 12.3 美元。现货报价各家略有不同（约 3,780 美元），市场在等美联储决议。",
-          "source": "加拿大通讯社收盘报道（Yahoo News，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/9AD746E12577C30E2687B5B717DBCDBE",
-          "change": "+0.32%"
+          "value": "约 3,840 美元/盎司（现货）",
+          "asOf": "2026-12-09",
+          "why": "美联储决议后美债收益率和美元回落，现货金涨到三周高点约 3,843 美元。期货在决议前结算，涨幅较小（约 +0.1%）。",
+          "source": "路透社 Trading Day（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/0E0F332E190303E15748EC0ADC0996F1",
+          "change": "约 +2%"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 47,400 美元",
-          "change": "约 −0.1% 至 −0.6%",
-          "asOf": "2026-12-08",
-          "why": "盘中一度跌 2%，美股收盘前企稳。自 11 月底以来累计跌约两成，仍在低位徘徊。比特币 24 小时交易，各家快照时点不同。",
+          "value": "约 50,000 美元",
+          "change": "约 +5% 至 +6%",
+          "asOf": "2026-12-09",
+          "why": "一周来首次重回 5 万美元。Barchart 称，有报道说 Anthropic 将禁止用 Claude 破解加密算法，缓解了「AI 威胁加密安全」的担忧；加密概念股 Coinbase、Strategy 涨近 9%。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4A7C46CFBB90C7D81EBB7A17819D40BD"
+          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
         }
       ]
     }
