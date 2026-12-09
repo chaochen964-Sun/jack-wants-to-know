@@ -1,12 +1,19 @@
 # 每日看盘：美股收盘后抓自选名单里每只股票的开高低收，生成页面数据，测试通过后直接推到 main。
 # 美股冬令时 21:00（世界时）收盘、夏令时 20:00 收盘，所以每个美股交易日跑两次（第二次没有新数据就不提交）。
 # 布里斯班时间大约早上 7:40 和 8:40。只改 content/watch/ 和生成文件，不开 PR、不发邮件。
+# GitHub 的定时任务经常延迟甚至跳过（2026-12-10 两次定时都没跑，看盘停在前一天），
+# 所以另外两道保险：每天收盘更新（claude/close-* 分支）发布完后立刻再跑一次；再加两次晚一点的定时补跑。
 name: 每日看盘收盘价
 
 on:
   schedule:
     - cron: "40 21 * * 1-5"
     - cron: "40 22 * * 1-5"
+    - cron: "10 0 * * 2-6"
+    - cron: "10 2 * * 2-6"
+  workflow_run:
+    workflows: ["内容自动发布"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -19,6 +26,8 @@ concurrency:
 jobs:
   prices:
     runs-on: ubuntu-latest
+    # 收盘更新发布成功后才跟着跑；新闻分支发布不触发。
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'claude/close-'))
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
