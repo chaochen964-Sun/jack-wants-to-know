@@ -529,6 +529,47 @@
           "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286"
         ]
       ]
+    },
+    {
+      "id": "us-futures-fall-trump-fed-20261209",
+      "time": "2026-12-09T13:30:00+10:00",
+      "sector": "world",
+      "lead": true,
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "美联储决议前美股期货走低：纳指 100 期货跌约 1.1%，特朗普发帖要求降息",
+      "summary": "截至美东周二晚 10:30（布里斯班中午 13:30 前后），纳指 100 期货跌约 1.07%，标普 500 期货跌约 0.57%，道指期货跌约 0.35%。特朗普在 Truth Social 发帖要求美联储降息，称利率每高 1 个百分点，财政部就多付约 6,600 亿美元利息；但 CME FedWatch 显示周三加息 25 个基点的概率约 95%。10 年期美债收益率约 4.99%，接近 5%。",
+      "sources": [
+        [
+          "GazeWire：U.S. Futures Fall Before Fed Rate Decision; Nvidia Woes Deepen",
+          "https://gazewire.com/economy/macroeconomics/u-s-futures-decline-ahead-of-fed-rate-decision-as-trump-pressures-for-cuts"
+        ],
+        [
+          "AP：Asian stocks fall despite a rebound in technology shares on Wall Street",
+          "https://www.wsls.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+        ]
+      ]
+    },
+    {
+      "id": "nvidia-10q-shelf-at-risk-20261209",
+      "time": "2026-12-09",
+      "sector": "ai",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "彭博：英伟达赶在周三期限前交季报，逾期可能失去快速发股发债的「储架注册」资格",
+      "summary": "英伟达延迟的 10-Q 季报宽限期周三（美东）到期，公司表示不能再申请延期。如果逾期，可能失去 S-3 储架注册这一快速发股、发债的工具，改走 S-1 等更慢、更贵的流程。今年只有另外 3 家标普 500 公司错过季报期限，且都在宽限期内补交。英伟达未被指控违规，称正配合美国官方调查。",
+      "sources": [
+        [
+          "Bloomberg：Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+          "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk"
+        ],
+        [
+          "KuCoin 快讯（转述彭博）",
+          "https://www.kucoin.com/news/flash/nvidia-rushes-to-file-10-q-before-deadline-to-maintain-key-financing-tool"
+        ]
+      ]
     }
   ]
 }
