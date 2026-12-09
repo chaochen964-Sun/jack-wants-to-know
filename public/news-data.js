@@ -405,6 +405,22 @@ export const news = [
     ]
   },
   {
+    "id": "navan-q3-beat-2026-12-09",
+    "time": "2026-12-09",
+    "sector": "growth",
+    "tickers": [
+      "NAVN"
+    ],
+    "title": "差旅报销软件 Navan 季报超预期并给出明年指引，盘后涨约 12%",
+    "summary": "Navan 第三财季收入 2.735 亿美元，同比增 40%，高于预期的约 2.544 亿；调整后每股亏 0.04 美元，好于预期的亏 0.06 美元。公司预计 2027 财年收入 9.63–9.65 亿美元（中值增约 37%），非 GAAP 营业利润 1.00–1.01 亿美元。股价周二收 28.75 美元（跌 1.57%），盘后涨约 11.8% 至 32.13 美元。",
+    "sources": [
+      [
+        "Investing.com",
+        "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
