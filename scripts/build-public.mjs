@@ -13,7 +13,7 @@ export const dist = path.join(root, "dist");
 
 // Every file a public page can load. Private modules (markets.js, reports.js …) are deliberately absent.
 export const files = [
-  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "market-history.js", "front.js", "news-data.js",
+  "app.js", "icons.js", "editorial.js", "insights.js", "insights-data.js", "market-history.js", "front.js", "news-data.js", "clocks.js",
   "style.css", "markets.css",
   "logo.png", "favicon-64.png", "icon-192.png", "icon-512.png", "press-maskable-512.png", "press-touch-180.png", "apple-touch-icon.png",
 ];

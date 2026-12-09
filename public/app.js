@@ -1,4 +1,5 @@
 import { icon } from "./icons.js";
+import { mountClocks } from "./clocks.js";
 import { editorial } from "./editorial.js";
 
 const $ = (s) => document.querySelector(s);
@@ -185,6 +186,7 @@ $("#menu").innerHTML = icon("menu");
 $("#menu").onclick = () => menu(!document.body.classList.contains("menu-open"));
 $("#curtain").onclick = () => menu(false);
 $("#nav").onclick = () => menu(false);
+mountClocks(document.getElementById("clocks"));
 $("#search-top").innerHTML =
   icon("search", 16) + "<span>" + (PUBLIC ? "搜索全站" : "搜索工作台") + "</span><kbd>⌘ K</kbd>";
 $("#search-top").onclick = () => go("search");
