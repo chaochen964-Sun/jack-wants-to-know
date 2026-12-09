@@ -1230,3 +1230,56 @@ dialog::backdrop {
 .np-days button { white-space: nowrap; font: inherit; font-size: 14px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; }
 .np-days button[aria-current] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .np-day { scroll-margin-top: 12px; }
+
+/* 页眉最上面的双时钟 */
+.clockbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  min-height: 30px;
+  padding: 4px clamp(11px, 2.9vw, 48px);
+  background: var(--ink);
+  color: #f3eee6;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+}
+.clockbar .clk small,
+.clockbar .mkt small {
+  opacity: 0.78;
+  margin-right: 5px;
+}
+.clockbar .clk b {
+  font-weight: 650;
+}
+.clockbar .mkt {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.clockbar .mkt small {
+  margin: 0 0 0 4px;
+}
+.clockbar .mkt i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #8a8378;
+}
+.clockbar .mkt.open i {
+  background: #3ecf7a;
+}
+.clockbar .mkt.pre i,
+.clockbar .mkt.post i {
+  background: #f0b74a;
+}
+@media (max-width: 420px) {
+  .clockbar {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .clockbar .clk small {
+    margin-right: 3px;
+  }
+}
