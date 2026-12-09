@@ -87,10 +87,16 @@ test("往日记录：当前总览和涨跌榜必须存进 history，旧日子保
   const hist = await import("../public/market-history.js");
   assert.deepEqual(data.historyDays, hist.days.map((d) => d.session));
   const esc = (s) => String(s ?? "");
-  const nav = m.daysHtml("movers", ["2026-12-08", "2026-12-07"], "2026-12-07", esc);
-  assert.match(nav, /href="#movers"[^>]*>12月8日 最新/);
-  assert.match(nav, /href="#movers\/2026-12-07" aria-current="true">12月7日</);
-  assert.equal(m.daysHtml("movers", ["2026-12-08"], "2026-12-08", esc), "");
+  const nav = m.dayChips(["2026-12-08", "2026-12-07", "2026-12-04"], esc);
+  assert.match(nav, /data-day="2026-12-08" aria-current="true">最新/);
+  assert.match(nav, /data-day="2026-12-07">前一日/);
+  assert.match(nav, /data-day="2026-12-04">12月4日/);
+  assert.equal(m.dayChips(["2026-12-08"], esc), "");
+  const paper = m.marketDaysHtml(hist.days, {}, esc);
+  const first = paper.indexOf('id="day-' + hist.days[0].session + '" open'), second = paper.indexOf('id="day-' + hist.days[1].session + '">');
+  assert.ok(first >= 0 && second > first, "最新一天展开在最上面，前一天折叠在下面");
+  const day = paper.slice(first, second);
+  assert.ok(day.indexOf("市场总览") < day.indexOf("涨跌榜") && day.includes("涨幅前五"), "涨跌榜在市场总览下面");
 });
 
 test("今日新闻按布里斯班日期分组，往日新闻留在下面", async () => {
@@ -99,6 +105,7 @@ test("今日新闻按布里斯班日期分组，往日新闻留在下面", async
   assert.equal(dayHeading("2026-12-09", "2026-12-09"), "今天 · 12月9日 周三");
   assert.equal(dayHeading("2026-12-08", "2026-12-09"), "12月8日 周二");
   const html = sectorHtml("ai", esc, new Date("2026-12-09T03:00:00Z"));
+  assert.match(html, /data-day="2026-12-09" aria-current="true">今天<\/button><button type="button" data-day="2026-12-08">昨天/);
   const today = html.indexOf("今天 · 12月9日"), before = html.indexOf(">12月8日 周二<");
   assert.ok(today > 0 && before > today, "今天在上，前一天在下");
 });

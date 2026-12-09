@@ -317,9 +317,17 @@
   background: var(--ink); color: #fff; font-size: .85rem; line-height: 1.45; padding: .5rem .6rem; border-radius: 6px; font-weight: 400;
 }
 @media (max-width: 640px) { .in-event { grid-template-columns: 1fr; gap: .25rem; } }
-/* 往日记录：按美股交易日翻看以前的市场总览和涨跌榜，日子多了横向滑动 */
-.in-days { flex-wrap: nowrap; overflow-x: auto; align-items: center; padding-bottom: .25rem; -webkit-overflow-scrolling: touch; }
-.in-days a { white-space: nowrap; font-size: .9rem; }
+/* 市场页：一天一份，最新在上，往日折叠在下面；日期按钮横向滑动 */
+.in-days { flex-wrap: nowrap; overflow-x: auto; align-items: center; padding-bottom: .25rem; -webkit-overflow-scrolling: touch; position: sticky; top: 0; z-index: 2; background: var(--paper, #f5f4f0); padding-top: .4rem; }
+.in-days button { white-space: nowrap; font: inherit; font-size: .9rem; padding: .35rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; }
+.in-days button[aria-current] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .in-days-label { white-space: nowrap; font-size: .85rem; color: var(--muted, #666); }
-.in-past-note { background: #fff7e0; padding: .5rem .75rem; border-radius: 6px; }
-.in-past-note a { margin-left: .5rem; }
+.in-day { border-top: 2px solid var(--ink); margin: 0 0 1.25rem; padding-top: .25rem; scroll-margin-top: 3.5rem; }
+.in-day > summary { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; cursor: pointer; list-style: none; padding: .5rem 0; }
+.in-day > summary::-webkit-details-marker { display: none; }
+.in-day > summary h2 { margin: 0; font-size: 1.1rem; white-space: nowrap; }
+.in-day > summary::after { content: "展开"; font-size: .85rem; color: var(--muted, #666); white-space: nowrap; }
+.in-day[open] > summary::after { content: "收起"; }
+.in-day-sp { margin-left: auto; font-size: .9rem; color: var(--muted, #666); white-space: nowrap; }
+.in-latest { display: inline-block; margin-right: .5rem; padding: .05rem .45rem; font-size: .75rem; border-radius: 4px; background: var(--ink); color: #fff; vertical-align: middle; }
+.in-sub { margin: 1rem 0 .5rem; font-size: 1rem; letter-spacing: .05em; color: var(--muted, #666); scroll-margin-top: 3.5rem; }
