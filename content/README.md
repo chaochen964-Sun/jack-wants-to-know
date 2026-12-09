@@ -11,6 +11,7 @@
 | `markets/calendar.json` | 同上 | `#calendar` 事件日历 |
 | `markets/themes.json` | 同上 | 主题地图页面已下线，数据保留供涨跌榜和专题引用 |
 | `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源 |
+| `markets/history/<美东交易日>.json` | `public/market-history.js` | 市场总览和涨跌榜的「往日记录」：`#markets/<日期>`、`#movers/<日期>`。`npm run content` 会自动把当前总览和涨跌榜存成这一天的一份，旧日子不动；不要删除 |
 | `markets/glossary.json` | 同上 | 术语词典页面已下线，只用于专题正文里的虚线提示 |
 
 ## 板块（`sector`）
@@ -48,7 +49,7 @@
 
 - 文件名是布里斯班日期；`time` 写新闻发布时间（带 +10:00），不知道具体时间就只写日期。
 - `lead: true` 标记当天最重要的一条（目前页面按时间排序，不单独突出）。
-- `body` 可选。每条至少一个 https 来源。同一事件有新进展就新写一条，不改旧的。超过 30 天的新闻文件可以删除。
+- `body` 可选。每条至少一个 https 来源。同一事件有新进展就新写一条，不改旧的。往日的新闻文件一直保留，不要删除（页面按日期分组显示）。
 
 ## 规则
 
@@ -60,7 +61,7 @@
 
 ## 自动更新与部署
 
-1. **内容更新**：定时任务每小时写新闻（`content/news/`），每个美股交易日收盘后更新市场总览、美股涨跌榜和事件日历。都是分支 → `npm run content` → `npm test` → PR → 合并。
+1. **内容更新**：定时任务每小时写新闻（`content/news/`），每个美股交易日收盘后更新市场总览、美股涨跌榜和事件日历。`overview.json`、`movers.json` 只放最新一天；改完运行 `npm run content`，它会把这一天存进 `markets/history/`，提交时要一起提交（`npm test` 会检查）。都是分支 → `npm run content` → `npm test` → PR → 合并。
 2. **公开只读站**：已实现，见 `DEPLOY.md`。`npm run build:public` 生成 `dist/`，只含专题、看懂市场和学院，不带登录、不带编辑接口。
 3. **受保护的编辑端**：挂牌录入、关注名单、新闻刷新放在单独的受保护入口，独立凭据，不和公开站共用。
 4. 在以上设计确认前，`npm start` 只作本机预览，不直接部署到公网。

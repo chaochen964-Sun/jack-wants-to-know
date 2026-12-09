@@ -40,6 +40,37 @@ function line(i, esc, withSummary = false) {
     "<h3>" + esc(i.title) + "</h3>" + (withSummary ? "<p>" + esc(i.summary) + "</p>" : "") + "</a>";
 }
 
+// 按布里斯班日期分组，往日的新闻一直保留在下面。
+const dayOf = (time) => time.length === 10 ? time : brisbaneDay(new Date(time));
+export function dayHeading(d, today) {
+  const t = new Date(d + "T12:00:00+10:00");
+  const label = (t.getUTCMonth() + 1) + "月" + t.getUTCDate() + "日 周" + "日一二三四五六"[t.getUTCDay()];
+  return d === today ? "今天 · " + label : label;
+}
+// 「今天」「昨天」「前天」，更早的写日期。
+export function dayChipLabel(d, today) {
+  const diff = Math.round((Date.parse(today) - Date.parse(d)) / 86400000);
+  return diff === 0 ? "今天" : diff === 1 ? "昨天" : diff === 2 ? "前天" : dayHeading(d, "").split(" ")[0];
+}
+function newsDayChips(list, esc, today) {
+  const days = [...new Set(list.map((i) => dayOf(i.time)))];
+  if (days.length < 2) return "";
+  return '<nav class="np-days" aria-label="按日期看"><span>往日新闻</span>' + days.map((d, i) =>
+    '<button type="button" data-day="' + esc(d) + '"' + (i ? "" : ' aria-current="true"') + ">" + esc(dayChipLabel(d, today)) + "</button>").join("") + "</nav>";
+}
+// 每天一块，可以折叠：最新的一天展开，往日的折叠在下面，点日期展开。
+function byDay(list, esc, today) {
+  const groups = [];
+  for (const i of list) {
+    const d = dayOf(i.time);
+    if (groups.at(-1)?.[0] !== d) groups.push([d, []]);
+    groups.at(-1)[1].push(i);
+  }
+  return groups.map(([d, items], n) =>
+    '<details class="np-daybox" data-day-target="' + esc(d) + '"' + (n ? "" : " open") + '><summary class="np-day"><span>' + esc(dayHeading(d, today)) +
+    '</span><small>' + items.length + " 条</small></summary>" + items.map((i) => line(i, esc, true)).join("") + "</details>").join("");
+}
+
 export function sectorHtml(id, esc, now = new Date()) {
   if (!sectorName[id]) id = "ai";
   const all = feed();
@@ -52,7 +83,7 @@ export function sectorHtml(id, esc, now = new Date()) {
       const n = all.filter((i) => i.sector === s).length;
       return '<a href="#sector/' + esc(s) + '"' + (s === id ? ' aria-current="page"' : "") + ">" + esc(t).replace("与", '<span class="np-tab-and">与</span>') + (n ? "<small>" + n + "</small>" : "") + "</a>";
     }).join("") + "</nav>" +
-    '<section class="np-list">' + (list.length ? list.map((i) => line(i, esc, true)).join("") : '<p class="pale np-empty">这个板块最近没有新消息。</p>') + "</section>" +
+    newsDayChips(list, esc, brisbaneDay(now)) + '<section class="np-list">' + (list.length ? byDay(list, esc, brisbaneDay(now)) : '<p class="pale np-empty">这个板块最近没有新消息。</p>') + "</section>" +
     '<p class="pale np-foot">只整理公开报道，不构成投资建议。</p></div>';
 }
 
@@ -70,3 +101,15 @@ export function newsHtml(id, esc) {
     "<section><h2>来源</h2><p>" + n.sources.map(([l, u]) => outLink(l, u, esc)).join("<br>") + "</p></section>" +
     '<p class="pale">只整理公开报道，不构成投资建议。</p></article>';
 }
+
+// 点日期按钮：展开那一天并滚过去（不改地址栏，地址栏的 # 用来切页面）。
+export function bindDays(root) {
+  root.querySelectorAll("[data-day]").forEach((btn) => btn.addEventListener("click", () => {
+    const el = root.querySelector('[data-day-target="' + btn.dataset.day + '"]') || root.querySelector("#day-" + CSS.escape(btn.dataset.day));
+    if (!el) return;
+    if (el.tagName === "DETAILS") el.open = true;
+    root.querySelectorAll("[data-day]").forEach((b) => b.toggleAttribute("aria-current", b === btn));
+    el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+}
+

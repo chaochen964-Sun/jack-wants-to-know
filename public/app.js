@@ -288,13 +288,15 @@ function locked(root) {
 let refreshHomeOnReturn;
 // 今日新闻：打开网站的第一页，默认是半导体与 AI，上面的标签切换板块。
 async function home(root, sector = "ai") {
-  const { sectorHtml } = await import("./front.js");
+  const { sectorHtml, bindDays } = await import("./front.js");
   let lastRead = Date.now();
   root.innerHTML = sectorHtml(sector, esc);
+  bindDays(root);
   refreshHomeOnReturn = () => {
     if (root.isConnected && Date.now() - lastRead >= 60000) {
       lastRead = Date.now();
       root.innerHTML = sectorHtml(sector, esc);
+      bindDays(root);
     }
   };
 }
