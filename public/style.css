@@ -1283,3 +1283,60 @@ dialog::backdrop {
     margin-right: 3px;
   }
 }
+
+/* 每日看盘 */
+.np-days a { white-space: nowrap; font-size: 14px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; }
+.np-days a[aria-current] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.w-up { color: #1f6b3a; }
+.w-down { color: #a3302a; }
+.w-board { margin-top: 14px; padding: 14px 12px; }
+.w-board h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 17px; margin: 0 0 8px; }
+.w-board h2 small, .w-company h2 small { font-size: 12px; font-weight: 600; color: var(--muted); }
+.w-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 14px; }
+.w-table th, .w-table td { padding: 8px 4px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.w-table thead th { font-size: 12px; font-weight: 600; color: var(--muted); }
+.w-table th:first-child { text-align: left; }
+.w-table tbody th { font-weight: 400; }
+.w-name { display: grid; color: var(--ink); text-decoration: none; max-width: 9.5em; }
+.w-name b { font-size: 15px; }
+.w-name small { font-size: 11px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; }
+.w-close { font-weight: 700; }
+.w-chg { font-weight: 650; }
+.w-none td { text-align: left; font-size: 13px; }
+.w-note { margin: 10px 0 0; font-size: 12px; }
+.w-hero h1 { margin: 6px 0 2px; font-size: 28px; }
+.w-hero h1 span { font-size: 20px; font-weight: 600; }
+.w-price { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 10px 0 6px; }
+.w-price b { font-size: 30px; font-variant-numeric: tabular-nums; }
+.w-price .w-chg { font-size: 18px; }
+.w-price small { color: var(--muted); }
+.w-ochl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 8px 0; }
+.w-ochl div { background: var(--paper); border-radius: 8px; padding: 6px 8px; }
+.w-ochl dt, .w-facts dt { font-size: 12px; color: var(--muted); }
+.w-ochl dd, .w-facts dd { margin: 2px 0 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.w-range { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); margin: 10px 0; }
+.w-range i { position: relative; flex: 1; height: 4px; background: var(--line); border-radius: 2px; }
+.w-range b { position: absolute; top: -4px; width: 4px; height: 12px; margin-left: -2px; background: var(--ink); border-radius: 2px; }
+.w-tv { font-weight: 650; }
+.w-chart { margin: 10px 0 0; }
+.w-chart svg { width: 100%; height: 220px; display: block; background: var(--paper); border-radius: 8px; }
+.w-chart line { stroke: currentColor; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.w-chart rect { fill: currentColor; }
+.w-chart polyline { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.w-chart figcaption { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.w-days tbody th { font-size: 13px; }
+.w-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 10px 0; }
+.w-facts div { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+.w-list { padding-left: 18px; }
+.w-list li { margin: 4px 0; }
+.w-list time { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.w-stock .panel { margin-top: 14px; }
+@media (max-width: 520px) {
+  .w-board { padding: 12px 6px; }
+  .w-table { font-size: 12.5px; }
+  .w-table th, .w-table td { padding: 7px 2px; }
+  .w-name { max-width: 6.6em; }
+  .w-name b { font-size: 13.5px; }
+  .w-name small { font-size: 10.5px; }
+}
+.w-company h2 small { margin-left: 8px; }

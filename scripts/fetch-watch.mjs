@@ -54,6 +54,12 @@ export function parseChart(json, item, now = Date.now()) {
   };
 }
 
+// 一行一根日线，每天只多一行，git 记录的改动小。
+export function format(data) {
+  const { bars, ...meta } = data;
+  return JSON.stringify(meta).slice(0, -1) + ',"bars":[\n' + bars.map((b) => JSON.stringify(b)).join(",\n") + "\n]}\n";
+}
+
 async function getJson(url) {
   let last;
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -97,7 +103,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     for (let item; (item = queue.shift()); ) {
       try {
         const data = await fetchOne(item);
-        fs.writeFileSync(path.join(dir, item.symbol + ".json"), JSON.stringify(data) + "\n");
+        fs.writeFileSync(path.join(dir, item.symbol + ".json"), format(data));
         ok++;
       } catch (e) {
         failed.push(item.symbol + "（" + e.message + "）");

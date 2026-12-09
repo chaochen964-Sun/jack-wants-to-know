@@ -11,6 +11,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { lessons } from "../public/academy.js";
+import { loadWatch, validateWatch, renderWatch } from "./watch-content.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (p) => JSON.parse(fs.readFileSync(path.join(root, p), "utf8"));
@@ -56,7 +57,7 @@ export function loadContent() {
     .sort()
     .reverse()
     .map((f) => ({ ...read("content/markets/history/" + f), file: f.slice(0, 10) }));
-  return { checked, editorial, news, ...markets, history };
+  return { checked, editorial, news, ...markets, history, watch: loadWatch(root) };
 }
 
 // 当前总览和涨跌榜属于哪个美股交易日：取涨跌榜最新的交易日，没有涨跌榜就用总览日期。
@@ -160,6 +161,7 @@ export function validate(c) {
     check(cur && historyFile(cur) === historyFile({ session: cur.session, overview: c.overview, movers: c.movers }),
       "content/markets/history/" + currentSession(c) + ".json 没有存当前的市场总览和涨跌榜，请运行 npm run content 并一起提交");
   }
+  validateWatch(c.watch, check);
   const terms = new Set();
   for (const g of c.glossary.terms) {
     check(text(g.term) && !terms.has(g.term) && text(g.short), "词典条目不全或重复 " + (g.term || "?"));
@@ -192,6 +194,7 @@ export function render(c) {
       banner +
       "export const sectors = " + JSON.stringify(sectors) + ";\n" +
       "export const news = " + JSON.stringify((c.news || []).map(({ file, ...n }) => n), null, 2) + ";\n",
+    ...renderWatch(c.watch, [...(c.news || [])].sort((a, b) => String(b.time).localeCompare(String(a.time)))),
   };
 }
 
@@ -201,7 +204,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   fs.mkdirSync(path.join(root, "content/markets/history"), { recursive: true });
   fs.writeFileSync(path.join(root, "content/markets/history", session + ".json"), historyFile(c.history.find((h) => h.session === session)));
   const out = render(validate(loadContent()));
+  // 每只股票一个详情文件：先清空，名单里删掉的股票不留旧文件。
+  fs.rmSync(path.join(root, "public/watch"), { recursive: true, force: true });
+  fs.mkdirSync(path.join(root, "public/watch"), { recursive: true });
   for (const [file, body] of Object.entries(out)) fs.writeFileSync(path.join(root, file), body);
   console.log("已把 " + session + " 的市场总览和涨跌榜存进往日记录");
-  console.log("已生成 " + Object.keys(out).join("、"));
+  const files = Object.keys(out);
+  console.log("已生成 " + files.filter((f) => !f.startsWith("public/watch/")).join("、") + "，以及 " + files.filter((f) => f.startsWith("public/watch/")).length + " 个股票详情文件");
 }
