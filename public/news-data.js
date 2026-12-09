@@ -498,6 +498,40 @@ export const news = [
     ]
   },
   {
+    "id": "china-cpi-ppi-nov-20261209",
+    "time": "2026-12-09T11:31:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "中国 11 月 CPI 同比涨 0.6% 符合预期，PPI 涨幅回落到 5.3%",
+    "summary": "中国国家统计局公布，11 月 CPI 同比上涨 0.6%（10 月 0.7%），环比下降 0.2%，核心 CPI 持平在 0.8%。PPI 同比上涨 5.3%，比上月回落 0.4 个百分点，环比下降 0.3%，主要因为有色金属和原油价格回落。值得注意的是数据存储设备价格同比大涨 40.3%，电脑涨 22.9%，反映存储芯片涨价已传导到终端。",
+    "sources": [
+      [
+        "长桥/华尔街见闻：中国 11 月 CPI 同比 0.6%，PPI 同比 5.3%",
+        "https://longbridge.com/en/news/308140507"
+      ],
+      [
+        "Finwire：China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)",
+        "https://finwire.io/news/stock-markets-news/china-november-cpi-06-yy-expected-06-prior-07"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-47k-gamestop-sells-20261209",
+    "time": "2026-12-09T13:14:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "GME"
+    ],
+    "title": "比特币在美联储决议前企稳约 4.72 万美元，GameStop 披露已卖出全部比特币",
+    "summary": "截至布里斯班时间中午前后，比特币小涨 0.8% 到约 47,199 美元，以太坊跌 1.8% 到约 1,413 美元，市场等待周三美联储议息结果。GameStop 披露上一季度卖出 3,858 枚比特币、回笼约 3.29 亿美元，另有约 864 枚用于交割看涨期权，已清空持币。",
+    "sources": [
+      [
+        "Investing.com：Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+        "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286"
+      ]
+    ]
+  },
+  {
     "id": "close-memory-chips-2026-12-08",
     "time": "2026-12-08T07:00:00+10:00",
     "sector": "ai",
