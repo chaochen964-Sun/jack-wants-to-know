@@ -440,6 +440,61 @@
           "https://piqmarkets.com/story/kospi-opens-1-63-lower-as-traders-await-nvidia-results-and-fed-decision"
         ]
       ]
+    },
+    {
+      "id": "japan-chip-equipment-slump-2026-12-09",
+      "time": "2026-12-09T12:04:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "8035.T",
+        "6525.T",
+        "6857.T",
+        "285A.T"
+      ],
+      "title": "日本芯片设备股午前重挫：东京电子跌近 8%，国际电气跌逾 9%，日经指数跌 1%",
+      "summary": "美股前一晚反弹没能带动日本股市，周三上午日经 225 指数跌约 599 点（1.00%）至 59,413 点。芯片设备和存储股领跌：东京电子跌近 8%，国际电气（Kokusai Electric）跌逾 9%，铠侠跌近 6%，爱德万测试和 Screen 跌逾 4%，软银集团跌近 3%。路透称 MSCI 亚太（除日本）指数跌约 0.7%，市场在等英伟达 10-Q 和美联储利率决议。",
+      "sources": [
+        [
+          "Panthere Group / RTTNews：Japanese Market Significantly Lower",
+          "https://www.pantheregroup.com/2026/12/09/japanese-market-significantly-lower-113/"
+        ],
+        [
+          "Business Recorder（路透）：Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+          "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+        ]
+      ]
+    },
+    {
+      "id": "ai-capex-forecast-cut-memory-targets-2026-12-09",
+      "time": "2026-12-09T12:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "005930.KS",
+        "000660.KS",
+        "ORCL"
+      ],
+      "title": "彭博行业研究把 2027–2030 年 AI 资本开支预测砍约四成，伯恩斯坦大降三星、SK 海力士目标价",
+      "summary": "据首尔经济日报，彭博行业研究把 2027–2030 年 AI 资本开支预测从 1.27 万亿美元下调到约 7548 亿美元，降幅约 40%。伯恩斯坦把三星电子目标价从 44 万韩元砍到 23 万韩元，SK 海力士从 270 万韩元砍到 160 万韩元；过去一个月另有六家投行下调两家目标价。报道还提到甲骨文信用违约互换（CDS）溢价升到约 384.87 个基点的纪录高位。",
+      "sources": [
+        [
+          "Seoul Economic Daily：Wall Street Cuts AI Capex Outlook 40%, Slashes Samsung, SK hynix Targets",
+          "https://en.sedaily.com/economy/2026/12/09/wall-street-cuts-ai-capex-outlook-40-percent-slashes"
+        ]
+      ]
+    },
+    {
+      "id": "rbnz-hikes-to-3pct-2026-12-09",
+      "time": "2026-12-09T11:04:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "新西兰央行加息 25 个基点到 3.0%，并暗示还会再加",
+      "summary": "新西兰联储周三一致决定把官方现金利率上调 25 个基点至 3.0%，符合多数经济学家预期，并把利率峰值预测从 3.2% 上调到 3.5%。央行预计通胀在第四季度见顶约 4.3%，主要受中东危机推高油价影响。新西兰元涨约 0.4% 至 0.5434 美元；美联储今晚也被普遍预期加息 25 个基点。",
+      "sources": [
+        [
+          "Investing.com（路透）：New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes",
+          "https://www.investing.com/news/economy-news/new-zealand-central-bank-raises-cash-rate-25-basis-points-to-30-flags-further-hikes-5075180"
+        ]
+      ]
     }
   ]
 }
