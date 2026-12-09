@@ -100,14 +100,19 @@ test("往日记录：当前总览和涨跌榜必须存进 history，旧日子保
 });
 
 test("今日新闻按布里斯班日期分组，往日新闻留在下面", async () => {
-  const { sectorHtml, dayHeading } = await import("../public/front.js");
+  const { sectorHtml, dayHeading, dayChipLabel } = await import("../public/front.js");
+  const { news } = await import("../public/news-data.js");
   const esc = (s) => String(s ?? "");
   assert.equal(dayHeading("2026-12-09", "2026-12-09"), "今天 · 12月9日 周三");
   assert.equal(dayHeading("2026-12-08", "2026-12-09"), "12月8日 周二");
-  const html = sectorHtml("ai", esc, new Date("2026-12-09T03:00:00Z"));
-  assert.match(html, /data-day="2026-12-09" aria-current="true">今天<\/button><button type="button" data-day="2026-12-08">昨天/);
-  const today = html.indexOf("<span>今天 · 12月9日"), before = html.indexOf("<span>12月8日 周二</span>");
+  // 用真实新闻里最近两天（半导体与 AI 板块）来测，以后每天加新文件也不会过期。
+  const dayOf = (t) => t.length === 10 ? t : new Date(t).toLocaleDateString("en-CA", { timeZone: "Australia/Brisbane" });
+  const [d0, d1] = [...new Set(news.filter((i) => i.sector === "ai").map((i) => dayOf(i.time)))].sort().reverse();
+  assert.ok(d0 && d1, "至少要有两天的半导体与 AI 新闻");
+  const html = sectorHtml("ai", esc, new Date(d0 + "T12:00:00+10:00"));
+  assert.ok(html.includes('data-day="' + d0 + '" aria-current="true">今天</button><button type="button" data-day="' + d1 + '">' + dayChipLabel(d1, d0) + "<"));
+  const today = html.indexOf("<span>今天 · "), before = html.indexOf("<span>" + dayHeading(d1, d0) + "</span>");
   assert.ok(today > 0 && before > today, "今天在上，前一天在下");
-  assert.match(html, /<details class="np-daybox" data-day-target="2026-12-09" open>/);
-  assert.match(html, /<details class="np-daybox" data-day-target="2026-12-08">/, "往日折叠");
+  assert.ok(html.includes('<details class="np-daybox" data-day-target="' + d0 + '" open>'));
+  assert.ok(html.includes('<details class="np-daybox" data-day-target="' + d1 + '">'), "往日折叠");
 });
