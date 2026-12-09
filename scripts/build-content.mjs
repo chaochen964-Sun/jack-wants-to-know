@@ -3,6 +3,8 @@
 //   content/editorial/_order.json { checked, order: [ids] } — display order
 //   content/markets/*.json        overview, calendar, themes, glossary, movers (daily top 5 gainers/losers)
 //   content/news/<date>.json      { items: [...] } short hourly news, one file per Brisbane day
+//   content/markets/history/<美东交易日>.json { session, overview, movers } 往日市场总览和涨跌榜，
+//                                 `npm run content` 会把当前的总览和涨跌榜存成当天这一份，旧的不会被覆盖
 // Run `npm run content` after editing content/, then commit both.
 // `npm test` fails when the generated files are out of date.
 import fs from "node:fs";
@@ -48,8 +50,28 @@ export function loadContent() {
     .sort()
     .reverse()
     .flatMap((f) => read("content/news/" + f).items.map((i) => ({ ...i, file: f.slice(0, 10) })));
-  return { checked, editorial, news, ...markets };
+  const histDir = path.join(root, "content/markets/history");
+  const history = (fs.existsSync(histDir) ? fs.readdirSync(histDir) : [])
+    .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+    .sort()
+    .reverse()
+    .map((f) => ({ ...read("content/markets/history/" + f), file: f.slice(0, 10) }));
+  return { checked, editorial, news, ...markets, history };
 }
+
+// 当前总览和涨跌榜属于哪个美股交易日：取涨跌榜最新的交易日，没有涨跌榜就用总览日期。
+export function currentSession(c) {
+  return c.movers.boards.map((b) => b.session).sort().pop() || c.overview.asOf;
+}
+// 把当前的总览和涨跌榜存进 history（同一交易日的那份会被更新，其他日子不动）。
+export function archive(c) {
+  const session = currentSession(c);
+  const snap = { session, overview: c.overview, movers: c.movers };
+  const history = [snap, ...(c.history || []).filter((h) => h.session !== session)]
+    .sort((a, b) => b.session.localeCompare(a.session));
+  return { ...c, history };
+}
+const historyFile = (h) => JSON.stringify({ session: h.session, overview: h.overview, movers: h.movers }, null, 2) + "\n";
 
 export function validate(c) {
   const ids = new Set();
@@ -128,6 +150,16 @@ export function validate(c) {
       }
     }
   }
+  for (const h of c.history || []) {
+    const where = "往日记录 " + (h.file || h.session);
+    check(day(h.session) && (!h.file || h.file === h.session), where + " 的 session 需与文件名的日期一致");
+    check(Array.isArray(h.overview?.groups) && Array.isArray(h.movers?.boards), where + " 需包含 overview 和 movers");
+  }
+  if (c.history) {
+    const cur = c.history.find((h) => h.session === currentSession(c));
+    check(cur && historyFile(cur) === historyFile({ session: cur.session, overview: c.overview, movers: c.movers }),
+      "content/markets/history/" + currentSession(c) + ".json 没有存当前的市场总览和涨跌榜，请运行 npm run content 并一起提交");
+  }
   const terms = new Set();
   for (const g of c.glossary.terms) {
     check(text(g.term) && !terms.has(g.term) && text(g.short), "词典条目不全或重复 " + (g.term || "?"));
@@ -149,7 +181,13 @@ export function render(c) {
       "export const calendar = " + JSON.stringify(c.calendar, null, 2) + ";\n" +
       "export const themes = " + JSON.stringify(c.themes, null, 2) + ";\n" +
       "export const glossary = " + JSON.stringify(c.glossary, null, 2) + ";\n" +
-      "export const movers = " + JSON.stringify(c.movers, null, 2) + ";\n",
+      "export const movers = " + JSON.stringify(c.movers, null, 2) + ";\n" +
+      "// 有往日记录的美股交易日，最新的在前。内容在 market-history.js，点开往日时才读取。\n" +
+      "export const historyDays = " + JSON.stringify((c.history || []).map((h) => h.session)) + ";\n",
+    "public/market-history.js":
+      banner +
+      "// 往日的市场总览和涨跌榜，按美股交易日存，最新的在前。\n" +
+      "export const days = " + JSON.stringify((c.history || []).map(({ session, overview, movers }) => ({ session, overview, movers }))) + ";\n",
     "public/news-data.js":
       banner +
       "export const sectors = " + JSON.stringify(sectors) + ";\n" +
@@ -158,7 +196,12 @@ export function render(c) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const c = archive(loadContent());
+  const session = currentSession(c);
+  fs.mkdirSync(path.join(root, "content/markets/history"), { recursive: true });
+  fs.writeFileSync(path.join(root, "content/markets/history", session + ".json"), historyFile(c.history.find((h) => h.session === session)));
   const out = render(validate(loadContent()));
   for (const [file, body] of Object.entries(out)) fs.writeFileSync(path.join(root, file), body);
+  console.log("已把 " + session + " 的市场总览和涨跌榜存进往日记录");
   console.log("已生成 " + Object.keys(out).join("、"));
 }

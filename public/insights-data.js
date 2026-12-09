@@ -1308,3 +1308,5 @@ export const movers = {
     }
   ]
 };
+// 有往日记录的美股交易日，最新的在前。内容在 market-history.js，点开往日时才读取。
+export const historyDays = ["2026-12-08","2026-12-07","2026-12-04"];
