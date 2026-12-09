@@ -418,6 +418,117 @@
           "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009"
         ]
       ]
+    },
+    {
+      "id": "asia-chips-open-lower-2026-12-09",
+      "time": "2026-12-09T10:03:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "SNDK"
+      ],
+      "title": "亚洲芯片股没跟美股反弹：韩国综指早盘跌约 1.6%，三星、SK 海力士跌逾 2%",
+      "summary": "周三早盘韩国综指低开 1.63% 至 5241 点左右，日经 225 早盘跌约 1.4% 至约 59165 点。三星电子跌约 2.3%、SK 海力士跌约 2.1%、铠侠跌约 3.4%、软银跌约 2.4%。报道称隔夜美股主要靠软件股上涨，芯片股没有回升，加上市场等待美联储议息和英伟达延迟的季报，亚洲科技股承压。",
+      "sources": [
+        [
+          "TradingKey",
+          "https://www.tradingkey.com/analysis/stocks/more/262340597-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+        ],
+        [
+          "PiQ Markets",
+          "https://piqmarkets.com/story/kospi-opens-1-63-lower-as-traders-await-nvidia-results-and-fed-decision"
+        ]
+      ]
+    },
+    {
+      "id": "japan-chip-equipment-slump-2026-12-09",
+      "time": "2026-12-09T12:04:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "8035.T",
+        "6525.T",
+        "6857.T",
+        "285A.T"
+      ],
+      "title": "日本芯片设备股午前重挫：东京电子跌近 8%，国际电气跌逾 9%，日经指数跌 1%",
+      "summary": "美股前一晚反弹没能带动日本股市，周三上午日经 225 指数跌约 599 点（1.00%）至 59,413 点。芯片设备和存储股领跌：东京电子跌近 8%，国际电气（Kokusai Electric）跌逾 9%，铠侠跌近 6%，爱德万测试和 Screen 跌逾 4%，软银集团跌近 3%。路透称 MSCI 亚太（除日本）指数跌约 0.7%，市场在等英伟达 10-Q 和美联储利率决议。",
+      "sources": [
+        [
+          "Panthere Group / RTTNews：Japanese Market Significantly Lower",
+          "https://www.pantheregroup.com/2026/12/09/japanese-market-significantly-lower-113/"
+        ],
+        [
+          "Business Recorder（路透）：Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+          "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+        ]
+      ]
+    },
+    {
+      "id": "ai-capex-forecast-cut-memory-targets-2026-12-09",
+      "time": "2026-12-09T12:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "005930.KS",
+        "000660.KS",
+        "ORCL"
+      ],
+      "title": "彭博行业研究把 2027–2030 年 AI 资本开支预测砍约四成，伯恩斯坦大降三星、SK 海力士目标价",
+      "summary": "据首尔经济日报，彭博行业研究把 2027–2030 年 AI 资本开支预测从 1.27 万亿美元下调到约 7548 亿美元，降幅约 40%。伯恩斯坦把三星电子目标价从 44 万韩元砍到 23 万韩元，SK 海力士从 270 万韩元砍到 160 万韩元；过去一个月另有六家投行下调两家目标价。报道还提到甲骨文信用违约互换（CDS）溢价升到约 384.87 个基点的纪录高位。",
+      "sources": [
+        [
+          "Seoul Economic Daily：Wall Street Cuts AI Capex Outlook 40%, Slashes Samsung, SK hynix Targets",
+          "https://en.sedaily.com/economy/2026/12/09/wall-street-cuts-ai-capex-outlook-40-percent-slashes"
+        ]
+      ]
+    },
+    {
+      "id": "rbnz-hikes-to-3pct-2026-12-09",
+      "time": "2026-12-09T11:04:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "新西兰央行加息 25 个基点到 3.0%，并暗示还会再加",
+      "summary": "新西兰联储周三一致决定把官方现金利率上调 25 个基点至 3.0%，符合多数经济学家预期，并把利率峰值预测从 3.2% 上调到 3.5%。央行预计通胀在第四季度见顶约 4.3%，主要受中东危机推高油价影响。新西兰元涨约 0.4% 至 0.5434 美元；美联储今晚也被普遍预期加息 25 个基点。",
+      "sources": [
+        [
+          "Investing.com（路透）：New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes",
+          "https://www.investing.com/news/economy-news/new-zealand-central-bank-raises-cash-rate-25-basis-points-to-30-flags-further-hikes-5075180"
+        ]
+      ]
+    },
+    {
+      "id": "china-cpi-ppi-nov-20261209",
+      "time": "2026-12-09T11:31:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "中国 11 月 CPI 同比涨 0.6% 符合预期，PPI 涨幅回落到 5.3%",
+      "summary": "中国国家统计局公布，11 月 CPI 同比上涨 0.6%（10 月 0.7%），环比下降 0.2%，核心 CPI 持平在 0.8%。PPI 同比上涨 5.3%，比上月回落 0.4 个百分点，环比下降 0.3%，主要因为有色金属和原油价格回落。值得注意的是数据存储设备价格同比大涨 40.3%，电脑涨 22.9%，反映存储芯片涨价已传导到终端。",
+      "sources": [
+        [
+          "长桥/华尔街见闻：中国 11 月 CPI 同比 0.6%，PPI 同比 5.3%",
+          "https://longbridge.com/en/news/308140507"
+        ],
+        [
+          "Finwire：China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)",
+          "https://finwire.io/news/stock-markets-news/china-november-cpi-06-yy-expected-06-prior-07"
+        ]
+      ]
+    },
+    {
+      "id": "bitcoin-47k-gamestop-sells-20261209",
+      "time": "2026-12-09T13:14:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "GME"
+      ],
+      "title": "比特币在美联储决议前企稳约 4.72 万美元，GameStop 披露已卖出全部比特币",
+      "summary": "截至布里斯班时间中午前后，比特币小涨 0.8% 到约 47,199 美元，以太坊跌 1.8% 到约 1,413 美元，市场等待周三美联储议息结果。GameStop 披露上一季度卖出 3,858 枚比特币、回笼约 3.29 亿美元，另有约 864 枚用于交割看涨期权，已清空持币。",
+      "sources": [
+        [
+          "Investing.com：Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+          "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286"
+        ]
+      ]
     }
   ]
 }
