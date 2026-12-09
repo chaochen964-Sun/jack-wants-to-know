@@ -1,0 +1,317 @@
+{
+  "session": "2026-12-07",
+  "overview": {
+    "asOf": "2026-12-07",
+    "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+    "groups": [
+      {
+        "id": "equities",
+        "title": "股市",
+        "items": [
+          {
+            "name": "标普 500",
+            "value": "7,222.54",
+            "change": "−1.02%",
+            "asOf": "2026-12-07",
+            "why": "芯片股领跌：英伟达推迟季报、披露内控问题，特斯拉与 SpaceX 合并谈判破裂单日跌超一成。",
+            "source": "Yahoo Finance 收盘直播",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+            "articles": [
+              "nvidia-10q-2026-12-05"
+            ]
+          },
+          {
+            "name": "纳斯达克综合指数",
+            "value": "23,826.04",
+            "change": "−1.49%",
+            "asOf": "2026-12-07",
+            "why": "科技权重高。Yahoo Finance 追踪的 62 只芯片股里 60 只下跌，英伟达跌 5.72%。",
+            "source": "Yahoo Finance 收盘直播",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html",
+            "articles": [
+              "nvidia-10q-2026-12-05"
+            ]
+          },
+          {
+            "name": "道琼斯工业指数",
+            "value": "50,420.61",
+            "change": "−0.67%",
+            "asOf": "2026-12-07",
+            "why": "跌幅小于纳指，传统行业受科技股抛售的影响较轻。",
+            "source": "Yahoo Finance 收盘直播",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+          },
+          {
+            "name": "费城半导体指数 SOX",
+            "value": "未查到收盘点位",
+            "change": "−3.96%",
+            "asOf": "2026-12-07",
+            "why": "芯片股全面下跌：伯恩斯坦下调美光评级、称存储芯片价格接近见顶，加上英伟达推迟季报，存储和 AI 芯片一起被卖。",
+            "source": "NewsPim 全球市场报告（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/4E172845630B16DF2D045BFE8968D97B"
+          }
+        ]
+      },
+      {
+        "id": "rates",
+        "title": "利率",
+        "items": [
+          {
+            "name": "美国 10 年期国债收益率",
+            "value": "约 5.00%",
+            "asOf": "2026-12-07",
+            "why": "基本没动，仍在 5% 附近。市场已几乎完全押注美联储本周三加息 25 个基点，高利率继续压着高估值科技股。",
+            "source": "InfoQuanta 隔夜市场报告（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/1844C611D459C70A4C304D7A034CED23",
+            "change": "约 −1 个基点"
+          }
+        ]
+      },
+      {
+        "id": "fx",
+        "title": "汇率",
+        "items": [
+          {
+            "name": "澳元兑美元 AUD/USD",
+            "value": "约 0.6580",
+            "change": "+0.12%",
+            "asOf": "2026-12-07",
+            "why": "美元走软，澳元小涨，但仍在一年低点附近。澳洲储备银行周二按兵不动，澳元随后又走弱。",
+            "source": "FXStreet（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/75B6B3E0FE36FB11EE7D0ACF8BA08E54"
+          }
+        ]
+      },
+      {
+        "id": "commodities",
+        "title": "大宗商品",
+        "items": [
+          {
+            "name": "布伦特原油",
+            "value": "89.89 美元/桶",
+            "change": "−1.90%",
+            "asOf": "2026-12-07",
+            "why": "2 月布伦特合约结算价。市场担心全球原油供应过剩，油价连续走低。",
+            "source": "TradingKey 收盘回顾（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/7D53775D5735BC74A76EB392FB03BA1D"
+          },
+          {
+            "name": "黄金",
+            "value": "约 3,780–3,806 美元/盎司",
+            "asOf": "2026-12-07",
+            "why": "COMEX 期货涨约 0.6% 到 3,805.7 美元；现货报约 3,780 美元。从近期低点继续回升，市场在等美联储决议。",
+            "source": "InfoQuanta 隔夜市场报告（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/1844C611D459C70A4C304D7A034CED23",
+            "change": "期货约 +0.6%"
+          }
+        ]
+      },
+      {
+        "id": "crypto",
+        "title": "加密货币",
+        "items": [
+          {
+            "name": "比特币 BTC",
+            "value": "约 47,200–48,000 美元",
+            "change": "约 +3.6%",
+            "asOf": "2026-12-07",
+            "why": "周末一度跌破 4.2 万美元后反弹，带动 Coinbase 等加密股上涨。比特币 24 小时交易，各家快照时点不同。",
+            "source": "BabyPips 市场回顾（经 Bigdata.com）",
+            "url": "https://app.bigdata.com/documents/BDAA864DBD31B84FB47C51803946B670"
+          }
+        ]
+      }
+    ]
+  },
+  "movers": {
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "boards": [
+      {
+        "id": "us",
+        "title": "美股 · 标普 500",
+        "universe": "标普 500 成分股",
+        "session": "2026-12-07",
+        "sessionLabel": "美东周一收盘，即布里斯班周二早上",
+        "index": "标普 500 当天 −1.02%",
+        "summary": "AI 分析：半导体和 AI 板块是当天的重灾区。伯恩斯坦下调美光评级、认为存储芯片价格 6 到 12 个月内见顶，闪迪大跌 11%、美光跌 6.7%，费城半导体指数跌 3.96%；英伟达推迟季报连跌第四天，摩根大通又说 AI 资本开支接近顶点、下调 GE Vernova。上涨的多是和 AI 订单关系不大的公司：有分拆或经营利好的个股，以及随比特币反弹的 Coinbase。",
+        "source": "路透社收盘报道（MarketScreener 页面涨跌榜）",
+        "url": "https://www.marketscreener.com/news/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles-ce7851d3dc8df422",
+        "gainers": [
+          {
+            "symbol": "IP",
+            "name": "International Paper 国际纸业",
+            "kind": "公司",
+            "change": "+9.49%",
+            "about": "美国最大的纸包装公司之一，主要做瓦楞纸箱和包装纸板。",
+            "why": "当天完成了把欧洲包装业务 DS Smith 分拆、在伦敦单独上市。分拆当天股价的涨跌幅计算受除权方式影响，不同数据源差别很大（有的盘中显示下跌），这个数字最好对照公司公告理解，不代表股东真的多赚了这么多。",
+            "sources": [
+              [
+                "Packaging Insights：DS Smith 12 月 7 日分拆上市",
+                "https://www.packaginginsights.com/news/ds-smith-london-stock-exchange-spinoff.html"
+              ],
+              [
+                "彭博 Stock Movers 收盘播报（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/9763F906A7F750A778D1444606FBDAE1"
+              ]
+            ]
+          },
+          {
+            "symbol": "COIN",
+            "name": "Coinbase",
+            "kind": "公司",
+            "change": "+7.92%",
+            "about": "美国最大的加密货币交易平台，收入主要来自交易手续费、托管和稳定币利息。",
+            "why": "比特币周末跌破 4.2 万美元后反弹，周一涨了 3% 到 4%，加密相关股票一起回升。Coinbase 的收入和加密交易活跃度直接挂钩，所以涨得比币价多。",
+            "sources": [
+              [
+                "Benzinga：加密市场回升带动 Coinbase（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/234409C084F720F35A67F506DBB80484"
+              ]
+            ],
+            "themes": [
+              "crypto-deleveraging"
+            ]
+          },
+          {
+            "symbol": "CHTR",
+            "name": "Charter 特许通讯",
+            "kind": "公司",
+            "change": "+6.47%",
+            "about": "美国第二大有线电视和宽带公司，品牌叫 Spectrum，今年 8 月完成收购 Cox。",
+            "why": "CEO 在瑞银媒体通讯大会上说暂时没看到 SpaceX 星链带来「实质影响」，并强调收购 Cox 后约 30 亿美元的协同和降本，2027 年起资本开支下降、自由现金流会明显增加。",
+            "sources": [
+              [
+                "Yahoo Finance：Charter 收盘涨超 6%（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/3BD2C0C81657B2A91A2ED1E52691AF65"
+              ]
+            ]
+          },
+          {
+            "symbol": "DASH",
+            "name": "DoorDash",
+            "kind": "公司",
+            "change": "+5.37%",
+            "about": "美国最大的外卖和即时配送平台，也做商超和零售配送。",
+            "why": "宣布扩大和谷歌母公司 Alphabet 旗下无人机配送公司 Wing 的合作，把无人机送餐、送杂货扩展到休斯敦、底特律、凤凰城、费城等更多城市。它和 AI 芯片订单无关，也吸引了从科技股流出的资金。",
+            "sources": [
+              [
+                "彭博 Stock Movers 收盘播报（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/9763F906A7F750A778D1444606FBDAE1"
+              ]
+            ]
+          },
+          {
+            "symbol": "DXCM",
+            "name": "DexCom 德康医疗",
+            "kind": "公司",
+            "change": "+5.12%",
+            "about": "美国医疗器械公司，做连续血糖监测仪（贴在皮肤上的小传感器），主要给糖尿病患者用。",
+            "why": "没有查到公司自身的消息。12 月 3 日美国联邦医保（Medicare）的覆盖草案比预期严格，它当天大跌约 15%；AI 推测周一的上涨主要是跌多之后的反弹，加上医疗股在科技股大跌时偏防御。",
+            "sources": [
+              [
+                "Medical Daily：Medicare 血糖仪草案与 12 月 3 日股价下跌（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/11C27796EC26D57D9B2C5E8F8E45414E"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "SNDK",
+            "name": "Sandisk 闪迪",
+            "kind": "公司",
+            "change": "−11.35%",
+            "about": "美国闪存公司（NAND），做固态硬盘和存储卡，AI 数据中心是它近期最大的增长来源。",
+            "why": "伯恩斯坦把同行美光降级，认为 NAND 闪存价格约 6 个月后见顶、DRAM 约 12 个月后见顶。闪迪是纯闪存公司，过去一年的增长主要靠涨价，所以对「价格见顶」最敏感；高盛也把它的目标价从 250 美元降到 180 美元。",
+            "sources": [
+              [
+                "ABCMoney：闪迪因美光降级大跌（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/6E254917D156117E74CEE5970B83BBB9"
+              ],
+              [
+                "TIKR：伯恩斯坦为何放弃美光（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/E48A2E44756AD2E52A83099E1EBFD277"
+              ]
+            ],
+            "themes": [
+              "ai-infrastructure"
+            ]
+          },
+          {
+            "symbol": "TSLA",
+            "name": "Tesla 特斯拉",
+            "kind": "公司",
+            "change": "−10.36%",
+            "about": "美国电动车公司，也做储能电池、自动驾驶和人形机器人。",
+            "why": "特斯拉在提交给美国证监会的文件里说，和 SpaceX 的合并谈判因估值等条件谈不拢而终止，双方的特别委员会都已解散。市场原本期待两家马斯克公司合并，期望落空后大跌；SpaceX 也跌了 2.9%。",
+            "sources": [
+              [
+                "MT Newswires 收盘报道（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/71780FF22241CC0D0FD0B8084918579C"
+              ],
+              [
+                "Yahoo Finance 收盘直播",
+                "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "CRWD",
+            "name": "CrowdStrike 众击",
+            "kind": "公司",
+            "change": "−8.17%",
+            "about": "美国网络安全公司，主要卖保护电脑和服务器的终端安全软件，按订阅收费。",
+            "why": "上周网络安全股因「AI 和量子计算威胁现有加密」的警告大涨，周一集体回吐，投资者怀疑这些担忧能否很快变成企业订单。CrowdStrike 近期宣布全股票收购 Zscaler，股本摊薄的顾虑也还在。当天分析师其实上调了它的目标价。",
+            "sources": [
+              [
+                "Benzinga：CrowdStrike 周一为何下跌（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/4C56BBF8F975CD0D41C27AC142593141"
+              ]
+            ],
+            "themes": [
+              "post-quantum"
+            ]
+          },
+          {
+            "symbol": "GEV",
+            "name": "GE Vernova",
+            "kind": "公司",
+            "change": "−6.85%",
+            "about": "美国发电设备公司，做燃气轮机、风电和电网设备，是 AI 数据中心用电的主要供应商之一。",
+            "why": "摩根大通把评级从「增持」降到「中性」，目标价从 1,000 美元降到 950 美元，理由是前十大 AI 资本开支公司里有三家暗示两年内开支见顶，发电设备订单可能已在高点、之后几年下降。",
+            "sources": [
+              [
+                "Nasdaq（Motley Fool）：GE Vernova 周一为何大跌（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/E26F9BA0921BD91976C2D98772298BE2"
+              ]
+            ],
+            "themes": [
+              "ai-power"
+            ]
+          },
+          {
+            "symbol": "MU",
+            "name": "Micron 美光",
+            "kind": "公司",
+            "change": "−6.73%",
+            "about": "美国最大的存储芯片公司，做 DRAM 内存、HBM 高带宽内存（AI 芯片要用）和闪存。",
+            "why": "伯恩斯坦分析师把美光从「跑赢大盘」降到「与大盘持平」，目标价从 1,300 美元降到 760 美元，认为内存价格将在 6 到 12 个月内见顶、2028 年回落到正常水平。美光今年涨幅很大，评级下调后获利了结明显。它 12 月 17 日（美东）发财报。",
+            "sources": [
+              [
+                "TIKR：伯恩斯坦为何放弃美光（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/E48A2E44756AD2E52A83099E1EBFD277"
+              ],
+              [
+                "智通财经：存储周期见顶论（经 Bigdata.com）",
+                "https://app.bigdata.com/documents/4F42AEA9B0A1DF84EA91E2CDCA9E3A8A"
+              ]
+            ],
+            "themes": [
+              "ai-infrastructure"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

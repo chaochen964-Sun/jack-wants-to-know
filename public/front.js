@@ -40,6 +40,23 @@ function line(i, esc, withSummary = false) {
     "<h3>" + esc(i.title) + "</h3>" + (withSummary ? "<p>" + esc(i.summary) + "</p>" : "") + "</a>";
 }
 
+// 按布里斯班日期分组，往日的新闻一直保留在下面。
+const dayOf = (time) => time.length === 10 ? time : brisbaneDay(new Date(time));
+export function dayHeading(d, today) {
+  const t = new Date(d + "T12:00:00+10:00");
+  const label = (t.getUTCMonth() + 1) + "月" + t.getUTCDate() + "日 周" + "日一二三四五六"[t.getUTCDay()];
+  return d === today ? "今天 · " + label : label;
+}
+function byDay(list, esc, today) {
+  let last = "";
+  return list.map((i) => {
+    const d = dayOf(i.time);
+    const head = d !== last ? '<h2 class="np-day">' + esc(dayHeading(d, today)) + "</h2>" : "";
+    last = d;
+    return head + line(i, esc, true);
+  }).join("");
+}
+
 export function sectorHtml(id, esc, now = new Date()) {
   if (!sectorName[id]) id = "ai";
   const all = feed();
@@ -52,7 +69,7 @@ export function sectorHtml(id, esc, now = new Date()) {
       const n = all.filter((i) => i.sector === s).length;
       return '<a href="#sector/' + esc(s) + '"' + (s === id ? ' aria-current="page"' : "") + ">" + esc(t).replace("与", '<span class="np-tab-and">与</span>') + (n ? "<small>" + n + "</small>" : "") + "</a>";
     }).join("") + "</nav>" +
-    '<section class="np-list">' + (list.length ? list.map((i) => line(i, esc, true)).join("") : '<p class="pale np-empty">这个板块最近没有新消息。</p>') + "</section>" +
+    '<section class="np-list">' + (list.length ? byDay(list, esc, brisbaneDay(now)) : '<p class="pale np-empty">这个板块最近没有新消息。</p>') + "</section>" +
     '<p class="pale np-foot">只整理公开报道，不构成投资建议。</p></div>';
 }
 

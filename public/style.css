@@ -1217,3 +1217,6 @@ dialog::backdrop {
 .np-item p { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
 .np-empty { margin: 18px 0; }
 .np-foot { text-align: center; margin-top: 18px; }
+/* 今日新闻按日期分组，往日的新闻留在下面 */
+.np-day { margin: 22px 0 4px; padding-bottom: 4px; font-size: 14px; letter-spacing: .04em; color: var(--muted); border-bottom: 1px solid var(--line); }
+.np-list > .np-day:first-child { margin-top: 8px; }

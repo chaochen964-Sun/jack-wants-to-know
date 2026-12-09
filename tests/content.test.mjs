@@ -65,3 +65,40 @@ test("每日涨跌榜：校验格式，渲染涨跌两栏、公司介绍和 AI �
   assert.doesNotMatch(m.moversHtml(evil, esc), /<img/);
   assert.ok(m.pages.some(([id]) => id === "movers"));
 });
+
+test("往日记录：当前总览和涨跌榜必须存进 history，旧日子保留并可切换", async () => {
+  const { currentSession, archive } = await import("../scripts/build-content.mjs");
+  const good = loadContent();
+  const session = currentSession(good);
+  assert.ok(good.history.some((h) => h.session === session), "当天的往日记录存在");
+  assert.ok(good.history.length >= 3, "保留了以前的交易日");
+  let c = structuredClone(good); c.history = c.history.filter((h) => h.session !== session);
+  assert.throws(() => validate(c), /没有存当前的市场总览/);
+  c = structuredClone(good); c.movers.boards[0].summary += "（改过）";
+  assert.throws(() => validate(c), /没有存当前的市场总览/);
+  assert.doesNotThrow(() => validate({ ...archive(c), history: archive(c).history }));
+  c = structuredClone(good); c.movers.boards[0].session = "2099-01-02";
+  const next = archive(c);
+  assert.equal(next.history[0].session, "2099-01-02");
+  assert.equal(next.history.length, good.history.length + 1, "新的一天不覆盖旧的");
+
+  const m = await import("../public/insights.js");
+  const data = await import("../public/insights-data.js");
+  const hist = await import("../public/market-history.js");
+  assert.deepEqual(data.historyDays, hist.days.map((d) => d.session));
+  const esc = (s) => String(s ?? "");
+  const nav = m.daysHtml("movers", ["2026-12-08", "2026-12-07"], "2026-12-07", esc);
+  assert.match(nav, /href="#movers"[^>]*>12月8日 最新/);
+  assert.match(nav, /href="#movers\/2026-12-07" aria-current="true">12月7日</);
+  assert.equal(m.daysHtml("movers", ["2026-12-08"], "2026-12-08", esc), "");
+});
+
+test("今日新闻按布里斯班日期分组，往日新闻留在下面", async () => {
+  const { sectorHtml, dayHeading } = await import("../public/front.js");
+  const esc = (s) => String(s ?? "");
+  assert.equal(dayHeading("2026-12-09", "2026-12-09"), "今天 · 12月9日 周三");
+  assert.equal(dayHeading("2026-12-08", "2026-12-09"), "12月8日 周二");
+  const html = sectorHtml("ai", esc, new Date("2026-12-09T03:00:00Z"));
+  const today = html.indexOf("今天 · 12月9日"), before = html.indexOf(">12月8日 周二<");
+  assert.ok(today > 0 && before > today, "今天在上，前一天在下");
+});

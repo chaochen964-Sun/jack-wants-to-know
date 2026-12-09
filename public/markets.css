@@ -317,3 +317,9 @@
   background: var(--ink); color: #fff; font-size: .85rem; line-height: 1.45; padding: .5rem .6rem; border-radius: 6px; font-weight: 400;
 }
 @media (max-width: 640px) { .in-event { grid-template-columns: 1fr; gap: .25rem; } }
+/* 往日记录：按美股交易日翻看以前的市场总览和涨跌榜，日子多了横向滑动 */
+.in-days { flex-wrap: nowrap; overflow-x: auto; align-items: center; padding-bottom: .25rem; -webkit-overflow-scrolling: touch; }
+.in-days a { white-space: nowrap; font-size: .9rem; }
+.in-days-label { white-space: nowrap; font-size: .85rem; color: var(--muted, #666); }
+.in-past-note { background: #fff7e0; padding: .5rem .75rem; border-radius: 6px; }
+.in-past-note a { margin-left: .5rem; }

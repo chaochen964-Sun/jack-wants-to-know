@@ -1,5 +1,5 @@
 // 「看懂市场」：市场总览、每日涨跌榜、事件日历。主题地图和术语词典的页面已下线，函数留着以便恢复；术语提示仍用于正文。内容来自 content/markets，由 npm run content 生成。
-import { overview, calendar, themes, glossary, movers } from "./insights-data.js";
+import { overview, calendar, themes, glossary, movers, historyDays } from "./insights-data.js";
 import { editorial } from "./editorial.js";
 
 export const pages = [
@@ -129,20 +129,45 @@ export function gloss(text, esc, seen = new Set(), terms = glossary.terms) {
   return html.replace(/\u0000(\d+)\u0000/g, (_, i) => slots[Number(i)]);
 }
 
+const isDay = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s);
+// 「12月8日 周二」：美股交易日（美东日期）。
+export function dayLabel(d) {
+  const t = new Date(d + "T12:00:00Z");
+  return (t.getUTCMonth() + 1) + "月" + t.getUTCDate() + "日 " + "周" + "日一二三四五六"[t.getUTCDay()];
+}
+// 往日记录：每个美股交易日一份，最新的那天就是当前页面。
+export function daysHtml(page, days, shown, esc) {
+  if (days.length < 2) return "";
+  return '<nav class="in-chips in-days" aria-label="往日记录"><span class="in-days-label">往日记录</span>' + days.map((d, i) =>
+    '<a href="#' + page + (i ? "/" + esc(d) : "") + '"' + (d === shown ? ' aria-current="true"' : "") + ">" + esc(dayLabel(d).split(" ")[0]) + (i ? "" : " 最新") + "</a>").join("") + "</nav>";
+}
+
 export async function renderInsights(root, ctx, page, sub = "") {
   const lessonTitles = {};
   const esc = ctx.esc;
+  // #markets/2026-12-07、#movers/2026-12-07 看往日；#movers/us 仍是跳到某个市场的板块。
+  const latest = historyDays[0];
+  let day = page !== "calendar" && isDay(sub) && sub !== latest ? sub : "";
+  let data = { overview, movers };
+  if (day) {
+    const past = (await import("./market-history.js")).days.find((d) => d.session === day);
+    if (past) data = past;
+    else day = "";
+  }
+  if (isDay(sub)) sub = "";
   const tabs = page === "calendar" ? "" : '<nav class="in-tabs" aria-label="市场">' + pages.map(([id, label]) =>
-    '<a href="#' + id + '"' + (id === page ? ' aria-current="page"' : "") + ">" + label + "</a>").join("") + "</nav>";
+    '<a href="#' + id + (day ? "/" + esc(day) : "") + '"' + (id === page ? ' aria-current="page"' : "") + ">" + label + "</a>").join("") + "</nav>";
+  const days = page === "calendar" ? "" : daysHtml(page, historyDays, day || latest, esc) +
+    (day ? '<p class="in-note in-past-note">你在看 ' + esc(dayLabel(day)) + " 收盘后的记录。<a href=\"#" + page + "\">回到最新</a></p>" : "");
   const intro = {
     markets: ["市场总览", "股、债、汇、商品、加密货币各看一眼：数值是多少，为什么动。"],
     movers: ["每日涨跌榜", "每个交易日涨得最多、跌得最多的 5 家公司或基金：它们是做什么的，AI 分析为什么会这样。"],
     calendar: ["事件日历", "未来几天会影响市场的会议、数据和公司事件，时间已换算成布里斯班时间。"],
   }[page];
-  const body = page === "markets" ? overviewHtml(overview, lessonTitles, esc)
-    : page === "movers" ? moversHtml(movers, esc, sub)
+  const body = page === "markets" ? overviewHtml(data.overview, lessonTitles, esc)
+    : page === "movers" ? moversHtml(data.movers, esc, sub)
     : calendarHtml(calendar, lessonTitles, esc);
   root.innerHTML = '<div class="insights"><header class="page-head"><div><h1>' + intro[0] + '</h1><p class="muted">' + intro[1] +
-    "</p></div></header>" + tabs + body + '<p class="pale in-foot">只整理公开资料，不构成投资建议。</p></div>';
+    "</p></div></header>" + tabs + days + body + '<p class="pale in-foot">只整理公开资料，不构成投资建议。</p></div>';
   if (page === "movers" && sub) root.querySelector("#movers-" + CSS.escape(sub))?.scrollIntoView({ block: "start" });
 }
