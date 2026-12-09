@@ -30,6 +30,10 @@ export function parseChart(json, item, now = Date.now()) {
   (r.timestamp || []).forEach((ts, i) => {
     const bar = [localDay(ts, m.gmtoffset || 0), round(q.open?.[i]), round(q.high?.[i]), round(q.low?.[i]), round(q.close?.[i]), q.volume?.[i] ?? null];
     if (bar.slice(1, 5).every(Number.isFinite)) {
+      // Yahoo 偶尔给出最高价低于开/收盘、或最低价高于开/收盘的坏数据（2026-12-09 的 NRG），
+      // 会让整次更新被校验拦下。把最高/最低补成至少包住开盘和收盘。
+      bar[2] = Math.max(bar[2], bar[1], bar[4]);
+      bar[3] = Math.min(bar[3], bar[1], bar[4]);
       if (bars.at(-1)?.[0] === bar[0]) bars[bars.length - 1] = bar;
       else bars.push(bar);
     }

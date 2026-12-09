@@ -40,6 +40,9 @@ test("Yahoo 日线解析：未收盘的当天不算，代码换算正确", () =>
   const after = parseChart(json, { symbol: "X", name: "X" }, (day("2026-12-09") + 30000) * 1000);
   assert.deepEqual(after.bars.at(-1), ["2026-12-09", 2, 3, 1, 2.5, 20]);
   assert.deepEqual(JSON.parse(format(after)), after);
+  const bad = structuredClone(json);
+  Object.assign(bad.chart.result[0].indicators.quote[0], { high: [1.2, 3], low: [1.4, 1] });
+  assert.deepEqual(parseChart(bad, { symbol: "X", name: "X" }, (day("2026-12-09") + 30000) * 1000).bars[0].slice(1, 5), [1, 1.5, 1, 1.5]);
   assert.equal(tradingViewSymbol({ symbol: "NVDA" }, { exchangeCode: "NMS" }), "NASDAQ:NVDA");
   assert.equal(tradingViewSymbol({ symbol: "BHP", market: "ASX" }), "ASX:BHP");
 });
