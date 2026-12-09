@@ -418,6 +418,28 @@
           "https://www.investing.com/news/transcripts/earnings-call-transcript-navan-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5075009"
         ]
       ]
+    },
+    {
+      "id": "asia-chips-open-lower-2026-12-09",
+      "time": "2026-12-09T10:03:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "SNDK"
+      ],
+      "title": "亚洲芯片股没跟美股反弹：韩国综指早盘跌约 1.6%，三星、SK 海力士跌逾 2%",
+      "summary": "周三早盘韩国综指低开 1.63% 至 5241 点左右，日经 225 早盘跌约 1.4% 至约 59165 点。三星电子跌约 2.3%、SK 海力士跌约 2.1%、铠侠跌约 3.4%、软银跌约 2.4%。报道称隔夜美股主要靠软件股上涨，芯片股没有回升，加上市场等待美联储议息和英伟达延迟的季报，亚洲科技股承压。",
+      "sources": [
+        [
+          "TradingKey",
+          "https://www.tradingkey.com/analysis/stocks/more/262340597-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+        ],
+        [
+          "PiQ Markets",
+          "https://piqmarkets.com/story/kospi-opens-1-63-lower-as-traders-await-nvidia-results-and-fed-decision"
+        ]
+      ]
     }
   ]
 }
