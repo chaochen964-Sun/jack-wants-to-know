@@ -1,0 +1,27 @@
+{
+  "symbol": "TSLA",
+  "updated": "2026-12-10",
+  "about": "特斯拉是全球最大的电动车公司之一，总部在德州奥斯汀。收入大部分来自汽车业务：卖电动车（Model 3/Y/S/X、Cybertruck、Semi 卡车）、碳积分、二手车、保险和超级充电服务。第二块是能源业务，卖 Megapack 储能电池和太阳能系统给家庭、企业和电力公司。公司还在投入自动驾驶出租车（Robotaxi/Cybercab）和 Optimus 人形机器人，市场主要在美国、中国和欧洲。",
+  "facts": [
+    ["市值", "约 1.38 万亿美元（12月9日）"],
+    ["CEO", "埃隆·马斯克"],
+    ["员工", "约 13.5 万人"],
+    ["上市", "2010 年 6 月，纳斯达克"],
+    ["行业", "汽车制造、储能"],
+    ["Beta", "1.71"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-21", "text": "2026 年第三季度：每股收益 0.48 美元，高于预期的 0.45 美元（超 7.0%）；营收 280.5 亿美元，与预期的 280.6 亿美元基本持平。" },
+    "next": { "date": "2027-01-27", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-12-07", "title": "8-K 公告：与 SpaceX 的合并谈判因估值谈不拢终止，当天股价跌超 10%", "url": "https://app.bigdata.com/documents/1702B83FA4A53F780118D93C752507CA?cnum=1" },
+    { "date": "2026-10-21", "title": "三季报称 Optimus 机器人在弗里蒙特量产线开始生产，Semi 卡车在内华达投产", "url": "https://app.bigdata.com/documents/025AC5F403F4FE66286B3247479E22BA?cnum=439" },
+    { "date": "2026-10-19", "title": "股东大会委托书回顾：Cybercab 无方向盘自动驾驶车 9 月投入 Robotaxi 车队，10 月发布新一代 Roadster", "url": "https://app.bigdata.com/documents/0BC22905FEE74074F854C4C9456F0140?cnum=15" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/tesla-inc_3706"],
+    ["特斯拉投资者关系", "https://ir.tesla.com"]
+  ]
+}

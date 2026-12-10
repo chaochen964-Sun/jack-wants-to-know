@@ -1,0 +1,28 @@
+{
+  "symbol": "MSFT",
+  "updated": "2026-12-10",
+  "about": "微软是全球最大的软件公司之一，总部在华盛顿州雷德蒙德。业务分三块：生产力与业务流程（Office 365、Teams、LinkedIn、Dynamics 365、Copilot），智能云（Azure 云计算、服务器软件、GitHub），个人计算（Windows、Surface、Xbox 游戏和必应搜索广告）。增长主要靠 Azure 和 AI 服务，客户以全球企业和政府为主，也有大量个人用户。",
+  "facts": [
+    ["市值", "约 3.40 万亿美元（12月9日）"],
+    ["CEO", "萨提亚·纳德拉（Satya Nadella）"],
+    ["员工", "约 22.3 万人"],
+    ["上市", "1986 年 3 月，纳斯达克"],
+    ["行业", "软件、云计算"],
+    ["Beta", "1.06（波动和大盘差不多）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-28", "text": "2027 财年第一季度：每股收益 4.89 美元，高于预期的 4.72 美元（超 3.6%）；营收 922.8 亿美元，高于预期的 906.2 亿美元（超 1.8%）。Azure 收入同比增长 48%。" },
+    "next": { "date": "2027-01-27", "confirmed": false, "text": "2027 财年第二季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "股价跌约 4%：报道称美国官员审查大型云服务商是否让中国实体获得先进 AI 算力", "url": "https://app.bigdata.com/documents/33915E448A2C3D23703875C029A877AF?cnum=1" },
+    { "date": "2026-12-08", "title": "欧盟把 Azure 和 AWS 纳入《数字市场法》更严格的监管，微软表示反对", "url": "https://app.bigdata.com/documents/CA6CD17BD9CC36BF00960DF40DBC9437?cnum=1" },
+    { "date": "2026-12-02", "title": "Snowflake 扩大与微软合作，承诺约五年内在 Azure 上花费数十亿美元", "url": "https://app.bigdata.com/documents/1458CDF07DFD93E96BD1F007B78F22FA?cnum=1" },
+    { "date": "2026-12-08", "title": "微软总裁史密斯警告 AI 失控风险，呼吁国会在 2027 年上半年通过 AI 安全立法", "url": "https://app.bigdata.com/documents/E3B8E06FA8460A0A50CE906F1F7BE983?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/microsoft-corporation_4417"],
+    ["微软投资者关系", "https://www.microsoft.com/en-us/investor"]
+  ]
+}

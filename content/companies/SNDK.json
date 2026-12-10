@@ -1,0 +1,28 @@
+{
+  "symbol": "SNDK",
+  "updated": "2026-12-10",
+  "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。产品包括数据中心和电脑用的固态硬盘（SSD）、手机等设备里的嵌入式存储、存储卡和 U 盘，以及闪存晶圆和颗粒。收入来自数据中心、电脑厂商、手机厂商和零售消费者，近一年 AI 数据中心需求带动数据中心业务快速增长，并与多家美国云服务商签了带价格下限的长期协议。",
+  "facts": [
+    ["市值", "约 1063 亿美元（12月9日）"],
+    ["董事长兼 CEO", "大卫·戈克勒（David Goeckeler）"],
+    ["员工", "约 1.1 万人"],
+    ["上市", "2025 年 2 月分拆后在纳斯达克重新上市"],
+    ["行业", "存储芯片（NAND 闪存）"],
+    ["Beta", "5.65（上市时间短、波动极大，仅供参考）"],
+    ["拆股", "2026 年 11 月 20 日起 1 拆 8"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-29", "text": "2027 财年第一季度（拆股前口径）：每股收益 6.19 美元，高于预期的 5.83 美元（超 6.2%）；营收 110.3 亿美元，高于预期的 107.2 亿美元（超 2.9%）。" },
+    "next": { "date": "2027-01-28", "confirmed": false, "text": "2027 财年第二季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-10-29", "title": "公布季报同时宣布 1 拆 8 拆股，11 月 20 日起按拆股后价格交易", "url": "https://app.bigdata.com/documents/75BD697F886CFD768389D87E04B96741?cnum=8" },
+    { "date": "2026-11-19", "title": "CEO 称数据中心业务同比增长 1700%，已与 8 家客户签新协议（含 3 家美国云服务商）", "url": "https://app.bigdata.com/documents/6D2665433D3F57A2BF18C691C565FC96?cnum=1" },
+    { "date": "2026-10-13", "title": "推出 Guardian 系列高耐久存储卡，用于行车记录仪和家用监控", "url": "https://app.bigdata.com/documents/44BB7BE7F9FAD165219342FF504EEC3B?cnum=20" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/sandisk-corporation_20214"],
+    ["闪迪投资者关系", "https://investor.sandisk.com"]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "symbol": "META",
+  "updated": "2026-12-10",
+  "about": "Meta（原 Facebook）是全球最大的社交媒体公司，总部在加州门洛帕克。核心业务「应用家族」包括 Facebook、Instagram、Messenger 和 WhatsApp，收入几乎全部来自这些平台上的广告，客户是全球大大小小的广告主。另一块 Reality Labs 做 VR/AR 头显和智能眼镜，目前仍在亏损。公司近年大力投入 AI，推出了 AI 助手 Muse，并在美国多地建大型数据中心。",
+  "facts": [
+    ["市值", "约 1.66 万亿美元（12月9日）"],
+    ["CEO", "马克·扎克伯格"],
+    ["员工", "约 6.7 万人"],
+    ["上市", "2012 年 5 月，纳斯达克"],
+    ["行业", "互联网内容与社交媒体"],
+    ["Beta", "1.26"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-21", "text": "2026 年第三季度：每股收益 7.40 美元，高于预期的 6.54 美元（超 13.1%）；营收 646.0 亿美元，高于预期的 633.4 亿美元（超 2.0%）。" },
+    "next": { "date": "2027-01-27", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "英国竞争与市场管理局调查 Meta 是否在 WhatsApp 上排挤竞争对手的 AI 助手，并考虑临时措施", "url": "https://app.bigdata.com/documents/F279FB4426E325873EBE2789D988DDFD?cnum=1" },
+    { "date": "2026-12-09", "title": "欧盟普通法院驳回 Meta 诉讼，维持对旧版定向广告数据使用方式的禁令", "url": "https://app.bigdata.com/documents/403CD6EFA8477CA3FD7CA78AA525DBF2?cnum=1" },
+    { "date": "2026-12-08", "title": "据《纽约时报》，Meta 终止与地方官员就数据中心项目签的保密协议", "url": "https://app.bigdata.com/documents/8629B309DA6997BD6D1DC8FC386557B4?cnum=1" },
+    { "date": "2026-12-06", "title": "欧盟委员会初步认定 Meta 未有效拦截 Facebook、Instagram 上的诈骗广告，最高可罚全球营收 6%", "url": "https://app.bigdata.com/documents/6730E4280545CEBA96B18582D48B3B99?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/meta-platforms-inc_4109"],
+    ["Meta 投资者关系", "https://investor.atmeta.com"]
+  ]
+}

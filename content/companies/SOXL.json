@@ -1,0 +1,19 @@
+{
+  "symbol": "SOXL",
+  "updated": "2026-12-10",
+  "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index，覆盖英伟达、博通、AMD、美光等美国上市芯片公司）当日涨幅的三倍，通过掉期合约和直接持股实现。板块涨 1%，它大约涨 3%；跌的时候也放大三倍。因为每天重新平衡，波动大的行情里会有明显损耗，只适合短线交易，不适合长期持有。",
+  "facts": [
+    ["发行商", "Direxion"],
+    ["跟踪指数", "ICE 半导体指数（NYSE Semiconductor Index）"],
+    ["杠杆", "3 倍做多（每日）"],
+    ["费率", "0.91%"],
+    ["规模", "约 132 亿美元（12月10日数据）"],
+    ["成立", "2010 年 3 月"],
+    ["最近一年", "约 -25%（截至 12月9日）"]
+  ],
+  "events": [],
+  "sources": [
+    ["Bigdata.com ETF 资料（FMP）", "https://bigdata.com"],
+    ["Direxion 产品页", "https://www.direxion.com/product/daily-semiconductor-bull-bear-3x-etfs"]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "symbol": "PLTR",
+  "updated": "2026-12-10",
+  "about": "Palantir 是一家做大数据分析和 AI 软件的公司，总部在科罗拉多州丹佛。主要产品有给政府、军方和情报机构用的 Gotham，给企业用的 Foundry 数据平台，软件部署平台 Apollo，以及把大模型接入企业数据和流程的 AIP 人工智能平台。收入分政府和商业两块，美国政府（国防部、情报机构）是最大客户之一，近年美国企业客户增长更快。",
+  "facts": [
+    ["市值", "约 4346 亿美元（12月9日）"],
+    ["CEO", "亚历克斯·卡普（Alex Karp）"],
+    ["员工", "约 4400 人"],
+    ["上市", "2020 年 9 月直接上市，现在纳斯达克交易"],
+    ["行业", "软件（数据分析与 AI 平台）"],
+    ["Beta", "1.64"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-02", "text": "2026 年第三季度：每股收益 0.44 美元，高于预期的 0.41 美元（超 8.3%）；营收 23.1 亿美元，高于预期的 21.8 亿美元（超 6.3%）。公司预计第四季度营收 26.49 亿至 26.53 亿美元。" },
+    "next": { "date": "2027-02-01", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-11-27", "title": "与波兰国防部签下五年约 3 亿美元合同，提供 Maven 智能系统辅助指挥决策", "url": "https://app.bigdata.com/documents/5B95A7D166B7B0AA567A4EB62D317005?cnum=1" },
+    { "date": "2026-12-01", "title": "与意大利原料药厂 FIS（贝恩资本控股）签五年 AI 合作，用于生产计划", "url": "https://app.bigdata.com/documents/443456A123849A7897CB951CC91E92B0?cnum=1" },
+    { "date": "2026-11-02", "title": "第三季度营收同比增长约 96%，美国商业收入首次超过美国政府收入", "url": "https://app.bigdata.com/documents/1ED26937DD377C2F7B3A97682E901EAE?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/palantir-technologies-inc_3538"],
+    ["Palantir 投资者关系", "https://investors.palantir.com"]
+  ]
+}
