@@ -1,4 +1,4 @@
-{"symbol":"ETH","source":"Yahoo Finance","yahoo":"ETH-USD","name":"Ethereum USD","exchange":"CCC","exchangeCode":"CCC","currency":"USD","high52":3446.6228,"low52":1245.5219,"bars":[
+{"symbol":"ETH","source":"Yahoo Finance","yahoo":"ETH-USD","name":"Ethereum USD","exchange":"CCC","exchangeCode":"CCC","currency":"USD","high52":3397.8977,"low52":1245.5219,"bars":[
 ["2025-12-10",3321.2041,3446.6228,3290.147,3325.3901,30694387989],
 ["2025-12-11",3324.3867,3327.3445,3149.0344,3237.0569,29066243707],
 ["2025-12-12",3237.0256,3265.3726,3050.2673,3084.1726,24391003174],
