@@ -1,6 +1,6 @@
 // 由 scripts/build-content.mjs 根据 content/ 生成，请勿直接修改。改 content/ 后运行 npm run content。
 export const overview = {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -9,39 +9,39 @@ export const overview = {
       "items": [
         {
           "name": "标普 500",
-          "value": "7,258.07",
-          "change": "+0.01%",
-          "asOf": "2026-12-09",
-          "why": "美联储加息 25 个基点并暗示明年再加两次，标普盘中一度跌 1.4%；鲍威尔的继任者沃什在发布会上说通胀「高但没有恶化」，指数尾盘收复全部跌幅，几乎平收。",
+          "value": "7,046.57",
+          "change": "−2.91%",
+          "asOf": "2026-12-10",
+          "why": "11 月 CPI 同比 3.7%、核心通胀升到五个月高点，加上前一天美联储加息并暗示明年再加两次，市场担心继续收紧；AI 数据中心项目 Nscale 暂停施工又打击 AI 板块，约 95% 成分股下跌，创 11 月 20 日以来最大单日跌幅，距历史高点约 9.9%。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
+          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "24,063.38",
-          "change": "+0.16%",
-          "asOf": "2026-12-09",
-          "why": "芯片股大涨（美光 +11%、英伟达 +2.3%）抵消了微软、特斯拉和软件、网络安全股的下跌；纳指 100 涨 0.60%。",
+          "value": "23,334.34",
+          "change": "−3.03%",
+          "asOf": "2026-12-10",
+          "why": "科技股领跌：英伟达跌约 5.5%，苹果、Alphabet、微软跌超 3%，芯片设备和存储股跌 7%–9%；博通财报超预期、逆势上涨约 2%。纳指 100 跌 3.25%，收在两周低点。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
+          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,735.17",
-          "change": "−0.01%",
-          "asOf": "2026-12-09",
-          "why": "盘中一度跌近 600 点，收盘只跌 3.63 点；Salesforce 跌 4.7% 领跌成分股，银行和零售股在加息后走弱。",
-          "source": "路透社收盘报道（Fidelity，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/493A1A3A9BB4C81ADA318DFA53F6BEC9"
+          "value": "49,148.59",
+          "change": "−3.13%",
+          "asOf": "2026-12-10",
+          "why": "跌 1,586.58 点、跌破 5 万点，是 11 月 5 日以来最大单日跌幅；30 只成分股 29 只下跌，卡特彼勒跌 7.8% 领跌（巴克莱称其订单可能含被暂停的 Nscale 数据中心项目），只有麦当劳小涨。",
+          "source": "Kiplinger 收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/AFE185101BA78945D6EEB403857914CB"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "9,228.14",
-          "change": "+3.29%",
-          "asOf": "2026-12-09",
-          "why": "美光因《芯片法案》回购限制到期大涨 11%，SK 海力士 ADR 涨 4.7%，AMD、迈威尔、闪迪涨超 4%；长期美债收益率下降也帮了高估值芯片股。",
-          "source": "News1 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/D7B74E0F6EB42AA2F7CAEEAB5EA322F5"
+          "value": "8,794.94",
+          "change": "−4.69%",
+          "asOf": "2026-12-10",
+          "why": "Nscale 暂停一个为 Anthropic 服务的数据中心工地，市场重新担心 AI 投资的融资问题；应用材料、闪迪跌超 8%，英特尔、拉姆研究跌超 7%，AMD 跌近 7%，只有博通上涨。",
+          "source": "中央社收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/BD800EF7D476EE3470ACC17D23C7B589"
         }
       ]
     },
@@ -51,12 +51,12 @@ export const overview = {
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 4.93%",
-          "asOf": "2026-12-09",
-          "why": "美联储暗示明年再加息 50 个基点，市场认为会压低经济增长和通胀，长期债券反而上涨；11 月成屋销售跌到 3.49 百万套，接近历史最低，也推低收益率。2 年和 10 年期利差收窄到约 13 个基点。",
+          "value": "约 4.94%",
+          "asOf": "2026-12-10",
+          "why": "CPI 公布后一度升到约 4.99%，随后股市大跌带来避险买盘，收益率回落、几乎平收；30 年期国债拍卖需求强也有支撑。市场预计 1 月 26–27 日美联储再加息 25 个基点的概率约 76%。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
-          "change": "约 −9 个基点"
+          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70",
+          "change": "约 −1 个基点"
         }
       ]
     },
@@ -66,10 +66,10 @@ export const overview = {
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.66",
-          "change": "约 +0.3%",
-          "asOf": "2026-12-09",
-          "why": "美联储决议后美元回吐早盘涨幅，澳元小幅回升；仍在一年低位附近。（精确收盘价未查到，涨幅来自 FMP 快照）",
+          "value": "约 0.65",
+          "change": "约 −1.5%",
+          "asOf": "2026-12-10",
+          "why": "美元指数升到约 21 个月高点，加上全球股市下跌、风险情绪转差，澳元等商品货币走弱。（精确收盘价未查到，数值来自 FMP 快照）",
           "source": "FMP 行情快照（经 Bigdata.com 市场概览）",
           "url": "https://bigdata.com"
         }
@@ -81,21 +81,21 @@ export const overview = {
       "items": [
         {
           "name": "布伦特原油",
-          "value": "89.70 美元/桶",
-          "change": "−1.16%",
-          "asOf": "2026-12-09",
-          "why": "美国能源信息署数据显示原油、汽油、柴油库存增幅都超预期，布油收在两周多来最低；霍尔木兹海峡的袭船事件给油价托底。",
-          "source": "路透社油价收盘报道（Business Times，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/77BF464E019CA17F3587A22BF65A17D9"
+          "value": "90.18 美元/桶",
+          "change": "约 +0.5%",
+          "asOf": "2026-12-10",
+          "why": "中东油轮遇袭推高油价，但美元走强和股市大跌又压价，全天来回震荡，最后小涨；美国 WTI 原油反而跌 0.5% 至 81.58 美元。",
+          "source": "美联社收盘报道（ITV，经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/1AA9470CBA8C777D49C93BEC85FEE005"
         },
         {
           "name": "黄金",
-          "value": "约 3,840 美元/盎司（现货）",
-          "asOf": "2026-12-09",
-          "why": "美联储决议后美债收益率和美元回落，现货金涨到三周高点约 3,843 美元。期货在决议前结算，涨幅较小（约 +0.1%）。",
-          "source": "路透社 Trading Day（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/0E0F332E190303E15748EC0ADC0996F1",
-          "change": "约 +2%"
+          "value": "约 3,722 美元/盎司（12 月期货结算价）",
+          "asOf": "2026-12-10",
+          "why": "美联储暗示明年继续加息、美元走强，压过了通胀数据的支撑；白银跌近 6%。",
+          "source": "TalkMarkets 收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/C95297FD04DD3A57FD4C2F232720526E",
+          "change": "约 −1.4%"
         }
       ]
     },
@@ -105,12 +105,12 @@ export const overview = {
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 50,000 美元",
-          "change": "约 +5% 至 +6%",
-          "asOf": "2026-12-09",
-          "why": "一周来首次重回 5 万美元。Barchart 称，有报道说 Anthropic 将禁止用 Claude 破解加密算法，缓解了「AI 威胁加密安全」的担忧；加密概念股 Coinbase、Strategy 涨近 9%。",
+          "value": "约 47,400 美元",
+          "change": "约 −5% 至 −6%",
+          "asOf": "2026-12-10",
+          "why": "前一天刚重回 5 万美元，周四跟随股市和 AI 股大跌，加上美联储偏鹰，跌破 4.8 万美元；加密概念股（Strategy、Coinbase、Robinhood）跟跌 6%–8%。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
         }
       ]
     }
@@ -165,7 +165,7 @@ export const calendar = {
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 CPI 通胀数据",
       "kind": "数据",
-      "why": "通胀高于预期通常推高收益率、压低成长股；低于预期则相反。",
+      "why": "已公布：11 月 CPI 同比 3.7%，符合预期，环比 −0.1%；核心 CPI 同比 2.9%，五个月来最高。数据加深了继续加息的担心，当天标普 500 跌 2.91%。",
       "source": "美国劳工统计局发布日程",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "confirmed": true
@@ -189,10 +189,10 @@ export const calendar = {
       "brisbane": "时间未公布（美东 12 月 10 日）",
       "title": "黄仁勋出席众议院情报委员会闭门听证",
       "kind": "个股",
-      "why": "英伟达近期的内控问题和出口管制争议还在发酵，听证后的消息可能影响英伟达和整个芯片板块。",
+      "why": "已出席（美东 12 月 10 日），闭门听证，这是他一周内第三次到国会。英伟达当天跌约 5.5%。",
       "source": "NewsMax（路透社）收盘报道",
       "url": "https://app.bigdata.com/documents/E076463C0137BFCCABE4F12000F08737",
-      "confirmed": false,
+      "confirmed": true,
       "tickers": [
         "NVDA"
       ]
@@ -202,7 +202,7 @@ export const calendar = {
       "brisbane": "早上（美东周四收盘后）",
       "title": "好市多（Costco）发布季度财报",
       "kind": "财报",
-      "why": "美国消费的风向标，看会员续费率和假日季销售；也在自选名单里。",
+      "why": "已公布：第一财季每股收益 5.66 美元（含关税退款带来的 0.26 美元），营收高于预期，可比销售增长 11%；盘后股价小涨约 1%。",
       "source": "Barchart 收盘报道里的财报日程（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
       "confirmed": true,
@@ -215,7 +215,7 @@ export const calendar = {
       "brisbane": "下午 3:01（美东周六 0:01）",
       "title": "美国政府临时拨款到期，可能停摆",
       "kind": "政策",
-      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。",
+      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。 截至 12 月 10 日，众议院想要只到 3 月 19 日的临时拨款，参议院想加入到 2027 年 9 月底的长期拨款条款，双方还没谈拢。",
       "source": "阿纳多卢通讯社（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/7E447DFB170D4878A2841E5588E2E93F",
       "confirmed": true
@@ -298,6 +298,26 @@ export const calendar = {
       "tickers": [
         "NKE"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "brisbane": "晚上 11:30",
+      "title": "美国 11 月 PCE 物价指数与个人收支",
+      "kind": "数据",
+      "why": "美联储最看重的通胀指标。10 月 PCE 同比 3.8%、核心 3.3%；如果继续偏高，市场会更相信明年要加息两到三次。",
+      "source": "Deutsche Börse（dpa-AFX）两周日程",
+      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "confirmed": false
+    },
+    {
+      "date": "2026-12-25",
+      "brisbane": "清晨 4:00（美东 12 月 24 日下午 1 点）",
+      "title": "美股平安夜提前收盘，圣诞节休市一天",
+      "kind": "休市",
+      "why": "12 月 24 日纽约股市提前到下午 1 点收盘，25 日圣诞节全天休市，节前成交通常偏清淡。",
+      "source": "Deutsche Börse（dpa-AFX）两周日程",
+      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "confirmed": true
     },
     {
       "date": "2026-12-31",
@@ -1166,172 +1186,168 @@ export const movers = {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
-      "session": "2026-12-09",
-      "sessionLabel": "美东周三收盘，即布里斯班周四早上",
-      "index": "标普 500 当天 +0.01%",
-      "summary": "AI 分析：美联储加息并暗示明年再加两次，大盘盘中急跌后收平，但内部分化很大：芯片和存储股大涨（费城半导体指数 +3.29%，美光 +11%、英伟达 +2.3%），资金回到「AI 硬件」，而前一天领涨的软件和网络安全股集体回落（Okta、Adobe、Salesforce 跌 4.7% 以上）。英伟达已在截止前补交季报，博通盘后财报超预期、股价盘后涨约 3%，周四的 CPI 是下一个关键。（涨跌榜是对照 Barchart 收盘报道逐只用 Alpha Vantage 核实的，没有找到完整的公开收盘榜单，可能有遗漏。）",
-      "source": "Barchart 收盘报道（经 Bigdata.com）；涨跌幅为 Alpha Vantage 收盘报价",
-      "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
+      "session": "2026-12-10",
+      "sessionLabel": "美东周四收盘，即布里斯班周五早上",
+      "index": "标普 500 当天 −2.91%",
+      "summary": "AI 分析：CPI 通胀仍有 3.7%，前一天美联储刚加息并暗示明年再加两次，市场开始押注更多加息；同时 Nscale 暂停一个为 Anthropic 服务的数据中心工地，引发对 AI 基建融资的担心。结果是 AI 相关的芯片设备、存储、数据中心电力和工程机械（应用材料、闪迪、Vertiv、联合租赁、卡特彼勒）跌得最狠，费城半导体指数跌 4.69%；标普 500 只有约 29 只股票上涨，博通靠超预期财报成为少有的上涨科技股。（没有找到完整的公开收盘榜单，涨跌幅是对照收盘报道用 Bigdata.com 收盘价格逐只核对的，可能有遗漏；涨幅第四、五名只涨不到 1%。）",
+      "source": "Barchart 收盘报道（经 Bigdata.com）；涨跌幅为 Bigdata.com 收盘价格数据",
+      "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70",
       "gainers": [
         {
-          "symbol": "MU",
-          "name": "Micron 美光科技",
+          "symbol": "SKYD",
+          "name": "Skydance 派拉蒙天舞",
           "kind": "公司",
-          "change": "+11.11%",
-          "about": "美国最大的存储芯片公司，生产 DRAM（含 AI 用的高带宽内存 HBM）和 NAND 闪存。",
-          "why": "2024 年拿《芯片法案》补贴时附带的两年股票回购限制在 12 月 9 日到期，Melius 分析师估计美光有能力回购约 15% 的股份，股价大涨 11%，领涨标普 500 和纳指 100。下周四美光公布季度财报。",
+          "change": "+7.44%",
+          "about": "派拉蒙与天舞影业合并后的传媒娱乐公司，旗下有派拉蒙影业、CBS 电视网和 Paramount+ 流媒体。",
+          "why": "尼尔森最新收视报告显示，它 10 月拿下美国电视总观看时长 14.4% 的份额，超过所有其他媒体公司，股价领涨标普 500。",
           "sources": [
             [
-              "News1 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/D7B74E0F6EB42AA2F7CAEEAB5EA322F5"
+              "Barchart 收盘报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+            ]
+          ]
+        },
+        {
+          "symbol": "CPRT",
+          "name": "Copart",
+          "kind": "公司",
+          "change": "+4.48%",
+          "about": "全球最大的二手车与事故车网上拍卖平台，主要帮保险公司处理理赔车辆。",
+          "why": "没有查到当天公司自身的新消息。前一天刚提交季报，刚完成 19 亿美元收购车商拍卖平台 ACV；在普跌中被当作与 AI 和利率关系不大的防御型股票，领涨纳指 100。",
+          "sources": [
+            [
+              "Benzinga 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
             ],
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "MoneyDJ 强势美股（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/9425D0FC4C0462FD894F27AC908C203C"
             ]
           ]
         },
         {
-          "symbol": "SNPS",
-          "name": "Synopsys 新思科技",
+          "symbol": "AVGO",
+          "name": "Broadcom 博通",
           "kind": "公司",
-          "change": "+8.94%",
-          "about": "芯片设计软件（EDA）和芯片 IP 龙头，几乎所有芯片公司都用它的工具设计芯片。",
-          "why": "给出的第一财季营收指引 28.3 亿至 28.8 亿美元，明显高于市场预期的 26.4 亿美元，2027 年利润和营收预测也超预期。",
+          "change": "+1.99%",
+          "about": "AI 定制芯片（ASIC）和网络芯片龙头，为谷歌等大客户设计 AI 加速芯片，也做企业软件（VMware）。",
+          "why": "周三盘后公布季报：AI 芯片收入同比增长 245% 至 223 亿美元，预计本季度达到 260 亿美元，第一财季营收指引 387 亿美元高于预期的 376 亿美元。它是周四少数上涨的科技股，盘中一度涨超 3%。",
           "sources": [
             [
-              "路透社收盘报道（Business Times，经 Bigdata.com）",
-              "https://app.bigdata.com/documents/A4B115DFBD54027FAEDD4609A6B9E025"
+              "Barchart 收盘报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ],
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "美联社报道（Globe and Mail，经 Bigdata.com）",
+              "https://app.bigdata.com/documents/4C4ABA1E02C167D70B2F133BA1B72C26"
             ]
           ]
         },
         {
-          "symbol": "COIN",
-          "name": "Coinbase",
+          "symbol": "T",
+          "name": "AT&T",
           "kind": "公司",
-          "change": "+8.84%",
-          "about": "美国最大的合规加密货币交易所，收入来自交易手续费、稳定币利息和托管。",
-          "why": "没有查到公司自身的消息。比特币一周来首次重回 5 万美元、单日涨 5% 以上，加密概念股集体大涨（MARA +16%、Strategy +8.9%）。",
+          "change": "+0.58%",
+          "about": "美国三大电信运营商之一，收入来自手机套餐和光纤宽带，派息稳定。",
+          "why": "没有查到公司自身的消息。高股息、和 AI 关系小的电信股被当作避险去处，在普跌中小涨。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "WDC",
-          "name": "Western Digital 西部数据",
+          "symbol": "ABBV",
+          "name": "AbbVie 艾伯维",
           "kind": "公司",
-          "change": "+5.56%",
-          "about": "硬盘（HDD）大厂，数据中心存储需求是主要增长来源。",
-          "why": "没有查到公司自身的消息。美光大涨带动存储板块，希捷涨 4.7%、闪迪涨 4.3%，AI 情绪回暖。",
+          "change": "+0.46%",
+          "about": "大型制药公司，主力药是免疫药 Skyrizi、Rinvoq 和医美产品（肉毒素）。",
+          "why": "没有查到公司自身的消息。防御型的医药股逆势小涨，不过同板块的强生、礼来等多数下跌。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
-            ]
-          ]
-        },
-        {
-          "symbol": "STX",
-          "name": "Seagate 希捷科技",
-          "kind": "公司",
-          "change": "+4.70%",
-          "about": "全球最大硬盘厂商之一，大容量硬盘卖给云服务商和 AI 数据中心。",
-          "why": "没有查到公司自身的消息。和西部数据一起跟随存储与芯片板块上涨。",
-          "sources": [
-            [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         }
       ],
       "losers": [
         {
-          "symbol": "OKTA",
-          "name": "Okta",
+          "symbol": "CIEN",
+          "name": "Ciena",
           "kind": "公司",
-          "change": "−6.67%",
-          "about": "身份认证和单点登录软件公司，帮企业管理员工和客户的登录权限。",
-          "why": "没有查到公司自身的消息。网络安全股集体回落：Cloudflare 出现大范围故障跌超 7%，CrowdStrike、Fortinet、Zscaler 跌超 4%；前一天这些股票因「量子/AI 破解加密」担忧刚大涨过。Okta 领跌标普 500。",
+          "change": "−11.61%",
+          "about": "光通信网络设备公司，卖光传输设备和软件给电信商、云服务商和数据中心互联。",
+          "why": "第四季度利润低于预期，并预计第一季度调整后毛利率 44%–45%，低于市场预期的 45.1%，领跌标普 500。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "ADBE",
-          "name": "Adobe 奥多比",
+          "symbol": "URI",
+          "name": "United Rentals 联合租赁",
           "kind": "公司",
-          "change": "−5.66%",
-          "about": "Photoshop、Acrobat 等创意和文档软件公司，按订阅收费。",
-          "why": "盘中跟随软件股下跌，领跌纳指 100。收盘后公布季报：每股收益 6.38 美元、营收 68.7 亿美元均略超预期，下季度指引高于预期，但 2027 财年营收指引 279–281 亿美元低于预期的 290.5 亿美元。",
+          "change": "−10.24%",
+          "about": "美国最大的工程设备租赁公司，出租挖掘机、高空作业车、发电设备等，数据中心等大型工程是重要客户。",
+          "why": "没有查到公司自身的消息。Nscale 暂停数据中心工地后，和数据中心建设有关的工程机械股集体大跌（卡特彼勒 −7.8%）；加息预期上升也压制建筑相关股票。",
           "sources": [
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
-            ],
-            [
-              "MT Newswires（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/309CE0CEF2B405885655EA2ABCDC28F8"
-            ]
-          ]
-        },
-        {
-          "symbol": "FTNT",
-          "name": "Fortinet 飞塔",
-          "kind": "公司",
-          "change": "−4.74%",
-          "about": "网络安全公司，主营防火墙硬件和安全订阅服务。",
-          "why": "没有查到公司自身的消息。网络安全板块整体回吐前一天涨幅（前一天飞塔大涨）。",
-          "sources": [
-            [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
-            ]
-          ]
-        },
-        {
-          "symbol": "CRM",
-          "name": "Salesforce",
-          "kind": "公司",
-          "change": "−4.70%",
-          "about": "全球最大的客户关系管理（CRM）软件公司，正在推 AI 智能体产品 Agentforce。",
-          "why": "The Information 报道，一家美国工业公司以自建系统相威胁，把每年 Salesforce 账单从 700 万美元砍到 300 万美元，引发对软件订阅定价能力的担心；领跌道指成分股。",
-          "sources": [
-            [
-              "Benzinga（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/F3AB4D8B3369313886F73BC52532925B"
+              "Boursorama 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/87CA0EC0C9374B42C994DF9546252E10"
             ],
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "TSLA",
-          "name": "Tesla 特斯拉",
+          "symbol": "AMAT",
+          "name": "Applied Materials 应用材料",
           "kind": "公司",
-          "change": "−4.30%",
-          "about": "电动车和储能公司，也在做自动驾驶出租车和人形机器人。",
-          "why": "和 SpaceX 的合并谈判 12 月 7 日破裂后连跌三天；法国巴黎银行降级到「跑输大盘」，目标价 268 美元。加息预期也压高估值成长股。",
+          "change": "−8.92%",
+          "about": "全球最大的半导体设备公司，卖薄膜沉积、刻蚀等造芯片的机器给台积电、三星、英特尔等。",
+          "why": "没有查到公司自身的消息。Nscale 暂停数据中心项目让市场担心 AI 投资放缓，芯片设备股领跌，拉姆研究 −7.2%、科磊 −5.1%。",
           "sources": [
             [
-              "Yahoo Finance（GuruFocus，经 Bigdata.com）",
-              "https://app.bigdata.com/documents/AA73D39BD7848ECCB224A0109FE1037B"
+              "Barchart 收盘报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+            ]
+          ]
+        },
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk 闪迪",
+          "kind": "公司",
+          "change": "−8.55%",
+          "about": "NAND 闪存和固态硬盘公司，2025 年从西部数据分拆上市，数据中心存储需求是主要增长点。",
+          "why": "没有查到公司自身的消息。AI 情绪转差，存储股跟随芯片股大跌，希捷 −6.2%、美光 −4.0%。",
+          "sources": [
+            [
+              "Barchart 收盘报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+            ]
+          ]
+        },
+        {
+          "symbol": "VRT",
+          "name": "Vertiv",
+          "kind": "公司",
+          "change": "−7.87%",
+          "about": "数据中心电力和散热设备供应商（不间断电源、配电、液冷），是 AI 机房建设的典型受益股。",
+          "why": "没有查到公司自身的消息。Nscale 暂停数据中心工地直接打击「AI 电力和机房」概念，GE Vernova −6.7%、伊顿 −4.9%。",
+          "sources": [
+            [
+              "Boursorama 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/87CA0EC0C9374B42C994DF9546252E10"
             ],
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         }
@@ -1341,172 +1357,164 @@ export const movers = {
       "id": "ndx",
       "title": "美股 · 纳斯达克 100",
       "universe": "纳斯达克 100 成分股",
-      "session": "2026-12-09",
-      "sessionLabel": "美东周三收盘，即布里斯班周四早上",
-      "index": "纳斯达克 100 当天 +0.60%",
-      "summary": "AI 分析：纳指 100 涨 0.60%，明显强于标普，主要靠芯片股：美光、新思科技领涨，Arm、西部数据也涨 5% 以上；比特币重回 5 万美元带动 Strategy。下跌集中在软件和网络安全（Adobe、飞塔、Zscaler、Atlassian），以及特斯拉。半导体与 AI 板块今天是「硬件强、软件弱」。（逐只核实，可能有遗漏；Coinbase 涨 8.84%，但没能确认它是否属于纳指 100，未列入。）",
-      "source": "Barchart 收盘报道（经 Bigdata.com）；涨跌幅为 Alpha Vantage 收盘报价",
-      "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
+      "session": "2026-12-10",
+      "sessionLabel": "美东周四收盘，即布里斯班周五早上",
+      "index": "纳斯达克 100 当天 −3.25%",
+      "summary": "AI 分析：纳指 100 跌 3.25%，比标普更弱，收在两周低点，距 10 月高点已跌超 16%。最伤的是「靠借钱扩张的 AI 基建」：新云算力公司 Nebius 跌近 10%，芯片设备和存储跌 7%–9%，英伟达在补交季报、黄仁勋再赴国会后跌 5.5%；比特币跌破 4.8 万美元拖累 Strategy。上涨的只有寥寥几只：Copart、博通（财报超预期）、SpaceX、AppLovin、奈飞，涨幅都不大。（逐只核对，可能有遗漏。）",
+      "source": "Barchart 收盘报道（经 Bigdata.com）；涨跌幅为 Bigdata.com 收盘价格数据",
+      "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70",
       "gainers": [
         {
-          "symbol": "MU",
-          "name": "Micron 美光科技",
+          "symbol": "CPRT",
+          "name": "Copart",
           "kind": "公司",
-          "change": "+11.11%",
-          "about": "美国最大的存储芯片公司，生产 DRAM（含 AI 用的高带宽内存 HBM）和 NAND 闪存。",
-          "why": "2024 年拿《芯片法案》补贴时附带的两年股票回购限制在 12 月 9 日到期，Melius 分析师估计美光有能力回购约 15% 的股份，股价大涨 11%，领涨标普 500 和纳指 100。下周四美光公布季度财报。",
+          "change": "+4.48%",
+          "about": "全球最大的二手车与事故车网上拍卖平台，主要帮保险公司处理理赔车辆。",
+          "why": "没有查到当天公司自身的新消息。前一天刚提交季报；在科技股大跌中被当作防御型股票，领涨纳指 100。",
           "sources": [
             [
-              "News1 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/D7B74E0F6EB42AA2F7CAEEAB5EA322F5"
+              "Benzinga 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
+            ]
+          ]
+        },
+        {
+          "symbol": "AVGO",
+          "name": "Broadcom 博通",
+          "kind": "公司",
+          "change": "+1.99%",
+          "about": "AI 定制芯片（ASIC）和网络芯片龙头，也做企业软件（VMware）。",
+          "why": "季报超预期：AI 芯片收入同比增 245% 至 223 亿美元，本季度预计 260 亿美元，第一财季营收指引 387 亿美元高于预期，是少数逆势上涨的芯片股。",
+          "sources": [
+            [
+              "Barchart 收盘报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ],
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "Stockhead 隔夜回顾（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/B9BE6A8EA7C43D0802D1B7FB997F1BDA"
             ]
           ]
         },
         {
-          "symbol": "SNPS",
-          "name": "Synopsys 新思科技",
+          "symbol": "SPCX",
+          "name": "SpaceX",
           "kind": "公司",
-          "change": "+8.94%",
-          "about": "芯片设计软件（EDA）和芯片 IP 龙头，几乎所有芯片公司都用它的工具设计芯片。",
-          "why": "给出的第一财季营收指引 28.3 亿至 28.8 亿美元，明显高于市场预期的 26.4 亿美元，2027 年利润和营收预测也超预期。",
+          "change": "+0.90%",
+          "about": "太空发射和星链卫星互联网公司，2026 年在纳斯达克上市。",
+          "why": "没有查到公司自身的消息。盘中一度和特斯拉一起逆势上涨，收盘涨幅收窄。",
           "sources": [
             [
-              "路透社收盘报道（Business Times，经 Bigdata.com）",
-              "https://app.bigdata.com/documents/A4B115DFBD54027FAEDD4609A6B9E025"
+              "Benzinga 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
+            ]
+          ]
+        },
+        {
+          "symbol": "APP",
+          "name": "AppLovin",
+          "kind": "公司",
+          "change": "+0.31%",
+          "about": "移动广告技术公司，用 AI 推荐引擎帮游戏和电商 App 投放广告、变现。",
+          "why": "Wedbush 把它列入「最佳投资想法」名单，重申 600 美元目标价。",
+          "sources": [
+            [
+              "Barchart 盘中报道（Nasdaq.com，经 Bigdata.com）",
+              "https://app.bigdata.com/documents/EC847EE080C9089D33E6F35CA3FF6CAE"
             ],
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "Benzinga 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
             ]
           ]
         },
         {
-          "symbol": "MSTR",
-          "name": "Strategy（原 MicroStrategy）",
+          "symbol": "NFLX",
+          "name": "Netflix 奈飞",
           "kind": "公司",
-          "change": "+8.85%",
-          "about": "用发债和发股融资大量买入比特币的公司，股价基本跟着比特币走。",
-          "why": "没有查到公司自身的消息。比特币重回 5 万美元，Strategy 盘中一度领涨纳指 100。",
+          "change": "+0.08%",
+          "about": "全球最大的流媒体视频平台，收入来自会员订阅和广告。",
+          "why": "没有查到公司自身的消息。和 AI 关系小，被当作避险去处，几乎平收。",
           "sources": [
             [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
-            ],
-            [
-              "Yahoo Finance 实时博客",
-              "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-            ]
-          ]
-        },
-        {
-          "symbol": "WDC",
-          "name": "Western Digital 西部数据",
-          "kind": "公司",
-          "change": "+5.56%",
-          "about": "硬盘（HDD）大厂，数据中心存储需求是主要增长来源。",
-          "why": "没有查到公司自身的消息。美光大涨带动存储板块，希捷涨 4.7%、闪迪涨 4.3%，AI 情绪回暖。",
-          "sources": [
-            [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
-            ]
-          ]
-        },
-        {
-          "symbol": "ARM",
-          "name": "Arm 控股",
-          "kind": "公司",
-          "change": "+5.03%",
-          "about": "英国芯片架构公司，手机和越来越多数据中心 CPU 都用它的设计，靠授权费和版税赚钱。",
-          "why": "没有查到公司自身的消息。芯片和 AI 股整体反弹，英伟达在补交季报前涨 2% 以上，带动设计类芯片股。",
-          "sources": [
-            [
-              "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "Benzinga 盘中报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
             ]
           ]
         }
       ],
       "losers": [
         {
-          "symbol": "ADBE",
-          "name": "Adobe 奥多比",
+          "symbol": "NBIS",
+          "name": "Nebius",
           "kind": "公司",
-          "change": "−5.66%",
-          "about": "Photoshop、Acrobat 等创意和文档软件公司，按订阅收费。",
-          "why": "盘中跟随软件股下跌，领跌纳指 100。收盘后公布季报：每股收益 6.38 美元、营收 68.7 亿美元均略超预期，下季度指引高于预期，但 2027 财年营收指引 279–281 亿美元低于预期的 290.5 亿美元。",
+          "change": "−9.87%",
+          "about": "荷兰的「新云」AI 算力公司，建数据中心出租英伟达 GPU 算力，前身是 Yandex 的海外业务。",
+          "why": "同类新云公司 Nscale 因融资紧张暂停一个数据中心工地，市场担心新云行业的资金链，CoreWeave 等跟跌，Nebius 领跌纳指 100。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ],
             [
-              "MT Newswires（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/309CE0CEF2B405885655EA2ABCDC28F8"
+              "Boursorama 报道（经 Bigdata.com）",
+              "https://app.bigdata.com/documents/A2F42C8EC479BBD4A6186C1AC3732EF0"
             ]
           ]
         },
         {
-          "symbol": "FTNT",
-          "name": "Fortinet 飞塔",
+          "symbol": "AMAT",
+          "name": "Applied Materials 应用材料",
           "kind": "公司",
-          "change": "−4.74%",
-          "about": "网络安全公司，主营防火墙硬件和安全订阅服务。",
-          "why": "没有查到公司自身的消息。网络安全板块整体回吐前一天涨幅（前一天飞塔大涨）。",
+          "change": "−8.92%",
+          "about": "全球最大的半导体设备公司，卖造芯片的机器给台积电、三星、英特尔等。",
+          "why": "没有查到公司自身的消息。AI 投资放缓担忧下芯片设备股领跌。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "TSLA",
-          "name": "Tesla 特斯拉",
+          "symbol": "SNDK",
+          "name": "Sandisk 闪迪",
           "kind": "公司",
-          "change": "−4.30%",
-          "about": "电动车和储能公司，也在做自动驾驶出租车和人形机器人。",
-          "why": "和 SpaceX 的合并谈判 12 月 7 日破裂后连跌三天；法国巴黎银行降级到「跑输大盘」，目标价 268 美元。加息预期也压高估值成长股。",
+          "change": "−8.55%",
+          "about": "NAND 闪存和固态硬盘公司，数据中心存储是主要增长点。",
+          "why": "没有查到公司自身的消息。存储股跟随 AI 硬件板块大跌。",
           "sources": [
             [
-              "Yahoo Finance（GuruFocus，经 Bigdata.com）",
-              "https://app.bigdata.com/documents/AA73D39BD7848ECCB224A0109FE1037B"
-            ],
-            [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "ZS",
-          "name": "Zscaler",
+          "symbol": "MSTR",
+          "name": "Strategy",
           "kind": "公司",
-          "change": "−4.28%",
-          "about": "云端网络安全公司，提供「零信任」远程访问和上网安全服务。",
-          "why": "没有查到公司自身的消息。跟随网络安全板块回落。",
+          "change": "−8.23%",
+          "about": "原名 MicroStrategy，以大量持有比特币闻名，股价基本跟着比特币走。",
+          "why": "没有查到公司自身的消息。比特币跌 5% 以上、跌破 4.8 万美元，加密概念股集体下跌。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         },
         {
-          "symbol": "TEAM",
-          "name": "Atlassian",
+          "symbol": "INTC",
+          "name": "Intel 英特尔",
           "kind": "公司",
-          "change": "−4.26%",
-          "about": "协作软件公司，产品有 Jira、Confluence 等。",
-          "why": "没有查到公司自身的消息。软件股整体走弱，市场继续担心 AI 智能体冲击按人头收费的订阅模式。",
+          "change": "−7.42%",
+          "about": "美国老牌芯片公司，做电脑和服务器 CPU，同时发展晶圆代工业务。",
+          "why": "没有查到公司自身的消息。跟随芯片板块下跌，费城半导体指数跌 4.69%。",
           "sources": [
             [
               "Barchart 收盘报道（经 Bigdata.com）",
-              "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+              "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
             ]
           ]
         }
@@ -1515,4 +1523,4 @@ export const movers = {
   ]
 };
 // 有往日记录的美股交易日，最新的在前。内容在 market-history.js，点开往日时才读取。
-export const historyDays = ["2026-12-09","2026-12-08","2026-12-07","2026-12-04"];
+export const historyDays = ["2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-04"];
