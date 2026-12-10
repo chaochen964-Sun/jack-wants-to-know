@@ -2,6 +2,39 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-cpi-ai-selloff-2026-12-10",
+    "time": "2026-12-11T07:00:00+10:00",
+    "sector": "ai",
+    "lead": true,
+    "tickers": [
+      "NVDA",
+      "AVGO",
+      "AMAT",
+      "SNDK",
+      "NBIS",
+      "CIEN",
+      "CAT",
+      "URI",
+      "VRT"
+    ],
+    "title": "美股收盘：通胀加 AI 融资担忧，标普跌 2.91%、道指跌 1,587 点，费城半导体指数跌 4.69%",
+    "summary": "11 月 CPI 同比 3.7%、核心通胀升到五个月高点，叠加前一天美联储加息并暗示明年再加两次，市场担心继续收紧。新云公司 Nscale 暂停为 Anthropic 服务的数据中心工地，又引发 AI 基建融资担忧：英伟达跌 5.5%，应用材料、闪迪跌超 8%，Nebius 跌近 10%，卡特彼勒跌 7.8%。博通凭超预期财报逆势涨约 2%，比特币跌破 4.8 万美元。",
+    "sources": [
+      [
+        "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
+        "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
+      ],
+      [
+        "Barchart 收盘报道（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+      ],
+      [
+        "中央社收盘报道（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/BD800EF7D476EE3470ACC17D23C7B589"
+      ]
+    ]
+  },
+  {
     "id": "us-open-chips-rebound-2026-12-09",
     "time": "2026-12-09T00:30:00+10:00",
     "sector": "ai",
