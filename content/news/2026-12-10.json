@@ -1,0 +1,875 @@
+{
+  "items": [
+    {
+      "id": "fed-hike-4-425-20261210",
+      "time": "2026-12-10T05:00:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "lead": true,
+      "title": "美联储加息 25 个基点到 4%–4.25%，点阵图暗示 2027 年至少再加两次",
+      "summary": "美联储 12 月议息会议以 12 比 0 全票把联邦基金利率目标区间上调 25 个基点到 4%–4.25%，这是三个月内第二次加息。点阵图显示 2027 年底利率中位数升到约 4.6%（9 月时为 4.1%），18 位官员中 17 位认为利率还要高于现在；官员预计 2027 年核心 PCE 通胀 2.7%、失业率 4.2%。决议公布后道指一度跌约 0.9%，尾盘收复跌幅，三大指数基本收平。",
+      "sources": [
+        [
+          "美联储：Implementation Note（2026-12-09）",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+        ],
+        [
+          "StockTitan：Fed Rate Decision December 9, 2026",
+          "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+        ],
+        [
+          "Yahoo Finance：Fed raises interest rates by quarter percentage point",
+          "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+        ],
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ]
+      ],
+      "body": [
+        [
+          "决议内容",
+          "目标区间从 3.75%–4% 上调到 4%–4.25%，准备金余额利率 4.15%，贴现率 4.25%。声明里唯一新增的政策句子是「今天的行动将有助于通胀及时回到 2% 目标」。这次投票 12 比 0，10 月会议上曾有两位官员主张加息而投反对票。",
+          [
+            [
+              "美联储：Implementation Note（2026-12-09）",
+              "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+            ],
+            [
+              "StockTitan：Fed Rate Decision December 9, 2026",
+              "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+            ]
+          ]
+        ],
+        [
+          "点阵图和经济预测",
+          "对 2027 年底利率，9 人预计 4.625%，8 人预计 4.875%，1 人预计 3.625%，中位数约 4.6%。2027 年核心 PCE 预测从 2.5% 上调到 2.7%，GDP 增速 2.5%，失业率 4.2%；官员预计通胀要到 2028 年以后才回到 2%。加息前公布的数据是：10 月 PCE 同比 3.8%、核心 3.3%，11 月非农就业减少 6000 人，失业率 4.0%。",
+          [
+            [
+              "StockTitan：Fed Rate Decision December 9, 2026",
+              "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+            ],
+            [
+              "Yahoo Finance：Fed raises interest rates by quarter percentage point",
+              "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+            ]
+          ]
+        ],
+        [
+          "沃什记者会",
+          "主席沃什说「通胀没有恶化，问题是水平太高」，「华尔街常想要便宜的钱，实体经济需要的是稳定的钱」。他再次没有提交自己的点阵图预测，并暗示 2027 年可能改变公布点阵图的做法。特朗普此前在社交媒体上要求降息。",
+          [
+            [
+              "Seoul Economic Daily：Warsh Says Rate Hike Not Late",
+              "https://en.sedaily.com/world/2026/12/10/warsh-says-rate-hike-not-late-vows-action-on-inflation"
+            ],
+            [
+              "Yahoo Finance：Fed raises interest rates by quarter percentage point",
+              "https://finance.yahoo.com/economy/policy/article/fed-raises-interest-rates-by-quarter-percentage-point-projects-at-least-2-more-hikes-next-year-205600290.html"
+            ]
+          ]
+        ],
+        [
+          "市场反应",
+          "决议后股市先跌后回：道指一度跌约 0.9%，最终标普 500 收 7,258.07 点（+0.01%），纳指 +0.16%，道指 −0.01%；10 年期美债收益率约 4.94%–5.0%，黄金涨约 1.7%。周四美东 8:30（布里斯班周四晚 22:30）公布 11 月 CPI。",
+          [
+            [
+              "Motley Fool：Stock Market Today, Dec. 9",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+            ],
+            [
+              "StockTitan：Stock Market Today Live, December 9, 2026",
+              "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+            ]
+          ]
+        ],
+        [
+          "提示",
+          "以上只整理公开报道，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "trump-fed-email-20261210",
+      "time": "2026-12-09T22:29:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "纽约时报：特朗普助手发邮件给美联储官员要求降息，特朗普本人也发帖施压",
+      "summary": "据纽约时报，特朗普的助手 Natalie Harp 在议息前给美联储官员发邮件，内容与特朗普周二在 Truth Social 上要求降息的帖子相同。美联储最终仍全票加息，白宫与美联储的分歧进一步公开化。这类政治施压是市场判断美联储独立性的重要变量。",
+      "sources": [
+        [
+          "Yahoo Finance 实时博客（12 月 9 日）",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        ]
+      ]
+    },
+    {
+      "id": "us-existing-home-sales-nov-20261210",
+      "time": "2026-12-10T01:00:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "美国 11 月成屋销售年化 349 万套，环比跌 6.2%，创 2010 年以来最低",
+      "summary": "全美房地产经纪人协会数据显示，11 月成屋销售降到季调年化 349 万套，环比跌 6.2%、同比跌 14.7%，是 2010 年 7 月以来最慢；成交中位价约 40.94 万美元。房地美数据显示 11 月 30 年期房贷平均利率约 7.2%。高利率继续压制楼市，加息后这一压力短期难缓解。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ],
+        [
+          "Yahoo Finance 实时博客（12 月 9 日）",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        ]
+      ]
+    },
+    {
+      "id": "asia-close-chips-weak-20261210",
+      "time": "2026-12-09T20:35:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "TSM"
+      ],
+      "title": "亚洲股市周三收跌：日经跌 1.1%，韩国综指跌 1.27%，台股跌 0.88%",
+      "summary": "受美国起诉英伟达服务器走私案和芯片股疲弱拖累，日经 225 收跌 657 点（1.1%）至 59,354.99，铠侠跌 5.68%、国际电气跌 9.8%；韩国综指跌 1.27% 至 5,260.88，成交额创年内新低、外资连续第四天净卖出。台股跌 0.88%，台积电跌 0.47%；恒生指数跌 0.49% 至 22,443，上证综指跌 0.12% 至 3,635.07。",
+      "sources": [
+        [
+          "MT Newswires 经 Bigdata.com：Nvidia Outlook Damps Asian Stock Markets",
+          "https://app.bigdata.com/documents/9A1E67ED371B5D0173DB8475E981091D?cnum=2&cnum=1"
+        ],
+        [
+          "Money Today 经 Bigdata.com：Asian markets fall amid semiconductor weakness",
+          "https://app.bigdata.com/documents/7F32EFE520813CFA537C4B0C252586F0?cnum=1"
+        ]
+      ]
+    },
+    {
+      "id": "europe-melrose-nexans-20261210",
+      "time": "2026-12-09T20:02:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "ASML"
+      ],
+      "title": "欧股早盘走高：Melrose 获 88 亿英镑收购提议涨 23%，Nexans 买墨西哥电缆厂跌 20%",
+      "summary": "路透报道，欧洲 STOXX 600 指数早盘涨约 0.4%，旅游和国防股领涨，银行股涨 0.8%，科技股小跌。航空零部件商 Melrose 获 Advent 和贝恩资本财团约 87.9 亿英镑（约 114 亿美元）收购提议，大涨 23.4%；电缆商 Nexans 宣布 44 亿美元收购墨西哥 ViaKable 后跌 20.5%；ASML 跌约 2.6%，BE Semiconductor 也跌约 2.6%。",
+      "sources": [
+        [
+          "Reuters 经 Yahoo Finance：European shares end higher on defence boost ahead of Fed rate decision",
+          "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-higher-strength-082742277.html"
+        ]
+      ]
+    },
+    {
+      "id": "hormuz-attacks-gulf-of-oman-20261210",
+      "time": "2026-12-09T21:10:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "title": "彭博：伊朗几乎每天袭击霍尔木兹附近船只，阿曼湾威胁等级上调，布伦特油价约 90 美元",
+      "summary": "联合海事信息中心统计，过去两周伊朗在阿曼湾袭击了 6 艘船，并把阿曼湾威胁等级从「中等」上调到「显著」；伊朗方面列出 250 多艘「不合规」船只。卡塔尔本月 LNG 出口约为战前的三分之二。布伦特原油约 90 美元，低于此前 125 美元以上的高点；周三收盘布伦特跌 1.16% 至 89.70 美元，WTI 跌 0.34% 至 82.01 美元。",
+      "sources": [
+        [
+          "Bloomberg 经 Insurance Journal：Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+          "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+        ],
+        [
+          "每日经济新闻 经 Bigdata.com：美联储加息落地，美光涨超 11%，国际油价下跌",
+          "https://app.bigdata.com/documents/E45356893964C3A94B4BC2C617FC7274?cnum=2"
+        ]
+      ]
+    },
+    {
+      "id": "broadcom-q4-ai-245pct-20261210",
+      "time": "2026-12-10T07:52:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "AVGO"
+      ],
+      "title": "博通季报双超预期：AI 芯片收入 223 亿美元、增 245%，下季指引 387 亿美元，盘后涨约 3%",
+      "summary": "博通第四财季营收 354 亿美元，同比增 97%，高于预期的 349 亿；调整后每股收益 3.91 美元，高于预期 3.83 美元。AI 半导体收入 223 亿美元，同比增 245%，高于此前指引的约 217 亿；公司预计下一季度营收约 387 亿美元（市场预期约 370 亿），其中 AI 芯片约 260 亿。股价正常交易时段涨约 1.7%，盘后再涨约 2.9%。",
+      "sources": [
+        [
+          "Investing.com 经 Yahoo Finance：Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+          "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+        ],
+        [
+          "CNBC：Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        ]
+      ],
+      "body": [
+        [
+          "季报数字",
+          "第四财季营收 354 亿美元（+97%），半导体业务 265 亿（+140%），基础设施软件 89 亿（+28%）。AI 半导体收入 223 亿美元，同比增 245%。自由现金流 133 亿美元，占营收 38%。全年营收 1065 亿美元（+67%），调整后每股收益 11.72 美元。",
+          [
+            [
+              "Investing.com 经 Yahoo Finance",
+              "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+            ]
+          ]
+        ],
+        [
+          "指引和股东回报",
+          "公司预计第一财季营收约 387 亿美元，同比约翻倍，高于约 370 亿的市场预期；AI 半导体收入约 260 亿美元。季度股息上调 11% 至每股 0.72 美元，并授权到 2027 年底最多 200 亿美元回购。",
+          [
+            [
+              "Investing.com 经 Yahoo Finance",
+              "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+            ]
+          ]
+        ],
+        [
+          "为什么重要",
+          "博通是谷歌 TPU 等定制 AI 芯片的主要供应商。财报前股价六个月跌约 21%，市场担心 AI 开支放缓和毛利率下滑；这份财报和指引说明大客户的定制芯片订单仍在加速。",
+          [
+            [
+              "Yahoo Finance 实时博客（12 月 9 日）",
+              "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+            ]
+          ]
+        ],
+        [
+          "提示",
+          "以上只整理公开报道，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "nvidia-10q-filed-weakness-20261210",
+      "time": "2026-12-10T07:41:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "SMCI"
+      ],
+      "title": "英伟达赶在最后期限前交出 10-Q：财务数字不变，但承认内控存在重大缺陷，黄仁勋底薪降到 1 美元",
+      "summary": "英伟达在美东周三 16:41 提交了延迟的季报，财务数字与 11 月 17 日公布的一致（季度营收 1158 亿美元、净利润 653 亿美元），不需要重述。但公司承认财务报告内控存在重大缺陷（包括「高层基调」问题），截至 10 月 25 日披露控制无效；文件还提到大陪审团传票、SEC 和司法部在调查 Megaspeed，以及台湾部分受管制产品出货可能带来「重大罚款」。黄仁勋底薪降到 1 美元，股价收涨约 2.3% 至 132.82 美元，盘后再涨约 1%。",
+      "sources": [
+        [
+          "StockTitan：Nvidia Files Delayed 10-Q Within Its Extension, Figures Unchanged",
+          "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
+        ],
+        [
+          "Investing.com 经 Yahoo Finance：Nvidia files delayed 10-Q; CEO Jensen Huang's base salary reduced to $1",
+          "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html"
+        ],
+        [
+          "Bloomberg：Nvidia Files Latest Quarterly Report Before Final SEC Deadline",
+          "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+        ]
+      ],
+      "body": [
+        [
+          "交了什么",
+          "这份 10-Q 对应截至 2026 年 10 月 25 日的季度，原定 12 月 4 日到期，公司用满了五天宽限期，在最后一天美东 16:41 提交。财务数字与 11 月 17 日的财报一致：营收 1158 亿美元，净利润 653 亿美元。",
+          [
+            [
+              "StockTitan",
+              "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
+            ]
+          ]
+        ],
+        [
+          "内控和调查",
+          "公司承认财务报告内控存在重大缺陷，包括「高层基调」，但称没有导致以往财报错报；此前普华永道 1 月出具的「内控有效」结论不应再被依赖。董事会 11 月 8 日起的独立调查涉及黄仁勋与 Megaspeed 前高管的关系，以及一名前执行副总裁与 Super Micro 前销售主管的关系和可能的出口管制违规。公司 2025 年 12 月收到大陪审团传票，SEC 和司法部等在调查 Megaspeed；另外正在复查台湾部分受管制产品出货，可能面临重大罚款。",
+          [
+            [
+              "StockTitan",
+              "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026"
+            ],
+            [
+              "Investing.com 经 Yahoo Finance",
+              "https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-222043028.html"
+            ]
+          ]
+        ],
+        [
+          "对股价的意义",
+          "按时提交避免了失去 S-3 储架注册资格的风险，这是周三英伟达收涨约 2.3%、盘后再涨约 1% 的主要原因。黄仁勋 12 月 10 日（美东周四）还要出席众议院情报委员会闭门会议。",
+          [
+            [
+              "Motley Fool：Stock Market Today, Dec. 9",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+            ],
+            [
+              "Alliance News 经 Bigdata.com",
+              "https://app.bigdata.com/documents/15BED36F1D083E309F6FDE318D35C3BD?cnum=3"
+            ]
+          ]
+        ],
+        [
+          "提示",
+          "以上只整理公开报道，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "micron-buyback-window-11pct-20261210",
+      "time": "2026-12-10T04:47:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "MU",
+        "SNDK"
+      ],
+      "title": "美光大涨 11% 收 739 美元：芯片法案回购限制到期，350 亿美元回购可以启动",
+      "summary": "美光与约 62 亿美元芯片法案补贴挂钩的两年回购限制在 12 月 9 日到期，董事会 10 月已把回购授权提高到 350 多亿美元。股价收涨约 11.1% 至 739.08 美元，今年以来已翻倍多。Melius 估计美光一年内最多可回购约 1300 亿美元股票；RBC 把目标价从 1500 美元降到 1000 美元但维持跑赢大盘评级，伯恩斯坦周一下调评级到市场表现、目标价 760 美元。美光 12 月 17 日公布财报。",
+      "sources": [
+        [
+          "Investing.com 经 Yahoo Finance：Micron jumps 10% as $35 billion buyback authorization becomes available",
+          "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html"
+        ],
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ]
+      ]
+    },
+    {
+      "id": "us-close-chips-rebound-20261210",
+      "time": "2026-12-10T07:41:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "SMH",
+        "MU",
+        "NVDA",
+        "MSFT",
+        "TSLA"
+      ],
+      "title": "美股收盘：加息后三大指数收平，芯片 ETF 涨约 3%，微软跌 4%、特斯拉跌 4%",
+      "summary": "标普 500 收 7,258 点（+0.01%），纳指 +0.16% 至 24,063，道指 −0.01%，罗素 2000 小盘股涨 0.68%。芯片股领涨，SMH 半导体 ETF 涨约 3%，美光涨 11%，英伟达涨 2.3%；大型科技股走弱，微软跌约 4%，特斯拉跌约 4.3%，Meta 跌约 1.4%。比特币涨约 6% 重回 5 万美元上方，黄金涨约 1.7%。",
+      "sources": [
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ],
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    },
+    {
+      "id": "microsoft-software-slide-20261210",
+      "time": "2026-12-10T04:17:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "MSFT",
+        "ADBE"
+      ],
+      "title": "微软跌约 4% 收 457.89 美元，市值蒸发约 1350 亿美元，软件股普遍走弱",
+      "summary": "微软周三跌 3.98%，福布斯估算市值蒸发约 1350 亿美元。同日软件股普遍下跌：SailPoint 跌 7.2%，Rubrik 跌 6.3%，财报前的 Adobe 跌 4.8%。报道提到的背景包括欧盟对 Azure 业务的监管压力，以及微软总裁史密斯前一天发长文警告 AI 可能「失控」、AI 让网络攻击激增；目前没有单一确认的原因。",
+      "sources": [
+        [
+          "Forbes：Microsoft Falls 4% As Software Stocks Sink",
+          "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
+        ],
+        [
+          "Motley Fool：Stock Market Midday, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        ],
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ]
+      ]
+    },
+    {
+      "id": "adobe-fy27-guide-light-20261210",
+      "time": "2026-12-10T07:43:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "ADBE"
+      ],
+      "title": "Adobe 季报小幅超预期，但 2027 财年营收指引 279–281 亿美元低于预期，盘后跌逾 6%",
+      "summary": "Adobe 第四财季营收 68.7 亿美元（+11%），每股收益 6.38 美元，均略高于预期；年末经常性收入（ARR）281 亿美元，增 9.5%。但 2027 财年营收指引 279–281 亿美元，低于约 290 亿的市场预期，每股收益指引 28.00–28.20 美元则高于预期。股价正常时段已跌 5.66%，盘后再跌逾 6.5%，市场担心 AI 工具冲击其创意软件业务。",
+      "sources": [
+        [
+          "Investing.com 经 Yahoo Finance：Adobe shares fall after Q4 beat as FY27 outlook disappoints",
+          "https://sg.finance.yahoo.com/news/adobe-shares-fall-q4-beat-214330708.html"
+        ]
+      ]
+    },
+    {
+      "id": "ndaa-chip-export-bills-20261210",
+      "time": "2026-12-09T22:44:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "ASML",
+        "AMD"
+      ],
+      "title": "国会国防授权法草案纳入三项芯片出口管制，最先进 AI 芯片对华出口至少停 18 个月，ASML 表态担忧",
+      "summary": "众议院军事委员会公布的 2027 财年国防授权法（NDAA）文本纳入 AI OVERWATCH 法案、芯片安全法案和 MATCH 法案：国会可审查对华芯片出口许可，出口的先进 AI 芯片须带防转运追踪机制，并推动日本、荷兰收紧设备出口；据报道最先进 AI 芯片对华出口至少暂停 18 个月，三星、SK 海力士在华现有工厂获豁免。众议院最快本周表决。ASML 表示担心「意外后果」，中国约占其销售额两成，股价当天跌约 2%–3%。",
+      "sources": [
+        [
+          "AOL：Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+          "https://app.bigdata.com/documents/9964F69673D67C9BC8A0771F7B06D460?cnum=3&cnum=1&cnum=2"
+        ],
+        [
+          "Yonhap 经 Bigdata.com：Three semiconductor laws in US NDAA",
+          "https://app.bigdata.com/documents/F3E2720A63F796B3E05EAEE9A35FF5EB?cnum=1"
+        ],
+        [
+          "MT Newswires 经 Bigdata.com：ASML Raises Concerns Over US Proposed Export Curbs on China",
+          "https://app.bigdata.com/documents/756900FC375DBE4BACEAC55A6C8C75BE?cnum=1"
+        ]
+      ]
+    },
+    {
+      "id": "photronics-q4-plunge-20261210",
+      "time": "2026-12-10",
+      "sector": "ai",
+      "tickers": [],
+      "title": "光罩厂 Photronics 季报利润骤降，股价暴跌约 23%",
+      "summary": "芯片光罩供应商 Photronics 第四财季营收增 2.1% 至 2.203 亿美元，但 GAAP 每股收益只有 0.33 美元，去年同期为 1.07 美元；第一财季营收指引 2.03–2.23 亿美元。股价周三收跌 22.92%，是当天跌幅最大的芯片相关股之一。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    },
+    {
+      "id": "samsung-modexus-14-5b-20261210",
+      "time": "2026-12-09T10:09:00+10:00",
+      "sector": "power",
+      "tickers": [
+        "MOD"
+      ],
+      "title": "三星以 145 亿美元现金收购数据中心冷却商 Modexus（原 Modine），每股 267.35 美元，股价涨约 23%",
+      "summary": "三星电子同意以每股 267.35 美元现金收购 Modexus Solutions（原 Modine），股权价值约 145 亿美元、企业价值约 149 亿美元，是三星史上最大收购，比周二收盘价高 30.7%。Modexus 主营数据中心冷水机组等冷却设备，数据中心业务收入两年从约 2.9 亿美元增到约 11 亿美元。股价周三收涨约 22.7%，仍比收购价低约 5%；交易需股东、反垄断和 CFIUS 批准，预计 2027 年年中完成。",
+      "sources": [
+        [
+          "StockTitan：Samsung Agrees to Pay $267.35 a Share for Modexus (MOD)",
+          "https://www.stocktitan.net/articles/samsung-modexus-acquisition-price-2029-targets-2026"
+        ],
+        [
+          "SiliconANGLE：Samsung to buy cooling tech supplier Modexus Solutions for $14.5B",
+          "https://siliconangle.com/2026/12/08/samsung-to-buy-data-center-cooling-tech-supplier-modexus-solutions-for-14-5b-in-its-largest-ever-acquisition/"
+        ],
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ],
+        [
+          "Yonhap 经 Bigdata.com：Samsung Electronics bets 19 trillion won on US Modex",
+          "https://app.bigdata.com/documents/6483AA66E8AAD36E06E6EDB83D4D4287?cnum=3"
+        ]
+      ],
+      "body": [
+        [
+          "交易条款",
+          "每股 267.35 美元现金，比 12 月 8 日收盘价 204.57 美元高 30.7%，约为 11 月 12 日（彭博首次报道谈判前）收盘价的 2.5 倍。三星用自有现金支付，没有融资条件；需要三分之二股东投票、美国反垄断（HSR）和 CFIUS 审批，预计 2027 年年中完成。",
+          [
+            [
+              "StockTitan",
+              "https://www.stocktitan.net/articles/samsung-modexus-acquisition-price-2029-targets-2026"
+            ]
+          ]
+        ],
+        [
+          "为什么买",
+          "AI 服务器功耗和发热快速上升，风冷接近极限，液冷和冷水机组需求大增。三星预计数据中心暖通空调市场到 2030 年年均增 19%，达到约 590 亿美元；Modexus 已打入北美大型科技公司供应链，可以缩短三星进入市场的时间。Modexus 自己给出 2029 财年营收 57–77 亿美元的目标。",
+          [
+            [
+              "Yonhap 经 Bigdata.com",
+              "https://app.bigdata.com/documents/6483AA66E8AAD36E06E6EDB83D4D4287?cnum=3"
+            ],
+            [
+              "StockTitan",
+              "https://www.stocktitan.net/articles/samsung-modexus-acquisition-price-2029-targets-2026"
+            ]
+          ]
+        ],
+        [
+          "对同行的意义",
+          "这笔交易给冷却和电气设备类公司（如 Vertiv）提供了估值参照：按 Modexus 的 2029 年目标，收购价约为 9–14 倍 EBITDA。",
+          [
+            [
+              "StockTitan",
+              "https://www.stocktitan.net/articles/samsung-modexus-acquisition-price-2029-targets-2026"
+            ]
+          ]
+        ],
+        [
+          "提示",
+          "以上只整理公开报道，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "no-harm-data-centers-act-20261210",
+      "time": "2026-12-10T02:13:00+10:00",
+      "sector": "power",
+      "tickers": [
+        "VST",
+        "CEG",
+        "AEP"
+      ],
+      "title": "众议员提出《无害数据中心法案》：50 兆瓦以上数据中心须自付新增电力设施成本",
+      "summary": "众议员 Greg Landsman 提出 H.R. 8033，要求 50 兆瓦以上的大型数据中心自行承担为其新建的发电、输电和配电设施费用，由联邦能源监管委员会（FERC）独家审批受监管电力公司对这类设施的收费，禁止把成本转嫁给居民和其他商业用户，违者每天最高罚 1000 万美元。参议院 11 月已以 62 比 33 通过另一项要求 20 兆瓦以上设施接受 FERC 保护的法案。数据中心电费由谁承担，直接影响电力公司的投资回报。",
+      "sources": [
+        [
+          "Dataconomy：US Bill Would Make Data Centers Pay Power Infrastructure Costs",
+          "https://dataconomy.com/2026/12/09/us-bill-would-make-data-centers-pay-power-infrastructure"
+        ]
+      ]
+    },
+    {
+      "id": "nvidia-emerald-flexible-dc-20261210",
+      "time": "2026-12-10T01:34:00+10:00",
+      "sector": "power",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "英伟达与 Emerald AI 在弗吉尼亚建 96 兆瓦「可调节」数据中心，电网紧张时主动降算力",
+      "summary": "英伟达与初创公司 Emerald AI 合作的 96 兆瓦数据中心预计 2027 年初投运，位于电网最紧张的 PJM 区域「数据中心走廊」。它在收到电网紧张信号时会放慢、暂停或推迟计算任务来降低用电，而不是切换到柴油发电机。如果试点成功，数据中心可能更快获得并网，并减少需要新建的发电容量。",
+      "sources": [
+        [
+          "IEEE Spectrum 经 AOL：New Data Center Demos an Energy-Saving Mode",
+          "https://app.bigdata.com/documents/917207AB78AFFC8FBCAAD6161C71010E?cnum=1&cnum=10&cnum=2"
+        ]
+      ]
+    },
+    {
+      "id": "ormat-upsized-offering-20261210",
+      "time": "2026-12-10",
+      "sector": "power",
+      "tickers": [],
+      "title": "地热发电商 Ormat 扩大增发约 712 万股、每股 84.30 美元，股价跌约 9.7%",
+      "summary": "Ormat Technologies 为一笔扩大规模的增发定价：发行 7,117,438 股，每股 84.30 美元，募资约 6 亿美元。股价周三尾盘跌约 9.65%。地热是数据中心寻找稳定清洁电源时常被提到的选项，Ormat 是美股主要地热发电公司。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    },
+    {
+      "id": "bitcoin-50k-quantum-paper-20261210",
+      "time": "2026-12-10T04:46:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "BTC",
+        "COIN"
+      ],
+      "title": "比特币涨约 6% 重回 5 万美元：谷歌量子论文称破解私钥所需机器「尚不存在」，缓解担忧",
+      "summary": "比特币周三涨约 6%–7%，12 月 4 日以来首次站上 5 万美元，收盘前后约 5.03 万美元。谷歌量子 AI 与瑞典皇家理工学院周二发布论文，估计 13 台联网量子计算机约 21 秒就能找出一把比特币私钥，但作者强调这种机器还不存在、所需的量子联网是「未解决的技术难题」，市场把它解读为短期风险有限。灰度研究估计约三分之一的比特币暴露在量子攻击风险下。",
+      "sources": [
+        [
+          "StockAnalysis：Bitcoin tops $50,000 and crypto stocks jump as Google quantum paper eases fears",
+          "https://stockanalysis.com/news/bitcoin-tops-50000-google-quantum-paper/"
+        ],
+        [
+          "CNBC：Bitcoin tops $50,000 after Google quantum report",
+          "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+        ]
+      ]
+    },
+    {
+      "id": "crypto-stocks-jump-20261210",
+      "time": "2026-12-10T04:46:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "COIN",
+        "MSTR",
+        "HOOD"
+      ],
+      "title": "加密股集体大涨：Coinbase 涨约 9.6%，Strategy 涨约 9%，Circle 涨逾 5%",
+      "summary": "比特币回到 5 万美元上方带动加密相关股：Strive 涨 12.5%，Coinbase 涨 9.6%，Strategy 涨 9.1%，Galaxy Digital 涨 8.4%，Circle 涨 5.6%。Strategy 上周因比特币跌破其持币成本线一度大跌，这次反弹收复部分失地。",
+      "sources": [
+        [
+          "StockAnalysis：Bitcoin tops $50,000 and crypto stocks jump",
+          "https://stockanalysis.com/news/bitcoin-tops-50000-google-quantum-paper/"
+        ],
+        [
+          "Yahoo Finance 实时博客（12 月 9 日）",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        ]
+      ]
+    },
+    {
+      "id": "cyber-software-pullback-20261210",
+      "time": "2026-12-10T04:17:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "OKTA"
+      ],
+      "title": "网安股周二大涨后回吐：SailPoint 跌 7.2%，Rubrik 跌 6.3%",
+      "summary": "周二网安股因 Anthropic 限制用 Claude 破解加密而集体大涨（Fortinet 涨约 10%、Okta 涨约 7%、CrowdStrike 和 Zscaler 涨约 5%），周三随软件股回吐：SailPoint 跌 7.2%，Rubrik 跌 6.3%。本月初 NSA 呼吁加快迁移到抗量子加密后，网安股已累计大涨，短线波动加大。",
+      "sources": [
+        [
+          "Forbes：Microsoft Falls 4% As Software Stocks Sink",
+          "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
+        ],
+        [
+          "Nasdaq 经 Bigdata.com：Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
+          "https://app.bigdata.com/documents/32CD240273ED7AF6A66EF352E75317D9?cnum=6"
+        ],
+        [
+          "Admirals：Cybersecurity Stocks Jump on NSA Post-Quantum Warning",
+          "https://admiralmarkets.com/analytics/traders-blog/cybersecurity-stocks-post-quantum-rally"
+        ]
+      ]
+    },
+    {
+      "id": "jpm-2027-expense-117b-20261210",
+      "time": "2026-12-10T04:12:00+10:00",
+      "sector": "finance",
+      "tickers": [
+        "JPM"
+      ],
+      "title": "摩根大通预计 2027 年支出 1160–1170 亿美元，高于此前预期，股价反涨约 0.7%",
+      "summary": "摩根大通 CFO 巴纳姆在高盛金融业会议上说，2027 年支出约 1160–1170 亿美元，高于分析师 10 月预计的约 1140 亿，主要是消费银行的新投资和持续的网络安全投入。他重申 2027 年净利息收入（不含市场业务）约 1070 亿美元，预计第四季度投行费用同比增长十几个百分点、市场业务收入增长高个位数。巴纳姆明年初将转任副董事长。股价周三涨约 0.7%。",
+      "sources": [
+        [
+          "MarketBeat 经 Yahoo Finance：JPMorgan Chase & Co. Raises 2027 Expense Outlook to $117 Billion",
+          "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-raises-2027-181229810.html"
+        ],
+        [
+          "Yahoo Finance 实时博客（12 月 9 日）",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        ]
+      ]
+    },
+    {
+      "id": "wells-fargo-gs-conference-20261210",
+      "time": "2026-12-09T23:00:00+10:00",
+      "sector": "finance",
+      "tickers": [
+        "WFC"
+      ],
+      "title": "富国银行：借记卡消费同比增约 7%，AI 相关贷款只占贷款增量一成多，资本处于目标下沿",
+      "summary": "富国银行管理层在高盛金融业会议上说，同口径客户借记卡消费同比增 7% 多、信用卡消费增 3%–4%，存款和投资余额稳定，拖欠率表现良好。AI 建设相关贷款占今年公司和批发贷款增量的约 10%–12%，银行在控制单一借款人上限。普通股一级资本率处在 10%–10.5% 目标的下沿，仍在回购；第四季度可能有遣散费用，明年支出指引在四季度财报时公布。",
+      "sources": [
+        [
+          "Quartr 经 Bigdata.com：Wells Fargo & Company: Conference on Dec 9, 2026 - Transcript",
+          "https://app.bigdata.com/documents/55B798D7A742E885BC63BC5D0617A7FF"
+        ]
+      ]
+    },
+    {
+      "id": "banks-ai-cyber-white-house-20261210",
+      "time": "2026-12-09T22:57:00+10:00",
+      "sector": "finance",
+      "tickers": [
+        "JPM",
+        "WFC"
+      ],
+      "title": "戴蒙等银行高管将赴白宫网安圆桌会，富国称用 AI 模型抢先找漏洞补漏洞",
+      "summary": "雅虎财经报道，摩根大通 CEO 戴蒙等高管将出席白宫网络安全圆桌会。富国银行管理层同日表示，前沿 AI 模型让大量未知漏洞暴露，银行正在用同样的模型抢在黑客之前找漏洞、写代码修补，每年 100 多亿美元的科技预算里优先保障这部分；金融业在网安上是合作而非竞争。前几天慕尼黑再保险、渣打等金融机构刚遭网络攻击。",
+      "sources": [
+        [
+          "Yahoo Finance 实时博客（12 月 9 日）",
+          "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+        ],
+        [
+          "Quartr 经 Bigdata.com：Wells Fargo conference transcript",
+          "https://app.bigdata.com/documents/55B798D7A742E885BC63BC5D0617A7FF"
+        ]
+      ]
+    },
+    {
+      "id": "golden-dragon-iqiyi-20261210",
+      "time": "2026-12-10T07:48:00+10:00",
+      "sector": "uschina",
+      "tickers": [
+        "BIDU",
+        "NTES",
+        "BABA",
+        "LI"
+      ],
+      "title": "中概股周三收涨：纳斯达克金龙指数涨 0.69%，爱奇艺涨约 17%，百度涨 2.3%",
+      "summary": "纳斯达克中国金龙指数收涨 0.69% 至 5,336.99 点。爱奇艺涨约 17%，阿特斯太阳能涨约 16%，禾赛涨 4.4%，百度涨 2.3%，网易涨 1%，阿里涨 0.7%；理想汽车、小米、美团 ADR 跌超 1%，比亚迪跌 2.2%。港股白天恒指跌 0.49%，理想汽车港股跌近 4%，内房股普跌。",
+      "sources": [
+        [
+          "东方财富 经 Bigdata.com：纳斯达克中国金龙指数收涨 0.69%",
+          "https://app.bigdata.com/documents/680050BBC1EFF1DB706A24FDC17E97B3?cnum=1"
+        ],
+        [
+          "第一财经 经 Bigdata.com：纳斯达克中国金龙指数涨 0.71%",
+          "https://app.bigdata.com/documents/A0B22E9DE9524DDAA05BFB3045CE5DD7?cnum=1"
+        ],
+        [
+          "InfoQuanta 经 Bigdata.com：恒指跌 0.49%",
+          "https://app.bigdata.com/documents/FF4AB5BDD5A93E93F397EFEF3A46DE5D?cnum=1"
+        ]
+      ]
+    },
+    {
+      "id": "alibaba-class-action-megaspeed-20261210",
+      "time": "2026-12-10T01:11:00+10:00",
+      "sector": "uschina",
+      "tickers": [
+        "BABA"
+      ],
+      "title": "阿里巴巴遭美国证券集体诉讼：被指隐瞒与 Megaspeed 的关系，首席原告申请截止 1 月 19 日",
+      "summary": "多家律所周三发布通知，纽约南区法院已受理针对阿里巴巴的证券集体诉讼（案号 1:26-cv-10158），覆盖 2024 年 5 月 23 日至 2026 年 11 月 11 日买入的投资者。起诉书称阿里把出口管制风险说成泛泛的行业风险，却没有披露与涉嫌走私英伟达芯片的新加坡公司 Megaspeed 的业务关系。这类诉讼通常要很久才有结果，但会让阿里继续卷入英伟达–Megaspeed 风波。",
+      "sources": [
+        [
+          "Levi & Korsinsky 经 Bigdata.com：BABA Investor Alert",
+          "https://app.bigdata.com/documents/DF0F39F714F083A19C9707EFC9DF42ED?cnum=1&cnum=2"
+        ],
+        [
+          "Bernstein Liebhard 经 Bigdata.com：Securities Fraud Class Action Filed Against Alibaba",
+          "https://app.bigdata.com/documents/E9AA938B341A9ECCA5B740C3F8994A06?cnum=1"
+        ]
+      ]
+    },
+    {
+      "id": "cotton-china-remote-chip-access-20261210",
+      "time": "2026-12-09T21:41:00+10:00",
+      "sector": "uschina",
+      "tickers": [
+        "BABA",
+        "NVDA"
+      ],
+      "title": "参议员科顿致信贝森特：中资控制的美国本土数据中心可能让阿里、腾讯远程用上美国 AI 芯片",
+      "summary": "参议员汤姆·科顿 12 月 8 日写信给财长贝森特，要求审查与中国军方有关的公司能否通过设在美国境内、由中资控制的数据中心远程使用先进芯片。商务部 11 月 16 日的新规只限制了通过第三国数据中心的远程访问，科顿认为美国本土还有漏洞。阿里巴巴美股盘前小涨约 0.2%；若规则收紧，中国云计算公司获取算力的渠道会进一步变窄。",
+      "sources": [
+        [
+          "Benzinga 经 Bigdata.com：Tom Cotton Warns of Potential Loophole Allowing Alibaba, Tencent to Access US AI Chips",
+          "https://app.bigdata.com/documents/302D54F99BF76ADCDADF437394EB75B6?cnum=1&cnum=4"
+        ]
+      ]
+    },
+    {
+      "id": "mbx-obesity-64pct-20261210",
+      "time": "2026-12-09T22:00:00+10:00",
+      "sector": "growth",
+      "tickers": [],
+      "title": "小盘药企 MBX Biosciences 月打一针减肥药 12 周减重最多 10.6%，股价暴涨 64%",
+      "summary": "MBX Biosciences 公布每月注射一次的减肥药 MBX 4291 一期结果：12 周平均减重最多 10.6%，安慰剂组只有 0.3%，没有严重不良事件；公司计划 2027 年下半年开展 2b 期试验。股价周三收涨 64.07%。每月一针的给药频率比现有每周一针的药物更方便，是减肥药赛道的新看点。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    },
+    {
+      "id": "avav-close-34pct-20261210",
+      "time": "2026-12-10T07:41:00+10:00",
+      "sector": "growth",
+      "tickers": [
+        "AVAV"
+      ],
+      "title": "无人机公司 AeroVironment 正常交易时段收涨约 34%，创纪录积压订单 20 亿美元",
+      "summary": "继周二盘后上涨后，AeroVironment 周三收涨 33.84%。公司第二财季营收创纪录的 5.495 亿美元（+16%），已获资金的积压订单创纪录约 20 亿美元（+80%），并全面上调 2027 财年指引。无人机和反无人机需求在多场冲突中快速增长，AeroVironment 是美国陆军主要供应商之一。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ],
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ]
+      ]
+    },
+    {
+      "id": "dianthus-mmn-21pct-20261210",
+      "time": "2026-12-10",
+      "sector": "growth",
+      "tickers": [],
+      "title": "Dianthus 罕见神经病药物二期数据积极，股价涨约 21%",
+      "summary": "Dianthus Therapeutics 的 claseprubart 在多灶性运动神经病（MMN）二期 MoMeNtum 试验中，两个剂量都在握力上取得统计显著改善并防止临床恶化，没有严重不良事件。股价周三收涨 20.96%，早盘一度涨约 23%。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    },
+    {
+      "id": "chewy-q3-28pct-20261210",
+      "time": "2026-12-10",
+      "sector": "general",
+      "tickers": [
+        "CHWY"
+      ],
+      "title": "宠物电商 Chewy 季报超预期并上调全年展望，股价大涨约 28%",
+      "summary": "Chewy 第三财季净销售额增 8.3% 至 33.8 亿美元，调整后 EBITDA 2.298 亿美元（利润率 6.8%），高于约 2.215 亿美元的预期，两项都高于公司指引上限；公司上调全年销售展望，并把回购授权增加 12.5 亿美元。股价周三收涨约 28%，而同日竞争对手 Petco 因销售下滑大跌，显示行业放缓中份额在向 Chewy 集中。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ],
+        [
+          "RavenPack/FactSet 经 Bigdata.com：Chewy Q3 EBITDA Adjusted vs Consensus",
+          "https://app.bigdata.com/documents/664CF6BF54C72E5EC3BF1944E0A3120E?cnum=1"
+        ],
+        [
+          "Motley Fool：Stock Market Midday, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        ]
+      ]
+    },
+    {
+      "id": "petco-q3-24pct-drop-20261210",
+      "time": "2026-12-10",
+      "sector": "general",
+      "tickers": [],
+      "title": "Petco 销售下滑并下调全年展望，股价暴跌约 24%",
+      "summary": "Petco 第三季度净销售额下降 0.3% 至 15 亿美元，营收不及预期，并下调 2026 年净销售展望；公司说 10 月行业逆风明显，尤其是非必需品类。股价周三收跌 24.26%，盘中一度跌约 26.6%。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ],
+        [
+          "Motley Fool：Stock Market Midday, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/"
+        ]
+      ]
+    },
+    {
+      "id": "tesla-spacex-talks-end-20261210",
+      "time": "2026-12-10T02:34:00+10:00",
+      "sector": "general",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "title": "特斯拉与 SpaceX 合并谈判告吹，特斯拉一周跌约 14%，周三再跌约 4%",
+      "summary": "据证券文件，特斯拉与 SpaceX 因估值和条款分歧结束合并谈判，一个重要的股价催化剂消失。特斯拉本周市值蒸发逾 1800 亿美元，周三收跌约 4.3% 至约 349 美元；法巴银行下调评级到跑输大盘、目标价 268 美元，CFRA 和 Baird 也下调目标价。SpaceX 股价周三涨约 2%。",
+      "sources": [
+        [
+          "GuruFocus 经 Yahoo Finance：Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
+          "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html"
+        ],
+        [
+          "Motley Fool：Stock Market Today, Dec. 9",
+          "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/"
+        ],
+        [
+          "24/7 Wall St.：Tesla Is Down 14% in a Week",
+          "https://247wallst.com/investing/2026/12/09/tesla-is-down-14-in-a-week-and-now-flat-over-five-years-could-a-450-offer-revive-the-spacex-deal/"
+        ]
+      ]
+    },
+    {
+      "id": "mamas-creations-margin-20261210",
+      "time": "2026-12-10",
+      "sector": "general",
+      "tickers": [],
+      "title": "食品公司 Mama's Creations 营收增 14% 但毛利降 27%，股价跌约 24%",
+      "summary": "Mama's Creations 第三季度营收增 14.0% 至 5390 万美元，但毛利下降 26.7% 至 820 万美元，原因是新厂建设期间人工和间接费用上升。股价周三收跌 23.82%，说明市场对小型消费品公司的利润率特别敏感。",
+      "sources": [
+        [
+          "StockTitan：Stock Market Today Live, December 9, 2026",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+        ]
+      ]
+    }
+  ]
+}
