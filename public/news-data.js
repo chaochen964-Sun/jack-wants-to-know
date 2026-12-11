@@ -35,6 +35,885 @@ export const news = [
     ]
   },
   {
+    "id": "broadcom-close-buyback-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AVGO"
+    ],
+    "title": "博通周五大涨 8.72% 收 350.80 美元：新批 200 亿美元回购，全周涨约 11%",
+    "summary": "博通周五收涨 8.72% 至 350.80 美元，成交约 5700 万股，领涨芯片股反弹。公司同时宣布最多 200 亿美元的新回购计划（至 2027 年底），季度股息上调 11% 到每股 0.72 美元，并计划把过去十二个月自由现金流的五成以上返还股东。叠加上调后的 2027 财年 AI 收入目标 1250 亿美元，全周累计上涨约 11%，是本周表现最好的大型芯片股之一。不过富国、Jefferies 此前已分别把目标价下调到 475 和 500 美元。",
+    "sources": [
+      [
+        "JKN 报道",
+        "https://news.jkn.co.kr/editions/english/post/1159767"
+      ],
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+      ],
+      [
+        "Investing.com 本周个股",
+        "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "周四芯片股因 AI 融资担忧大跌后，博通周五收涨 8.72% 至 350.80 美元，盘中最高 353.22 美元。公司宣布董事会批准最多 200 亿美元的股票回购（有效期到 2027 年底），季度股息上调 11% 至 0.72 美元。CEO 陈福阳表示，股息「不应是唯一的资本回报方式」，公司计划返还过去十二个月自由现金流的 50% 以上。",
+        [
+          [
+            "JKN 报道",
+            "https://news.jkn.co.kr/editions/english/post/1159767"
+          ]
+        ]
+      ],
+      [
+        "业绩背景",
+        "博通周三盘后公布的第四财季营收 354.4 亿美元、同比增 97%，AI 半导体收入 223 亿美元、增 245%；下季营收指引约 387 亿美元，高于市场预期的约 372 亿美元；2027 财年 AI 收入目标从 1150 亿美元上调到 1250 亿美元。",
+        [
+          [
+            "Motley Fool",
+            "https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/"
+          ],
+          [
+            "Investing.com",
+            "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
+          ]
+        ]
+      ],
+      [
+        "分歧仍在",
+        "花旗重申买入、目标价 515 美元；富国把目标价从 545 美元降到 475 美元，Jefferies 从 550 美元降到 500 美元。博通芯片业务总裁周四称，除非获得前五大客户之一支持，否则不再接新云厂商的订单，并称新云需求「开始收缩」，这一表态拖累了 IREN 等新云股。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "JKN 报道",
+            "https://news.jkn.co.kr/editions/english/post/1159767"
+          ],
+          [
+            "Motley Fool：IREN",
+            "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "meta-jpm-top-pick-2027-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "META",
+      "AMZN",
+      "GOOGL"
+    ],
+    "title": "摩根大通把 Meta 列为 2027 年互联网首选股，Meta 收涨约 5.9% 至 687 美元",
+    "summary": "摩根大通分析师 Doug Anmuth 把 Meta、亚马逊和谷歌列为 2027 年三大互联网首选股，Meta 周五收涨约 5.9% 至 687.34 美元。Anmuth 认为 2027 年将是大型云厂商自由现金流的「谷底」（即资本开支烧钱最多的一年），2028 年开始改善。市场一致预期 Meta 2027 年自由现金流约为 -487 亿美元、2028 年约 -149 亿美元；Meta 2026 年资本开支指引为 1350–1450 亿美元。亚马逊同日涨约 1%，谷歌则因另一份券商报告下跌。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
+      ],
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+      ]
+    ]
+  },
+  {
+    "id": "alphabet-piper-clear-loser-20261212",
+    "time": "2026-12-12T03:25:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "GOOGL"
+    ],
+    "title": "Piper Sandler 称谷歌是 AI 广告转移的「明显输家」，预计 2027 年搜索收入只增 1%，股价一度创 52 周新低",
+    "summary": "Piper Sandler 第六次年度美国广告主调查显示，广告预算正在从搜索转向 AI 产品，报告称 Alphabet 是「明显输家」，并预计谷歌搜索 2027 年收入只增长 1%，存在「结构性颠覆风险」；目标价仅从 345 美元微调到 342 美元。谷歌周五盘中一度跌约 3%，Investing.com 报道股价触及 52 周低点 262.68 美元，午盘跌幅收窄到约 1.6%。文章还提到 Alphabet 第三季度资本开支 514 亿美元、自由现金流为负 91 亿美元，AI 投入能否带来新收入是关键。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-dropped-friday-175959910.html"
+      ],
+      [
+        "Investing.com",
+        "https://www.investing.com/news/company-news/alphabet-stock-hits-52week-low-at-26268-93CH-5082321"
+      ]
+    ]
+  },
+  {
+    "id": "dell-nvidia-rent-model-20261212",
+    "time": "2026-12-12T00:41:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "DELL",
+      "NVDA",
+      "AMD"
+    ],
+    "title": "戴尔跌约 9%：英伟达改为只租不卖给区域云厂商，被称为商业模式的「惊人转变」",
+    "summary": "英伟达表示将不再把最先进的 AI 系统直接卖给「区域云厂商」，而是在系统整个使用寿命内保留所有权、以租赁方式提供，大型美国科技公司不受影响，目的是防止芯片被走私到中国。戴尔作为 AI 服务器主要组装商周五跌约 9%，是标普 500 跌幅居前的科技股。The Information 的 Martin Peers 称这是英伟达商业模式的「惊人转变」。文章认为，想自己拥有芯片的云厂商可能转向 AMD 的 Instinct GPU。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/dell-sinks-9-nvidia-rents-144142230.html"
+      ],
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "neocloud-iren-nebius-coreweave-20261212",
+    "time": "2026-12-12T05:19:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "IREN",
+      "NBIS",
+      "CRWV"
+    ],
+    "title": "新云股继续下跌：IREN 跌约 9.3%，Nebius 跌约 5.7%，CoreWeave 跌约 4.5%",
+    "summary": "大盘反弹之际，AI 新云股继续被抛售：IREN 周五下午跌约 9.3%，Nebius 跌约 5.7%，CoreWeave 跌约 4.5%。导火索是博通芯片业务总裁称新云需求「开始收缩」、除非有大客户背书否则不接新云订单，加上英伟达周三提示新云伙伴融资受阻、Nscale 暂停为 Anthropic 建设的数据中心。IREN 手握 203 亿美元合同积压，但 2027 财年还需融资约 60 亿美元，现有债务已有 102 亿美元，市场担心它能否以合理条件筹到钱。",
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
+      ],
+      [
+        "Korea Times（法新社）",
+        "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+      ]
+    ]
+  },
+  {
+    "id": "micron-rebound-auto-chip-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SKHY",
+      "SNDK"
+    ],
+    "title": "美光反弹 6.6% 收约 757 美元，推出车用 AI 芯片；但亚洲时段 SK 海力士暴跌 8%",
+    "summary": "美光周五收涨约 6.6% 至约 756.75 美元，收复周四跌幅，公司当天宣布出货一款适用于 AI 汽车的新型芯片。费城半导体指数收涨 4.24%，但全周仍跌约 2.1%。同一天早些时候的亚洲时段，存储股遭重挫：SK 海力士跌 8.12%，三星电子跌 5.89%，韩国综指跌 5.36% 并触发程序交易暂停。周五早盘闪迪、希捷、西部数据也小幅走低。",
+    "sources": [
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+      ],
+      [
+        "KuCoin 亚洲收盘",
+        "https://www.kucoin.com/news/insight/META/6b1bd42efe7b0a0007ecdc06"
+      ],
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "nvidia-laggard-probe-widens-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "英伟达只涨 1.6% 收 127.53 美元，全周跌 7.6%；国会两党把芯片调查扩大到特朗普政府",
+    "summary": "芯片股反弹中英伟达表现落后，周五收涨 1.6% 至 127.53 美元，全周累计下跌约 7.6%，StoneX 把目标价从 270 美元下调到 200 美元。据《华尔街日报》等报道，两党议员正以 Megaspeed 事件为由，把调查扩大到特朗普政府商务部如何处理出口管制、是谁批准了相关芯片出口。周四黄仁勋在众议院情报委员会闭门作证后，多名共和党议员仍表示「担忧没有减少」。文章称目前没有针对英伟达的刑事调查。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ],
+      [
+        "Investing.com 本周个股",
+        "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
+      ],
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
+      ],
+      [
+        "Crypto Briefing",
+        "https://cryptobriefing.com/lawmakers-widen-nvidia-china-chip-probe/"
+      ]
+    ]
+  },
+  {
+    "id": "oracle-earnings-preview-va-20261212",
+    "time": "2026-12-12",
+    "sector": "ai",
+    "tickers": [
+      "ORCL"
+    ],
+    "title": "甲骨文下周一发财报前股价今年已跌约 50%；埃里森国会作证承认 270 亿美元退伍军人病历项目「有问题」",
+    "summary": "甲骨文周四收于 96.84 美元，今年以来下跌约 50%。董事长埃里森 12 月 10 日在众议院退伍军人事务委员会作证时说「我们知道有问题」，并称退伍军人事务部病历项目是公司内部「可能最重要的项目」，该合同上限今夏提高到 270 亿美元。市场预期第二财季营收 213.2 亿美元、增 33%，调整后每股收益 1.89 美元、降 16%；上一季自由现金流为负 54 亿美元。期权定价隐含财报后约 15% 的波动，为 2011 年以来最大。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/11/we-knew-there-were-problems-says-larry-ellison-of-the-27-billion-va-health-records-deal-oracle-is-down-50-in-2026-ahead-of-earnings/"
+      ]
+    ]
+  },
+  {
+    "id": "tesla-week-eu-fsd-vote-20261212",
+    "time": "2026-12-12",
+    "sector": "ai",
+    "tickers": [
+      "TSLA",
+      "SPCX"
+    ],
+    "title": "特斯拉一周跌约 16%，股价约 346 美元；欧盟最快 12 月 15 日表决是否全欧放行 FSD",
+    "summary": "特斯拉本周累计下跌约 16%，周五股价约 346 美元，今年以来跌约 23%；大部分跌幅来自周一与 SpaceX 合并谈判因估值分歧告吹。据路透社，欧盟成员国最快 12 月 15 日在 TCMV 会议上考虑是否全欧批准特斯拉的监督版 FSD，需要特定多数通过；若被否决，特斯拉已在荷兰、比利时、丹麦等九国获得的批准可能失效。此前法国和瑞典曾提出安全疑虑。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/11/tesla-is-down-16-this-week-ahead-of-an-eu-vote-on-its-self-driving-software-what-will-it-take-to-get-tsla-stock-back-to-400/"
+      ],
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/11/the-tesla-spacex-merger-is-off-or-is-it/"
+      ],
+      [
+        "Electrek",
+        "https://electrek.co/2026/11/25/eu-delays-tesla-fsd-vote-december-15-tcmv/"
+      ]
+    ]
+  },
+  {
+    "id": "oil-plunge-iran-vote-netanyahu-20261212",
+    "time": "2026-12-12T07:12:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX",
+      "UAL",
+      "DAL"
+    ],
+    "title": "油价暴跌约 6%：布伦特收 84.77 美元创 8 月以来新低，美众议院表决限制对伊朗战争、内塔尼亚胡下台",
+    "summary": "布伦特原油周五收于每桶 84.77 美元、跌 5.41 美元（约 6%），美国 WTI 收 77.20 美元、跌约 5.75%，均为 8 月以来最低，两者全周分别跌超 6% 和 7%。导火索是美国众议院周四以微弱优势通过决议，要求除非国会授权，否则停止美以对伊朗的战争；同日前陆军参谋长艾森科特获议会批准接替内塔尼亚胡出任以色列总理，组建脆弱的少数派政府。国际能源署下调供应预测、美元走强和美联储偏鹰也压低油价。分析师提醒，油价反映的是和平的「可能性」，霍尔木兹海峡航运风险仍在。",
+    "sources": [
+      [
+        "路透社（Investing.com）",
+        "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+      ],
+      [
+        "ABC News",
+        "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+      ]
+    ],
+    "body": [
+      [
+        "油价",
+        "布伦特周五收于 84.77 美元，跌 5.41 美元；WTI 收于 77.20 美元，跌 4.71 美元，盘中一度触及 75 美元后反弹。两大基准连续第二周下跌，原油期货创 8 月以来最低。",
+        [
+          [
+            "路透社（Investing.com）",
+            "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+          ]
+        ]
+      ],
+      [
+        "政治变化",
+        "美国众议院周四以微弱优势通过决议，要求除非国会授权，否则停止美以对伊朗的军事行动。以色列方面，前陆军参谋长加迪·艾森科特赢得议会信任投票，接替内塔尼亚胡出任总理，但只是少数派政府。两件事都降低了中东地缘风险溢价。",
+        [
+          [
+            "路透社（Investing.com）",
+            "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+          ],
+          [
+            "ABC News",
+            "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+          ]
+        ]
+      ],
+      [
+        "对美股的影响",
+        "能源股成为标普 500 最弱板块：埃克森美孚跌约 5.3%，雪佛龙跌约 5.5%，能源 ETF XLE 跌约 4.8%；航空股则大涨，联合航空涨 10.8%，航空 ETF JETS 涨约 7.2%。油价回落也有助于缓解通胀担忧，美国 10 年期国债收益率从 4.93% 回落到 4.88%。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "The Company Chronicle 收盘",
+            "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "us-week-correction-yields-20261212",
+    "time": "2026-12-12T07:30:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "美股全周大跌：标普 500 周跌 3.2%、距 10% 回调线仅一步之遥，罗素 2000 周跌 4.6%，10 年期美债收益率回落到 4.88%",
+    "summary": "周五收盘后，标普 500 报 7066.17 点，全周跌 3.2%，较 10 月 6 日的收盘高点 7818.93 点低 9.6%，10% 的回调线约在 7037 点。纳指全周跌 2.5%，道指跌 3.5%，小盘股罗素 2000 跌 4.6%。恐慌指数 VIX 从 26.23 回落到 23.25。美债收益率周五普遍回落：10 年期 4.88%、2 年期 4.74%、30 年期 5.26%。下周关注 12 月 16 日的零售销售和 PMI 初值、12 月 17 日的初请失业金人数。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "senate-stopgap-shutdown-20261212",
+    "time": "2026-12-12T03:44:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "参议院以 85 比 14 推进临时拨款法案，基本避免周五午夜政府停摆，资金延续到 3 月 19 日",
+    "summary": "美国参议院周五以 85 比 14 的票数推进众议院通过的「精简版」临时拨款法案，基本确保在周五午夜期限前避免政府停摆。法案让政府运转到 3 月 19 日，另把退伍军人事务、军事建设和立法机构三项拨款延长到 2027 年 9 月 30 日。大额国防补充拨款、灾害救助以及限制对伊朗进攻性军事行动的条款未被纳入。",
+    "sources": [
+      [
+        "Axios",
+        "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
+      ],
+      [
+        "Heritage Review",
+        "https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown"
+      ]
+    ]
+  },
+  {
+    "id": "asia-rout-friday-20261212",
+    "time": "2026-12-11T17:00:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "TSM",
+      "SKHY"
+    ],
+    "title": "亚洲股市周五暴跌：韩国综指跌 5.36% 触发熔断式暂停，台股跌 5.31%，日经跌 3.76%",
+    "summary": "受周四美股大跌、美国 11 月 CPI 同比 3.7% 强化加息预期以及 AI 基建融资担忧影响，亚洲股市周五全线重挫。韩国综指跌 5.36% 至 5064.32 点，开盘后触发程序交易暂停；台湾加权指数跌 5.31% 至 36814.39 点，是史上第六大点数跌幅；日经 225 跌 3.76% 至 57564.61 点。恒生指数跌 0.90%，上证综指跌 0.65%，相对抗跌。个股方面，台积电跌 4.74% 至 2010 新台币，SK 海力士跌 8.12%，三星电子跌 5.89%。",
+    "sources": [
+      [
+        "KuCoin 亚洲收盘",
+        "https://www.kucoin.com/news/insight/META/6b1bd42efe7b0a0007ecdc06"
+      ],
+      [
+        "美联社（News4JAX）",
+        "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+      ]
+    ]
+  },
+  {
+    "id": "europe-close-friday-20261212",
+    "time": "2026-12-12T03:30:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "欧股周五收跌：斯托克 600 跌 0.74%、全周跌约 2%，BP、壳牌因油价暴跌跌约 5%",
+    "summary": "欧洲股市周五收低但跌幅较盘中收窄：斯托克 600 指数跌 0.74% 至 643.01 点，全周跌 2.07%；德国 DAX 跌 1.31%，全周跌 2.5%；英国富时 100 跌 0.89%，法国 CAC 40 跌 0.55%。能源股领跌，挪威国家石油跌 5.81%、BP 跌 5.46%、壳牌跌 4.96%；航空股则受益于油价下跌，Wizz Air 涨 7.91%，法荷航涨 7%。",
+    "sources": [
+      [
+        "MLQ.ai（Yahoo Finance 数据）",
+        "https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/"
+      ]
+    ]
+  },
+  {
+    "id": "ercot-audit-no-customers-20261212",
+    "time": "2026-12-12",
+    "sector": "power",
+    "tickers": [],
+    "title": "德州电网审计结果：362 个大项目中 344 个过关、18 个被取消；三分之二拟建数据中心还没有客户",
+    "summary": "德州电网运营商 ERCOT 应州长阿博特要求完成的「Batch Zero」审计显示，362 个排队等电的大型项目中有 344 个通过、18 个被取消资格。另一份州政府调查显示，429 个拟建数据中心中有 286 个（约三分之二）尚无算力买家。开发商合计申请 177.4 吉瓦电力，几乎是德州电网历史最高供电 91.1 吉瓦的两倍；近半大负荷预计 2032 年会用到所申请电力的九成以上，每年新增用电约 1100 太瓦时，超过 2025 年全部 ERCOT 用户用电量的两倍。这加深了市场对 AI 数据中心项目能否落地的疑虑。",
+    "sources": [
+      [
+        "Fortune",
+        "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+      ],
+      [
+        "Bloomberg",
+        "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+      ]
+    ],
+    "body": [
+      [
+        "审计结果",
+        "ERCOT 的「Batch Zero」审计让 362 个排队等待并网的大型项目中 344 个过关、18 个被取消资格。最大一档的 136 个项目合计申请 107 吉瓦。",
+        [
+          [
+            "Fortune",
+            "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+          ]
+        ]
+      ],
+      [
+        "没有客户",
+        "州政府另一份调查发现，429 个拟建数据中心中有 286 个还没有找到购买算力的客户。开发商合计申请 177.4 吉瓦，接近德州电网史上最高负荷 91.1 吉瓦的两倍，说明大量申请可能是「占位」，最终未必建成。",
+        [
+          [
+            "Fortune",
+            "https://fortune.com/2026/12/11/texas-greg-abbott-data-center-audit-ercot-no-customers-hinojosa/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "德州是 AI 数据中心建设最集中的州之一。本周已有 Rowan、Nscale 等项目暂停，新的审计结果说明电力需求预测里有不少水分，可能影响电力设备、燃气轮机和独立发电商的长期订单预期。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Bloomberg",
+            "https://www.bloomberg.com/news/articles/2026-12-11/most-data-centers-planned-for-texas-don-t-yet-have-customers"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "utilities-energy-slide-bloom-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "BE",
+      "VST",
+      "CEG"
+    ],
+    "title": "公用事业板块周五跌约 2.5%，Bloom Energy 跌约 3%：加息和 SpaceX 合作未落地压估值",
+    "summary": "周五大盘反弹，但公用事业板块跌约 2.5%，是仅次于能源的第二弱板块。燃料电池公司 Bloom Energy 早盘跌约 3.1% 至 174.70 美元，原因包括美联储本周加息并暗示 2027 年继续加息、AI 交易降温，以及上周推动股价大涨 32% 的 SpaceX 合作仍属非约束性安排；另有两份内部人 Form 4 申报。晨星认为其估值偏高，自由现金流为负、客户集中。",
+    "sources": [
+      [
+        "Investing.com",
+        "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-sliding-today-93CH-5082283"
+      ],
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "karman-cooling-320m-20261212",
+    "time": "2026-12-12",
+    "sector": "power",
+    "tickers": [
+      "GOOGL",
+      "MSFT"
+    ],
+    "title": "数据中心冷却初创 Karman 获 3.2 亿美元 B 轮融资、估值 16 亿美元，谷歌和微软参投",
+    "summary": "用火箭发动机式涡轮机械做热泵的 Karman Industries 完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元，由 Interlagos 和 Riot Ventures 领投，谷歌、微软、Jane Street 参投。公司的「热处理单元」用二氧化碳代替水给 GPU 散热，称单台可移走 10 兆瓦热量、替代五台传统冷水机，耗电少 10%、占地少 80%。资金将用于在洛杉矶附近建厂，2027 年夏季投产，公司称客户意向需求超过 3 吉瓦。",
+    "sources": [
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-weekly-slide-20261212",
+    "time": "2026-12-12T08:17:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "MSTR"
+    ],
+    "title": "比特币周五再跌约 1.5% 到约 4.65 万美元，若周末收在 46492 美元下方将连跌十周",
+    "summary": "比特币周五跌约 1.5% 至约 46500 美元，以太坊跌约 2.4% 至约 1430 美元。Yahoo Finance 周报称比特币九周累计跌约 46%，如果 12 月 13 日周线收在 46492 美元以下，将创下连续第十周下跌。Strategy 周五再跌约 5.3%，账面浮亏约 240 亿美元，但公司 11 月 30 日至 12 月 6 日仍买入 500 枚比特币。美联储加息并暗示 2027 年继续加息、AI 交易降温和美股两天大跌是主要压力。",
+    "sources": [
+      [
+        "Yahoo Finance 周报",
+        "https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-struggles-continue-221700279.html"
+      ],
+      [
+        "Motley Fool 午间新闻",
+        "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+      ]
+    ]
+  },
+  {
+    "id": "eth-exit-queue-1-5m-20261212",
+    "time": "2026-12-11T20:55:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "ETH"
+    ],
+    "title": "以太坊质押退出队列升至约 151 万枚 ETH，排队约 26 天，较 12 月 2 日近乎翻三倍",
+    "summary": "截至 12 月 11 日，以太坊质押退出队列约 151 万枚 ETH（含约 9.6 万枚部分提款），预计等待 26 天 6 小时；进入队列约 49 万枚，等待约 8.5 天。退出排队量自 12 月 2 日以来接近翻了三倍，而进入队列基本持平。大量质押者排队退出，可能在未来几周带来潜在卖压，以太坊本周已跌到 1400 多美元。",
+    "sources": [
+      [
+        "The Defiant",
+        "https://thedefiant.io/news/blockchains/ethereum-s-staking-exit-queue-tops-1-5-million-eth"
+      ],
+      [
+        "Yahoo Finance 周报",
+        "https://finance.yahoo.com/markets/crypto/articles/weekly-wrap-bitcoin-struggles-continue-221700279.html"
+      ]
+    ]
+  },
+  {
+    "id": "goldman-drops-btc-income-etf-20261212",
+    "time": "2026-12-12T06:05:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "GS",
+      "BTC"
+    ],
+    "title": "高盛撤回比特币备兑收益 ETF 申请：已收购 NEOS，接手市场最大的比特币收益 ETF",
+    "summary": "高盛向美国证交会申请撤回拟发行的「比特币溢价收益 ETF」注册文件，称没有卖出任何份额、不再推进；该基金今年 4 月首次申报，生效日已推迟至少七次。高盛已完成对期权收益 ETF 公司 NEOS（管理资产约 360 亿美元）的收购，NEOS 旗下比特币高收益 ETF（BTCI）规模约 8 亿美元，是同类最大。彭博 ETF 分析师 Balchunas 说，「买了一只就不必自己再发一只」。",
+    "sources": [
+      [
+        "The Block",
+        "https://theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
+      ]
+    ]
+  },
+  {
+    "id": "cyber-stocks-burry-arora-20261212",
+    "time": "2026-12-11T18:29:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "PANW",
+      "CRWD",
+      "OKTA",
+      "FTNT",
+      "NET"
+    ],
+    "title": "网安股回吐月初涨幅：Okta 跌约 7.4%、CrowdStrike 跌约 6.2%；Palo Alto CEO 称「从没见过这样的威胁环境」",
+    "summary": "网安股在月初大涨后回落，Yahoo Finance 页面显示 Okta 跌约 7.4%、CrowdStrike 跌约 6.2%、Palo Alto 跌约 4.9%、Cloudflare 和 Fortinet 各跌约 3.6%。Palo Alto CEO Nikesh Arora 在巴克莱科技大会上说「我们从没见过这样的威胁环境」。此前美国国家安全局敦促企业升级加密标准、瑞穗上调目标价看好后量子安全投资周期；但「大空头」迈克尔·伯里披露做空 Palo Alto 和 CrowdStrike，认为估值过高。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/technology/ai/articles/never-seen-threat-environment-palo-082943667.html"
+      ]
+    ]
+  },
+  {
+    "id": "principal-outage-plunge-20261212",
+    "time": "2026-12-12T05:58:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "PFG"
+    ],
+    "title": "美信金融 401(k) 系统停摆第九天，股价暴跌约 8.8% 至 89.52 美元，创至少一年最大单日跌幅",
+    "summary": "养老金服务商美信金融（Principal Financial）周五下午跌约 8.8% 至 89.52 美元，成交量约为 30 日均量的 2.6 倍，有望创至少一年来最大单日跌幅。公司 12 月 2 日发现「可疑活动」后关闭系统，大量员工已连续九天无法操作 401(k) 账户，美国运通、味好美等公司员工受影响。公司称调查未发现客户数据或账户受影响，但没有给出恢复时间；已有投资者提起集体诉讼，律所 Levi & Korsinsky 也在调查其信息披露。停摆以来公司市值已蒸发超过 12 亿美元。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/principal-financial-stock-falls-retirement-account-outage-2026-12-11"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/prolonged-principal-financial-outage-draws-163335799.html"
+      ],
+      [
+        "Motley Fool 午间新闻",
+        "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "美信金融 12 月 2 日深夜发现可疑活动，次日把系统下线。此后退休计划参与者无法通过网上、电话或书面方式提交交易，周五已是第九天。公司 12 月 8 日表示退休储蓄仍安全、仍在投资中，但「尚无确定的全面恢复日期」。",
+        [
+          [
+            "Yahoo Finance",
+            "https://finance.yahoo.com/markets/stocks/articles/prolonged-principal-financial-outage-draws-163335799.html"
+          ]
+        ]
+      ],
+      [
+        "股价与诉讼",
+        "周五股价跌约 8.8% 至 89.52 美元，前收 98.11 美元。有参与者在爱荷华州南区联邦法院依据 ERISA 提起拟议集体诉讼；律所 Levi & Korsinsky 称截至周四公司没有就事件提交 8-K 报告，正调查是否违反证券法。",
+        [
+          [
+            "Unusual Whales",
+            "https://unusualwhales.com/news/principal-financial-stock-falls-retirement-account-outage-2026-12-11"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "这是今年影响面最大的退休账户服务中断之一。公司尚未说明可疑活动的性质，后续若确认是网络攻击或数据泄露，可能带来赔偿、监管和客户流失风险，也让市场更关注金融机构的网络安全投入。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Motley Fool 午间新闻",
+            "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "goldman-junior-hiring-cut-20261212",
+    "time": "2026-12-12",
+    "sector": "finance",
+    "tickers": [
+      "GS"
+    ],
+    "title": "彭博：高盛考虑把投行初级分析师招聘削减约 10%，因 AI 提高了效率",
+    "summary": "据彭博报道，高盛正在考虑把投资银行部门初级银行家的招聘规模削减至少约 10%，原因是 AI 工具已经能承担大量入门级工作、加快交易流程。高盛本周与大摩一起领跌大型银行股，股价因 AI 数据中心融资担忧承压。若落实，这将是华尔街大行首次明确因 AI 缩减新人招聘，可能被其他投行效仿。",
+    "sources": [
+      [
+        "Bloomberg",
+        "https://www.bloomberg.com/news/articles/2026-12-11/goldman-eyes-junior-banker-hiring-cuts-as-ai-savings-take-hold"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html"
+      ]
+    ]
+  },
+  {
+    "id": "banks-weekly-losses-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JPM",
+      "MS",
+      "WFC",
+      "BAC",
+      "GS"
+    ],
+    "title": "大行股本周普跌：摩根大通跌 4.5%、大摩跌 3.8%、富国跌 3.6%，金融板块周五再跌 0.7%",
+    "summary": "美联储本周加息 25 个基点到 4.00%–4.25% 并暗示 2027 年继续加息，叠加 AI 数据中心融资担忧，大型银行股全周下跌：摩根大通跌 4.5%，摩根士丹利跌 3.8%，富国银行跌 3.6%，美国银行跌 2.4%，高盛跌 2.2%。周五大盘反弹时金融板块仍跌约 0.7%，富国银行盘中跌约 1.6%。KBW 银行指数周四已较 8 月高点回落逾 21%，进入熊市。",
+    "sources": [
+      [
+        "Investing.com 本周个股",
+        "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5082526"
+      ],
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ],
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+      ]
+    ]
+  },
+  {
+    "id": "baidu-rally-dividend-20261212",
+    "time": "2026-12-12T03:33:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BIDU"
+    ],
+    "title": "百度大涨约 8% 至 66.49 美元：首次派发现金股息，中概股普遍上涨",
+    "summary": "百度美股周五午盘涨约 8% 至 66.49 美元，美股上市中概股普遍反弹。推动因素包括市场预期北京会继续稳定金融市场、支持本土科技企业，以及「双十二」购物节和业绩复苏预期。百度董事会批准公司史上首次现金股息，总额约 1.5 亿美元、每股普通股 0.06 美元。不过股价仍低于 20 日、50 日和 200 日均线，距 7 月 1 日的半年高点 119.88 美元还很远。",
+    "sources": [
+      [
+        "Benzinga",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64085615/baidu-stock-rallies-as-chinese-tech-shares-gain-on-policy-optimism-whats-happening"
+      ]
+    ]
+  },
+  {
+    "id": "china-ev-rally-li-nio-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "LI",
+      "NIO",
+      "XPEV"
+    ],
+    "title": "中国电动车股齐涨：理想汽车涨 7.89%，蔚来涨 6.05%，小鹏涨 4.33%",
+    "summary": "中国电动车股周五集体走强：理想汽车收涨 7.89% 至 11.49 美元，蔚来涨 6.05% 至 2.63 美元，小鹏涨 4.33% 至 8.91 美元。蔚来旗下萤火虫品牌发布收藏版车型，11 月萤火虫交付 10430 辆、同比增 71.3%，但蔚来主品牌下降 12.2%、乐道下降 34.3%。蔚来 12 月需交付约 3.2–3.5 万辆才能达到四季度指引，12 月 19 日将举行 Nio Day。",
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-nio-rises-on-firefly-collector-edition-reveal/"
+      ]
+    ]
+  },
+  {
+    "id": "xi-g20-miami-truce-20261212",
+    "time": "2026-12-11T18:19:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD"
+    ],
+    "title": "中方确认习近平出席 12 月 14–15 日迈阿密 G20 峰会，但对延长贸易休战不置可否",
+    "summary": "中国外交部发言人毛宁周五确认，习近平将出席 12 月 14 日至 15 日在迈阿密举行的 G20 峰会并发表重要讲话。特朗普周四称双方将延长 1 月 10 日到期的贸易休战，但中方没有证实，只表示请向「主管部门」询问，并敦促双方落实两国元首共识。休战内容包括中国增购美国大豆和农产品、暂停稀土出口限制。与此同时，美国国会正考虑收紧对华先进芯片和设备出口。",
+    "sources": [
+      [
+        "Anadolu（aNews）",
+        "https://www.anews.com.tr/asia/2026/12/11/china-says-xi-to-attend-g20-mum-on-trade-truce-extension"
+      ],
+      [
+        "SCMP",
+        "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami"
+      ]
+    ]
+  },
+  {
+    "id": "china-cewc-loose-policy-20261212",
+    "time": "2026-12-11",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "BIDU",
+      "PDD"
+    ],
+    "title": "中央经济工作会议定调：继续「适度宽松」货币政策，提到降准降息，把扩大内需放在突出位置",
+    "summary": "12 月 9–10 日在北京召开的中央经济工作会议提出，明年实施更加积极有为的财政政策，保持必要的赤字、债务规模和支出强度；货币政策继续「适度宽松」，灵活运用降准降息保持流动性充裕，人民币汇率保持基本稳定。会议把扩大内需战略放在突出位置，支持服务消费，并要求金融机构支持科技创新、民营企业和中小企业。会议没有给出具体赤字目标数字。政策预期是周五中概股反弹的背景之一。",
+    "sources": [
+      [
+        "Longbridge",
+        "https://longbridge.com/en/news/308333076"
+      ],
+      [
+        "Benzinga",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64085615/baidu-stock-rallies-as-chinese-tech-shares-gain-on-policy-optimism-whats-happening"
+      ]
+    ]
+  },
+  {
+    "id": "corcept-fda-extension-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "CORT"
+    ],
+    "title": "Corcept 涨约 9.4% 收 75.51 美元：FDA 延长皮质醇增多症新药 relacorilant 审评期",
+    "summary": "中盘药企 Corcept Therapeutics 周五收涨 6.46 美元至 75.51 美元（约 9.4%）。美国 FDA 延长了其主力候选药 relacorilant（治疗皮质醇增多症）新药申请的审评期，多家媒体报道新的决定时间推迟到 2027 年 3 月，并解读为双方正在就药品说明书进行建设性讨论，而不是直接拒绝。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9252961/corcept-therapeutics-cort-jumps-9-as-fda-extends-relacorilant-review"
+      ],
+      [
+        "GuruFocus：审评推迟到 3 月",
+        "https://www.gurufocus.com/news/9252494/corcept-cort-shares-jump-as-fda-pushes-relacorilant-decision-to-march-2027"
+      ]
+    ]
+  },
+  {
+    "id": "nuvation-eu-chmp-20261212",
+    "time": "2026-12-12T04:30:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "NUVB"
+    ],
+    "title": "Nuvation Bio 涨约 5%：肺癌药 taletrectinib 获欧盟 CHMP 推荐批准，英国前一天已放行",
+    "summary": "小盘药企 Nuvation Bio 周五涨约 5%，此前股价今年已跌 38%。欧洲药品管理局 CHMP 给出积极意见，建议全面批准 taletrectinib 用于晚期 ROS1 阳性非小细胞肺癌成人患者，欧盟委员会预计 2027 年一季度作最终决定，由卫材在当地商业化。英国药监局周四已批准该药，这是继美、中、日之后全球第四个、欧洲第一个批准。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/healthcare/articles/nuvb-stock-rises-eu-panel-183041967.html"
+      ]
+    ]
+  },
+  {
+    "id": "alumis-nda-rebound-20261212",
+    "time": "2026-12-12T05:31:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "ALMS"
+    ],
+    "title": "小盘药企 Alumis 反弹约 23%：银屑病新药递交上市申请，同时裁员 33%",
+    "summary": "Alumis 周五涨约 23% 至 4.03 美元，收复前一交易日 21.1% 的跌幅。公司已向 FDA 递交 envudeucitinib 治疗斑块状银屑病的新药上市申请，但同一公告也宣布裁员 33%、削减研发管线，首席财务官辞职。同日小盘医药股中，Artiva 宣布与 Pinnacle Medicines 全股票反向合并，股价涨约 17%。",
+    "sources": [
+      [
+        "RTTNews",
+        "https://www.rttnews.com/3722763/friday-s-biotech-and-healthcare-stock-movers-sclx-30-xtlb-29-alms-23-artv-17-cosm-14.aspx"
+      ]
+    ]
+  },
+  {
+    "id": "asts-down-launch-delays-20261212",
+    "time": "2026-12-12",
+    "sector": "growth",
+    "tickers": [
+      "ASTS"
+    ],
+    "title": "AST SpaceMobile 一个月跌 28%、今年跌 67%，卫星发射一再推迟",
+    "summary": "卫星直连手机公司 AST SpaceMobile 周五再跌约 3% 至约 24 美元，一个月累计跌 28%，今年以来跌 67%。已运到卡纳维拉尔角的 BlueBird 14–16 号卫星仍未确定 SpaceX 发射日期，公司把在轨约 45 颗卫星的目标推迟到 2027 年年中；三季度营收 4232 万美元低于预期。公司仍有约 28 亿美元现金，管理层目标在年底前在美国启动间歇性服务。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30/"
+      ]
+    ]
+  },
+  {
+    "id": "airlines-surge-oil-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "UAL",
+      "DAL",
+      "LUV",
+      "AAL"
+    ],
+    "title": "油价暴跌带动航空股大涨：联合航空涨 10.8%，美国航空涨近 10%，达美涨约 8%",
+    "summary": "原油跌到 8 月以来最低，燃油成本预期下降，航空股周五全线大涨：联合航空收涨 10.8% 至 113.19 美元，美国航空涨近 10%，西南航空涨逾 10%，达美航空涨约 8%，航空 ETF JETS 涨约 7.2%。燃油是航空公司第二大成本，此前伊朗战争推高油价曾重压航空股。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ],
+      [
+        "Motley Fool",
+        "https://fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-american-airlines-soars-nearly-10-as-oil-hits-a-four-month-low"
+      ],
+      [
+        "Korea Times（法新社）",
+        "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+      ]
+    ]
+  },
+  {
+    "id": "exxon-chevron-slide-20261212",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "能源股领跌：埃克森美孚跌约 5.3%，雪佛龙跌约 5.5%，能源板块跌 4.8%",
+    "summary": "油价单日暴跌约 6%，能源股成为标普 500 表现最差的板块：埃克森美孚收跌约 5.3%，雪佛龙跌约 5.5%，能源 ETF XLE 跌约 4.8%，拖累道指收跌 0.31%。国际能源署仍预计 2027 年将出现有记录以来第二大的年度石油过剩，市场担心油价中枢继续下移。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ],
+      [
+        "Motley Fool 午间新闻",
+        "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+      ]
+    ]
+  },
+  {
+    "id": "gamestop-600m-share-sale-20261212",
+    "time": "2026-12-12T02:41:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "GME",
+      "EBAY"
+    ],
+    "title": "GameStop 拟增发最多 6 亿股、股本将翻倍，股价暴跌约 14%–18%；或为收购 eBay 筹资",
+    "summary": "GameStop 申请出售最多 6 亿股新股，总股本可能从约 5.05 亿股增至约 11 亿股；按周四收盘价 25.23 美元计，可筹资约 150 亿美元。资金可能用于收购 eBay：eBay 5 月曾拒绝其 555 亿美元的报价，GameStop 目前持有 eBay 约 9.9% 股份，10 月底现金和投资约 52 亿美元。GameStop 周五盘中跌约 14%，收盘报价显示跌约 17.6%；eBay 涨约 3%。",
+    "sources": [
+      [
+        "Motley Fool 午间新闻",
+        "https://www.fool.com/investing/2026/12/11/lunchtime-news-gamestop-dilutes-principal-locks-out-savers-and-oil-crashes-below-usd85/"
+      ],
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+      ]
+    ]
+  },
+  {
+    "id": "airbnb-jpm-upgrade-20261212",
+    "time": "2026-12-12T01:33:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "ABNB",
+      "RBLX"
+    ],
+    "title": "摩根大通把 Airbnb 上调至「增持」、目标价 225 美元，股价涨约 3%；Roblox 获两家上调涨约 4.8%",
+    "summary": "摩根大通分析师 Doug Anmuth 把 Airbnb 评级从「中性」上调至「增持」，目标价从 202 美元提高到 225 美元，称其是短租市场的「持续份额赢家」，AI 行程规划、动态定价等产品和酒店、体验业务有增长空间。Airbnb 周五上午涨约 3.1% 至 189.78 美元，接近五年高位。同日 Roblox 获摩根大通和 Piper Sandler 上调至买入级别（目标价 80 和 86 美元），股价涨约 4.8%。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/airbnb-upgraded-jpmorgan-price-target-2026-12-11"
+      ],
+      [
+        "Korea Times（法新社）",
+        "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+      ]
+    ]
+  },
+  {
     "id": "us-close-cpi-ai-selloff-2026-12-10",
     "time": "2026-12-11T07:00:00+10:00",
     "sector": "ai",
