@@ -1,0 +1,25 @@
+{
+  "symbol": "CRDO",
+  "updated": "2026-12-11",
+  "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。最主要的产品是数据中心里连接服务器和交换机的有源电缆（AEC），另外还有光模块用的 DSP 芯片、光收发器、PCIe 重定时器和 SerDes 芯片技术授权；2026 年收购了光器件公司 DustPhotonics。客户集中在少数几家超大型云厂商，前两大客户约占六成收入。",
+  "facts": [
+    ["市值", "约 191 亿美元（2026年12月4日）"],
+    ["CEO", "布伦南（William Brennan）"],
+    ["员工", "约 800 人"],
+    ["成立 / 上市", "2008 年创立；2022 年 1 月纳斯达克上市"],
+    ["行业", "半导体（数据中心高速连接）"],
+    ["客户集中度", "四大客户占 84% 收入（2027 财年第一季度）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-12-01", "text": "2027 财年第二季度：营收 5.40 亿美元，同比增 101.5%，高于预期的 5.32 亿美元；调整后每股收益 1.36 美元，高于预期的 1.29 美元。第三季度指引营收 6.45–6.55 亿美元，高于预期，但调整后毛利率指引降到 65%–67%，盘后股价跌约 6%。" }
+  },
+  "events": [
+    { "date": "2026-12-04", "title": "科技股抛售中股价盘中跌近 11%，一个月累计跌约 30%，多家投行下调目标价", "url": "https://www.gurufocus.com/news/9240341/credo-technology-crdo-stock-falls-11-in-tech-selloff-despite-earnings-beat" },
+    { "date": "2026-12-01", "title": "第二季度营收翻倍、超预期，但毛利率指引下降，盘后股价下跌", "url": "https://finance.biggo.com/news/43090d6b-8c65-4612-953f-1b0f9cb41404" }
+  ],
+  "sources": [
+    ["BigGo 财报对比预期", "https://finance.biggo.com/news/43090d6b-8c65-4612-953f-1b0f9cb41404"],
+    ["MarketBeat 财报记录", "https://www.marketbeat.com/earnings/reports/2026-12-1-credo-technology-group-holding-ltd-stock/"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/crdo/company/"]
+  ]
+}

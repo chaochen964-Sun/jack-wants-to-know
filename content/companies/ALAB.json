@@ -1,0 +1,26 @@
+{
+  "symbol": "ALAB",
+  "updated": "2026-12-11",
+  "about": "Astera Labs 是美国芯片设计公司，总部在加州圣何塞，专做 AI 服务器和数据中心内部的「连接」芯片：让 GPU、CPU、内存和网卡之间高速传数据的 PCIe/CXL 重定时器（Aries）、交换芯片（Scorpio）、有源电缆模块（Taurus）和 CXL 内存控制器（Leo），配套 COSMOS 管理软件。客户主要是亚马逊、微软等超大型云厂商和服务器厂商。2026 年第三季度起 Scorpio 交换芯片成为最大收入来源。",
+  "facts": [
+    ["市值", "约 358 亿美元（2026年12月2日）"],
+    ["CEO", "莫汉（Jitendra Mohan）"],
+    ["员工", "约 760 人"],
+    ["成立 / 上市", "2017 年创立；2024 年 3 月纳斯达克上市"],
+    ["行业", "半导体（AI 数据中心连接芯片）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-03", "text": "2026 年第三季度：营收 5.85 亿美元，环比增 49%、同比增 154%，高于预期；调整后每股收益 1.32 美元。第四季度指引营收 7.3–7.5 亿美元、调整后每股收益 1.62–1.66 美元，高于预期的约 1.42 美元。" },
+    "next": { "date": "2027-02-16", "confirmed": false, "text": "2026 年第四季度财报（预估日期，未确认）。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "加拿大投行 Canaccord 首次覆盖，给「买入」评级、目标价 300 美元", "url": "https://www.gurufocus.com/news/9248154/alab-initiated-by-canaccord-genuity-at-buy-300-target" },
+    { "date": "2026-12-02", "title": "董事长阿尔巴的家族信托申报出售约 35 万股，盘前股价跌约 8%", "url": "https://www.gurufocus.com/news/9235157/astera-labs-alab-stock-falls-8-as-chairmans-trusts-file-to-sell-shares" },
+    { "date": "2026-11-03", "title": "第三季度营收同比增 154%，Scorpio 交换芯片成为最大产品线，第四季度指引超预期", "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/astera-labs-alab-q3-2026-earnings-call-transcript/" }
+  ],
+  "sources": [
+    ["财报电话会（Motley Fool）", "https://www.fool.com/earnings/call-transcripts/2026/11/04/astera-labs-alab-q3-2026-earnings-call-transcript/"],
+    ["GuruFocus", "https://www.gurufocus.com/news/9235157/astera-labs-alab-stock-falls-8-as-chairmans-trusts-file-to-sell-shares"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/alab/company/"]
+  ]
+}

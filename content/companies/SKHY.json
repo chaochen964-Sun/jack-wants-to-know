@@ -1,0 +1,25 @@
+{
+  "symbol": "SKHY",
+  "updated": "2026-12-11",
+  "about": "SK 海力士是韩国存储芯片公司，属于 SK 集团，总部在韩国利川，主要在韩国证券交易所交易，2026 年 7 月在美国纳斯达克发行 ADR（代码 SKHY，10 股 ADR 等于 1 股韩国普通股）。收入主要来自 DRAM 内存，尤其是给英伟达等 AI 加速器用的高带宽内存 HBM，它是 HBM 的主要供应商；其余是 NAND 闪存和固态硬盘。客户是 AI 芯片公司、云服务商、手机和电脑厂商。",
+  "facts": [
+    ["CEO", "郭鲁正（Kwak Noh-Jung）"],
+    ["上市", "韩国交易所（000660）；2026年7月10日纳斯达克 ADR 上市，发行约 265 亿美元，发行价 149 美元"],
+    ["行业", "半导体（存储芯片 DRAM、HBM、NAND）"],
+    ["2026 年股东回报目标", "约 100 万亿韩元（现金分红至少 30 万亿、回购注销至少 60 万亿）"],
+    ["第三季度营业利润率", "80%（2026年第三季度）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-28", "text": "2026 年第三季度：营收 104.6 万亿韩元，首次单季破 100 万亿；营业利润 83.3 万亿韩元，营业利润率 80%；净利润 39.8 万亿韩元。HBM4 出货放量，预计第四季度 HBM4 出货和收入都将超过 HBM3E。季度现金股息每股 2 万韩元（含 1 万韩元铠侠投资收益特别股息）。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "彭博报道：SK 海力士将保留中国工厂，同时检讨封装业务布局", "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations" },
+    { "date": "2026-11-15", "title": "美国联邦法官驳回 SK 海力士、三星、美光要求撤销 DRAM 合谋涨价集体诉讼的申请，案件继续", "url": "https://finscans.com/news/2026/12/10/kessler-topaz-launches-sk-hynix-investigation-following" },
+    { "date": "2026-10-28", "title": "第三季度营收和利润创纪录，公布约 100 万亿韩元的全年股东回报计划", "url": "https://news.skhynix.com/en/q3-2026-business-results/" }
+  ],
+  "sources": [
+    ["SK 海力士第三季度业绩公告", "https://news.skhynix.com/en/q3-2026-business-results/"],
+    ["Renaissance Capital 美股 IPO 定价", "https://www.renaissancecapital.com/IPO-Center/News/120386/sk-hynix-prices-us-ipo-at-149-a-3-percent-premium-to-korean-close"],
+    ["GraniteShares ADR 说明", "https://graniteshares.com/research/sk-hynix-adr-skhy-what-the-nasdaq-listing-means-for-the-us-investors/"]
+  ]
+}

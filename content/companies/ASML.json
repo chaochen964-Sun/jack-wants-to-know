@@ -1,0 +1,26 @@
+{
+  "symbol": "ASML",
+  "updated": "2026-12-11",
+  "about": "阿斯麦是荷兰的芯片制造设备公司，总部在费尔德霍芬，是全球唯一能造 EUV 极紫外光刻机的厂商，光刻机是生产先进芯片最关键的设备。收入主要来自卖新光刻机（EUV 和 DUV），另外约四分之一来自已装机设备的维修、升级和服务。主要客户是台积电、三星、英特尔、SK 海力士、美光等芯片厂，中国大陆约占销售的五分之一，因此常受美国和荷兰出口管制影响。",
+  "facts": [
+    ["CEO", "傅凯（Christophe Fouquet）"],
+    ["员工", "约 4.4 万人"],
+    ["成立 / 上市", "1984 年创立；阿姆斯特丹泛欧交易所和纳斯达克上市（美股为 ADR）"],
+    ["行业", "半导体设备（光刻机）"],
+    ["2026 年全年指引", "营收 440–450 亿欧元，毛利率约 56%（2026年10月14日）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-14", "text": "2026 年第三季度：营收 117 亿欧元，接近指引上限；毛利率 57.5%，高于指引；净利润 50 亿欧元（含约 5 亿欧元 Mistral AI 持股增值），每股收益 12.95 欧元。第四季度指引营收 142–152 亿欧元。公司称 2027、2028 年按计划的产能仍满足不了客户需求。" }
+  },
+  "events": [
+    { "date": "2026-12-10", "title": "荷兰外贸大臣赴美游说反对新出口管制，但预计难以阻止；阿斯麦股价当天跌约 3.6%", "url": "https://nltimes.nl/2026/12/10/dutch-min-expects-attempts-us-stop-asml-restrictions-will-futile" },
+    { "date": "2026-12-09", "title": "阿斯麦警告美国《MATCH 法案》扩大对华芯片设备出口管制可能带来意外后果；分析师估计或使其 2028 年营收减少约一成", "url": "https://nltimes.nl/2026/12/09/asml-warns-us-chip-export-restrictions-unintended-consequences" },
+    { "date": "2026-11-27", "title": "荷兰首相表示将就美国拟议的阿斯麦出口限制向特朗普提出异议", "url": "https://nltimes.nl/2026/12/09/asml-warns-us-chip-export-restrictions-unintended-consequences" },
+    { "date": "2026-10-14", "title": "第三季度营收 117 亿欧元创纪录，上调全年指引", "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026" }
+  ],
+  "sources": [
+    ["阿斯麦第三季度财报", "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"],
+    ["财报电话会（Motley Fool）", "https://www.fool.com/earnings/call-transcripts/2026/10/14/asml-asml-q3-2026-earnings-call-transcript/"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/asml/company/"]
+  ]
+}

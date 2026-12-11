@@ -1,0 +1,26 @@
+{
+  "symbol": "VRT",
+  "updated": "2026-12-11",
+  "about": "维谛技术是美国的数据中心基础设施公司，总部在俄亥俄州韦斯特维尔，2016 年从艾默生电气分拆独立。主要卖数据中心的电源和配电设备（UPS 不间断电源、母线槽）、散热设备（精密空调、液冷）和机柜，以及安装维护服务。客户是云服务商、托管数据中心运营商、电信和工业企业。AI 服务器耗电和发热大幅增加，带动它的订单近一年翻倍增长。",
+  "facts": [
+    ["CEO", "阿尔贝塔齐（Giordano Albertazzi）"],
+    ["员工", "约 3.4 万人"],
+    ["上市", "2020 年经 SPAC 合并在纽交所上市"],
+    ["行业", "电气设备（数据中心电源和散热）"],
+    ["总部", "美国俄亥俄州韦斯特维尔"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-28", "text": "2026 年第三季度：调整后每股收益 2.21 美元，高于预期的 1.82 美元；营收 43.1 亿美元，同比增 61%，高于预期的 37.6 亿美元；有机订单增长超过 100%。第四季度指引调整后每股收益 2.22–2.28 美元、营收 43.1–45.1 亿美元，并上调全年指引。" }
+  },
+  "events": [
+    { "date": "2026-12-08", "title": "在阿联酋拉斯海马开第二座工厂，当地数据中心母线槽产能提高 120%", "url": "https://prnewswire.com/news-releases/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand-302960599.html" },
+    { "date": "2026-12-04", "title": "科技股抛售波及 AI 基础设施股，维谛盘中跌约 8%", "url": "https://www.gurufocus.com/news/9240342/vertiv-vrt-shares-fall-8-as-tech-selloff-hits-ai-infrastructure-stocks" },
+    { "date": "2026-12-01", "title": "股价单日涨 8.1%，创 11 月 23 日以来最大涨幅", "url": "https://unusualwhales.com/news/vertiv-stock-rises-biggest-gain-ai-infrastructure-2026-12-01" },
+    { "date": "2026-10-28", "title": "第三季度营收增 61%、有机订单翻倍，上调全年各项指引", "url": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm" }
+  ],
+  "sources": [
+    ["维谛第三季度财报（SEC）", "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067707/q32026exhibit991vrt10282026.htm"],
+    ["Earnings Whispers 对比预期", "https://www.earningswhispers.com/epsdetails/VRT/202609"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/vrt/company/"]
+  ]
+}

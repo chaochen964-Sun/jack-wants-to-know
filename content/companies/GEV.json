@@ -1,0 +1,28 @@
+{
+  "symbol": "GEV",
+  "updated": "2026-12-11",
+  "about": "GE Vernova 是美国能源设备公司，2024 年 4 月从通用电气（GE）分拆上市，总部在马萨诸塞州剑桥。业务分三块：发电（燃气轮机、核电和水电设备及长期维护服务，是最大收入来源）、电网（变压器、开关设备、输配电系统和软件）、风电（陆上和海上风机）。客户是全球电力公司、电网运营商和大型用电企业。AI 数据中心带动燃气轮机和电网设备订单大增，燃气轮机工厂档期已经排到 2030 年以后。",
+  "facts": [
+    ["市值", "约 1827 亿美元（2026年12月10日）"],
+    ["CEO", "斯特拉齐克（Scott Strazik）"],
+    ["上市", "2024 年 4 月从 GE 分拆，纽交所交易"],
+    ["行业", "发电和电网设备"],
+    ["在手订单", "1970 亿美元（2026年9月底），公司预计 2027 年至少 2500 亿美元"],
+    ["回购授权", "200 亿美元（2026年10月从 100 亿上调）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-28", "text": "2026 年第三季度：每股收益 4.81 美元，高于预期的 4.03 美元；营收 126 亿美元，同比增 27%；订单 290 亿美元，有机增长 96%。上调全年营收、调整后 EBITDA 利润率和自由现金流指引，并宣布收购电网设备公司 Trench Group。" }
+  },
+  "events": [
+    { "date": "2026-12-10", "title": "股价盘中跌约 6.9%，无明确公司消息", "url": "https://www.marketbeat.com/instant-alerts/price-ge-vernova-nyse-gev-stock-falls-69-heres-why-2026-12-10/" },
+    { "date": "2026-12-07", "title": "摩根大通下调 GE Vernova 评级，理由是预计 AI 资本开支将见顶", "url": "https://www.cnbc.com/2026/12/07/jpmorgan-downgrades-ge-vernova-citing-expected-peak-in-ai-capex.html" },
+    { "date": "2026-12-04", "title": "Redburn 把评级从「买入」降到「中性」，目标价从 1200 美元砍到 590 美元", "url": "https://www.marketbeat.com/instant-alerts/price-ge-vernova-nyse-gev-stock-falls-69-heres-why-2026-12-10/" },
+    { "date": "2026-12-03", "title": "CEO 在高盛大会上表示 2027 年在手订单将至少达到 2500 亿美元，约 90 亿美元收购 Trench 预计 2027 年下半年完成", "url": "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/" },
+    { "date": "2026-10-28", "title": "第三季度订单翻倍、利润超预期，上调全年指引，回购授权提高到 200 亿美元", "url": "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance" }
+  ],
+  "sources": [
+    ["GE Vernova 第三季度财报", "https://www.gevernova.com/news/ge-vernova-reports-strong-third-quarter-2026-financial-performance"],
+    ["MarketBeat", "https://www.marketbeat.com/instant-alerts/price-ge-vernova-nyse-gev-stock-falls-69-heres-why-2026-12-10/"],
+    ["Motley Fool", "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/"]
+  ]
+}

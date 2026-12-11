@@ -1,0 +1,27 @@
+{
+  "symbol": "NBIS",
+  "updated": "2026-12-11",
+  "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。核心业务是 Nebius AI 云：自建数据中心、大量采购英伟达 GPU，按时租或长约方式把算力租给 AI 公司和企业，微软、Meta 都是大客户。旗下还有 AI 数据标注公司 Toloka、在线编程教育 TripleTen 和自动驾驶公司 Avride。属于「新云」（neocloud）公司，增长快但需要大量资本开支和融资。",
+  "facts": [
+    ["CEO", "沃洛日（Arkady Volozh，Yandex 创始人）"],
+    ["上市", "纳斯达克（原 Yandex，2011 年上市）"],
+    ["行业", "AI 云计算 / GPU 算力租赁"],
+    ["年化收入（ARR）", "64 亿美元（2026年9月底）"],
+    ["2026 年资本开支", "约 270 亿美元（2026年11月指引）"],
+    ["2027 年营收指引", "120–130 亿美元（2026年11月12日）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-12", "text": "2026 年第三季度：营收 9.81 亿美元，同比增 571%，高于预期的约 9.17 亿美元（其中约 3.25 亿美元为一次性收入）；持续经营亏损每股 0.13 美元。全年营收预计在 30–34 亿美元区间下限，年化收入 70 亿美元的目标推迟到 2027 年 2 月。当天股价跌约 17%。" }
+  },
+  "events": [
+    { "date": "2026-12-10", "title": "同行 Nscale 暂停西弗吉尼亚数据中心建设，AI 云股票被抛售，Nebius 跌约 9%", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64049773/nebius-stock-plummets-as-nscale-pauses-west-virginia-data-center" },
+    { "date": "2026-12-07", "title": "部分给微软的数据中心交付推迟到 2027 年第二季度；法巴把目标价从 399 美元砍到 198 美元，股价当天跌约 17%", "url": "https://www.benzinga.com/markets/tech/26/12/63919249/nebius-group-stock-tumbles-on-data-center-delays-and-funding-concerns-whats-next" },
+    { "date": "2026-12-01", "title": "新增 CDW、WWT、TD SYNNEX 三家销售合作伙伴，把 AI 云卖给大企业客户", "url": "https://www.fxleaders.com/news/2026/12/01/nebius-stock-news-ai-cloud-partner-network-expansion/" },
+    { "date": "2026-11-12", "title": "第三季度营收增 571%，但年化收入目标推迟约两个月，资本开支上调到约 270 亿美元", "url": "https://www.stocktitan.net/articles/nebius-q3-2026-earnings-revenue-arr-targets" }
+  ],
+  "sources": [
+    ["StockTitan 第三季度财报解读", "https://www.stocktitan.net/articles/nebius-q3-2026-earnings-revenue-arr-targets"],
+    ["Nebius 第三季度致股东信", "https://news.futunn.com/en/post/1004320224/nebius-third-quarter-2026-letter-to-shareholders"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/nbis/company/"]
+  ]
+}

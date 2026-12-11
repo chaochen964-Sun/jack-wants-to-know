@@ -1,0 +1,24 @@
+{
+  "symbol": "SNPS",
+  "updated": "2026-12-11",
+  "about": "新思科技是美国芯片设计软件公司，总部在加州桑尼维尔，是全球两大 EDA（电子设计自动化）厂商之一，另一家是楷登电子（Cadence）。收入主要来自芯片设计软件的多年订阅授权，以及授权给芯片公司直接使用的接口和处理器设计模块（IP）。2025 年以约 350 亿美元收购工程仿真软件公司 Ansys，业务扩展到汽车、航空等领域的仿真分析。客户几乎覆盖所有芯片公司，如英伟达、苹果、英特尔、台积电等。",
+  "facts": [
+    ["CEO", "加齐（Sassine Ghazi）"],
+    ["员工", "约 2.8 万人"],
+    ["成立 / 上市", "1986 年创立；1992 年纳斯达克上市"],
+    ["行业", "芯片设计软件（EDA）、工程仿真软件"],
+    ["在手订单", "约 140 亿美元（2026 财年末）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-12-08", "text": "2026 财年第四季度：调整后每股收益 4.42 美元，高于预期的 4.12 美元；营收 26.1 亿美元，高于预期的 25.6 亿美元；在手订单增加 30 多亿美元到创纪录的 140 亿美元。2027 财年第一季度指引营收 28.3–28.8 亿美元、调整后每股收益 5.24–5.30 美元，都明显高于预期，盘后股价涨约 6%。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "财报和 2027 财年指引超预期，股价当天涨约 5.8%", "url": "https://unusualwhales.com/news/synopsys-stock-jumps-earnings-fiscal-2027-outlook-2026-12-09" },
+    { "date": "2026-12-08", "title": "第四季度营收和利润超预期，在手订单创纪录 140 亿美元，CEO 称 2026 是「创纪录的一年」", "url": "https://www.benzinga.com/markets/earnings/26/12/63979884/snps-q4-26-earnings" }
+  ],
+  "sources": [
+    ["新思科技第四季度财报", "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026/default.aspx"],
+    ["Benzinga 财报对比预期", "https://www.benzinga.com/markets/earnings/26/12/63979884/snps-q4-26-earnings"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/snps/company/"]
+  ]
+}

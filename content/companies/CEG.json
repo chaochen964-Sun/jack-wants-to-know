@@ -1,0 +1,68 @@
+{
+  "symbol": "CEG",
+  "updated": "2026-12-11",
+  "about": "星座能源是美国最大的核电运营商，也是最大的无碳电力生产商，总部在马里兰州巴尔的摩，2022 年从 Exelon 分拆上市。它运营大批核电站，2026 年 1 月完成收购 Calpine 后又增加了大量天然气和地热发电。收入来自批发电力市场售电，以及给企业、家庭和政府的电力和天然气零售合同。AI 数据中心需要稳定的无碳电力，它和微软、亚马逊、谷歌、Meta 等签了长期核电供电协议。",
+  "facts": [
+    [
+      "市值",
+      "约 844 亿美元（2026年12月9日）"
+    ],
+    [
+      "CEO",
+      "多明格斯（Joe Dominguez）"
+    ],
+    [
+      "员工",
+      "约 1.5 万人"
+    ],
+    [
+      "上市",
+      "2022 年从 Exelon 分拆，纳斯达克交易"
+    ],
+    [
+      "行业",
+      "独立发电商（核电、天然气）"
+    ],
+    [
+      "2026 年指引",
+      "调整后每股营业利润 12.50–12.80 美元（2026年11月上调中值）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-09",
+      "text": "2026 年第三季度：调整后每股营业利润 5.06 美元（去年同期 3.04 美元），营收 95.5 亿美元，同比增约 45%，均高于市场预期。主要受并入 Calpine 带动。全年调整后每股收益指引收窄并上调中值到 12.50–12.80 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-10",
+      "title": "花旗维持「中性」评级，目标价下调到 292 美元",
+      "url": "https://www.gurufocus.com/news/9250993/ceg-maintained-neutral-by-citigroup-price-target-lowered-to-292"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "宣布财务及数据经济业务负责人艾格斯 2027 年 1 月 1 日起出任总裁兼首席运营官",
+      "url": "https://www.gurufocus.com/news/9247559/constellation-energy-ceg-names-daniel-eggers-president-and-coo-effective-2027"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "公布第三季度业绩，并宣布以 7.15 亿美元收购壳牌旗下罗德岛 609 兆瓦燃气电站；此前 9、10 月分别和亚马逊、谷歌签 20 年核电供电协议",
+      "url": "https://www.benzinga.com/markets/large-cap/26/11/63031045/constellation-energy-agreements-to-add-over-1000-mw-of-clean-power"
+    }
+  ],
+  "sources": [
+    [
+      "TradingKey 第三季度财报解读",
+      "https://www.tradingkey.com/news/earnings/262296133-"
+    ],
+    [
+      "SEC 8-K（2026年12月9日）",
+      "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/ceg/company/"
+    ]
+  ]
+}

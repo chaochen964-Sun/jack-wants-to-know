@@ -1,0 +1,24 @@
+{
+  "symbol": "IBM",
+  "updated": "2026-12-11",
+  "about": "IBM 是美国百年科技公司，总部在纽约州阿蒙克。现在收入主要来自三块：软件（红帽 Red Hat 混合云、自动化、数据和 AI 平台 watsonx 等，是最大也是增长最快的部分）、咨询服务，以及基础设施（大型机 Z 系列、服务器和存储）。客户主要是银行、保险、政府、电信等大型机构。公司也在大力投资量子计算，是这个领域的领先者之一。",
+  "facts": [
+    ["CEO", "克里希纳（Arvind Krishna）"],
+    ["员工", "约 26 万人"],
+    ["成立 / 上市", "1911 年创立；纽交所交易"],
+    ["行业", "信息技术服务、企业软件"],
+    ["2026 年指引", "按固定汇率营收增长 4%–5%，软件增长约 7%–8%（2026年10月）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-21", "text": "2026 年第三季度：调整后每股收益 2.95 美元，高于预期的 2.86 美元；营收 171 亿美元，同比增 5%，高于预期的 168.2 亿美元，软件业务带动增长，大型机销售下降。全年营收增长指引维持不变、上调自由现金流指引，盘后股价跌约 3.7%。" }
+  },
+  "events": [
+    { "date": "2026-12-10", "title": "量子日：预计到 2030 年量子业务年订单约 50 亿美元、十年内年收入潜力 300 亿美元，未来五年投入超过 100 亿美元", "url": "https://www.prnewswire.com/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-302963544.html" },
+    { "date": "2026-10-21", "title": "第三季度业绩超预期，软件增长回升，上调全年自由现金流指引", "url": "https://www.stocktitan.net/news/IBM/ibm-releases-third-quarter-d724fjiu9k24.html" }
+  ],
+  "sources": [
+    ["IBM 第三季度财报（StockTitan 转载）", "https://www.stocktitan.net/news/IBM/ibm-releases-third-quarter-d724fjiu9k24.html"],
+    ["Investing.com 财报对比预期", "https://ph.investing.com/news/stock-market-news/earnings-call-transcript-ibm-beats-q3-2026-estimates-shares-slip-after-hours-93CH-2642056"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/ibm/company/"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "symbol": "SMCI",
+  "updated": "2026-12-11",
+  "about": "超微电脑是美国服务器公司，总部在加州圣何塞，由梁见后创立。主要设计和组装高性能服务器、存储和整机柜方案，尤其是搭载英伟达、AMD GPU 的 AI 服务器和液冷机柜，收入绝大部分来自服务器。客户是云服务商、AI 新云公司、大企业和研究机构。近年 AI 服务器需求带动营收暴增，但公司过去有财报延迟、审计师辞职，以及前员工涉嫌违规出口芯片被起诉等合规风波，股价波动很大。",
+  "facts": [
+    ["CEO", "梁见后（Charles Liang，创始人）"],
+    ["员工", "约 7000 人"],
+    ["成立 / 上市", "1993 年创立；2007 年纳斯达克上市"],
+    ["行业", "电脑硬件（AI 服务器）"],
+    ["2027 财年营收指引", "720–820 亿美元（2026年11月3日上调）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-03", "text": "2027 财年第一季度：营收 199.5 亿美元，同比增 298%，比市场预期高约 37 亿美元，也高于公司 10 月上调后的指引上限；调整后每股收益 1.81 美元。第二季度指引营收 195–215 亿美元，全年指引上调到 720–820 亿美元。" }
+  },
+  "events": [
+    { "date": "2026-12-08", "title": "公司声明：已于 2025 年拦下涉嫌转运芯片的 Megaspeed，被起诉的三名前员工是「个人违规」，公司未被指控", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63978887/super-micro-stock-jumps-after-company-says-it-blocked-megaspeed" },
+    { "date": "2026-12-07", "title": "国会公布英伟达法务长证词，称英伟达过去拦下过几笔涉及超微的生意，次日股价跌约 5% 逼近 20 美元", "url": "https://www.fxleaders.com/news/2026/12/08/smci-stock-faces-20-level-as-nvidia-reveals-blocked-deals-for-super-micro/" },
+    { "date": "2026-11-03", "title": "第一季度营收近 200 亿美元，大幅超预期，上调全年营收指引", "url": "https://cryptobriefing.com/super-micro-q1-fy2027-revenue-beat/" }
+  ],
+  "sources": [
+    ["超微第一季度财报解读", "https://cryptobriefing.com/super-micro-q1-fy2027-revenue-beat/"],
+    ["MarketBeat 财报记录", "https://www.marketbeat.com/earnings/reports/2026-11-3-super-micro-computer-inc-stock/"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/smci/company/"]
+  ]
+}

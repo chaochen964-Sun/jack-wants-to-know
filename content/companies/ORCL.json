@@ -1,0 +1,29 @@
+{
+  "symbol": "ORCL",
+  "updated": "2026-12-11",
+  "about": "甲骨文是美国老牌企业软件公司，总部在得州奥斯汀，以 Oracle 数据库起家。收入来自三块：云服务和软件授权维护（数据库、ERP 等企业软件），云基础设施 OCI（出租 AI 算力和数据中心，是现在增长最快的部分），以及硬件和咨询服务。OCI 和 OpenAI、Meta 等签了巨额长期合同，在手订单很大，但为建数据中心大量举债和增发股票，自由现金流为负。",
+  "facts": [
+    ["联席 CEO", "马古伊克（Clay Magouyrk）、西西里亚（Mike Sicilia）"],
+    ["员工", "约 14.1 万人"],
+    ["成立 / 上市", "1977 年创立；1986 年上市，纽交所交易"],
+    ["行业", "企业软件、云基础设施"],
+    ["剩余履约义务（RPO）", "约 6640 亿美元（2026年8月底）"],
+    ["2027 财年指引", "营收至少 900 亿美元、调整后每股收益 8.10 美元（2026年9月）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-09-10", "text": "2027 财年第一季度：调整后每股收益 1.92 美元，高于预期的 1.74 美元；营收 193.4 亿美元，同比增 30%，高于预期的 191.3 亿美元。云基础设施（OCI）收入 74 亿美元，同比增 121%。" },
+    "next": { "date": "2026-12-14", "confirmed": true, "text": "2027 财年第二季度财报（美东时间周一盘后）。" }
+  },
+  "events": [
+    { "date": "2026-12-07", "title": "宣布 12 月 14 日公布第二季度财报；当天股价收于 94.8 美元，创 2023 年 5 月以来新低，年内约跌一半", "url": "https://rollingout.com/2026/12/07/oracle-stock-52-week-low-ai-spending-gap/" },
+    { "date": "2026-12-04", "title": "《华尔街日报》报道 OpenAI 收入增长停滞在约 500 亿美元年化，甲骨文股价跌约 9%", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/" },
+    { "date": "2026-12-10", "title": "奥本海默等多家投行下调目标价", "url": "https://www.defenseworld.net/2026/12/10/oracle-nyseorcl-stock-price-target-lowered-at-oppenheimer.html" },
+    { "date": "2026-09-10", "title": "第一季度营收和利润超预期，OCI 增长 121%，上调全年营收指引到至少 900 亿美元", "url": "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/" }
+  ],
+  "sources": [
+    ["甲骨文第一季度财报", "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/"],
+    ["AlgoVestIQ 财报对比预期", "https://www.algovestiq.com/news/earnings/orcl-q1-fy2027-earnings"],
+    ["Motley Fool 财报前瞻", "https://www.fool.com/investing/2026/12/10/oracle-stock-has-lost-about-half-its-value-in-2026-history-says-what-it-usually-does-after-its-december-earnings-report/"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/orcl/company/"]
+  ]
+}

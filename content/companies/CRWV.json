@@ -1,0 +1,28 @@
+{
+  "symbol": "CRWV",
+  "updated": "2026-12-11",
+  "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。它建设和租用数据中心、大量部署英伟达 GPU，把算力按多年合同租给 AI 公司，最大客户包括微软、OpenAI 和 Meta。收入几乎全部来自 GPU 云服务，在手订单很多，但需要大量借债和融资来建数据中心，利息负担重、目前仍亏损。",
+  "facts": [
+    ["市值", "约 247 亿美元（2026年12月10日）"],
+    ["CEO", "因特雷特（Michael Intrator）"],
+    ["员工", "约 2200 人"],
+    ["成立 / 上市", "2017 年创立；2025 年 3 月纳斯达克上市"],
+    ["行业", "AI 云计算 / GPU 算力租赁"],
+    ["在手订单", "约 1325 亿美元（2026年9月底）"],
+    ["2026 年营收指引", "130–133 亿美元（2026年12月重申）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-10", "text": "2026 年第三季度：营收约 36.6 亿美元，同比增 168%，高于公司指引上限；调整后每股亏损 1.27 美元，好于预期的亏损 1.55 美元。全年营收指引上调到 130–133 亿美元，全年资本开支 370–390 亿美元。盘后股价涨约 5.7%。" }
+  },
+  "events": [
+    { "date": "2026-12-10", "title": "计划在佛罗里达州印第安敦建 192.5 兆瓦 AI 数据中心园区，仍待审批", "url": "https://www.gurufocus.com/news/9251063/coreweave-crwv-plans-1925-mw-ai-data-center-in-florida" },
+    { "date": "2026-12-07", "title": "以每股 60 美元向 Jane Street 增发 30 亿美元股票和认股权证，另借 43 亿美元贷款，称 2027 年前订单所需资金已落实", "url": "https://www.gurufocus.com/news/9242245/coreweave-crwv-prices-3b-equity-offering-and-43b-loan-facility" },
+    { "date": "2026-12-07", "title": "受 OpenAI 收入不及内部目标的报道拖累，股价跌约 12%", "url": "https://journalarta.com/en/2026/12/07/coreweave-crwv-plunges-12-23-to-47-94-putting-39-51-support-in-focus/" },
+    { "date": "2026-11-10", "title": "第三季度营收增 168%，在手订单约 1330 亿美元，上调全年指引", "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx" }
+  ],
+  "sources": [
+    ["CoreWeave 第三季度财报", "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"],
+    ["Investing.com 财报对比预期", "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-coreweave-tops-q3-2026-forecast-and-shares-rise-57-93CH-4948406"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/crwv/company/"]
+  ]
+}

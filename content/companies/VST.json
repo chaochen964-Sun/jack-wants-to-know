@@ -1,0 +1,63 @@
+{
+  "symbol": "VST",
+  "updated": "2026-12-11",
+  "about": "维斯特拉是美国最大的独立发电和电力零售公司之一，总部在得州欧文。它拥有大量天然气、核电、煤电和太阳能储能电站，把电卖到批发电力市场，同时通过 TXU Energy 等品牌直接卖电给得州等地的家庭和企业。AI 数据中心用电需求大增，让它的核电和燃气电站更值钱，也在和数据中心签长期供电合同。2026 年 10 月完成收购 Cogentrix，新增约 5500 兆瓦燃气发电。",
+  "facts": [
+    [
+      "CEO",
+      "伯克（Jim Burke）"
+    ],
+    [
+      "员工",
+      "约 6400 人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "独立发电商、电力零售"
+    ],
+    [
+      "2026 年调整后 EBITDA 指引",
+      "71–75 亿美元（2026年11月6日）"
+    ],
+    [
+      "2027 年调整后 EBITDA 指引",
+      "77–85 亿美元（2026年11月6日首次给出）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-06",
+      "text": "2026 年第三季度：净利润 11.4 亿美元（去年同期 6.5 亿美元，含 5.59 亿美元未实现套期保值收益）；调整后 EBITDA 创纪录 23.8 亿美元，增长超过 50%。上调 2026 年指引中值，首次给出 2027 年指引，并新增 15 亿美元股票回购授权。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-02",
+      "title": "与 Diamondback Energy、Helix 数字基础设施成立合资公司，用二叠纪盆地天然气给西得州 486 兆瓦 AI 数据中心园区供电",
+      "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "第三季度调整后 EBITDA 创纪录，给出 2027 年指引；10 月已完成收购 Cogentrix，并新增 15 亿美元回购",
+      "url": "https://www.stocktitan.net/news/VST/vistra-reports-third-quarter-2026-hpspn5nc6zju.html"
+    }
+  ],
+  "sources": [
+    [
+      "维斯特拉第三季度财报",
+      "https://investor.vistracorp.com/2026-11-06-Vistra-Reports-Third-Quarter-2026-Results"
+    ],
+    [
+      "StockTitan 财报转载",
+      "https://www.stocktitan.net/news/VST/vistra-reports-third-quarter-2026-hpspn5nc6zju.html"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/vst/company/"
+    ]
+  ]
+}

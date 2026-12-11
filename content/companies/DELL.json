@@ -1,0 +1,26 @@
+{
+  "symbol": "DELL",
+  "updated": "2026-12-11",
+  "about": "戴尔科技是美国电脑和服务器公司，总部在得州朗德罗克。收入分两块：基础设施解决方案（ISG，服务器、存储和网络，其中 AI 服务器已经是最大的增长来源）和客户端解决方案（CSG，笔记本、台式机和工作站）。客户包括云服务商、大企业、政府、学校和个人消费者。近一年 AI 服务器订单暴增，业绩高速增长，但也受零部件（尤其内存）供应和价格影响。",
+  "facts": [
+    ["CEO", "迈克尔·戴尔（Michael Dell，创始人）"],
+    ["员工", "约 9.7 万人"],
+    ["成立 / 上市", "1984 年创立；纽交所交易"],
+    ["行业", "电脑硬件（服务器、PC）"],
+    ["季度股息", "每股 0.63 美元（2026年12月宣布，2027年1月29日派发）"],
+    ["AI 积压订单", "1323 亿美元（2026 财年第三季度末）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-24", "text": "2027 财年第三季度：调整后每股收益 9.45 美元，远高于预期的约 6.6–6.8 美元；营收 549 亿美元，同比翻倍（+103%），高于预期的约 493–509 亿美元。AI 服务器收入 220 亿美元，当季接 AI 订单 602 亿美元。全年营收指引上调到 2020 亿美元、调整后每股收益 29.68 美元。" }
+  },
+  "events": [
+    { "date": "2026-12-07", "title": "宣布季度股息每股 0.63 美元；同日受英伟达延迟交季报、出口管制消息拖累，股价跌约 5.6%", "url": "https://www.benzinga.com/markets/tech/26/12/63925737/dell-stock-slides-as-nvidia-filing-delay-supply-risks-fuel-ai-spending-worries" },
+    { "date": "2026-11-25", "title": "财报后多家投行调整目标价：美银 500 美元、加皇 550 美元、大摩 435 美元", "url": "https://www.benzinga.com/markets/tech/26/12/63925737/dell-stock-slides-as-nvidia-filing-delay-supply-risks-fuel-ai-spending-worries" },
+    { "date": "2026-11-24", "title": "第三季度营收翻倍到 549 亿美元，AI 积压订单创纪录 1323 亿美元，上调全年指引", "url": "https://www.financialcontent.com/article/bizwire-2026-11-24-dell-technologies-delivers-third-quarter-fiscal-2027-financial-results" }
+  ],
+  "sources": [
+    ["戴尔第三季度财报（Business Wire 转载）", "https://www.financialcontent.com/article/bizwire-2026-11-24-dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"],
+    ["TheStreet 财报对比预期", "https://www.thestreet.com/latest-news/dell-technologies-q3-2027-earnings-call-stock-updates"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/dell/company/"]
+  ]
+}

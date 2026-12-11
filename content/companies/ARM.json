@@ -1,0 +1,25 @@
+{
+  "symbol": "ARM",
+  "updated": "2026-12-11",
+  "about": "Arm 是英国剑桥的芯片架构公司，软银集团持有绝大多数股份。它自己基本不卖芯片，而是把 Arm 处理器架构和设计授权给苹果、高通、英伟达、亚马逊、联发科等芯片公司，收入分两块：一次性授权费（licensing）和按芯片出货量收的版税（royalty）。全球绝大多数手机芯片用 Arm 架构，现在正扩展到数据中心服务器、电脑和汽车，并开始推出自研的 AGI CPU 芯片，Meta 是首发合作伙伴。",
+  "facts": [
+    ["CEO", "哈斯（Rene Haas）"],
+    ["员工", "约 7100 人"],
+    ["成立 / 上市", "1990 年创立；2023 年 9 月纳斯达克上市（ADR）"],
+    ["大股东", "软银集团"],
+    ["行业", "半导体（芯片架构授权）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-04", "text": "2027 财年第二季度：营收 14.43 亿美元，同比增 27%，高于公司指引中值；调整后每股收益 0.52 美元，高于指引的 0.47 美元。授权收入 7.73 亿美元（+50%），版税收入 6.70 亿美元（+8%，低于市场预期）。第三季度指引营收约 15.4 亿美元、调整后每股收益约 0.56 美元，盘后股价一度跌超 5%。" }
+  },
+  "events": [
+    { "date": "2026-12-04", "title": "做空机构 Hunterbrook 发报告，指软银关联公司的采购虚增了 Arm 的收入增长，股价下跌", "url": "https://www.fool.com/investing/2026/12/06/arm-holdings-gets-hit-by-a-short-seller-here-s-what-i-m-doing-with-my-arm-stock/" },
+    { "date": "2026-12-04", "title": "半导体股集体抛售，Arm 盘中跌约 11%", "url": "https://www.gurufocus.com/news/9240393/arm-holdings-arm-stock-falls-11-in-semiconductor-selloff" },
+    { "date": "2026-11-04", "title": "第二季度营收创同期新高，授权收入增 50%，上调 AI 芯片收入目标到 20 亿美元", "url": "https://finance.biggo.com/news/US_ARM_2026-11-04" }
+  ],
+  "sources": [
+    ["Arm 第二季度财报（StockTitan 转载）", "https://www.stocktitan.net/news/ARM/arm-holdings-plc-reports-results-for-the-second-quarter-of-the-av0ndb7sihti.html"],
+    ["BigGo 财报解读", "https://finance.biggo.com/news/86a15d33-868e-4c7d-9f1f-626f70aa235a"],
+    ["StockAnalysis 公司资料", "https://stockanalysis.com/stocks/arm/company/"]
+  ]
+}
