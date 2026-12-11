@@ -2,6 +2,904 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-cpi-ai-selloff-2026-12-10",
+    "time": "2026-12-11T07:00:00+10:00",
+    "sector": "ai",
+    "lead": true,
+    "tickers": [
+      "NVDA",
+      "AVGO",
+      "AMAT",
+      "SNDK",
+      "NBIS",
+      "CIEN",
+      "CAT",
+      "URI",
+      "VRT"
+    ],
+    "title": "美股收盘：通胀加 AI 融资担忧，标普跌 2.91%、道指跌 1,587 点，费城半导体指数跌 4.69%",
+    "summary": "11 月 CPI 同比 3.7%、核心通胀升到五个月高点，叠加前一天美联储加息并暗示明年再加两次，市场担心继续收紧。新云公司 Nscale 暂停为 Anthropic 服务的数据中心工地，又引发 AI 基建融资担忧：英伟达跌 5.5%，应用材料、闪迪跌超 8%，Nebius 跌近 10%，卡特彼勒跌 7.8%。博通凭超预期财报逆势涨约 2%，比特币跌破 4.8 万美元。",
+    "sources": [
+      [
+        "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
+        "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
+      ],
+      [
+        "Barchart 收盘报道（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+      ],
+      [
+        "中央社收盘报道（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/BD800EF7D476EE3470ACC17D23C7B589"
+      ]
+    ]
+  },
+  {
+    "id": "nscale-pause-neocloud-selloff-20261211",
+    "time": "2026-12-11T06:30:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NBIS",
+      "CRWV",
+      "NVDA",
+      "ANT",
+      "CAT"
+    ],
+    "title": "Nscale 停建为 Anthropic 服务的数据中心，新云股暴跌：Nebius 跌 10%、CoreWeave 跌 5.6%",
+    "summary": "英伟达支持的英国新云公司 Nscale 因融资未到位，开始「有序停工」西弗吉尼亚的 Monarch 算力园区，预计 2027 年一季度融资完成后复工。该园区承接 Anthropic 约 450 亿美元的算力租约，若交付延误 Anthropic 可解约。消息引发新云股抛售：Nebius 跌 10.02% 收 90.08 美元，为纳指 100 跌幅最大；CoreWeave 跌 5.6% 收 44.31 美元，较 5 月高点已跌约 70%；Anthropic 跌约 1.9%。这是市场一直担心的 AI 基建融资问题首次出现具体案例。",
+    "sources": [
+      [
+        "The Fly：Nscale halts construction at data center for Anthropic, FT says（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/3188EB05D4386438F0085154345843DE"
+      ],
+      [
+        "Benzinga：Nasdaq 100 Melts Down as Wall of Worry Builds（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
+      ],
+      [
+        "Benzinga：Nvidia Warns Customer Financing Struggles Could Hurt Growth（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/4FD0D4DF82F96865A28C0080F9F51FBA"
+      ],
+      [
+        "CNBC：The stock at the center of the AI collapse is cracking（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/B863365A08C4BE39115BC624202563D6"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "Nscale 在声明中说「Monarch 的全部融资尚未到位，当前市场环境让这件事需要更多时间」，现场只保留必要人员。据英国《金融时报》，Nscale 须在明年 2 月前为园区和芯片落实融资，它已下了大批英伟达芯片订单；此前它估计建设和装备这个园区最多要花 325 亿美元，并已推迟原计划 350 亿美元估值的美国上市。",
+        [
+          [
+            "The Fly：Nscale halts construction at data center for Anthropic, FT says（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/3188EB05D4386438F0085154345843DE"
+          ],
+          [
+            "Benzinga：Nvidia Warns Customer Financing Struggles Could Hurt Growth（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/4FD0D4DF82F96865A28C0080F9F51FBA"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "英伟达周三补交的 10-Q 首次写明，客户（尤其是新云公司）筹资、拿地和拿电困难，可能延迟或限制它们的投资，从而影响英伟达收入增长。Nscale 停工正好印证了这条风险。期权市场上，CoreWeave 当天约 3600 万美元成交中有 2300 万美元是看跌期权。",
+        [
+          [
+            "Benzinga：Nvidia Warns Customer Financing Struggles Could Hurt Growth（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/4FD0D4DF82F96865A28C0080F9F51FBA"
+          ],
+          [
+            "CNBC：The stock at the center of the AI collapse is cracking（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/B863365A08C4BE39115BC624202563D6"
+          ]
+        ]
+      ],
+      [
+        "连锁反应",
+        "为园区供应燃气发电机组的卡特彼勒跌 7.3%，是道指表现最差的成分股；英伟达跌 5.5%。CNBC 主持人 Jim Cramer 称新云行业的「淘汰开始了」。",
+        [
+          [
+            "Benzinga：Nasdaq 100 Melts Down as Wall of Worry Builds（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
+          ],
+          [
+            "MT Newswires：US Equity Indexes Plunge…Datacenter Buildout Halted（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/E4BAB4C6ACC36A643D0184400B7A5F2B"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "huang-house-intel-hearing-20261211",
+    "time": "2026-12-11T02:55:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "黄仁勋第三次国会作证：英伟达改为「只租不卖」给区域云厂商，议员仍不满意",
+    "summary": "英伟达 CEO 黄仁勋周四在众议院情报委员会闭门听证会上承认「英伟达芯片确实被转运到中国」，并宣布改变销售模式：今后向区域云服务商提供最新 Vera Rubin 系统时，英伟达保留整机所有权，定期实地检查、用软件核验每块 GPU 的身份和位置，云厂商必须披露最终用户。他也为与涉嫌中国间谍的 Alice Huang 的婚外情道歉。会后共和党议员 Pat Fallon 说「我不认为他应该继续当 CEO」，民主党人 Jim Himes 说芯片供应链「漏得不能再漏」。英伟达当天收跌约 5.5%。",
+    "sources": [
+      [
+        "CNBC：Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/7B275169EF06414391E7AE1165EB4487"
+      ],
+      [
+        "Forbes：NVIDIA To Offer Vera Rubin To Regional Cloud Providers Only Under New Framework（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/4E657A29E162C4EDC378DFB1B67C403C"
+      ],
+      [
+        "The Fly：Nvidia CEO says to own computers sent to regional cloud customers（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/B35D4793EBC9F34FE60396C063276FB2"
+      ],
+      [
+        "Alliance News：Nvidia says it may face penalties over Taiwan deliveries（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/BDC260FA90D4B7B3574B22DBC62F56A5"
+      ]
+    ],
+    "body": [
+      [
+        "新的销售模式",
+        "黄仁勋说，在新框架下英伟达提供完整的集成系统并在整个使用寿命内保留所有权，「云服务商不能转卖不属于它的系统」。云厂商在开放算力前还要取得美国商务部需要的许可证，英伟达会和政府共享情报。他说如果这个模式早就实施，Megaspeed 的转运问题就不会发生。",
+        [
+          [
+            "Forbes：NVIDIA To Offer Vera Rubin To Regional Cloud Providers Only Under New Framework（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/4E657A29E162C4EDC378DFB1B67C403C"
+          ],
+          [
+            "The Fly：Nvidia CEO says to own computers sent to regional cloud customers（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/B35D4793EBC9F34FE60396C063276FB2"
+          ]
+        ]
+      ],
+      [
+        "调查和罚款风险",
+        "英伟达周三在延迟提交的季报中说，针对一家台湾客户的调查可能带来「合理可能且可能重大」的罚款。英伟达前九个月来自台湾的收入达 693 亿美元，是去年同期的两倍多。这是黄仁勋 10 天内第三次在国会露面。",
+        [
+          [
+            "Alliance News：Nvidia says it may face penalties over Taiwan deliveries（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/BDC260FA90D4B7B3574B22DBC62F56A5"
+          ],
+          [
+            "CNBC：Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/7B275169EF06414391E7AE1165EB4487"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "broadcom-analysts-after-q4-20261211",
+    "time": "2026-12-10T23:05:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AVGO",
+      "SPCX"
+    ],
+    "title": "博通逆势涨约 2%：2027 财年 AI 收入目标上调到 1250 亿美元，但多家券商下调目标价",
+    "summary": "博通在大跌日收涨约 2%，是纳指 100 少数上涨的股票之一。管理层把 2027 财年 AI 半导体收入目标从 1150 亿美元上调到 1250 亿美元，预计一季度 AI 收入 260 亿美元、同比增 209%。花旗把博通列为 2027 年计算芯片首选股（目标价 515 美元），理由是它对中国和新云公司的敞口小；但美银、摩根士丹利、KeyBanc、RBC 等因同业估值收缩纷纷下调目标价。RBC 认为博通提到的新前沿模型客户很可能是 SpaceX。",
+    "sources": [
+      [
+        "Benzinga：Broadcom Posts Strong Q4, Projects AI Revenues To Grow Over 200% In Q1（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/8915E077BC12E15113D9012645BE2B18"
+      ],
+      [
+        "The Fly：Broadcom moved to top compute semis pick at Citi（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/6A5B5824BB028D044F3FA262B64AD035"
+      ],
+      [
+        "The Fly：Broadcom price target lowered to $350 at RBC（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/A37F61C31D15BF9458DAA5576D0C879F"
+      ],
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ]
+    ]
+  },
+  {
+    "id": "tsmc-november-revenue-20261211",
+    "time": "2026-12-10T15:30:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "TSM"
+    ],
+    "title": "台积电 11 月营收 5619 亿新台币，同比增 63.5%，前 11 个月突破 5 万亿",
+    "summary": "台积电公布 11 月合并营收约 5619.1 亿新台币，环比下降 4.3%，同比增长 63.5%。1–11 月累计营收约 5.05 万亿新台币，同比增长 45.3%。环比小降属正常波动，同比高增显示 AI 芯片代工需求仍然强劲，但当天美股半导体板块整体大跌。",
+    "sources": [
+      [
+        "台积电：November 2026 Revenue Report",
+        "https://pr.tsmc.com/english/news/3361"
+      ]
+    ]
+  },
+  {
+    "id": "ciena-q4-miss-20261211",
+    "time": "2026-12-10T22:03:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "CIEN"
+    ],
+    "title": "光网络设备商 Ciena 季度利润不及预期，股价大跌约 11.6%",
+    "summary": "Ciena 四季度调整后每股收益 1.89 美元，低于市场预期的约 2.08 美元；营收增长 33% 到约 18 亿美元，高于预期。它把 2027 财年营收指引定在 86 亿美元（上下 2 亿），高于市场预期的 84.5 亿美元，但库存减值拖累毛利率约 3.4 个百分点。股价收跌约 11.6%，AI 光通信链条在财报季面临「好消息不够好」的压力。",
+    "sources": [
+      [
+        "MT Newswires：Ciena Fiscal Fourth-Quarter Earnings Miss Street Views（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/77E0629EB3EB1F08AF011EA8487A5BD6"
+      ],
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ]
+    ]
+  },
+  {
+    "id": "micron-sandisk-memory-slide-20261211",
+    "time": "2026-12-11T07:30:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SNDK"
+    ],
+    "title": "存储股回吐：美光跌 4% 收 709.77 美元，闪迪跌 8.6%，传长江存储要建四座新厂",
+    "summary": "前一天因 350 亿美元回购大涨 11% 的美光周四跌 3.97%，收 709.77 美元；闪迪跌 8.55% 收 85.43 美元。日本时事通讯社报道，中国最大 NAND 闪存厂长江存储计划在武汉新建四座工厂，部分明年就可能投产，引发供给增加、价格回落的担忧。TrendForce 预计 NAND 合约价 2027 年开始下跌，但 RBC 认为在 AI 需求支撑下过剩风险有限。",
+    "sources": [
+      [
+        "Motley Fool：Why Micron Stock Fell 4% Today Despite a Massive $35 Billion Buyback",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/"
+      ],
+      [
+        "24/7 Wall St.：SanDisk Slides 5% as China's YMTC Plans 4 New Factories",
+        "https://247wallst.com/investing/2026/12/10/sandisk-slides-5-as-a-report-says-chinas-ymtc-plans-4-new-factories-adding-to-fears-that-a-wave-of-new-memory-supply-could-cool-prices/"
+      ]
+    ]
+  },
+  {
+    "id": "megacaps-msft-googl-slide-20261211",
+    "time": "2026-12-11T04:36:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "AAPL",
+      "NVDA"
+    ],
+    "title": "科技巨头齐跌：微软、英伟达、谷歌三家市值合计蒸发超 3500 亿美元",
+    "summary": "周四道指一度跌超 1300 点，微软、英伟达和 Alphabet 三家万亿美元公司合计市值蒸发超过 3500 亿美元，亚马逊、苹果也跌超 2%。微软已连跌多日，过去一个月跌约 16%，市场担心它资本开支增长快于回报：9 月季度资本开支 394 亿美元、同比翻倍，管理层预计 12 月季度超 500 亿美元。高利率叠加 AI 融资担忧，让重资产的 AI 基建故事重新被质疑。",
+    "sources": [
+      [
+        "Benzinga：Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/B01426EC57D640685190A93096DF0FC5"
+      ],
+      [
+        "Yahoo Finance：Dow plummets 1,100 points after inflation report（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/C790834A8CB0865F21212AD54D60F0B2"
+      ],
+      [
+        "24/7 Wall St.：Microsoft's Spending Warning Has Wall Street Worried Again",
+        "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/"
+      ]
+    ]
+  },
+  {
+    "id": "oracle-guggenheim-earnings-preview-20261211",
+    "time": "2026-12-11T04:15:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ORCL"
+    ],
+    "title": "甲骨文下周一发财报：Guggenheim 重申买入、目标价 400 美元，但股价三个月已跌 35%",
+    "summary": "Guggenheim 分析师 John DiFucci 重申甲骨文为「最佳标的」，维持买入和 400 美元目标价，股价早盘一度上涨后回吐。甲骨文过去一个月跌 16%、三个月跌 35%，市场担心它现金流为负、债务高企。公司将在 12 月 14 日（美东周一）盘后公布第二财季业绩，此前指引云服务按固定汇率增长 64%–70%，能否兑现取决于新算力何时上线。",
+    "sources": [
+      [
+        "Benzinga：Oracle Stock Is Volatile Thursday（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/17295893581ED2B6CC468053557A87DB"
+      ],
+      [
+        "CNBC Pro：Oracle shares could mount a comeback（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/14DC065397E94CF80C7B116B651321D4"
+      ]
+    ]
+  },
+  {
+    "id": "us-cpi-november-details-20261211",
+    "time": "2026-12-10T23:31:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "SPY",
+      "QQQ"
+    ],
+    "title": "美国 11 月 CPI 同比 3.7%、核心 2.9%，符合预期；市场押注 1 月再加息的概率约 76%–80%",
+    "summary": "美国 11 月 CPI 环比下降 0.1%，五个月来首次环比下降，主要因为汽油价格跌 8.6%；同比 3.7%，核心 CPI 环比 0.2%、同比 2.9%，全部符合预期。住房成本环比涨 0.4%，酒店住宿涨 4.3%。数据公布后 10 年期美债收益率升到约 4.97%–4.98%，CME FedWatch 显示 1 月再加息 25 个基点的概率约 76%–80%。经济学家认为「一个月不构成趋势」，美联储仍偏鹰。",
+    "sources": [
+      [
+        "CNBC：U.S. consumer prices dip in November, but annual rate still 3.7%（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/E9E1902ED74A2484E8C76A8EF9C12734"
+      ],
+      [
+        "Benzinga：Inflation Holds Firm at 3.7% in November（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/6E92FC2CB5F9AE646932ABD17B068E1A"
+      ],
+      [
+        "MT Newswires：November Consumer Prices Log First Sequential Decline in 5 Months（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/84877ADB9250AF15D5C2EF6270D85144"
+      ],
+      [
+        "MT Newswires：US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/6F2B5E75BE6A5EB18E1092796B67B8CB"
+      ]
+    ],
+    "body": [
+      [
+        "数据细节",
+        "核心项目里，汽车保险涨 0.8%，家具和家居用品涨 0.7%，二手车价格跌 1.6%（同比跌 4.9%）。食品涨 0.5%，番茄价格单月涨 11.5%。能源价格跌 4.6%。下一份通胀数据是 12 月 23 日的 PCE。",
+        [
+          [
+            "Benzinga：Inflation Holds Firm at 3.7% in November（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/6E92FC2CB5F9AE646932ABD17B068E1A"
+          ],
+          [
+            "CNBC：U.S. consumer prices dip in November, but annual rate still 3.7%（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/E9E1902ED74A2484E8C76A8EF9C12734"
+          ]
+        ]
+      ],
+      [
+        "利率预期",
+        "美联储前一天刚把利率加到 4%–4.25%，点阵图显示 2027 年至少再加两次。Jefferies 经济学家说这份数据「是好消息，但远非大功告成」，1 月还是 3 月加息可能取决于下一份 CPI。2 年期美债收益率升到约 4.84%，10 年期约 4.98%。",
+        [
+          [
+            "MT Newswires：November Consumer Prices Log First Sequential Decline in 5 Months（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/84877ADB9250AF15D5C2EF6270D85144"
+          ],
+          [
+            "MT Newswires：US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/6F2B5E75BE6A5EB18E1092796B67B8CB"
+          ],
+          [
+            "Benzinga：Dow Jones Massive 1,300 Point Drop Led by Microsoft, Nvidia, Alphabet（经 Bigdata.com）",
+            "https://app.bigdata.com/documents/B01426EC57D640685190A93096DF0FC5"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "trump-fed-insane-shutdown-deadline-20261211",
+    "time": "2026-12-11T07:29:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "特朗普把股市大跌归咎美联储「疯了」；国会须在周五午夜前通过拨款，否则政府再次停摆",
+    "summary": "美股大跌后，特朗普在社交媒体上称美联储的利率政策「INSANE（疯了）」，显示白宫与央行的紧张关系。同时国会两党仍在为临时拨款案谈判，如果美东周五午夜前不能通过，美国政府将出现特朗普第二任期内第三次停摆；民主党坚持要停止为对伊朗军事打击拨款。",
+    "sources": [
+      [
+        "Ground News：Wall St tumbles as AI fears jolt tech, more rate hikes seen（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/95548D75BA73680BE33493FF01169583"
+      ],
+      [
+        "RTTNews/Nasdaq：Crude Oil Slips As Investors Weigh Hormuz Attacks（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/3978CB6D6A869850AA08E546351BC877"
+      ]
+    ]
+  },
+  {
+    "id": "asia-markets-thursday-20261210",
+    "time": "2026-12-10T17:06:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "TSM"
+    ],
+    "title": "亚洲股市周四多数收涨：韩国综指涨 1.71%，日经涨 0.77%，软银涨 4.8%",
+    "summary": "在美联储加息落地、英伟达补交季报后，亚洲 AI 股反弹：日经 225 涨 0.77% 收 59,814 点，盘中一度站上 60,000 点，软银集团涨 4.79%；韩国综指涨 1.71% 收 5,351 点，三星涨 2.5%、SK 海力士涨 3.2%；台股涨 0.64%，上证涨 0.49%，恒指基本持平。不过东京电子等芯片设备股午后转跌，日元跌到四个月低点。这些涨幅发生在美股周四大跌之前。",
+    "sources": [
+      [
+        "Agência Estado：Asian stocks mostly close higher, driven by AI stocks（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/34CF313772F657DFDBDDDF7142A9699A"
+      ],
+      [
+        "IBTimes：Nikkei 225 Rises 0.8% as SoftBank Soars（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/A898FA7439B89365EC4BE0B7EC0BAA16"
+      ]
+    ]
+  },
+  {
+    "id": "europe-markets-close-20261211",
+    "time": "2026-12-11T04:31:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "欧股周四收跌：斯托克 600 跌约 0.6%–1.2%，德国 DAX 跌约 0.8%–1.4%",
+    "summary": "美联储加息并暗示明年继续收紧，加上 AI 基建回报的疑虑重新出现，欧洲股市普遍下跌。不同来源的收盘数据不一：RTT 报道斯托克 600 跌 0.56%、DAX 跌 0.75%；卡塔尔通讯社报道斯托克 600 跌 1.2% 收 647.87 点、DAX 跌 1.4%。英国 Investec 跌 5.6%，WPP 跌 5.1%，巴克莱、劳埃德银行等也明显下跌。",
+    "sources": [
+      [
+        "Yahoo Finance/RTT：European markets close weak on inflation, rate concerns（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/46F9BCC3361BBD44BD62E927C7D19EAE"
+      ],
+      [
+        "卡塔尔通讯社：European Stocks Close Lower（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/F28549550961CBB354CCB447D497F20A"
+      ]
+    ]
+  },
+  {
+    "id": "oil-hormuz-iran-israel-ports-20261211",
+    "time": "2026-12-11T08:18:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "油价小跌：布伦特约 89.6 美元；伊朗称明年起禁止停靠过以色列港口的船只通过霍尔木兹",
+    "summary": "周四 WTI 跌 0.71% 到 81.43 美元，布伦特跌 0.08% 到 89.63 美元，全球供给过剩担忧压过了霍尔木兹海峡附近的袭船风险。伊朗海峡管理机构称，从 2027 年 1 月 1 日起 24 个月内，禁止停靠过以色列港口的船只通过霍尔木兹海峡。惠誉把 2027 年布伦特假设从 70 美元上调到 80 美元，但预计明年全球过剩扩大到每天 400 万桶。美元指数升到约 1.75 年高点，现货黄金跌约 2.8%。",
+    "sources": [
+      [
+        "MT Newswires：Crude Edges Lower as Oversupply Fears Offset Hormuz Attacks（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/69A3E836DC21BF8CE4C45E5005CE7389"
+      ],
+      [
+        "Barchart/Nasdaq：Crude Prices Pressured by Dollar Strength and Weak Stocks（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/10C9D601CA206926672D224343A87E8A"
+      ],
+      [
+        "MT Newswires：Equities Fall Intraday Amid Nvidia Drop（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/EA3B9CCB4B1F319409B4F096ABE72675"
+      ]
+    ]
+  },
+  {
+    "id": "caterpillar-falls-nscale-generators-20261211",
+    "time": "2026-12-11T06:40:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "CAT",
+      "GEV",
+      "BE"
+    ],
+    "title": "卡特彼勒跌约 7.3% 收 532.88 美元：Nscale 停工牵动 2 吉瓦燃气发电机组订单",
+    "summary": "卡特彼勒是 Nscale Monarch 园区的燃气发电机组供应商，周四跌约 7.3% 收 532.88 美元，是道指最差成分股，较 6 月高点已跌近一半。该园区开发商今年 1 月通过卡特彼勒及其经销商订购了 2 吉瓦快速响应燃气发电机组，原定 2026 年 9 月到 2027 年 8 月交付。Baird 估计这笔订单约占卡特彼勒 780 亿美元积压订单中的 12–14 亿美元，分析师认为现在说订单取消还为时过早，更可能是延后。布鲁姆能源、GE Vernova 等 AI 电力股也受拖累。",
+    "sources": [
+      [
+        "Invezz：Caterpillar stock falls 7% as Nscale financing delays cloud AI data centre outlook",
+        "https://invezz.com/news/2026/12/10/caterpillar-stock-falls-7-as-nscale-financing-delays-cloud-ai-data-centre-outlook/"
+      ],
+      [
+        "Benzinga：Nasdaq 100 Melts Down as Wall of Worry Builds（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/91D182124FFA811097100A1B9CA58181"
+      ],
+      [
+        "Alliance News：NEW YORK MARKET CLOSE: Shares slide as investors question AI build out（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/5902CEE15A2CA81DDB693DE09390690A"
+      ]
+    ],
+    "body": [
+      [
+        "订单风险有多大",
+        "Wells Fargo 估计这批订单潜在收入 15–25 亿美元，并预计 Nscale 的融资会在 2027 年一季度完成。卡特彼勒的「AI 电力」故事是过去一年股价大涨的主要逻辑之一，这次是第一次遇到数据中心客户融资卡壳。",
+        [
+          [
+            "Invezz：Caterpillar stock falls 7% as Nscale financing delays cloud AI data centre outlook",
+            "https://invezz.com/news/2026/12/10/caterpillar-stock-falls-7-as-nscale-financing-delays-cloud-ai-data-centre-outlook/"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "rowan-texas-data-center-paused-20261211",
+    "time": "2026-12-11T06:40:00+10:00",
+    "sector": "power",
+    "tickers": [],
+    "title": "德州电网审计拖慢并网：Rowan 暂停 300 兆瓦 Stampede 数据中心工程",
+    "summary": "数据中心开发商 Rowan Digital Infrastructure 表示，暂停位于德州 Temple 的 Stampede 项目（约 300 兆瓦，另有报道称 400 兆瓦），该项目属于一个 42 亿美元的园区，已租给一家美国大型科技公司。原因是德州州长下令审计大量新增的数据中心并网申请，ERCOT 电网要先做全面研究才能批准接入。Rowan 已向德州公用事业委员会投诉审批流程。这说明除了融资，电网接入也正在成为 AI 数据中心建设的瓶颈。",
+    "sources": [
+      [
+        "StreetInsider：Rowan Digital pauses Texas data center project amid power audit",
+        "https://www.streetinsider.com/Corporate+News/Rowan+Digital+pauses+Texas+data+center+project+amid+power+audit/27461879.html"
+      ],
+      [
+        "MT Newswires：Sector Update: Tech Stocks Drop Late Afternoon（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/4082EDAA2ABD71EFCD9D6A7995625810"
+      ]
+    ]
+  },
+  {
+    "id": "nscale-weighs-monarch-sale-20261211",
+    "time": "2026-12-11T05:33:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "NVDA",
+      "ANT"
+    ],
+    "title": "传 Nscale 董事会考虑出售 8 吉瓦 Monarch 园区，并已取消 16.5 亿美元收购 Anyscale",
+    "summary": "据财联社援引知情人士，Nscale 董事会本周将讨论出售西弗吉尼亚 Monarch 数据中心园区，作为紧急融资的备选方案之一，但出售被视为最后手段；公司也在考虑过桥融资，以及与英伟达重建信用担保安排。Nscale 同时取消了以 16.5 亿美元收购软件平台 Anyscale 的计划。Monarch 满负荷设计供电超过 8 吉瓦，与 Anthropic 的约 450 亿美元租约占 Nscale 未交付订单的约 40%。",
+    "sources": [
+      [
+        "财联社/InfoQuanta：Nscale 董事会考虑出售西弗吉尼亚旗舰数据中心（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/7C23F1BCC2D1CFC5E8639B042F134268"
+      ],
+      [
+        "MT Newswires：US Equity Indexes Plunge…Datacenter Buildout Halted（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/E4BAB4C6ACC36A643D0184400B7A5F2B"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-below-48k-20261211",
+    "time": "2026-12-11T03:46:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC"
+    ],
+    "title": "比特币跌约 6% 跌破 4.8 万美元，前一天重回 5 万美元的反弹几乎全部回吐",
+    "summary": "比特币周四跌约 6.2% 到约 47,660 美元，加密货币总市值跌约 3.8% 到约 1.72 万亿美元。原因是美联储加息并暗示明年再加两次、11 月 CPI 仍有 3.7%，2 年期美债收益率接近 4.8%、10 年期约 4.97%，让风险资产吸引力下降；Nscale 停工引发的科技股抛售也拖累加密市场。技术上，比特币远低于 50 日均线（约 63,126 美元）和 200 日均线（约 71,683 美元）。",
+    "sources": [
+      [
+        "Yahoo Finance/Decrypt：Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
+        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48-000-174630180.html"
+      ],
+      [
+        "Quartz：Bitcoin falls as Fed signals more rate hikes and Nscale halts construction",
+        "https://qz.com/bitcoin-falls-fed-rate-hikes-nscale-anthropic-121026"
+      ]
+    ],
+    "body": [
+      [
+        "资金面",
+        "据 Quartz，现货比特币 ETF 本周一到周三净流入 8.09 亿美元，是 10 月底 Binance 遭黑客攻击以来首次连续净流入；但 11 月净流出创纪录的 62 亿美元。比特币上周曾跌到三年低点。",
+        [
+          [
+            "Quartz：Bitcoin falls as Fed signals more rate hikes and Nscale halts construction",
+            "https://qz.com/bitcoin-falls-fed-rate-hikes-nscale-anthropic-121026"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "mstr-coin-crypto-stocks-fall-20261211",
+    "time": "2026-12-11T03:50:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "MSTR",
+      "COIN",
+      "HOOD"
+    ],
+    "title": "加密股回吐前日涨幅：Strategy 跌约 8% 到 64.48 美元，Coinbase 跌约 6%",
+    "summary": "随着比特币跌破 4.8 万美元，前一天大涨的加密概念股集体回落：Strategy 盘中跌约 8% 到 64.48 美元，今年以来已跌约 57%，接近 52 周低点 60.95 美元；Coinbase 跌约 6% 到 101.30 美元，Robinhood 跌约 4%。Strategy 持有约 84.85 万枚比特币，股价走势与币价高度绑定。",
+    "sources": [
+      [
+        "Around Prague：Strategy Falls 8% to $64.48 as Bitcoin Slides",
+        "https://aroundprague.cz/en/news/us/why-is-mstr-stock-down-today-strategy-falls-8-to-64-48-as-bitcoin-slides-and"
+      ]
+    ]
+  },
+  {
+    "id": "cloudflare-denies-breach-rumor-20261210",
+    "time": "2026-12-10",
+    "sector": "crypto",
+    "tickers": [
+      "NET"
+    ],
+    "title": "Cloudflare 否认遭入侵传闻，股价前一日跌 7% 收 349.60 美元",
+    "summary": "因 CEO Matthew Prince 警告后量子加密风险、称破解比特币密码「甚至不需要量子计算机」，一些加密货币支持者在网上散布 Cloudflare 被入侵的传闻，股价周三跌 7.02% 收 349.60 美元，为 11 月 20 日以来最差单日。CFO Thomas Seifert 回应传闻「毫无根据」、「我们没有被入侵」，盘后股价基本持平。Cloudflare 三季度营收增 39% 到 7.825 亿美元，并预计四季度首次实现 GAAP 盈利。",
+    "sources": [
+      [
+        "24/7 Wall St.：A Crypto Rumor Just Knocked 7% Off Cloudflare Stock",
+        "https://247wallst.com/investing/2026/12/10/a-crypto-rumor-just-knocked-7-off-cloudflare-stock/"
+      ]
+    ]
+  },
+  {
+    "id": "kbw-bank-index-bear-market-20261211",
+    "time": "2026-12-11T07:00:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "MS",
+      "WFC"
+    ],
+    "title": "银行股进入熊市：KBW 银行指数跌约 3%，较 8 月高点跌超 21%",
+    "summary": "KBW 银行指数周四跌约 3%，收盘较 8 月中旬高点下跌超过 21%，正式进入熊市，24 只成分股全部下跌；地区银行指数跌超 2%。盘中摩根士丹利、富国银行约跌 2.7%，摩根大通约跌 2.5%，花旗约跌 2.3%，高盛约跌 2%，美国银行约跌 1.8%。彭博行业研究认为，美联储继续加息可能拖慢经济，伤害银行信贷质量和贷款增长；AI 交易降温也会影响资本市场业务。",
+    "sources": [
+      [
+        "Unbiased Headlines：KBW Bank Index Closes in Bear Market",
+        "https://unbiasedheadlines.com/article/kbw-bank-index-closes-in-bear-market-down-more-than-21-from-august-peak"
+      ],
+      [
+        "Bloomberg/Yahoo Finance：Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
+        "https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html"
+      ]
+    ],
+    "body": [
+      [
+        "为什么银行跟着跌",
+        "美联储周三加息并预计 2027 年再加 50 个基点。彭博指出银行股已经形成「死亡交叉」技术形态，而标普 500 和纳指 100 还没有。除了利率，AI 开支、科技带来的业务颠覆以及 AI 和量子计算带来的网络安全风险，都在压制银行估值。",
+        [
+          [
+            "Bloomberg/Yahoo Finance：Big US Bank Stocks On Track for Bear Market After CPI, Fed Hike",
+            "https://finance.yahoo.com/markets/stocks/articles/big-us-bank-stocks-track-153903604.html"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "gs-ms-ai-financing-fears-20261211",
+    "time": "2026-12-11T08:14:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "GS",
+      "MS"
+    ],
+    "title": "高盛、大摩领跌六大行：AI 数据中心融资卡壳威胁投行费用收入",
+    "summary": "高盛和摩根士丹利是周四六大银行中跌得最多的。高盛盘中约 804 美元，较 9 月 25 日 935.45 美元的收盘高点低约 14%。市场担心的主要是 AI 数据中心融资降温：Nscale 停工、Blue Owl 搁置 Stack 亚太数据中心出售，法国兴业银行也预计数据中心融资需求放缓，而这类交易正是投行的重要费用来源。",
+    "sources": [
+      [
+        "Startup Fortune：Goldman Sachs and Morgan Stanley lead a bank selloff as AI financing starts to crack",
+        "https://startupfortune.com/goldman-sachs-and-morgan-stanley-lead-a-bank-selloff-as-ai-financing-starts-to-crack/"
+      ]
+    ]
+  },
+  {
+    "id": "blue-owl-shelves-stack-apac-sale-20261211",
+    "time": "2026-12-11T08:27:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "OWL"
+    ],
+    "title": "Blue Owl 搁置 200–250 亿美元的 Stack 亚太数据中心出售，股价跌 4.4%",
+    "summary": "据彭博，另类资管公司 Blue Owl Capital 因与潜在买家谈不拢估值，暂停出售旗下 Stack Infrastructure 的亚太数据中心业务。这笔交易含债务估值 200–250 亿美元，但买家在行业新变化后讨论下调报价。Blue Owl 股价周四跌 4.4%。私募信贷和另类资管是数据中心建设的重要资金来源，这类交易受阻说明资金方正在重新定价 AI 基建风险。",
+    "sources": [
+      [
+        "MT Newswires：US Equity Indexes Plunge…Datacenter Buildout Halted（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/E4BAB4C6ACC36A643D0184400B7A5F2B"
+      ]
+    ]
+  },
+  {
+    "id": "trump-extends-china-truce-20261211",
+    "time": "2026-12-11T02:26:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD",
+      "BIDU"
+    ],
+    "title": "特朗普称将延长 1 月 10 日到期的美中贸易休战，下周在 G20 与习近平会面",
+    "summary": "特朗普周四在白宫表示，美中将延长原定 2027 年 1 月 10 日到期的贸易休战，「而且会做得更好，他们会买更多大豆」。他下周一、二在佛州 Doral 主办 G20 峰会，届时将与习近平今年第四次会面。休战内容包括美方下调部分关税、放宽芯片技术和乙烷出口限制，中方暂停稀土出口管制并增购农产品。不过英伟达芯片走私调查和国会拟议的新芯片管制仍是变数，北京已警告可能采取「必要措施」。",
+    "sources": [
+      [
+        "Politico：Trump says US to extend trade truce with China（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/82A41A6321542D68FD0A1B89E61A081E"
+      ],
+      [
+        "洛杉矶时报：Trump announces extension of trade truce with China before meeting Xi（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/D7573714BB91A8B8A5D4210E017268CB"
+      ]
+    ]
+  },
+  {
+    "id": "ndaa-chip-curbs-china-retaliation-20261211",
+    "time": "2026-12-11T08:03:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "NVDA"
+    ],
+    "title": "国会拟在国防授权法中收紧对华芯片设备出口，北京威胁反制",
+    "summary": "美国参众两院的 2027 年国防授权法草案都加入了收紧对华芯片制造设备出口的条款，北京表示如果通过将采取反制措施。布鲁金斯学会分析师 Kyle Chan 预计中方会有某种报复，但目前还不至于打破贸易休战。另外，特朗普政府上月宣布对中国、欧盟等十多个经济体加征 15%–35% 的「产能过剩」关税，可能覆盖约五分之三的美国进口，但拟豁免台湾和韩国的半导体等高科技产品。",
+    "sources": [
+      [
+        "洛杉矶时报：Trump announces extension of trade truce with China before meeting Xi（经 Bigdata.com）",
+        "https://app.bigdata.com/documents/D7573714BB91A8B8A5D4210E017268CB"
+      ]
+    ]
+  },
+  {
+    "id": "golden-dragon-alibaba-20261211",
+    "time": "2026-12-11T07:35:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA"
+    ],
+    "title": "中概股周四抗跌：金龙指数仅跌 0.2%，阿里巴巴跌约 2.6% 并重组企业 AI 业务",
+    "summary": "在美股大跌中，纳斯达克中国金龙指数只跌 0.20%，明显强于纳指。阿里巴巴 ADR 跌约 2.6%，过去 12 个月累计跌约 46%，接近 52 周低点 80.96 美元。阿里当天发布可一次生成 45 秒视频的新视频模型（比上一代长 50%），并把钉钉、QwenWork、Qoder 和瓴羊合并成新的企业 AI 部门。竞争对手字节跳动据报把 2026 年 AI 资本开支提高到 2000 亿元人民币以上。",
+    "sources": [
+      [
+        "长桥：纳斯达克中国金龙指数收跌 0.20%",
+        "https://longbridge.com/en/news/308392740"
+      ],
+      [
+        "Benzinga：What's Going On With Alibaba Stock Thursday?",
+        "https://www.benzinga.com/markets/tech/26/12/64039491/whats-going-on-with-alibaba-stock-thursday-10"
+      ]
+    ]
+  },
+  {
+    "id": "planet-labs-guidance-cut-20261211",
+    "time": "2026-12-11T07:22:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "PL"
+    ],
+    "title": "卫星遥感公司 Planet Labs 业绩超预期但指引偏弱，盘后跌约 17%",
+    "summary": "Planet Labs 第三财季营收 1.071 亿美元，同比增 32%，高于预期的 1.043 亿美元；调整后每股收益 0.01 美元，好于预期的亏损 0.03 美元，并宣布与一家欧洲国防情报客户签下约 4.5 亿欧元（约 4.89 亿美元）的扩展合同，是公司史上最大订单。但四季度营收指引 1.13–1.18 亿美元低于预期的约 1.235 亿美元，全年指引收窄到 4.30–4.35 亿美元，股价盘后跌约 17% 到 10.25 美元。",
+    "sources": [
+      [
+        "Benzinga：Planet Labs Stock Tumbles Despite Q3 Beats, Largest Contract Win Ever",
+        "https://www.benzinga.com/markets/earnings/26/12/64061712/pl-q3-fy26-earnings"
+      ],
+      [
+        "aktiencheck：Costco beats estimates, RH and Planet Labs slide by double digits",
+        "https://aktiencheck.de/artikel/quartalszahlen-nachboerslich-10-dezember-2026-costco-rh-planet-labs-en"
+      ]
+    ]
+  },
+  {
+    "id": "vanda-bausch-bid-rejected-20261211",
+    "time": "2026-12-11T07:05:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "VNDA"
+    ],
+    "title": "小盘药企 Vanda 获博士伦母公司每股 7 美元收购提议，股价涨 31.5%，董事会拒绝",
+    "summary": "Bausch Health 公开了以每股 7 美元现金收购 Vanda Pharmaceuticals 的非约束性提议，Vanda 股价周四大涨 31.5%。Vanda 董事会当天上午即拒绝这项提议，并推出股东权利计划（俗称「毒丸」）防止被恶意收购。大跌市中，有收购题材的小盘股逆势走强。",
+    "sources": [
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ]
+    ]
+  },
+  {
+    "id": "smallcap-gainers-feim-laes-20261211",
+    "time": "2026-12-11T07:05:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "FEIM",
+      "LAES"
+    ],
+    "title": "小盘逆势股：Frequency Electronics 季度营收增 35% 涨 29%，SEALSQ 获德州仪器订单涨 11%",
+    "summary": "Frequency Electronics 第二财季营收 2310 万美元、同比增 35%，毛利率创纪录的 56%，净利润 520 万美元，股价周四涨 29.45%。后量子安全芯片公司 SEALSQ 与德州仪器签下长期采购、授权和开发协议，七年内金额最多约 5000 万美元，股价涨 10.78%。同日罗素 2000 指数跌 2.82% 收 2,657.65 点。",
+    "sources": [
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ],
+      [
+        "ad-hoc-news：Russell 2000 Closes 2.82% Lower as AI Fears Hit Small Caps",
+        "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-2-82-prozent-lower-as-ai-fears-hit-small-caps/70663986"
+      ]
+    ]
+  },
+  {
+    "id": "costco-q1-fy27-results-20261211",
+    "time": "2026-12-11T08:10:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "COST"
+    ],
+    "title": "好市多第一财季营收 758 亿美元、同比增约 13%，同店销售增 7.7%，盘后基本持平",
+    "summary": "好市多第一财季营收约 758 亿美元（含会员费），高于预期的约 749 亿美元；调整后每股收益 5.66 美元，高于预期，其中约 0.26 美元来自 IEEPA 关税退款。同店销售增长 7.7%，其中美国 8.3%、加拿大 4.8%（唯一低于预期的地区）、其他国际市场 7.3%，会员费收入符合预期。股价常规时段跌 1.38% 收 1,066.32 美元，盘后小幅上涨约 0.25%，今年以来累计涨约 24%。",
+    "sources": [
+      [
+        "Yahoo Finance：Costco earnings beat expectations, boosted by gas sales",
+        "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-221055938.html"
+      ],
+      [
+        "aktiencheck：Costco beats estimates, RH and Planet Labs slide by double digits",
+        "https://aktiencheck.de/artikel/quartalszahlen-nachboerslich-10-dezember-2026-costco-rh-planet-labs-en"
+      ]
+    ],
+    "body": [
+      [
+        "怎么看",
+        "好市多的同店销售增长主要受汽油销售带动，扣掉一次性关税退款后利润基本符合预期。在高通胀环境下，会员制仓储零售仍是消费股中最稳的一类，但股价估值已经不低。",
+        [
+          [
+            "Yahoo Finance：Costco earnings beat expectations, boosted by gas sales",
+            "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-221055938.html"
+          ],
+          [
+            "aktiencheck：Costco beats estimates, RH and Planet Labs slide by double digits",
+            "https://aktiencheck.de/artikel/quartalszahlen-nachboerslich-10-dezember-2026-costco-rh-planet-labs-en"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "以上内容整理自公开报道，仅供参考，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "rh-cuts-outlook-20261211",
+    "time": "2026-12-11T08:00:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "RH"
+    ],
+    "title": "高端家居 RH 意外亏损并大幅下调全年指引，盘后跌约 11%",
+    "summary": "RH 第三季度调整后每股亏损 0.16 美元，市场原本预期盈利 0.69 美元；营收 9.091 亿美元、同比增 2.9%，低于预期的约 9.32 亿美元。公司把全年营收增长指引从 5.5%–7.0% 下调到 2.7%–3.2%，调整后 EBITDA 利润率从 15.0%–16.2% 下调到 12.7%–13.2%。股价盘后跌约 11% 到约 73.55 美元。高利率持续压制房地产和高端家居需求。",
+    "sources": [
+      [
+        "aktiencheck：Costco beats estimates, RH and Planet Labs slide by double digits",
+        "https://aktiencheck.de/artikel/quartalszahlen-nachboerslich-10-dezember-2026-costco-rh-planet-labs-en"
+      ]
+    ]
+  },
+  {
+    "id": "birkenstock-record-low-20261211",
+    "time": "2026-12-10T20:49:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "BIRK"
+    ],
+    "title": "勃肯 2027 财年增长目标仅 5%–6%，股价暴跌约 23% 创上市新低",
+    "summary": "勃肯（Birkenstock）给出 2027 财年营收增长 5%–6% 的目标，美洲业务预算持平，美国假日季开局也不及预期，股价周四跌约 23% 创历史新低。CEO 表示美国市场「过度依赖 Boston 款」单一爆款。消费品牌在高通胀、高利率下增长放缓，是这轮财报季的普遍主题。",
+    "sources": [
+      [
+        "Yahoo Finance：Birkenstock stock tumbles to all-time low as shoe maker forecasts slowing growth in 2027",
+        "https://finance.yahoo.com/markets/article/birkenstock-stock-tumbles-to-all-time-low-as-shoe-maker-forecasts-slowing-growth-in-2027-164730474.html"
+      ],
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ]
+    ]
+  },
+  {
+    "id": "uranium-energy-capl-cut-20261211",
+    "time": "2026-12-11T07:05:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "UEC",
+      "CAPL"
+    ],
+    "title": "铀矿商 Uranium Energy 季度产量增 17% 仍跌约 16%；CrossAmerica 削减分红跌 17%",
+    "summary": "Uranium Energy 第一财季铀产量 80,399 磅，同比增 17%，第二季度指引 11–12.5 万磅，但股价周四跌 15.92%。加油站和燃料分销商 CrossAmerica Partners 预计把季度分红从每单位 0.525 美元削减到 0.40 美元，股价跌 17.49%。",
+    "sources": [
+      [
+        "StockTitan：Stock Market Today Live, December 10, 2026",
+        "https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026"
+      ]
+    ]
+  },
+  {
     "id": "fed-hike-4-425-20261210",
     "time": "2026-12-10T05:00:00+10:00",
     "sector": "world",
