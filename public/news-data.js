@@ -2,6 +2,39 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-chips-rebound-oil-plunge-2026-12-11",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "ai",
+    "lead": true,
+    "tickers": [
+      "AVGO",
+      "MU",
+      "META",
+      "SHOP",
+      "DELL",
+      "CRWV",
+      "NBIS",
+      "UAL",
+      "CVX"
+    ],
+    "title": "美股收盘：芯片股反弹，费城半导体指数涨 4.24%；油价暴跌 6%，纳指涨 1.09%、道指跌 0.31%",
+    "summary": "周四大跌后，博通涨 8.7%、美光涨 6.6%，Meta 获摩根大通列为 2027 年首选，带动纳指涨 1.09%、标普涨 0.28%。油价因伊朗局势降温和供应过剩预期暴跌约 6%，航空股大涨（联合航空涨 10.8%），雪佛龙、APA 等能源股大跌，拖累道指跌 0.31%。AI 基建融资担忧未消：戴尔跌 8.9%，CoreWeave、Nebius 跌约 6%。三大指数全周均跌约 2.5%–3.5%。",
+    "sources": [
+      [
+        "美联社收盘数据（Yahoo Finance）",
+        "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+      ],
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+      ],
+      [
+        "路透社收盘报道（MarketScreener）",
+        "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+      ]
+    ]
+  },
+  {
     "id": "us-close-cpi-ai-selloff-2026-12-10",
     "time": "2026-12-11T07:00:00+10:00",
     "sector": "ai",

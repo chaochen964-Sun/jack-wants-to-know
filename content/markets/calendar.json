@@ -95,11 +95,11 @@
     {
       "date": "2026-12-12",
       "brisbane": "下午 3:01（美东周六 0:01）",
-      "title": "美国政府临时拨款到期，可能停摆",
+      "title": "美国政府临时拨款到期（已避免停摆）",
       "kind": "政策",
-      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。 截至 12 月 10 日，众议院想要只到 3 月 19 日的临时拨款，参议院想加入到 2027 年 9 月底的长期拨款条款，双方还没谈拢。",
-      "source": "阿纳多卢通讯社（经 Bigdata.com）",
-      "url": "https://app.bigdata.com/documents/7E447DFB170D4878A2841E5588E2E93F",
+      "why": "已解决：参议院 12 月 11 日（美东）以 85 比 14 通过众议院版本临时拨款，大部分政府部门资金延长到 2027 年 3 月 19 日，退伍军人、军事建设和国会经费到 2027 年 9 月底，送总统签署。下一个停摆风险点是 3 月 19 日。",
+      "source": "Express Gazette",
+      "url": "https://www.express-gazette.com/us-politics/senate-passes-stopgap-spending-bill-averting-government-shutdown-271444",
       "confirmed": true
     },
     {

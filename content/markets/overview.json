@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,046.57",
-          "change": "−2.91%",
-          "asOf": "2026-12-10",
-          "why": "11 月 CPI 同比 3.7%、核心通胀升到五个月高点，加上前一天美联储加息并暗示明年再加两次，市场担心继续收紧；AI 数据中心项目 Nscale 暂停施工又打击 AI 板块，约 95% 成分股下跌，创 11 月 20 日以来最大单日跌幅，距历史高点约 9.9%。",
-          "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
+          "value": "7,066.17",
+          "change": "+0.28%",
+          "asOf": "2026-12-11",
+          "why": "周四大跌后小幅反弹：芯片股回升、油价暴跌带动航空股大涨，但能源股跌近 5%、公用事业跌 2.5% 拖后腿；午盘一度涨约 1.1%，尾盘涨幅收窄。全周跌约 3.2%，距 10 月高点约 9.6%。",
+          "source": "美联社收盘数据（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "23,334.34",
-          "change": "−3.03%",
-          "asOf": "2026-12-10",
-          "why": "科技股领跌：英伟达跌约 5.5%，苹果、Alphabet、微软跌超 3%，芯片设备和存储股跌 7%–9%；博通财报超预期、逆势上涨约 2%。纳指 100 跌 3.25%，收在两周低点。",
-          "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
+          "value": "23,587.96",
+          "change": "+1.09%",
+          "asOf": "2026-12-11",
+          "why": "博通涨 8.7%、美光涨 6.6%，Meta 获摩根大通列为 2027 年首选、涨约 5.7%，带动科技股反弹；英伟达只涨约 1.6%。纳指 100 约涨 1.3%（QQQ 收涨 1.3%）。全周仍跌约 2.5%。",
+          "source": "美联社收盘数据（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "49,148.59",
-          "change": "−3.13%",
-          "asOf": "2026-12-10",
-          "why": "跌 1,586.58 点、跌破 5 万点，是 11 月 5 日以来最大单日跌幅；30 只成分股 29 只下跌，卡特彼勒跌 7.8% 领跌（巴克莱称其订单可能含被暂停的 Nscale 数据中心项目），只有麦当劳小涨。",
-          "source": "Kiplinger 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/AFE185101BA78945D6EEB403857914CB"
+          "value": "48,993.88",
+          "change": "−0.31%",
+          "asOf": "2026-12-11",
+          "why": "跌 154.71 点。道指按股价加权，雪佛龙跌 5.5% 等能源股和金融股拖累，抵消了科技股反弹；全周跌约 3.5%。",
+          "source": "美联社收盘数据（Yahoo Finance）",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "8,794.94",
-          "change": "−4.69%",
-          "asOf": "2026-12-10",
-          "why": "Nscale 暂停一个为 Anthropic 服务的数据中心工地，市场重新担心 AI 投资的融资问题；应用材料、闪迪跌超 8%，英特尔、拉姆研究跌超 7%，AMD 跌近 7%，只有博通上涨。",
-          "source": "中央社收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/BD800EF7D476EE3470ACC17D23C7B589"
+          "value": "9,167.84",
+          "change": "+4.24%",
+          "asOf": "2026-12-11",
+          "why": "周四跌 4.69% 后反弹：博通、美光领涨，泰瑞达、Coherent 涨近 7%；但新云算力公司 CoreWeave、Nebius 继续下跌，市场对 AI 数据中心融资的担心没有消除。全周跌约 2.1%。",
+          "source": "The Company Chronicle 收盘报道",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 4.94%",
-          "asOf": "2026-12-10",
-          "why": "CPI 公布后一度升到约 4.99%，随后股市大跌带来避险买盘，收益率回落、几乎平收；30 年期国债拍卖需求强也有支撑。市场预计 1 月 26–27 日美联储再加息 25 个基点的概率约 76%。",
-          "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70",
-          "change": "约 −1 个基点"
+          "value": "约 4.88%",
+          "change": "约 −4.6 个基点",
+          "asOf": "2026-12-11",
+          "why": "油价大跌缓解了通胀担忧，收益率从约 4.93% 回落；但美联储官员（如理事库克）仍在说明年还要再加息两到三次。",
+          "source": "Yahoo Finance 收盘直播",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
         }
       ]
     },
@@ -66,11 +66,11 @@
         {
           "name": "澳元兑美元 AUD/USD",
           "value": "约 0.65",
-          "change": "约 −1.5%",
-          "asOf": "2026-12-10",
-          "why": "美元指数升到约 21 个月高点，加上全球股市下跌、风险情绪转差，澳元等商品货币走弱。（精确收盘价未查到，数值来自 FMP 快照）",
-          "source": "FMP 行情快照（经 Bigdata.com 市场概览）",
-          "url": "https://bigdata.com"
+          "change": "约 −0.1%",
+          "asOf": "2026-12-11",
+          "why": "美联储加息后美元升到约 21 个月高点，澳洲年中预算又预计赤字扩大，澳元盘中跌到 0.6485 的年内低点；美股收盘时美元和美债收益率有所回落。（精确收盘价未查到）",
+          "source": "FinScans 外汇报道",
+          "url": "https://finscans.com/news/2026/12/11/audusd-slides-to-06485-yearly-low-as-us-dollar-hits-21"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "90.18 美元/桶",
-          "change": "约 +0.5%",
-          "asOf": "2026-12-10",
-          "why": "中东油轮遇袭推高油价，但美元走强和股市大跌又压价，全天来回震荡，最后小涨；美国 WTI 原油反而跌 0.5% 至 81.58 美元。",
-          "source": "美联社收盘报道（ITV，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/1AA9470CBA8C777D49C93BEC85FEE005"
+          "value": "约 82–83 美元/桶",
+          "change": "约 −6%",
+          "asOf": "2026-12-11",
+          "why": "美国众议院通过限制对伊朗战争的决议、内塔尼亚胡下台、霍尔木兹海峡油轮通行增多，地缘风险降温；国际能源署又预计供应过剩。美国 WTI 原油跌约 5.9% 到约 77 美元，是 8 月初以来最低。（布伦特主力合约换月，各家报价略有不同）",
+          "source": "路透社收盘报道（MarketScreener）",
+          "url": "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
         },
         {
           "name": "黄金",
-          "value": "约 3,722 美元/盎司（12 月期货结算价）",
-          "asOf": "2026-12-10",
-          "why": "美联储暗示明年继续加息、美元走强，压过了通胀数据的支撑；白银跌近 6%。",
-          "source": "TalkMarkets 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/C95297FD04DD3A57FD4C2F232720526E",
-          "change": "约 −1.4%"
+          "value": "约 3,745 美元/盎司",
+          "change": "约持平",
+          "asOf": "2026-12-11",
+          "why": "美元和美债收益率回落给金价支撑，但美联储暗示继续加息又压着金价，全天基本平收。",
+          "source": "The Motley Fool 收盘报道",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 47,400 美元",
-          "change": "约 −5% 至 −6%",
-          "asOf": "2026-12-10",
-          "why": "前一天刚重回 5 万美元，周四跟随股市和 AI 股大跌，加上美联储偏鹰，跌破 4.8 万美元；加密概念股（Strategy、Coinbase、Robinhood）跟跌 6%–8%。",
-          "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
+          "value": "约 46,600 美元",
+          "change": "约 −1.5%",
+          "asOf": "2026-12-11",
+          "why": "周四跌破 4.8 万美元后继续走弱，没有跟随科技股反弹；比特币矿企和 AI 算力股 IREN、CleanSpark、Cipher 跌 10%–12%，Strategy 跌约 5.5%。",
+          "source": "Vista Partners 周度市场总结",
+          "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
         }
       ]
     }
