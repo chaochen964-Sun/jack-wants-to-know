@@ -47,7 +47,7 @@
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 CPI 通胀数据",
       "kind": "数据",
-      "why": "通胀高于预期通常推高收益率、压低成长股；低于预期则相反。",
+      "why": "已公布：11 月 CPI 同比 3.7%，符合预期，环比 −0.1%；核心 CPI 同比 2.9%，五个月来最高。数据加深了继续加息的担心，当天标普 500 跌 2.91%。",
       "source": "美国劳工统计局发布日程",
       "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
       "confirmed": true
@@ -71,10 +71,10 @@
       "brisbane": "时间未公布（美东 12 月 10 日）",
       "title": "黄仁勋出席众议院情报委员会闭门听证",
       "kind": "个股",
-      "why": "英伟达近期的内控问题和出口管制争议还在发酵，听证后的消息可能影响英伟达和整个芯片板块。",
+      "why": "已出席（美东 12 月 10 日），闭门听证，这是他一周内第三次到国会。英伟达当天跌约 5.5%。",
       "source": "NewsMax（路透社）收盘报道",
       "url": "https://app.bigdata.com/documents/E076463C0137BFCCABE4F12000F08737",
-      "confirmed": false,
+      "confirmed": true,
       "tickers": [
         "NVDA"
       ]
@@ -84,7 +84,7 @@
       "brisbane": "早上（美东周四收盘后）",
       "title": "好市多（Costco）发布季度财报",
       "kind": "财报",
-      "why": "美国消费的风向标，看会员续费率和假日季销售；也在自选名单里。",
+      "why": "已公布：第一财季每股收益 5.66 美元（含关税退款带来的 0.26 美元），营收高于预期，可比销售增长 11%；盘后股价小涨约 1%。",
       "source": "Barchart 收盘报道里的财报日程（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
       "confirmed": true,
@@ -97,7 +97,7 @@
       "brisbane": "下午 3:01（美东周六 0:01）",
       "title": "美国政府临时拨款到期，可能停摆",
       "kind": "政策",
-      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。",
+      "why": "众议院已通过延长到 3 月 19 日的临时拨款，参议院还在谈更大的方案。若停摆，部分经济数据会延迟发布，航空出行也受影响。 截至 12 月 10 日，众议院想要只到 3 月 19 日的临时拨款，参议院想加入到 2027 年 9 月底的长期拨款条款，双方还没谈拢。",
       "source": "阿纳多卢通讯社（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/7E447DFB170D4878A2841E5588E2E93F",
       "confirmed": true
@@ -180,6 +180,26 @@
       "tickers": [
         "NKE"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "brisbane": "晚上 11:30",
+      "title": "美国 11 月 PCE 物价指数与个人收支",
+      "kind": "数据",
+      "why": "美联储最看重的通胀指标。10 月 PCE 同比 3.8%、核心 3.3%；如果继续偏高，市场会更相信明年要加息两到三次。",
+      "source": "Deutsche Börse（dpa-AFX）两周日程",
+      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "confirmed": false
+    },
+    {
+      "date": "2026-12-25",
+      "brisbane": "清晨 4:00（美东 12 月 24 日下午 1 点）",
+      "title": "美股平安夜提前收盘，圣诞节休市一天",
+      "kind": "休市",
+      "why": "12 月 24 日纽约股市提前到下午 1 点收盘，25 日圣诞节全天休市，节前成交通常偏清淡。",
+      "source": "Deutsche Börse（dpa-AFX）两周日程",
+      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "confirmed": true
     },
     {
       "date": "2026-12-31",

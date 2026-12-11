@@ -1,0 +1,27 @@
+{
+  "symbol": "AMD",
+  "updated": "2026-12-10",
+  "about": "AMD（超威半导体）是美国芯片设计公司，总部在加州圣克拉拉，芯片主要由台积电代工。产品包括服务器 CPU（EPYC）、数据中心 AI 加速器（Instinct GPU 和 Helios 整机柜系统）、电脑 CPU（Ryzen）、Radeon 显卡、游戏主机定制芯片，以及收购赛灵思得来的 FPGA 和嵌入式芯片。数据中心是最大的收入来源，客户包括云服务商、服务器和电脑厂商以及游戏主机厂商。",
+  "facts": [
+    ["市值", "约 7181 亿美元（12月9日）"],
+    ["董事长兼 CEO", "苏姿丰（Lisa Su）"],
+    ["员工", "约 3.1 万人"],
+    ["上市", "1972 年；现在纳斯达克交易"],
+    ["行业", "半导体"],
+    ["Beta", "2.57（波动约是大盘的 2.6 倍）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-03", "text": "2026 年第三季度：每股收益 2.09 美元，高于预期的 1.95 美元（超 7.2%）；营收 133.8 亿美元，高于预期的 131.0 亿美元（超 2.1%）。" },
+    "next": { "date": "2027-02-02", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-12-08", "title": "管理层调整：CTO 帕佩马斯特升任总裁，李飞飞出任首席科学家，数据中心主管诺罗德 2027 年退休", "url": "https://app.bigdata.com/documents/D0A3C9F7812AAE4CC5E05C027BDB112B?cnum=1" },
+    { "date": "2026-11-19", "title": "Hunterbrook 发报告质疑 AMD 的中国业务和出口管制合规，当天股价跌超 7%；公司否认", "url": "https://app.bigdata.com/documents/D49C048A8C971600243A1725190BE2C4?cnum=1" },
+    { "date": "2026-12-07", "title": "CFO 胡锦在瑞银会议上称先进数据中心 GPU 对华销售近两季不重要，中国和香港开票收入占 2025 年 22%", "url": "https://app.bigdata.com/documents/F585B630487889152ED7DDA782F60E5A?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/advanced-micro-devices-inc_4705"],
+    ["AMD 投资者关系", "https://ir.amd.com"]
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,258.07",
-          "change": "+0.01%",
-          "asOf": "2026-12-09",
-          "why": "美联储加息 25 个基点并暗示明年再加两次，标普盘中一度跌 1.4%；鲍威尔的继任者沃什在发布会上说通胀「高但没有恶化」，指数尾盘收复全部跌幅，几乎平收。",
+          "value": "7,046.57",
+          "change": "−2.91%",
+          "asOf": "2026-12-10",
+          "why": "11 月 CPI 同比 3.7%、核心通胀升到五个月高点，加上前一天美联储加息并暗示明年再加两次，市场担心继续收紧；AI 数据中心项目 Nscale 暂停施工又打击 AI 板块，约 95% 成分股下跌，创 11 月 20 日以来最大单日跌幅，距历史高点约 9.9%。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
+          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "24,063.38",
-          "change": "+0.16%",
-          "asOf": "2026-12-09",
-          "why": "芯片股大涨（美光 +11%、英伟达 +2.3%）抵消了微软、特斯拉和软件、网络安全股的下跌；纳指 100 涨 0.60%。",
+          "value": "23,334.34",
+          "change": "−3.03%",
+          "asOf": "2026-12-10",
+          "why": "科技股领跌：英伟达跌约 5.5%，苹果、Alphabet、微软跌超 3%，芯片设备和存储股跌 7%–9%；博通财报超预期、逆势上涨约 2%。纳指 100 跌 3.25%，收在两周低点。",
           "source": "美联社收盘数据（Yahoo Finance，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/4C339B98C9C8F489B70B5CE2E47CF1C3"
+          "url": "https://app.bigdata.com/documents/ADAB8A3F51F93DA39E0535CE6B8DBC21"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,735.17",
-          "change": "−0.01%",
-          "asOf": "2026-12-09",
-          "why": "盘中一度跌近 600 点，收盘只跌 3.63 点；Salesforce 跌 4.7% 领跌成分股，银行和零售股在加息后走弱。",
-          "source": "路透社收盘报道（Fidelity，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/493A1A3A9BB4C81ADA318DFA53F6BEC9"
+          "value": "49,148.59",
+          "change": "−3.13%",
+          "asOf": "2026-12-10",
+          "why": "跌 1,586.58 点、跌破 5 万点，是 11 月 5 日以来最大单日跌幅；30 只成分股 29 只下跌，卡特彼勒跌 7.8% 领跌（巴克莱称其订单可能含被暂停的 Nscale 数据中心项目），只有麦当劳小涨。",
+          "source": "Kiplinger 收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/AFE185101BA78945D6EEB403857914CB"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "9,228.14",
-          "change": "+3.29%",
-          "asOf": "2026-12-09",
-          "why": "美光因《芯片法案》回购限制到期大涨 11%，SK 海力士 ADR 涨 4.7%，AMD、迈威尔、闪迪涨超 4%；长期美债收益率下降也帮了高估值芯片股。",
-          "source": "News1 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/D7B74E0F6EB42AA2F7CAEEAB5EA322F5"
+          "value": "8,794.94",
+          "change": "−4.69%",
+          "asOf": "2026-12-10",
+          "why": "Nscale 暂停一个为 Anthropic 服务的数据中心工地，市场重新担心 AI 投资的融资问题；应用材料、闪迪跌超 8%，英特尔、拉姆研究跌超 7%，AMD 跌近 7%，只有博通上涨。",
+          "source": "中央社收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/BD800EF7D476EE3470ACC17D23C7B589"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 4.93%",
-          "asOf": "2026-12-09",
-          "why": "美联储暗示明年再加息 50 个基点，市场认为会压低经济增长和通胀，长期债券反而上涨；11 月成屋销售跌到 3.49 百万套，接近历史最低，也推低收益率。2 年和 10 年期利差收窄到约 13 个基点。",
+          "value": "约 4.94%",
+          "asOf": "2026-12-10",
+          "why": "CPI 公布后一度升到约 4.99%，随后股市大跌带来避险买盘，收益率回落、几乎平收；30 年期国债拍卖需求强也有支撑。市场预计 1 月 26–27 日美联储再加息 25 个基点的概率约 76%。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
-          "change": "约 −9 个基点"
+          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70",
+          "change": "约 −1 个基点"
         }
       ]
     },
@@ -65,10 +65,10 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.66",
-          "change": "约 +0.3%",
-          "asOf": "2026-12-09",
-          "why": "美联储决议后美元回吐早盘涨幅，澳元小幅回升；仍在一年低位附近。（精确收盘价未查到，涨幅来自 FMP 快照）",
+          "value": "约 0.65",
+          "change": "约 −1.5%",
+          "asOf": "2026-12-10",
+          "why": "美元指数升到约 21 个月高点，加上全球股市下跌、风险情绪转差，澳元等商品货币走弱。（精确收盘价未查到，数值来自 FMP 快照）",
           "source": "FMP 行情快照（经 Bigdata.com 市场概览）",
           "url": "https://bigdata.com"
         }
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "89.70 美元/桶",
-          "change": "−1.16%",
-          "asOf": "2026-12-09",
-          "why": "美国能源信息署数据显示原油、汽油、柴油库存增幅都超预期，布油收在两周多来最低；霍尔木兹海峡的袭船事件给油价托底。",
-          "source": "路透社油价收盘报道（Business Times，经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/77BF464E019CA17F3587A22BF65A17D9"
+          "value": "90.18 美元/桶",
+          "change": "约 +0.5%",
+          "asOf": "2026-12-10",
+          "why": "中东油轮遇袭推高油价，但美元走强和股市大跌又压价，全天来回震荡，最后小涨；美国 WTI 原油反而跌 0.5% 至 81.58 美元。",
+          "source": "美联社收盘报道（ITV，经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/1AA9470CBA8C777D49C93BEC85FEE005"
         },
         {
           "name": "黄金",
-          "value": "约 3,840 美元/盎司（现货）",
-          "asOf": "2026-12-09",
-          "why": "美联储决议后美债收益率和美元回落，现货金涨到三周高点约 3,843 美元。期货在决议前结算，涨幅较小（约 +0.1%）。",
-          "source": "路透社 Trading Day（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/0E0F332E190303E15748EC0ADC0996F1",
-          "change": "约 +2%"
+          "value": "约 3,722 美元/盎司（12 月期货结算价）",
+          "asOf": "2026-12-10",
+          "why": "美联储暗示明年继续加息、美元走强，压过了通胀数据的支撑；白银跌近 6%。",
+          "source": "TalkMarkets 收盘报道（经 Bigdata.com）",
+          "url": "https://app.bigdata.com/documents/C95297FD04DD3A57FD4C2F232720526E",
+          "change": "约 −1.4%"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 50,000 美元",
-          "change": "约 +5% 至 +6%",
-          "asOf": "2026-12-09",
-          "why": "一周来首次重回 5 万美元。Barchart 称，有报道说 Anthropic 将禁止用 Claude 破解加密算法，缓解了「AI 威胁加密安全」的担忧；加密概念股 Coinbase、Strategy 涨近 9%。",
+          "value": "约 47,400 美元",
+          "change": "约 −5% 至 −6%",
+          "asOf": "2026-12-10",
+          "why": "前一天刚重回 5 万美元，周四跟随股市和 AI 股大跌，加上美联储偏鹰，跌破 4.8 万美元；加密概念股（Strategy、Coinbase、Robinhood）跟跌 6%–8%。",
           "source": "Barchart 收盘报道（经 Bigdata.com）",
-          "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37"
+          "url": "https://app.bigdata.com/documents/48C96108F2839690326B676C1DFFDE70"
         }
       ]
     }

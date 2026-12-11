@@ -1,0 +1,28 @@
+{
+  "symbol": "AAPL",
+  "updated": "2026-12-10",
+  "about": "苹果是全球市值最大的消费电子公司之一，总部在加州库比蒂诺。收入主要来自 iPhone，其次是 Mac、iPad、可穿戴和家居产品（Apple Watch、AirPods、HomePod 等）。服务业务（App Store、iCloud、Apple Music、Apple TV+、AppleCare、Apple Pay 和广告）是增长最快、利润率最高的部分。客户以全球个人消费者为主，也覆盖企业、教育和政府，通过自营零售店、官网、运营商和经销商销售。",
+  "facts": [
+    ["市值", "约 5.12 万亿美元（12月9日）"],
+    ["CEO", "约翰·特努斯（John Ternus，2026 年 9 月 1 日接任，库克改任执行董事长）"],
+    ["员工", "约 16.7 万人"],
+    ["上市", "1980 年 12 月，纳斯达克"],
+    ["行业", "消费电子"],
+    ["Beta", "1.07（波动和大盘差不多）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-11-02", "text": "2026 财年第四季度：每股收益 2.05 美元，高于预期的 1.99 美元（超 3.0%）；营收 1144.8 亿美元，高于预期的 1134.0 亿美元（超 0.9%）。" },
+    "next": { "date": "2027-01-28", "confirmed": false, "text": "2027 财年第一季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-10-28", "title": "发布首款触屏 Mac：搭载 OLED「ProLED XDR」屏的 MacBook Pro，11 月 6 日开售", "url": "https://app.bigdata.com/documents/67FE7B42FC1A736CF14295E79484A585?cnum=1" },
+    { "date": "2026-10-27", "title": "秋季连续发布新品：OLED 版 iPad mini、M6 iMac 和 14 英寸 MacBook Pro", "url": "https://app.bigdata.com/documents/7992435824AAD10253033BA869EC3613?cnum=1" },
+    { "date": "2026-12-08", "title": "在柏林开设欧洲首个开发者中心，并介绍在德国慕尼黑的芯片设计投资", "url": "https://app.bigdata.com/documents/8D7B2B2AFA6043103B27FF5E5F5A75EB?cnum=1" },
+    { "date": "2026-12-08", "title": "彭博报道：苹果计划 2027 年推出带机械臂的 HomeView 智能屏（未经公司确认）", "url": "https://app.bigdata.com/documents/EFE7D43B0F87868A56DCBACC2E1D71C0?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/apple-inc_4742"],
+    ["Apple Newsroom", "https://www.apple.com/newsroom/"]
+  ]
+}

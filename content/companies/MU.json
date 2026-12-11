@@ -1,0 +1,27 @@
+{
+  "symbol": "MU",
+  "updated": "2026-12-10",
+  "about": "美光是美国最大的存储芯片公司，总部在爱达荷州博伊西。收入大部分来自 DRAM 内存（包括给 AI 加速器用的高带宽内存 HBM），其余主要是 NAND 闪存和固态硬盘，品牌有 Micron 和 Crucial。产品卖给云服务商和数据中心、电脑和手机厂商、汽车和工业客户。存储芯片价格周期性很强，近一年 AI 需求带动内存价格大涨，公司业绩随之大增。",
+  "facts": [
+    ["市值", "约 8388 亿美元（12月9日）"],
+    ["CEO", "桑杰·梅赫罗特拉（Sanjay Mehrotra）"],
+    ["员工", "约 6.1 万人"],
+    ["上市", "1984 年；现在纳斯达克交易"],
+    ["行业", "半导体（存储芯片）"],
+    ["Beta", "2.46（波动约是大盘的 2.5 倍）"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-09-30", "text": "2026 财年第四季度：每股收益 33.42 美元，高于预期的 31.77 美元（超 5.2%）；营收 542.3 亿美元，高于预期的 513.3 亿美元（超 5.6%）。" },
+    "next": { "date": "2026-12-17", "confirmed": true, "text": "2027 财年第一季度财报（美东时间盘后）。分析师平均预期每股收益约 38 美元、营收约 619 亿美元。" }
+  },
+  "events": [
+    { "date": "2026-12-09", "title": "《芯片法案》相关的两年回购限制到期，公司可恢复股票回购，当天股价涨约 11%", "url": "https://app.bigdata.com/documents/17CAFDF466A9279E0C68D9408976F991?cnum=1" },
+    { "date": "2026-12-09", "title": "加拿大皇家银行报告：美光已与战略客户签 26 份照付不议长约，部分到 2031 年", "url": "https://app.bigdata.com/documents/E5E24E72D950DDC87B558EDF277B130F?cnum=1" },
+    { "date": "2026-12-07", "title": "伯恩斯坦下调评级，认为 DRAM 和 NAND 价格将在 6–12 个月内见顶", "url": "https://app.bigdata.com/documents/5D520D15EDCACC35226EAEB13D7B72AD?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/micron-technology-inc_5199"],
+    ["美光投资者关系", "https://investors.micron.com"]
+  ]
+}

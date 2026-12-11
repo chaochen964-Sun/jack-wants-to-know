@@ -1,0 +1,28 @@
+{
+  "symbol": "AMZN",
+  "updated": "2026-12-10",
+  "about": "亚马逊是全球最大的电商公司和最大的云服务商，总部在西雅图。业务分三块：北美零售、国际零售和亚马逊云 AWS。零售收入来自自营商品、第三方卖家佣金和物流服务、Prime 会员订阅；AWS 提供计算、存储、数据库和 AI 服务，是利润的主要来源；广告是增长很快的第三大利润来源。另外还有 Kindle、Echo、Ring 等设备，Prime Video 影视内容和 Amazon Leo 低轨卫星网络。",
+  "facts": [
+    ["市值", "约 2.78 万亿美元（12月9日）"],
+    ["CEO", "安迪·贾西（Andy Jassy）"],
+    ["员工", "约 157.6 万人"],
+    ["上市", "1997 年 5 月，纳斯达克"],
+    ["行业", "互联网零售、云计算"],
+    ["Beta", "1.46"]
+  ],
+  "earnings": {
+    "last": { "date": "2026-10-29", "text": "2026 年第三季度：每股收益 1.89 美元，低于预期的 1.97 美元（差 4.1%）；营收 2019.4 亿美元，略低于预期的 2022.2 亿美元（差 0.1%）。" },
+    "next": { "date": "2027-02-04", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+  },
+  "events": [
+    { "date": "2026-12-08", "title": "欧盟把 AWS 和微软 Azure 纳入《数字市场法》更严格的监管，AWS 表示将上诉", "url": "https://app.bigdata.com/documents/CA6CD17BD9CC36BF00960DF40DBC9437?cnum=1" },
+    { "date": "2026-12-09", "title": "生鲜当日达扩大到美国 3000 多个城镇；Amazon Leo 在华盛顿州投资近 20 亿美元建卫星工厂和研发园区", "url": "https://app.bigdata.com/documents/C69D371B33FAA31C0514070C69C5E65A?cnum=1" },
+    { "date": "2026-12-03", "title": "3M 与 AWS 扩大合作，AWS 成为 3M 的首选云和 AI 供应商", "url": "https://app.bigdata.com/documents/5223C506A7760A98D2E66952503F5F07?cnum=1" },
+    { "date": "2026-12-01", "title": "与加州总检察长就仓库废弃物处理调查达成和解", "url": "https://app.bigdata.com/documents/8316FB1B9B4165FB504EF0772B4B49EF?cnum=1" }
+  ],
+  "sources": [
+    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Quartr 公司日历", "https://quartr.com/companies/amazoncom-inc_4762"],
+    ["亚马逊投资者关系", "https://ir.aboutamazon.com"]
+  ]
+}

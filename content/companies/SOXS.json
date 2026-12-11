@@ -1,0 +1,19 @@
+{
+  "symbol": "SOXS",
+  "updated": "2026-12-10",
+  "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index，覆盖美国上市的约 30 家大型芯片公司）当日涨跌幅的负三倍，主要靠掉期合约实现。也就是说半导体板块跌 1%，它大约涨 3%，反之亦然。因为每天重新平衡，长期持有的收益会和「负三倍」偏离很多，并且会持续损耗，只适合短线交易或对冲，不适合长期持有。",
+  "facts": [
+    ["发行商", "Direxion"],
+    ["跟踪指数", "ICE 半导体指数（NYSE Semiconductor Index）"],
+    ["杠杆", "-3 倍（每日）"],
+    ["费率", "1.00%"],
+    ["规模", "约 13.2 亿美元（12月10日数据）"],
+    ["成立", "2010 年 3 月"],
+    ["最近一年", "约 -92%（截至 12月9日）"]
+  ],
+  "events": [],
+  "sources": [
+    ["Bigdata.com ETF 资料（FMP）", "https://bigdata.com"],
+    ["Direxion 产品页", "https://www.direxion.com/product/daily-semiconductor-bull-bear-3x-etfs"]
+  ]
+}
