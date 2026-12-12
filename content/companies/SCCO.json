@@ -1,0 +1,68 @@
+{
+  "symbol": "SCCO",
+  "updated": "2026-12-12",
+  "about": "南方铜业（Southern Copper）是全球最大的铜矿公司之一，在墨西哥和秘鲁经营大型铜矿、冶炼厂和精炼厂，拥有业内最大的铜储量之一。主要产品是铜，副产品有钼、锌、银和金。收入主要随铜价波动，控股股东是墨西哥集团（Grupo México），铜被看作电气化和 AI 数据中心建设的关键材料。",
+  "facts": [
+    [
+      "市值",
+      "约 1590 亿美元（10月27日）"
+    ],
+    [
+      "员工",
+      "约 16617 人"
+    ],
+    [
+      "成立",
+      "1952 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "铜矿"
+    ],
+    [
+      "市盈率",
+      "约 25 倍（滚动，10月27日）"
+    ],
+    [
+      "Beta",
+      "1.13"
+    ],
+    [
+      "股息",
+      "季度股息每股 1.30 美元（11月宣布上调）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-22",
+      "text": "2026 年第三季度：受金属价格上涨推动，销售额和净利润创第三季度纪录，但铜产量小幅下降。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-25",
+      "title": "股价创 52 周新低",
+      "url": "https://www.marketbeat.com/instant-alerts/price-southern-copper-nyse-scco-hits-new-52-week-low-heres-why-2026-11-25/"
+    },
+    {
+      "date": "2026-11-01",
+      "title": "季度股息提高到每股 1.30 美元",
+      "url": "https://www.marketbeat.com/instant-alerts/dividend-southern-copper-corporation-nyse-scco-to-issue-dividend-increase-130-per-share-2026-11-01/"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "第三季度销售额和净利润创纪录",
+      "url": "https://stockanalysis.com/filings/SCCO/3864590/"
+    }
+  ],
+  "sources": [
+    [
+      "南方铜业 2026 Q3 业绩会",
+      "https://stockanalysis.com/stocks/scco/transcripts/712861-q3-2026/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/scco/"
+    ]
+  ]
+}

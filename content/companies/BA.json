@@ -1,0 +1,68 @@
+{
+  "symbol": "BA",
+  "updated": "2026-12-12",
+  "about": "波音（Boeing）是美国最大的航空航天公司，业务分为民用飞机（737、787、777 等客机）、防务太空与安全（军机、加油机、卫星、导弹防御）和全球服务（维修和零部件）。收入主要来自飞机交付，近年因 737 MAX 质量问题受到 FAA 严格监管，正在恢复产量。",
+  "facts": [
+    [
+      "市值",
+      "约 1325 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "Kelly Ortberg"
+    ],
+    [
+      "员工",
+      "约 18.2 万人"
+    ],
+    [
+      "成立",
+      "1916 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "航空航天与国防"
+    ],
+    [
+      "Beta",
+      "1.33"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-25",
+      "title": "厦门航空订购 50 架 737-8，按目录价约 74 亿美元",
+      "url": "https://www.cnbc.com/2026/11/25/china-xiamen-boeing-deal.html"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "马来西亚航空集团承诺订购最多 16 架 787 梦想客机",
+      "url": "https://www.prnewswire.com/news-releases/malaysia-aviation-group-commits-to-order-up-to-16-boeing-787-dreamliner-jets-302950209.html"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "获美国空军 28.2 亿美元合同，生产 15 架 KC-46A 加油机",
+      "url": "https://www.tipranks.com/news/the-fly/boeing-awarded-2-82b-air-force-contract-modification-thefly-news"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "美国交通部监察长将审计 FAA 对波音的监管",
+      "url": "https://www.reuters.com/business/aerospace-defense/us-transportation-dept-watchdog-audit-faa-oversight-boeing-2026-11-20/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "民用飞机部门裁员约 2500 人（约 5%）",
+      "url": "https://www.businessinsider.com/boeing-layoffs-cut-2500-staff-read-the-memo-2026-11"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ba/"
+    ]
+  ]
+}

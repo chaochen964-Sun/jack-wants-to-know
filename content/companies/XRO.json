@@ -1,0 +1,63 @@
+{
+  "symbol": "XRO",
+  "updated": "2026-12-12",
+  "about": "Xero 是新西兰起家、在澳交所上市的云端会计软件公司，为中小企业和会计师提供在线记账、工资、付款和报税工具，在澳新、英国和美国有 500 多万订户。2025 年收购美国 B2B 付款平台 Melio，加快拓展美国市场。收入几乎全部来自月度订阅。",
+  "facts": [
+    [
+      "市值",
+      "约 109 亿澳元（10月27日）"
+    ],
+    [
+      "CEO",
+      "Sukhinder Singh Cassidy"
+    ],
+    [
+      "员工",
+      "约 5114 人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "应用软件"
+    ],
+    [
+      "预期市盈率",
+      "约 60 倍（10月27日）"
+    ],
+    [
+      "Beta",
+      "0.81"
+    ],
+    [
+      "订户",
+      "510 万（9月30日）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-12",
+      "text": "2027 财年上半年：营收增长 46% 至 17 亿新西兰元（含 Melio）；调整后 EBITDA 3.62 亿新元，增长 3%；新增订户 22.6 万；上调全年指引，宣布最多 10 亿澳元回购。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-12",
+      "title": "上半年营收增长 46%，上调 2027 财年展望并宣布 10 亿澳元回购",
+      "url": "https://www.sharecafe.com.au/2026/11/12/xero-delivers-strong-half-year-results-upgrades-fy27-outlook-and-announces-a1-billion-share-buy-back/"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "就 2017 年对创始人 Rod Drury 投诉的处理方式公开道歉",
+      "url": "https://www.nzherald.co.nz/markets/xero-apologises-over-handling-of-complaint-against-founder-rod-drury/A73GTL4BSJC2PMKU3ITGTJFS6Y/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/XRO/"
+    ]
+  ]
+}

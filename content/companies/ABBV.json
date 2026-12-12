@@ -1,0 +1,67 @@
+{
+  "symbol": "ABBV",
+  "updated": "2026-12-12",
+  "about": "艾伯维（AbbVie）是美国大型生物制药公司，2013 年从雅培分拆。主力产品是免疫药 Skyrizi 和 Rinvoq（接替已失去专利的修美乐 Humira），另有血液肿瘤药 Imbruvica、Venclexta，神经科学药（偏头痛、精神类）和医美业务（Botox 保妥适）。收入主要来自美国药品销售。",
+  "facts": [
+    [
+      "市值",
+      "约 5118 亿美元（12月初）"
+    ],
+    [
+      "CEO",
+      "Robert Michael"
+    ],
+    [
+      "员工",
+      "约 5.7 万人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "制药"
+    ],
+    [
+      "市盈率",
+      "约 50 倍（滚动），预期约 18.4 倍（12月初）"
+    ],
+    [
+      "Beta",
+      "0.20"
+    ],
+    [
+      "股息率",
+      "约 2.5%（年股息 7.28 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-04",
+      "title": "与 Genmab 更新 epcoritamab 监管时间表，美国申报推迟",
+      "url": "https://stockanalysis.com/news/pr/352975-genmab-and-abbvie-provide-update-on-epcoritamab-regulatory-timeline/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "致幻剂类抗抑郁药 bretisilocin 二期结果积极，将进入三期",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/abbvie-start-late-stage-trial-psychedelic-depression-drug-this-year-2026-12-01/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "偏头痛药 Ubrelvy 治疗经期偏头痛三期试验达到全部终点",
+      "url": "https://stockanalysis.com/news/pr/180201-abbvie-announces-positive-phase-3-ubrelvy-ubrogepant-results-addressing-an-important-unmet-need-in-menstrual-migraine/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Rinvoq 获 FDA 批准治疗非节段型白癜风",
+      "url": "https://stockanalysis.com/news/pr/278601-abbvie-s-rinvoq-upadacitinib-approved-as-the-first-systemic-therapy-in-the-u-s-to-treat-adult-and-pediatric-patients-with-nonsegmental-vitiligo/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/abbv/"
+    ]
+  ]
+}

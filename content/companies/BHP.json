@@ -1,0 +1,74 @@
+{
+  "symbol": "BHP",
+  "updated": "2026-12-12",
+  "about": "必和必拓（BHP）是全球市值最大的矿业公司，总部在墨尔本，在澳交所上市。主要业务是铁矿石（西澳皮尔巴拉）、铜（智利 Escondida、南澳 Olympic Dam 等）和炼焦煤，并在加拿大建设 Jansen 钾肥项目。收入主要来自卖给中国等亚洲钢厂的铁矿石和全球铜需求，利润随大宗商品价格波动，派息较高。",
+  "facts": [
+    [
+      "市值",
+      "约 2924 亿澳元（10月27日）"
+    ],
+    [
+      "员工",
+      "约 4 万人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "工业金属与采矿"
+    ],
+    [
+      "市盈率",
+      "约 20.6 倍（滚动，10月27日）"
+    ],
+    [
+      "Beta",
+      "0.82"
+    ],
+    [
+      "股息率",
+      "约 4.8%"
+    ],
+    [
+      "2026 财年",
+      "营收 587.6 亿美元（+14.6%），净利润 98.3 亿美元（+9%）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-02-15",
+      "confirmed": false,
+      "text": "2027 财年半年报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-23",
+      "title": "公布 2026 年度股东大会表决结果",
+      "url": "https://www.nasdaq.com/articles/bhp-group-limited-announces-2026-annual-general-meeting-results"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "2027 财年第一季度铜产量 40.07 万吨，同比下降 19%",
+      "url": "https://www.tipranks.com/news/the-fly/bhp-group-reports-q1-copper-output-at-400-7kt-down-19-from-last-year-thefly-news"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "起诉智利 Spence 铜矿工会「非法」停产",
+      "url": "https://www.reuters.com/legal/litigation/bhp-sues-union-spence-copper-mine-over-illegal-production-stoppages-lawsuit-2026-10-15/"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "智利 Escondida 铜矿与主管工会达成初步协议，避免罢工",
+      "url": "https://www.reuters.com/business/world-at-work/bhps-escondida-supervisors-union-avert-strike-with-preliminary-agreement-2026-10-14/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/BHP/"
+    ]
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "symbol": "ALL",
+  "updated": "2026-12-12",
+  "about": "Aristocrat Leisure 是澳洲最大的博彩科技公司，全球领先的老虎机（电子游戏机）制造商之一，产品销往美国、澳洲等地赌场。另有手机休闲游戏（Product Madness）和线上真钱游戏内容（Aristocrat Interactive）。收入主要来自北美，按机器销售和参与分成收费。",
+  "facts": [
+    [
+      "市值",
+      "约 390 亿澳元（11月2日）"
+    ],
+    [
+      "员工",
+      "约 7300 人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "博彩设备与游戏"
+    ],
+    [
+      "市盈率",
+      "约 27 倍（滚动，11月2日）"
+    ],
+    [
+      "Beta",
+      "0.37"
+    ],
+    [
+      "股息",
+      "2026 财年合计每股 1.01 澳元"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-11",
+      "text": "2026 财年（截至 9 月）：正常化 NPATA 15.8 亿澳元，按固定汇率增长 9.7%；稀释后 EPSA 增长 13%；报告营收下降 3.2%（固定汇率增长 3.8%）；全年股息 101 澳分。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-12",
+      "title": "2026 财年业绩：市场份额提升，同时宣布 CEO 交接",
+      "url": "https://ca.investing.com/news/stock-market-news/aristocrat-fy26-slides-market-share-gains-offset-by-ceo-transition-93CH-4951246"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "EPSA 按固定汇率增长 13%，股息提高约 9%",
+      "url": "https://www.securities.io/aristocrat-posts-13-constant-currency-epsa-growth-as-dividend-rises/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/ALL/"
+    ]
+  ]
+}

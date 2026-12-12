@@ -1,0 +1,68 @@
+{
+  "symbol": "UAL",
+  "updated": "2026-12-12",
+  "about": "联合航空（United Airlines）是美国三大航空公司之一，以芝加哥、丹佛、休斯顿、纽瓦克、旧金山等为枢纽，国际航线网络是美国航司中最大的之一，横跨大西洋、太平洋和拉美。收入主要来自客运，另有货运和 MileagePlus 常旅客计划。",
+  "facts": [
+    [
+      "市值",
+      "约 355 亿美元（11月2日）"
+    ],
+    [
+      "CEO",
+      "斯科特·柯比（Scott Kirby）"
+    ],
+    [
+      "员工",
+      "约 11.8 万人"
+    ],
+    [
+      "成立",
+      "1934 年；纳斯达克上市"
+    ],
+    [
+      "行业",
+      "航空"
+    ],
+    [
+      "市盈率",
+      "约 10 倍（滚动），预期约 13.3 倍（11月2日）"
+    ],
+    [
+      "Beta",
+      "1.30"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-21",
+      "text": "2026 年第三季度：营收创纪录 179 亿美元，增长 17.4%；每股收益 2.54 美元，低于预期并下调指引；预计航油价格到 2027 年仍偏高。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-28",
+      "title": "加拿大竞争局称与加航的航线合作可能损害 10 条航线的竞争",
+      "url": "https://www.reuters.com/business/proposed-air-canada-route-deal-with-united-airlines-weigh-competition-watchdog-2026-10-28/"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "预计 2027 年底全机队提供星链 Wi-Fi",
+      "url": "https://www.tipranks.com/news/the-fly/united-airlines-expects-starlink-to-be-available-fleet-wide-by-end-of-2027-thefly-news"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "预计航油成本到 2027 年仍偏高，利润率承压（路透）",
+      "url": "https://www.reuters.com/business/united-airlines-sees-elevated-fuel-costs-through-2027-flags-margin-challenges-2026-10-21/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ual/"
+    ]
+  ]
+}

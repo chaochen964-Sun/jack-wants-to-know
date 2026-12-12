@@ -1,0 +1,74 @@
+{
+  "symbol": "DAL",
+  "updated": "2026-12-12",
+  "about": "达美航空（Delta Air Lines）是美国最大、盈利最好的航空公司之一，以亚特兰大为最大枢纽，经营国内和国际客运及货运。收入主要来自机票，高端舱位和与美国运通合作的联名信用卡贡献很大，还拥有一家炼油厂用于对冲航油成本。",
+  "facts": [
+    [
+      "市值",
+      "约 555 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "Ed Bastian"
+    ],
+    [
+      "员工",
+      "约 10.3 万人"
+    ],
+    [
+      "成立",
+      "1924 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "航空"
+    ],
+    [
+      "市盈率",
+      "约 16.9 倍（滚动），预期约 13 倍（11月27日）"
+    ],
+    [
+      "Beta",
+      "1.42"
+    ],
+    [
+      "股息率",
+      "约 1.0%（年股息 0.86 美元）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-12",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计）"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-22",
+      "title": "自动化系统故障导致全美数百个航班延误",
+      "url": "https://www.businessinsider.com/delta-flight-delays-automated-system-issue-tech-2026-11"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "与凯悦酒店公布会员合作细节",
+      "url": "https://www.businesswire.com/news/home/20261117387668/en/Elevated-Travel-Exceptional-Rewards-Hyatt-and-Delta-Unveil-More-Details-on-Their-New-Loyalty-Collaboration/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "伯克希尔第三季度增持达美航空约 12%",
+      "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "FAA 地面停飞令美国四大航空公司损失约 3.45 亿美元（伯恩斯坦估算）",
+      "url": "https://www.reuters.com/business/aerospace-defense/top-four-us-airlines-face-345-million-hit-faa-ground-stop-bernstein-estimates-2026-11-16/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/dal/"
+    ]
+  ]
+}

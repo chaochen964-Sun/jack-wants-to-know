@@ -1,0 +1,69 @@
+{
+  "symbol": "NFLX",
+  "updated": "2026-12-12",
+  "about": "奈飞（Netflix）是全球最大的付费流媒体平台，在 190 多个国家提供电视剧、电影、纪录片、游戏和直播节目。收入主要来自会员订阅费，近年增加了含广告的低价套餐和广告收入，并大量投资自制内容和体育直播。",
+  "facts": [
+    [
+      "市值",
+      "约 2381 亿美元（12月4日）"
+    ],
+    [
+      "联席 CEO",
+      "泰德·萨兰多斯（Ted Sarandos）、Greg Peters"
+    ],
+    [
+      "员工",
+      "约 1.6 万人"
+    ],
+    [
+      "上市",
+      "2002 年 5 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "娱乐 / 流媒体"
+    ],
+    [
+      "市盈率",
+      "约 16.8 倍（滚动，12月4日）"
+    ],
+    [
+      "Beta",
+      "1.59"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-19",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计）"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-01",
+      "title": "意大利因调侃大卫像的笑话对奈飞罚款",
+      "url": "https://www.reuters.com/business/media-telecom/italy-fines-netflix-over-joke-about-michelangelos-david-genitals-2026-12-01/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "聘请华纳兄弟前高管 Pam Abdy 和 Mike De Luca 执掌新电影品牌",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "以近 4 亿美元收购洛杉矶 Radford 影棚",
+      "url": "https://deadline.com/2026/11/netflix-buys-radford-studios-1237232812/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/nflx/"
+    ]
+  ]
+}

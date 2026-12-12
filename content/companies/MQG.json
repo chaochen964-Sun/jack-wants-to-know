@@ -1,0 +1,68 @@
+{
+  "symbol": "MQG",
+  "updated": "2026-12-12",
+  "about": "麦格理集团（Macquarie）是澳洲最大的投资银行，全球业务分四块：资产管理（全球最大的基础设施投资管理人之一）、银行与金融服务（澳洲房贷和存款）、大宗商品与全球市场（能源、金属交易），以及麦格理资本（投行和自有投资）。收入超过一半来自澳洲以外。",
+  "facts": [
+    [
+      "市值",
+      "约 911 亿澳元（10月23日）"
+    ],
+    [
+      "CEO",
+      "Greg Ward（接替退休的 Shemara Wikramanayake）"
+    ],
+    [
+      "员工",
+      "约 19124 人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "资本市场 / 投资银行"
+    ],
+    [
+      "市盈率",
+      "约 19.5 倍（滚动，10月23日）"
+    ],
+    [
+      "Beta",
+      "0.94"
+    ],
+    [
+      "中期股息",
+      "每股 3.25 澳元（12月17日发放）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-06",
+      "text": "2027 财年上半年：净利润 24.78 亿澳元，同比增长 50%（比上一个半年下降 22%）；大宗商品与全球市场业务增长 83%，麦格理资本下降 61%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-06",
+      "title": "上半年利润增长 50% 至 24.78 亿澳元，大宗商品交易大增",
+      "url": "https://www.macquarie.com/au/en/about/news/2026/macquarie-group-hy27-result-announcement.html"
+    },
+    {
+      "date": "2026-08-13",
+      "title": "麦格理、西太银行将就毕马威澳洲审计丑闻作证",
+      "url": "https://www.reuters.com/business/finance/macquarie-westpac-testify-kpmg-australia-audit-scandal-probe-2026-08-13/"
+    },
+    {
+      "date": "2026-07-22",
+      "title": "CEO Wikramanayake 宣布退休，内部人选 Greg Ward 接任",
+      "url": "https://www.reuters.com/business/macquarie-ceo-wikramanayake-retire-profit-cgm-unit-rises-2026-07-22/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/MQG/"
+    ]
+  ]
+}

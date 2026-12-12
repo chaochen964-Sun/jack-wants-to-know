@@ -1,0 +1,73 @@
+{
+  "symbol": "CBA",
+  "updated": "2026-12-12",
+  "about": "澳洲联邦银行（Commonwealth Bank，CBA）是澳洲最大的银行和市值最高的上市公司之一，提供个人银行（房贷、存款、信用卡）、企业银行、机构银行与市场服务，在新西兰经营 ASB 银行。收入主要来自房贷等贷款的净利息收入，估值在全球银行中偏高。",
+  "facts": [
+    [
+      "市值",
+      "约 2859 亿澳元（11月30日）"
+    ],
+    [
+      "CEO",
+      "Matt Comyn"
+    ],
+    [
+      "员工",
+      "约 5.5 万人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "多元化银行"
+    ],
+    [
+      "市盈率",
+      "约 26.4 倍（滚动，11月30日）"
+    ],
+    [
+      "Beta",
+      "0.78"
+    ],
+    [
+      "股息率",
+      "约 3.0%（年股息 5.05 澳元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-10",
+      "text": "2027 财年第一季度：现金利润增长 8%（2026 财年全年净利润 108.7 亿澳元，增长 7.4%）。"
+    },
+    "next": {
+      "date": "2027-02-09",
+      "confirmed": false,
+      "text": "2027 财年半年报（预计）"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-11",
+      "title": "澳洲监管机构起诉 CBA 涉嫌向客户多收费用",
+      "url": "https://www.reuters.com/legal/government/australian-watchdog-sues-cba-over-allegations-overcharging-customers-2026-11-11/"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "CBA 数据显示投资房贷款以创纪录速度下降，房贷拖欠增加",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/11/property-investor-lending-rates-fall-cba-mortgage-repayments"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "第一季度现金利润增长 8%",
+      "url": "https://www.reuters.com/business/commonwealth-bank-australia-posts-8-rise-first-quarter-profit-2026-11-10/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/CBA/"
+    ]
+  ]
+}

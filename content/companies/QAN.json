@@ -1,0 +1,73 @@
+{
+  "symbol": "QAN",
+  "updated": "2026-12-12",
+  "about": "澳航（Qantas）是澳洲最大的航空公司，成立于 1920 年，业务包括澳航国内、澳航国际、廉价航空捷星（Jetstar）和常旅客积分计划 Qantas Loyalty（利润贡献很大），另有货运。收入主要来自机票，航油价格是最大的成本变量。",
+  "facts": [
+    [
+      "市值",
+      "约 130 亿澳元（11月2日）"
+    ],
+    [
+      "CEO",
+      "Vanessa Hudson"
+    ],
+    [
+      "员工",
+      "约 3.2 万人"
+    ],
+    [
+      "成立",
+      "1920 年；澳交所上市"
+    ],
+    [
+      "行业",
+      "航空"
+    ],
+    [
+      "市盈率",
+      "约 10.4 倍（滚动，11月2日）"
+    ],
+    [
+      "Beta",
+      "0.63"
+    ],
+    [
+      "股息率",
+      "约 4.5%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-26",
+      "text": "2026 财年：营收 255.2 亿澳元，增长约 7%；净利润 12.9 亿澳元，下降约 20%；税前基础利润下降约 14%，受航油成本拖累。"
+    },
+    "next": {
+      "date": "2027-02-24",
+      "confirmed": false,
+      "text": "2027 财年半年报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-09-24",
+      "title": "机场员工在澳洲四个机场举行 24 小时罢工",
+      "url": "https://www.reuters.com/business/world-at-work/qantas-workers-begin-24-hour-strike-four-australian-airports-union-says-2026-09-24/"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "计划明年开售纽约—悉尼直飞航班机票",
+      "url": "https://www.cnbc.com/2026/09/22/qantas-flight-new-york-sydney-nonstop.html"
+    },
+    {
+      "date": "2026-08-27",
+      "title": "10 架 A380 将从 2028 年中开始退役，比原计划提前四年",
+      "url": "https://www.reuters.com/business/aerospace-defense/rise-fall-worlds-superjumbo-a380-2026-08-27/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/QAN/"
+    ]
+  ]
+}

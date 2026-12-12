@@ -1,0 +1,56 @@
+{
+  "symbol": "GMG",
+  "updated": "2026-12-12",
+  "about": "古德曼集团（Goodman Group）是澳交所最大的工业地产公司，在澳新、亚洲、欧洲和美洲开发、持有和管理物流仓库和产业园，管理规模约 900 亿澳元。近年把大量土地和电力资源转向建设数据中心，在建项目中数据中心占约八成，并已入股数据中心运营商 NEXTDC，被视为澳股 AI 基建概念股。",
+  "facts": [
+    [
+      "CEO",
+      "Greg Goodman"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "工业地产 / 数据中心"
+    ],
+    [
+      "在建项目",
+      "197 亿澳元，数据中心占 79%（9月30日）"
+    ],
+    [
+      "电力储备",
+      "6.6 吉瓦，其中 3.6 吉瓦已落实"
+    ],
+    [
+      "管理资产",
+      "合作基金 761 亿澳元，总组合 900 亿澳元"
+    ],
+    [
+      "2027 财年目标",
+      "每股经营收益增长 9%，分派 30 澳分"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-04",
+      "title": "第一季度更新：在建项目 197 亿澳元，数据中心占 79%，电力储备 6.6 吉瓦",
+      "url": "https://stockwirex.com/asx-stock-news/real-estate-reits/gmg-goodman-group-data-centre-update-november-2026/"
+    }
+  ],
+  "sources": [
+    [
+      "Kalkine：古德曼数据中心",
+      "https://kalkine.com.au/news/real-estate/what-is-goodman-group-asxgmg-doing-to-meet-rising-data-centre-demand"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockwirex.com/asx-stock-news/real-estate-reits/gmg-goodman-group-data-centre-update-november-2026/"
+    ],
+    [
+      "Kalkine：入股 NEXTDC",
+      "https://kalkinemedia.com/au/stocks/artificial-intelligence/goodman-group-asxgmg-deepens-its-data-centre-push-with-a-nextdc-stake-as-ai-infrastructure-debate-intensifies"
+    ]
+  ]
+}

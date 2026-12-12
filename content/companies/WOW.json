@@ -1,0 +1,68 @@
+{
+  "symbol": "WOW",
+  "updated": "2026-12-12",
+  "about": "Woolworths 是澳洲最大的超市集团，经营澳洲和新西兰的 Woolworths 超市、Countdown（新西兰），以及面向企业的批发配送（B2B）、Big W 百货等业务（W Living）。收入主要来自澳洲日常食品杂货，和 Coles 形成双寡头。",
+  "facts": [
+    [
+      "市值",
+      "约 509 亿澳元（10月23日）"
+    ],
+    [
+      "CEO",
+      "Amanda Bardwell"
+    ],
+    [
+      "员工",
+      "约 20.9 万人"
+    ],
+    [
+      "成立",
+      "1924 年；澳交所上市"
+    ],
+    [
+      "行业",
+      "超市"
+    ],
+    [
+      "市盈率",
+      "约 45 倍（滚动），预期约 28.5 倍（10月23日）"
+    ],
+    [
+      "Beta",
+      "0.26"
+    ],
+    [
+      "股息率",
+      "约 2.5%（年股息 1.04 澳元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-25",
+      "text": "2026 财年：营收 715.4 亿澳元，增长 3.6%；净利润 11.4 亿澳元，增长 18%。"
+    },
+    "next": {
+      "date": "2027-02-24",
+      "confirmed": false,
+      "text": "2027 财年半年报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-09-28",
+      "title": "与 Pine Labs 续签五年技术合作",
+      "url": "https://www.businesswire.com/news/home/20260928451839/en/Pine-Labs-Extends-Five-Year-Technology-Partnership-With-Woolworths-Group/"
+    },
+    {
+      "date": "2026-08-25",
+      "title": "公布 2026 财年业绩",
+      "url": "https://stockanalysis.com/filings/ASX:WOW/3593316/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/WOW/"
+    ]
+  ]
+}

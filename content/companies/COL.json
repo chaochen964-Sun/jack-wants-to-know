@@ -1,0 +1,68 @@
+{
+  "symbol": "COL",
+  "updated": "2026-12-12",
+  "about": "Coles 是澳洲第二大超市集团，经营 800 多家 Coles 超市和 Liquorland、First Choice 等酒类门店，并提供网购送货、flybuys 会员积分，以及保险、信用卡等金融服务。收入主要来自澳洲日常食品杂货销售，和 Woolworths 形成双寡头，业绩稳定。",
+  "facts": [
+    [
+      "市值",
+      "约 326 亿澳元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Leah Weckert"
+    ],
+    [
+      "员工",
+      "约 11.5 万人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "超市"
+    ],
+    [
+      "市盈率",
+      "约 30 倍（滚动，10月26日）"
+    ],
+    [
+      "Beta",
+      "0.27"
+    ],
+    [
+      "股息率",
+      "约 3.2%（年股息 0.78 澳元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-24",
+      "text": "2026 财年：营收 457.2 亿澳元，增长 2.8%；净利润 10.9 亿澳元，增长 1%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-21",
+      "title": "选用 Coveo 改善网购搜索和商品推荐",
+      "url": "https://www.prnewswire.com/news-releases/coles-group-selects-coveo-to-enhance-online-search-and-product-discovery-for-online-grocery-shopping-302916006.html"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "与 Ocado 商谈在门店内试点机器人订单履约中心",
+      "url": "https://www.afr.com/companies/retail/coles-seeks-an-edge-in-online-grocery-race-explores-robots-in-stores-20261007-p613fs"
+    },
+    {
+      "date": "2026-08-24",
+      "title": "公布 2026 财年业绩",
+      "url": "https://stockanalysis.com/filings/ASX:COL/3589052/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/COL/"
+    ]
+  ]
+}

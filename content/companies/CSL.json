@@ -1,0 +1,73 @@
+{
+  "symbol": "CSL",
+  "updated": "2026-12-12",
+  "about": "CSL 是澳洲最大的生物科技公司，业务分三块：CSL Behring（血浆制品，如免疫球蛋白和白蛋白、基因疗法）、CSL Seqirus（全球第二大流感疫苗厂商）和 CSL Vifor（肾病和缺铁治疗）。收入主要来自美国和欧洲，血浆采集成本和疫苗需求是影响利润的关键。",
+  "facts": [
+    [
+      "市值",
+      "约 942 亿澳元（10月27日）"
+    ],
+    [
+      "候任 CEO",
+      "Deborah Waterhouse（2027 年 2 月 1 日上任）"
+    ],
+    [
+      "员工",
+      "约 2.9 万人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "生物科技"
+    ],
+    [
+      "预期市盈率",
+      "约 22 倍（10月27日）"
+    ],
+    [
+      "Beta",
+      "0.08"
+    ],
+    [
+      "股息率",
+      "约 2.1%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-17",
+      "text": "2026 财年：基础税后净利润约 28 亿美元，下降 3%；重申 2027 财年展望。"
+    },
+    "next": {
+      "date": "2027-02-10",
+      "confirmed": false,
+      "text": "2027 财年半年报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-21",
+      "title": "任命 Deborah Waterhouse 为 CEO 兼董事总经理",
+      "url": "https://www.reuters.com/business/australias-csl-appoints-deborah-waterhouse-ceo-2026-10-21/"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "与 Alentis 合作开发罕见肾病和肝病药物 lixudebart",
+      "url": "https://www.prnewswire.com/news-releases/csl-and-alentis-announce-global-partnership-to-develop-and-commercialise-lixudebart-for-rare-kidney-and-liver-diseases-302897821.html"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "与亚马逊云合作加速研发管线",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/australias-csl-taps-amazons-cloud-unit-boost-research-pipeline-2026-09-29/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/CSL/"
+    ]
+  ]
+}

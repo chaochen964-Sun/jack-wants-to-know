@@ -1,0 +1,63 @@
+{
+  "symbol": "WES",
+  "updated": "2026-12-12",
+  "about": "威斯法默（Wesfarmers）是澳洲最大的综合企业集团之一，总部在珀斯。旗下有家装连锁 Bunnings、平价百货 Kmart 和 Target、办公用品 Officeworks、药房和健康业务（API、Priceline），以及化工、能源与化肥（WesCEF，含锂矿项目）和工业安全业务。收入主要来自澳新零售，Bunnings 是最大的利润来源。",
+  "facts": [
+    [
+      "市值",
+      "约 902 亿澳元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Rob Scott"
+    ],
+    [
+      "员工",
+      "约 10 万人"
+    ],
+    [
+      "成立",
+      "1914 年；澳交所上市"
+    ],
+    [
+      "行业",
+      "零售 / 综合企业"
+    ],
+    [
+      "市盈率",
+      "约 31 倍（滚动，10月26日）"
+    ],
+    [
+      "Beta",
+      "0.79"
+    ],
+    [
+      "股息率",
+      "约 2.8%（年股息 2.22 澳元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-26",
+      "text": "2026 财年：营收 472.7 亿澳元，增长 3.4%；税后净利润约 29 亿澳元，提高派息。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-10",
+      "title": "披露 Bunnings 数据库遭未授权访问，约 7 万条客户和供应商记录外泄，股价连跌五天",
+      "url": "https://www.investing.com/news/stock-market-news/wesfarmers-shares-fall-after-disclosing-cyber-incidentat-bunnings-5080987"
+    },
+    {
+      "date": "2026-08-26",
+      "title": "公布 2026 财年业绩",
+      "url": "https://stockanalysis.com/filings/ASX:WES/3597364/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/WES/"
+    ]
+  ]
+}

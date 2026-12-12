@@ -1,0 +1,77 @@
+{
+  "symbol": "AVAV",
+  "updated": "2026-12-12",
+  "about": "AeroVironment（AV）是美国国防科技公司，生产小型无人机（Puma、Raven）、巡飞弹（Switchblade 弹簧刀）、反无人机系统和高能激光武器（LOCUST），2025 年收购 BlueHalo 后增加了太空、网络和定向能业务。客户主要是美国国防部和盟国军队。",
+  "facts": [
+    [
+      "市值",
+      "约 59.5 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "Wahid Nawabi"
+    ],
+    [
+      "员工",
+      "约 4091 人"
+    ],
+    [
+      "上市",
+      "2007 年 1 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "航空航天与国防"
+    ],
+    [
+      "市盈率",
+      "GAAP 亏损；预期约 35 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "1.40"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-12-08",
+      "text": "2027 财年第二季度：营收 5.495 亿美元，高于预期的 5.106 亿美元；调整后每股收益 0.89 美元，远高于预期的 0.42 美元；新订单 12 亿美元，在手资金订单创纪录 20 亿美元；上调全年指引，盘后大涨约 15%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-08",
+      "title": "第二财季业绩大超预期并上调全年指引，盘后涨约 15%",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-aerovironment-q2-2027-beats-estimates-shares-jump-93CH-5074972"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "获 4.05 亿美元国际订单，供应 LOCUST X3 激光防御系统",
+      "url": "https://www.businesswire.com/news/home/20261111086264/en/AV-Awarded-Landmark-405-Million-International-Order-for-LOCUST-X3-Laser-Defense-Systems/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "在 9.4 亿美元 IDIQ 合同下获约 3.15 亿美元订单",
+      "url": "https://www.businesswire.com/news/home/20261109634954/en/AV-Secures-Approximately-315-Million-Award-Under-940-Million-IDIQ-Contract/"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "选择莱昂纳多 DRS 参与美国陆军高能激光量产项目",
+      "url": "https://www.globenewswire.com/news-release/2026/11/02/3393169/0/en/leonardo-drs-selected-by-av-for-u-s-army-s-enduring-high-energy-laser-production-program.html"
+    }
+  ],
+  "sources": [
+    [
+      "AeroVironment 第二财季业绩",
+      "https://www.avinc.com/2026/12/08/aerovironment-announces-fiscal-2027-second-quarter-results/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/avav/"
+    ]
+  ]
+}

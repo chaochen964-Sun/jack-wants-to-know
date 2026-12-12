@@ -1,0 +1,68 @@
+{
+  "symbol": "DPZ",
+  "updated": "2026-12-12",
+  "about": "达美乐（Domino's Pizza）是全球最大的披萨连锁，在 90 多个国家有 2 万多家门店，绝大多数为加盟店。业务分美国门店、国际加盟和供应链三块，供应链向加盟店供应面团和食材，是重要收入来源。以外卖配送和数字点餐见长。",
+  "facts": [
+    [
+      "市值",
+      "约 103 亿美元（10月下旬）"
+    ],
+    [
+      "CEO",
+      "Russell Weiner"
+    ],
+    [
+      "员工",
+      "约 10200 人"
+    ],
+    [
+      "上市",
+      "2004 年 7 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "餐饮"
+    ],
+    [
+      "市盈率",
+      "约 17.2 倍（滚动，10月下旬）"
+    ],
+    [
+      "Beta",
+      "0.95"
+    ],
+    [
+      "股息率",
+      "约 2.5%（年股息 7.96 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-13",
+      "text": "2026 年第三季度：每股收益 4.60 美元，高于预期的 4.36 美元；全球零售额（不计汇率）增长 3.2%，美国同店销售增长 0.3%；下调全年同店销售展望，股价早盘跌约 3%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-21",
+      "title": "与《我的世界：地下城 II》推出联名活动",
+      "url": "https://www.prnewswire.com/news-releases/building-the-ultimate-game-night-dominos-and-minecraft-dungeons-ii-team-up-for-a-block-shaped-collaboration-302913556.html"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "竞争加剧、消费者谨慎，下调全年同店销售预期（路透）",
+      "url": "https://www.reuters.com/business/retail-consumer/dominos-forecasts-muted-annual-same-store-sales-competition-cautious-consumers-2026-10-13/"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "公布 2026 年第三季度业绩",
+      "url": "https://www.prnewswire.com/news-releases/dominos-pizza-announces-third-quarter-2026-financial-results-302906245.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/dpz/"
+    ]
+  ]
+}

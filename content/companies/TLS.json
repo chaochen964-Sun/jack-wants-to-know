@@ -1,0 +1,73 @@
+{
+  "symbol": "TLS",
+  "updated": "2026-12-12",
+  "about": "澳洲电信（Telstra）是澳洲最大的电信公司，提供移动通信、家庭宽带（基于国家宽带网 NBN）、企业网络和国际海缆服务，并通过 InfraCo 运营光纤、机房和铁塔等基础设施。收入以移动业务为主，派息稳定，是典型的高息防御股。",
+  "facts": [
+    [
+      "市值",
+      "约 549 亿澳元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Vicki Brady"
+    ],
+    [
+      "员工",
+      "约 29334 人"
+    ],
+    [
+      "上市",
+      "澳交所"
+    ],
+    [
+      "行业",
+      "电信服务"
+    ],
+    [
+      "市盈率",
+      "约 24.8 倍（滚动，10月26日）"
+    ],
+    [
+      "Beta",
+      "0.12"
+    ],
+    [
+      "股息率",
+      "约 4.3%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-12",
+      "text": "2026 财年：净利润增长约 3%，并宣布新增约 7.06 亿美元回购。"
+    },
+    "next": {
+      "date": "2027-02-18",
+      "confirmed": false,
+      "text": "2027 财年半年报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-09",
+      "title": "起诉一名跳槽到竞争对手 Vocus 的前高管",
+      "url": "https://www.afr.com/companies/telecommunications/telstra-sues-former-executive-over-jump-to-rival-vocus-20261009-p613wc"
+    },
+    {
+      "date": "2026-09-02",
+      "title": "外部调查认定 7 月大规模断网由网络授时系统引起",
+      "url": "https://www.reuters.com/business/media-telecom/telstra-ceo-says-external-review-finds-network-timing-system-caused-july-outage-2026-09-02/"
+    },
+    {
+      "date": "2026-08-12",
+      "title": "年利润增长 3.2%，宣布新一轮回购",
+      "url": "https://www.reuters.com/business/australias-telstra-posts-32-rise-annual-profit-unveils-further-706-million-2026-08-12/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/quote/asx/TLS/"
+    ]
+  ]
+}
