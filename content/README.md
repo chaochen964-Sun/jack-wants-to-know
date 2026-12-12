@@ -4,8 +4,8 @@
 
 | 文件 | 生成到 | 页面 |
 | --- | --- | --- |
-| `watch/list.json` | `public/watch-data.js` | 第一页「每日看盘」：自选名单按 8 个板块，`#watch/<板块>/<日期>`，每只股票每天的开盘、收盘、最高、最低 |
-| `watch/prices/<代码>.json` | `public/watch-data.js`、`public/watch/<代码>.json` | 最近一年日线，**GitHub Actions 自动更新**（`.github/workflows/daily-watch.yml`，美股收盘后，`scripts/fetch-watch.mjs`，数据来自 Yahoo Finance），不要手改 |
+| `watch/list.json` | `public/watch-data.js` | 第一页「每日看盘」：自选名单按 8 个板块，`#watch/<板块>/<日期>`，每只股票每天的开盘、收盘、涨跌、周涨跌（和 7 天前收盘比）、年涨跌（和一年前收盘比；上市不到一年的和上市首日开盘价比，标「上市以来」） |
+| `watch/prices/<代码>.json` | `public/watch-data.js`、`public/watch/<代码>.json` | 最近 13 个月日线 + 最近一个交易日的 5 分钟走势（`intraday`，详情页「当日」图），**GitHub Actions 自动更新**（`.github/workflows/daily-watch.yml`，美股收盘后，`scripts/fetch-watch.mjs`，数据来自 Yahoo Finance），不要手改 |
 | `companies/<代码>.json` | `public/watch/<代码>.json` | `#stock/<代码>` 股票详情页的公司资料：简介、关键数据、财报、重要事件（每周更新） |
 | `news/<布里斯班日期>.json` | `public/news-data.js` | 底栏「新闻」（默认半导体与 AI，`#sector/<板块>` 切换）、`#brief/<id>` 新闻全文（每天早上和收盘价一起更新）；带 `tickers` 的新闻也会出现在股票详情页的「相关新闻」 |
 | `editorial/<id>.json` | `public/editorial.js` | 专题，和新闻一起按板块显示，`#article/<id>` |
@@ -13,7 +13,7 @@
 | `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览（每个美股交易日收盘后更新） |
 | `markets/calendar.json` | 同上 | `#calendar` 事件日历 |
 | `markets/themes.json` | 同上 | 主题地图页面已下线，数据保留供涨跌榜和专题引用 |
-| `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源 |
+| `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源。另有 `id: "jack"` 的「杰克关注」榜（`threshold: 3.5`，不限只数）：每日看盘自选名单里当天涨跌超过 3.5% 的全部股票，名单用 `node scripts/jack-movers.mjs <美东日期>` 列出（按看盘收盘价算），每只写「是什么」和原因分析 |
 | `markets/history/<美东交易日>.json` | `public/market-history.js` | 市场总览和涨跌榜的「往日记录」：`#markets/<日期>`、`#movers/<日期>`。`npm run content` 会自动把当前总览和涨跌榜存成这一天的一份，旧日子不动；不要删除 |
 | `markets/glossary.json` | 同上 | 术语词典页面已下线，只用于专题正文里的虚线提示 |
 

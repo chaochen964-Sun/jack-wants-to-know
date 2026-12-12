@@ -44,8 +44,17 @@ test("日历按布里斯班日期分开未来和过去，主题与总览可渲�
 test("每日涨跌榜：校验格式，渲染涨跌两栏、公司介绍和 AI 分析", async () => {
   const good = loadContent();
   const clone = () => structuredClone(good);
-  const board = (c) => c.movers.boards[0];
+  const board = (c) => c.movers.boards.find((b) => !b.threshold);
   let c = clone(); board(c).gainers.push(...board(c).gainers.slice(0, 1)); assert.throws(() => validate(c), /最多 5 只/);
+  // 杰克关注榜（有 threshold）不限 5 只。
+  c = clone(); const jack = c.movers.boards.find((b) => b.threshold);
+  if (jack) {
+    const { archive } = await import("../scripts/build-content.mjs");
+    jack.gainers.push(...board(c).gainers);
+    validate(archive(c));
+    jack.threshold = "3.5";
+    assert.throws(() => validate(archive(c)), /threshold/);
+  }
   c = clone(); board(c).gainers[0].change = "8.3%"; assert.throws(() => validate(c), /涨跌幅格式/);
   c = clone(); board(c).losers[0].change = "+9.5%"; assert.throws(() => validate(c), /涨跌幅格式/);
   c = clone(); board(c).gainers[0].kind = "股票"; assert.throws(() => validate(c), /公司\/基金/);
@@ -58,6 +67,7 @@ test("每日涨跌榜：校验格式，渲染涨跌两栏、公司介绍和 AI �
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
   const html = m.moversHtml(data.movers, esc);
   assert.ok(html.indexOf("涨幅前五") < html.indexOf("跌幅前五"));
+  if (data.movers.boards.some((b) => b.threshold)) assert.match(html, /杰克关注[\s\S]*涨超 3\.5%[\s\S]*跌超 3\.5%/);
   assert.match(html, /是什么/);
   assert.match(html, /AI 分析/);
   assert.equal((html.match(/class="mv-item"/g) || []).length, data.movers.boards.reduce((n, b) => n + b.gainers.length + b.losers.length, 0));

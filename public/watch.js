@@ -1,4 +1,5 @@
-// 每日看盘：打开网站的第一页。按板块列出自选名单里每只股票每天的开盘、收盘、最高、最低价（OCHL），
+// 每日看盘：打开网站的第一页。按板块列出自选名单里每只股票每天的开盘、收盘、当天涨跌、周涨跌和年涨跌
+// （上市不到一年的和上市第一天的开盘价比），
 // 点股票进详情页（一年走势、近期日线、公司简介、财报和重要事件）。
 // 收盘价由 GitHub Actions 每个美股交易日收盘后自动更新；公司资料每周更新。数据由 npm run content 生成。
 import { sectors, latest } from "./watch-data.js";
@@ -32,7 +33,8 @@ export function barOn(item, day) {
   const k = item.bars.findIndex((b) => b[0] === day);
   if (k < 0) return null;
   const [date, open, high, low, close] = item.bars[k];
-  return { date, open, high, low, close, prior: k > 0 ? item.bars[k - 1][4] : null };
+  const [wk = null, yr = null, since = ""] = item.moves?.[k] || [];
+  return { date, open, high, low, close, prior: k > 0 ? item.bars[k - 1][4] : null, wk, yr, since };
 }
 
 function row(item, day, esc) {
@@ -43,9 +45,12 @@ function row(item, day, esc) {
     return '<tr class="w-row w-none"><th scope="row">' + head + '</th><td colspan="5" class="pale">' + why + "</td></tr>";
   }
   const p = pct(b.close, b.prior);
+  // 周、年涨跌数字大，只留一位小数，手机上放得下。
+  const short = (q) => (q === null ? "—" : (q > 0 ? "+" : q < 0 ? "−" : "") + Math.abs(q).toFixed(Math.abs(q) >= 100 ? 0 : 1) + "%");
+  const cell = (q, extra = "", text = pctText(q)) => '<td class="w-chg' + dirClass(q) + '">' + esc(text) + extra + "</td>";
   return '<tr class="w-row"><th scope="row">' + head + "</th>" +
-    [b.open, b.close, b.high, b.low].map((v, k) => '<td class="' + (k === 1 ? "w-close" : "") + '">' + esc(num(v)) + "</td>").join("") +
-    '<td class="w-chg' + dirClass(p) + '">' + esc(pctText(p)) + "</td></tr>";
+    '<td>' + esc(num(b.open)) + '</td><td class="w-close">' + esc(num(b.close)) + "</td>" +
+    cell(p) + cell(b.wk, "", short(b.wk)) + cell(b.yr, b.since ? '<small class="w-since" title="上市不到一年，和 ' + esc(b.since) + ' 上市首日开盘价比">上市以来</small>' : "", short(b.yr)) + "</tr>";
 }
 
 export function watchHtml(id, esc, day = "") {
@@ -64,15 +69,15 @@ export function watchHtml(id, esc, day = "") {
       '<a href="#watch/' + esc(sector.id) + "/" + esc(d) + '"' + (d === day ? ' aria-current="true"' : "") + ">" + (k === 0 ? "最新" : esc(dayLabel(d).split(" ")[0])) + "</a>").join("") + "</nav>" : "") +
     '<section class="panel w-board"><h2>' + esc(sector.title) + " · " + esc(day ? dayLabel(day) : "") +
     (counts.length ? '<small><span class="w-up">涨 ' + up + '</span> · <span class="w-down">跌 ' + down + "</span></small>" : "") + "</h2>" +
-    '<table class="w-table"><thead><tr><th scope="col">股票</th><th scope="col">开盘</th><th scope="col">收盘</th><th scope="col">最高</th><th scope="col">最低</th><th scope="col">涨跌</th></tr></thead><tbody>' +
+    '<table class="w-table w-main"><thead><tr><th scope="col">股票</th><th scope="col">开盘</th><th scope="col">收盘</th><th scope="col">涨跌</th><th scope="col">周涨跌</th><th scope="col">年涨跌</th></tr></thead><tbody>' +
     sector.items.map((i) => row(i, day, esc)).join("") + "</tbody></table>" +
     '<p class="pale w-note">' + (asx ? "澳股是澳交所收盘价（澳元，布里斯班下午 4 点收盘），力拓 RIO 是纽交所美元价格。" : "价格单位是美元。") +
-    "加密币按世界时一天计算。涨跌是和前一个交易日收盘比。点股票看详情。</p></section>" +
+    "加密币按世界时一天计算。涨跌是和前一个交易日收盘比；周涨跌和 7 天前、年涨跌和一年前的收盘比，上市不到一年的写「上市以来」，和上市第一天的开盘价比。点股票看详情。</p></section>" +
     '<p class="pale np-foot">收盘价来自 Yahoo Finance 公开数据，可能有延迟或个别缺失，以券商为准。不构成投资建议。</p></div>';
 }
 
 // ---------- 详情页 ----------
-const ranges = [["1m", "1个月", 22], ["3m", "3个月", 66], ["6m", "6个月", 130], ["1y", "1年", 260]];
+const ranges = [["1d", "当日", 0], ["1m", "1个月", 22], ["3m", "3个月", 66], ["6m", "6个月", 130], ["1y", "1年", 260]];
 
 export function chartSvg(bars, range = "3m") {
   const n = ranges.find((r) => r[0] === range)?.[2] || 66;
@@ -99,6 +104,27 @@ export function chartSvg(bars, range = "3m") {
   return '<figure class="w-chart"><svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="none" role="img" aria-label="' +
     (candles ? "K 线图" : "收盘价走势") + "，" + list[0][0] + " 到 " + list.at(-1)[0] + '">' + body + "</svg>" +
     '<figcaption><span>' + list[0][0] + "</span><span>最高 " + num(hi) + " · 最低 " + num(lo) + "</span><span>" + list.at(-1)[0] + "</span></figcaption></figure>";
+}
+
+// 当日走势：最近一个交易日每 5 分钟的价格，虚线是前一天收盘价。
+export function intradaySvg(d) {
+  const pts = d?.points || [];
+  if (pts.length < 2) return '<p class="pale">还没有当日走势，下一次收盘更新后就有。</p>';
+  const W = 640, H = 240, pad = 8;
+  const vals = pts.map((p) => p[1]).concat(Number.isFinite(d.prevClose) ? [d.prevClose] : []);
+  const hi = Math.max(...vals), lo = Math.min(...vals);
+  const y = (v) => pad + (hi === lo ? 0.5 : (hi - v) / (hi - lo)) * (H - pad * 2);
+  const step = W / (pts.length - 1);
+  const last = pts.at(-1)[1], base = Number.isFinite(d.prevClose) ? d.prevClose : pts[0][1];
+  const tone = last >= base ? "w-up" : "w-down";
+  const ref = Number.isFinite(d.prevClose) ? '<line class="w-ref" x1="0" x2="' + W + '" y1="' + y(d.prevClose).toFixed(1) + '" y2="' + y(d.prevClose).toFixed(1) + '"/>' : "";
+  const line = pts.map((p, k) => (k * step).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ");
+  const p = pct(last, d.prevClose);
+  return '<figure class="w-chart"><svg viewBox="0 0 ' + W + " " + H + '" preserveAspectRatio="none" role="img" aria-label="当日走势，' + d.date + " " + pts[0][0] + " 到 " + pts.at(-1)[0] + '">' +
+    ref + '<polyline class="' + tone + '" points="' + line + '"/></svg>' +
+    "<figcaption><span>" + pts[0][0] + "</span><span>" + dayLabel(d.date) + (p === null ? "" : ' <b class="' + tone.trim() + '">' + pctText(p) + "</b>") +
+    " · 最高 " + num(Math.max(...pts.map((x) => x[1]))) + " · 最低 " + num(Math.min(...pts.map((x) => x[1]))) +
+    (Number.isFinite(d.prevClose) ? " · 虚线＝前收 " + num(d.prevClose) : "") + "</span><span>" + pts.at(-1)[0] + "</span></figcaption></figure>";
 }
 
 const outLink = (label, url, esc) =>
@@ -136,7 +162,7 @@ export function stockHtml(d, esc, range = "3m", sectorTitles = {}) {
     '<p><a class="w-tv" href="' + esc(tv) + '" target="_blank" rel="noopener noreferrer">在 TradingView 打开 ↗</a></p></header>' +
     '<section class="panel"><h2>走势</h2><nav class="in-chips" aria-label="时间范围">' + ranges.map(([k, t]) =>
       '<a href="#stock/' + esc(d.symbol) + "/" + k + '"' + (k === range ? ' aria-current="true"' : "") + ">" + t + "</a>").join("") + "</nav>" +
-    chartSvg(bars, range) + "</section>" +
+    (range === "1d" ? intradaySvg(d.intraday) : chartSvg(bars, range)) + "</section>" +
     '<section class="panel"><h2>近 10 个交易日</h2><table class="w-table w-days"><thead><tr><th scope="col">日期</th><th scope="col">开盘</th><th scope="col">收盘</th><th scope="col">最高</th><th scope="col">最低</th><th scope="col">涨跌</th></tr></thead><tbody>' +
     bars.slice(-11).map((b, k, arr) => (k === 0 && arr.length > 10 ? "" : (() => {
       const q = k > 0 ? pct(b[4], arr[k - 1][4]) : null;

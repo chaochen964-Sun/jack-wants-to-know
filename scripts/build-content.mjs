@@ -138,8 +138,10 @@ export function validate(c) {
   for (const b of c.movers.boards) {
     check(text(b.id) && text(b.title) && text(b.universe) && day(b.session) && text(b.summary) && text(b.source), "涨跌榜 " + (b.id || "?") + " 缺少名称、范围、交易日、分析或来源");
     check(https(b.url), "涨跌榜 " + b.id + " 来源链接需为 https");
+    check(b.threshold === undefined || (Number.isFinite(b.threshold) && b.threshold > 0), "涨跌榜 " + b.id + " 的 threshold 需为正数");
     for (const [side, list, sign] of [["gainers", b.gainers, /^\+/], ["losers", b.losers, /^[−-]/]]) {
-      check(Array.isArray(list) && list.length <= 5, "涨跌榜 " + b.id + " 的 " + side + " 最多 5 只");
+      // 杰克关注榜（threshold，例如 3.5）不限只数：自选名单里涨跌超过这个幅度的都列。
+      check(Array.isArray(list) && (b.threshold || list.length <= 5), "涨跌榜 " + b.id + " 的 " + side + " 最多 5 只");
       for (const m of list) {
         const where = "涨跌榜 " + b.id + " " + (m.symbol || "?");
         check(text(m.symbol) && text(m.name) && ["公司", "基金"].includes(m.kind) && text(m.about) && text(m.why), where + " 缺少代码、名称、类型（公司/基金）、介绍或分析");
