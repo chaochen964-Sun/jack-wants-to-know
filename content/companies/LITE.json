@@ -1,0 +1,81 @@
+{
+  "symbol": "LITE",
+  "updated": "2026-12-12",
+  "about": "Lumentum 是美国光通信和激光公司，总部在加州，2015 年从 JDSU 分拆。它做激光芯片、光模块、光路交换机和工业激光器，产品大量用在云计算和 AI 数据中心的高速光互连里，主要客户是云服务商和网络设备厂商。AI 带动光模块需求，最近一个季度营收同比增长一倍多。2026 年 11 月宣布被 Marvell 以全股票方式收购。",
+  "facts": [
+    [
+      "市值",
+      "约 418 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "赫斯顿（Michael Hurlston）"
+    ],
+    [
+      "员工",
+      "约 13800 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "通信设备、光器件"
+    ],
+    [
+      "Beta",
+      "1.65"
+    ],
+    [
+      "股息",
+      "不派息"
+    ],
+    [
+      "收购方案",
+      "每股换 4.5 股 Marvell，全股票，预计 2027 年底完成（11月2日宣布）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-02",
+      "text": "2027 财年第一季度：营收 12.6 亿美元，同比增长约 137%；调整后每股收益 4.57 美元（GAAP 3.54 美元）。第二季度指引营收 15.75–16.25 亿美元、调整后每股收益 5.90–6.20 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-19",
+      "title": "CEO 赫斯顿为与 Marvell 的合并辩护，此前股价大跌",
+      "url": "https://www.cnbc.com/2026/11/19/lumentum-marvell-deal-ceo-shareholders-cramer.html"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "美国可能禁止进口中国光器件，Lumentum 和 Coherent 股价上涨",
+      "url": "https://www.marketwatch.com/story/coherent-and-lumentum-stocks-climb-as-potential-u-s-import-ban-threatens-chinese-rivals-e20dfb79"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Marvell 宣布以约 1150 亿美元（全股票）收购 Lumentum，两家股东都不满意",
+      "url": "https://techxplore.com/news/2026-11-marvell-lumentum-merge-billion-ai.html"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "公布 2027 财年第一季度业绩，营收 12.6 亿美元",
+      "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+    }
+  ],
+  "sources": [
+    [
+      "Lumentum 第一季度财报",
+      "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
+    ],
+    [
+      "GazeWire（收购条款）",
+      "https://gazewire.com/technology-innovation/semiconductors/lumentum-posts-136-5-revenue-jump-as-marvell-takeover-looms"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/lite/"
+    ]
+  ]
+}

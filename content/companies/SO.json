@@ -1,0 +1,81 @@
+{
+  "symbol": "SO",
+  "updated": "2026-12-12",
+  "about": "南方电力（Southern Company）是美国东南部最大的受监管电力公司之一，总部在亚特兰大。它通过佐治亚电力、阿拉巴马电力、密西西比电力等子公司向家庭和企业供电，收入大部分来自受州监管的电费，另有天然气分销（Southern Company Gas）和批发发电业务。佐治亚州是数据中心建设热点，用电需求增长是公司扩大发电投资的主要理由。",
+  "facts": [
+    [
+      "市值",
+      "约 1122 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "沃马克（Christopher Womack）"
+    ],
+    [
+      "员工",
+      "约 29800 人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "受监管电力公用事业"
+    ],
+    [
+      "市盈率",
+      "约 21.2 倍（滚动，11月20日）"
+    ],
+    [
+      "Beta",
+      "0.29"
+    ],
+    [
+      "股息率",
+      "约 3.3%（年股息 3.04 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：调整后每股收益 1.94 美元，高于预期的 1.71 美元；营收 88.4 亿美元，高于预期的 84.1 亿美元；GAAP 每股收益 1.77 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-20",
+      "title": "旗下阿拉巴马电力宣布 2027 年下调电价",
+      "url": "https://www.prnewswire.com/news-releases/alabama-power-to-lower-rates-in-2027-302947191.html"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "发行 3500 万份权益单位（equity units）融资",
+      "url": "https://www.prnewswire.com/news-releases/southern-company-announces-pricing-of-equity-units-302938542.html"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "第三季度调整后每股收益 1.94 美元，好于预期",
+      "url": "https://www.prnewswire.com/news-releases/southern-company-reports-third-quarter-2026-earnings-302930021.html"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "调整领导层和运营架构，为业务增长做准备",
+      "url": "https://www.prnewswire.com/news-releases/southern-company-aligns-leadership-operations-to-serve-growth-develop-talent-and-prepare-for-the-future-302924977.html"
+    }
+  ],
+  "sources": [
+    [
+      "南方电力第三季度财报",
+      "https://www.prnewswire.com/news-releases/southern-company-reports-third-quarter-2026-earnings-302930021.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/so/"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/so/company/"
+    ]
+  ]
+}

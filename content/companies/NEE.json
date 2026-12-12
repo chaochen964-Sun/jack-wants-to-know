@@ -1,0 +1,76 @@
+{
+  "symbol": "NEE",
+  "updated": "2026-12-12",
+  "about": "新纪元能源（NextEra Energy）是美国市值最大的电力公司之一，总部在佛罗里达州朱诺海滩。它有两大业务：佛罗里达电力照明（FPL）是美国最大的受监管电力公司之一，靠电费收入；NextEra Energy Resources 是全球最大的风电和太阳能开发运营商之一，也有核电和储能，把电卖给电网和大企业（包括科技公司数据中心）。目前正推进约 670 亿美元合并 Dominion Energy。",
+  "facts": [
+    [
+      "市值",
+      "约 1782 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "凯彻姆（John Ketchum）"
+    ],
+    [
+      "员工",
+      "约 17300 人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "电力公用事业、可再生能源"
+    ],
+    [
+      "市盈率",
+      "约 15.3 倍（滚动，11月27日）"
+    ],
+    [
+      "Beta",
+      "0.60"
+    ],
+    [
+      "股息率",
+      "约 2.9%（年股息 2.49 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-21",
+      "text": "2026 年第三季度：调整后每股收益 1.24 美元，高于预期的 1.19 美元；营收 80.9 亿美元，低于预期的 86.7 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-01",
+      "title": "弗吉尼亚监管机构结束 Dominion 合并听证，12月14日交书面意见，最晚 1月11日裁决；司法部已结束反垄断调查",
+      "url": "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "《纽约时报》：电费上涨引发不满，与 Dominion 的合并可能失败",
+      "url": "https://www.nytimes.com/2026/11/09/business/energy-environment/nextera-dominon-energy-virginia.html"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "与 Dominion 加码弗吉尼亚客户补偿和财务保障方案",
+      "url": "https://www.businesswire.com/news/home/20261102838987/en/NextEra-Energy-and-Dominion-Energy-strengthen-historic-Virginia-benefits-package-with-additional-customer-and-financial-safeguards/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/nee/"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/nee/company/"
+    ],
+    [
+      "Axios 合并听证报道",
+      "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision"
+    ]
+  ]
+}

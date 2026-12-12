@@ -1,0 +1,54 @@
+{
+  "symbol": "ETH",
+  "updated": "2026-12-12",
+  "about": "以太坊是 2015 年上线的区块链平台，原生币叫以太币（ETH），市值仅次于比特币。它最大的特点是智能合约：开发者可以在上面发行代币、稳定币，搭建去中心化金融（DeFi）和 NFT 应用，ETH 用来支付交易手续费。2022 年起改用权益证明（质押 ETH 验证交易，不再挖矿），没有固定总量上限。美国也有现货以太坊 ETF，价格波动比比特币还大。",
+  "facts": [
+    [
+      "价格",
+      "约 1455 美元（12月12日，CoinGecko）"
+    ],
+    [
+      "市值",
+      "约 1780 亿美元，排名第二（12月12日）"
+    ],
+    [
+      "流通量",
+      "约 1.223 亿枚"
+    ],
+    [
+      "总量上限",
+      "无固定上限"
+    ],
+    [
+      "上线",
+      "2015 年 7 月"
+    ],
+    [
+      "共识机制",
+      "权益证明（2022 年起）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-12",
+      "title": "以太坊抗量子测试网 PQAI devnet-3 上线，覆盖 6.5 万个验证节点",
+      "url": "https://www.panewslab.com/en/articles/01a2680c-8831-714f-86ce-4f332980adc4"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "以太坊在美元稳定币中的份额跌破一半",
+      "url": "https://thedefiant.io/news/markets/ethereum-s-share-of-tracked-dollar-stablecoins-falls-below-half"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "富达比特币和以太坊现货 ETF 单日合计净流出 1.644 亿美元",
+      "url": "https://www.panewslab.com/en/articles/01a267f8-898d-7227-aa01-f5ad5880d801"
+    }
+  ],
+  "sources": [
+    [
+      "CoinGecko 以太坊",
+      "https://www.coingecko.com/en/coins/ethereum"
+    ]
+  ]
+}

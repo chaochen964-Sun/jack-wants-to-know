@@ -1,0 +1,72 @@
+{
+  "symbol": "COHR",
+  "updated": "2026-12-12",
+  "about": "Coherent（高意）是美国光学和激光公司，总部在宾州，前身是 II-VI，2022 年收购原 Coherent 后改用现名。它生产光模块（数据中心和通信用光收发器）、激光器、光学材料和碳化硅等，收入主要来自 AI 数据中心和通信，其次是工业激光和电子材料。AI 数据中心对高速光模块的需求是它近年股价大涨的主要原因。",
+  "facts": [
+    [
+      "市值",
+      "约 386 亿美元（11月25日）"
+    ],
+    [
+      "CEO",
+      "安德森（Jim Anderson）"
+    ],
+    [
+      "员工",
+      "约 51500 人"
+    ],
+    [
+      "上市",
+      "1987 年 10 月，现在纽交所"
+    ],
+    [
+      "行业",
+      "光学器件、激光"
+    ],
+    [
+      "市盈率",
+      "约 40 倍（滚动，11月25日）"
+    ],
+    [
+      "Beta",
+      "2.23"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-04",
+      "text": "2027 财年第一季度：调整后每股收益 1.90 美元，略低于预期的 1.97 美元；营收 23.7 亿美元，高于预期的 23 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-09",
+      "title": "CEO 和 CFO 出席巴克莱全球科技大会炉边谈话",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416379/11543/en/coherent-ceo-and-cfo-to-participate-in-fireside-chat-at-barclays-24th-annual-global-technology-conference.html"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "美国可能禁止进口中国光器件，Coherent 和 Lumentum 股价上涨",
+      "url": "https://www.marketwatch.com/story/coherent-and-lumentum-stocks-climb-as-potential-u-s-import-ban-threatens-chinese-rivals-e20dfb79"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "第一季度营收高于预期、每股收益略低于预期",
+      "url": "https://www.tipranks.com/news/the-fly/coherent-reports-q1-eps-1-90-consensus-1-97-thefly-news"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/cohr/"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/cohr/company/"
+    ]
+  ]
+}

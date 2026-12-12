@@ -1,0 +1,76 @@
+{
+  "symbol": "ZS",
+  "updated": "2026-12-12",
+  "about": "Zscaler 是美国云安全公司，总部在加州圣何塞，2018 年上市。它的零信任交换平台（Zero Trust SASE）让员工不经过传统 VPN、通过云端安全地访问互联网（ZIA）和内部应用（ZPA），收入几乎全部来自订阅，客户以大型企业和政府为主。2026 年 11 月同意被 CrowdStrike 以全股票方式收购，并撤回了业绩指引。",
+  "facts": [
+    [
+      "市值",
+      "约 391 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "乔杜里（Jay Chaudhry，创始人兼董事长）"
+    ],
+    [
+      "员工",
+      "约 8700 人"
+    ],
+    [
+      "上市",
+      "2018 年 3 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "云安全软件"
+    ],
+    [
+      "Beta",
+      "0.84"
+    ],
+    [
+      "股息",
+      "不派息"
+    ],
+    [
+      "ARR",
+      "38.8 亿美元，增长 21%（11月23日公布）"
+    ],
+    [
+      "收购方案",
+      "每股换 1.135 股 CrowdStrike，全股票，约 439 亿美元（11月23日宣布，尚未完成）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-23",
+      "text": "2027 财年第一季度：营收 9.49 亿美元，同比增长 20%；调整后每股收益 1.23 美元（去年同期 0.96 美元）。因同意被 CrowdStrike 收购，撤回指引、不再给新展望。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-26",
+      "title": "B. Riley、大和在收购消息后把评级下调为中性",
+      "url": "https://www.tipranks.com/news/the-fly/zscaler-downgraded-to-neutral-from-buy-at-b-riley-thefly-news"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "CrowdStrike 宣布以约 440 亿美元全股票收购 Zscaler",
+      "url": "https://techcrunch.com/2026/11/23/crowdstrike-to-acquire-zscaler-for-44-billion/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "第一季度营收增长 20%，因收购撤回业绩指引",
+      "url": "https://www.stocktitan.net/news/ZS/zscaler-announces-first-quarter-fiscal-year-2027-financial-3zaqq4n0glwl.html"
+    }
+  ],
+  "sources": [
+    [
+      "Zscaler 第一季度财报",
+      "https://www.stocktitan.net/news/ZS/zscaler-announces-first-quarter-fiscal-year-2027-financial-3zaqq4n0glwl.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/zs/"
+    ]
+  ]
+}

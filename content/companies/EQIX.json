@@ -1,0 +1,73 @@
+{
+  "symbol": "EQIX",
+  "updated": "2026-12-12",
+  "about": "Equinix 是全球最大的数据中心和互联服务公司，总部在加州雷德伍德城，以房地产投资信托（REIT）形式经营。它在全球主要城市运营数据中心，把机柜空间、电力和网络互联租给企业、云服务商和网络运营商，收入主要是按月收取的托管和互联费用。AI 带来算力需求，但它更偏重互联和推理用的中小型数据中心。",
+  "facts": [
+    [
+      "市值",
+      "约 973 亿美元（11月24日）"
+    ],
+    [
+      "CEO",
+      "福克斯-马丁（Adaire Fox-Martin）"
+    ],
+    [
+      "员工",
+      "约 13700 人"
+    ],
+    [
+      "上市",
+      "2000 年 8 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "专业 REIT（数据中心）"
+    ],
+    [
+      "Beta",
+      "0.97"
+    ],
+    [
+      "股息率",
+      "约 2.1%（年股息 20.64 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2026 年第三季度：每股 AFFO 11.64 美元，高于预期的 10.51 美元；营收 25.7 亿美元，略高于预期的 25.6 亿美元；上调 2026 年指引。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-10",
+      "title": "再拨 5000 万美元支持全球网络接入、数字教育和就业项目",
+      "url": "https://thekeyexecutives.com/2026/12/10/equinix-commits-another-50-million-to-expand-internet-access-digital-education-and-career-opportunities-worldwide"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "全球最大数据中心聚集地弗吉尼亚劳登县暂停审批新数据中心到 2027 年年中",
+      "url": "https://stockanalysis.com/news/loudoun-county-pauses-data-center-applications/"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "新加坡 SG6 数据中心开业，扩充 AI 算力容量",
+      "url": "https://www.prnewswire.com/news-releases/equinix-opens-sg6-in-singapore-expanding-ai-ready-capacity-in-one-of-asia-pacifics-most-connected-markets-302931552.html"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第三季度业绩好于预期并上调全年指引",
+      "url": "https://www.prnewswire.com/news-releases/equinix-reports-third-quarter-results-and-raises-2026-guidance-302922554.html"
+    }
+  ],
+  "sources": [
+    [
+      "Equinix 第三季度财报",
+      "https://www.prnewswire.com/news-releases/equinix-reports-third-quarter-results-and-raises-2026-guidance-302922554.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/eqix/"
+    ]
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "symbol": "S",
+  "updated": "2026-12-12",
+  "about": "SentinelOne 是美国网络安全公司，总部在加州，2021 年上市。它的 Singularity 平台用 AI 做终端、云工作负载和身份的威胁防护、检测和响应，还卖 Purple AI 安全助手、SIEM 数据分析等产品，收入几乎都来自订阅，客户是企业和政府，也通过 Lenovo、Pax8 等渠道销售。目前还在亏损，但年度经常性收入（ARR）已超过 12.8 亿美元。",
+  "facts": [
+    [
+      "市值",
+      "约 76 亿美元（11月6日）"
+    ],
+    [
+      "CEO",
+      "魏因加滕（Tomer Weingarten）"
+    ],
+    [
+      "员工",
+      "约 2800 人"
+    ],
+    [
+      "上市",
+      "2021 年 6 月，纽交所"
+    ],
+    [
+      "行业",
+      "网络安全软件"
+    ],
+    [
+      "Beta",
+      "0.57"
+    ],
+    [
+      "股息",
+      "不派息"
+    ],
+    [
+      "ARR",
+      "12.8 亿美元，增长 21%（12月3日公布）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-12-03",
+      "text": "2027 财年第三季度：营收 3.15 亿美元，高于预期的 3.10 亿美元；调整后每股收益 0.11 美元，高于预期的 0.09 美元（GAAP 每股亏损 0.12 美元）。上调全年营收指引到约 12.09 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-03",
+      "title": "第三季度营收和利润好于预期，上调全年指引",
+      "url": "https://www.morningstar.com/news/business-wire/20261203542710/sentinelone-announces-third-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "有报道称 Anthropic 发现抗量子加密漏洞，网络安全股集体大涨",
+      "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "AI 安全防护扩展到 Anthropic 的 Claude Cowork",
+      "url": "https://www.businesswire.com/news/home/20261102127836/en/SentinelOne-Expands-AI-Security-Coverage-to-Claude-Cowork/"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "推出 Singularity 智能体检测与响应，防范失控或恶意 AI 智能体",
+      "url": "https://www.businesswire.com/news/home/20261021985882/en/SentinelOne-Launches-Singularity-Agentic-Detection-and-Response-to-Stop-Rogue-and-Malicious-AI-Agents-at-Machine-Speed/"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "发行 12.5 亿美元零息可转债（2031 年到期）",
+      "url": "https://www.businesswire.com/news/home/20261013630798/en/SentinelOne-Announces-Pricing-of-Offering-of-1.25-Billion-of-0.00-Convertible-Senior-Notes-Due-2031/"
+    }
+  ],
+  "sources": [
+    [
+      "SentinelOne 第三季度财报",
+      "https://www.morningstar.com/news/business-wire/20261203542710/sentinelone-announces-third-quarter-fiscal-year-2027-financial-results"
+    ],
+    [
+      "24/7 Wall St 财报对比预期",
+      "https://247wallst.com/cards/sentinelone-q3-2027-earnings-s-01m8yw5xtjq7ttg1ksfrhs643s"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/s/"
+    ]
+  ]
+}

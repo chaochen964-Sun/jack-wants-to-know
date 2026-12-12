@@ -1,0 +1,77 @@
+{
+  "symbol": "AEP",
+  "updated": "2026-12-12",
+  "about": "美国电力（AEP）是美国大型电力公用事业控股公司，总部在俄亥俄州哥伦布，在美国多个州发电、输电和配电。收入主要来自受监管的发电、输电和配电电费，分为垂直一体化公用事业、输配电、输电控股和发电营销四块。数据中心和大工业客户带来的负荷增长，让它把 2027–2031 年资本开支计划提高到 1000 亿美元。",
+  "facts": [
+    [
+      "市值",
+      "约 702 亿美元（10月27日）"
+    ],
+    [
+      "CEO",
+      "费尔曼（Bill Fehrman）"
+    ],
+    [
+      "员工",
+      "约 17600 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "受监管电力公用事业"
+    ],
+    [
+      "Beta",
+      "0.47"
+    ],
+    [
+      "季度股息",
+      "每股 0.97 美元（10月20日上调）"
+    ],
+    [
+      "2027 年营运每股收益指引",
+      "6.75–7.05 美元（10月28日）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2026 年第三季度：营运每股收益 2.23 美元（去年同期 1.80 美元），GAAP 每股收益 2.18 美元；营收 68.3 亿美元。预计 2026 年营运每股收益达到 6.25–6.55 美元区间上沿或更高，2027–2031 年每年增长 9%–11%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-08",
+      "title": "财务高管调整：DeMontigny 出任首席会计官，Dixon 改任财务高级副总裁",
+      "url": "https://www.tipranks.com/news/company-announcements/american-electric-power-announces-senior-finance-leadership-changes"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第三季度营运每股收益 2.23 美元，资本开支计划提高到 1000 亿美元",
+      "url": "https://www.stocktitan.net/news/AEP/aep-reports-third-quarter-2026-earnings-expands-capital-plan-and-dbz5nlq57bee.html"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "与 X-energy、亚马逊合作在印第安纳州推进小型核反应堆项目",
+      "url": "https://www.globenewswire.com/news-release/2026/10/19/3383439/0/en/x-energy-amazon-american-electric-power-partner-to-bring-smr-project-to-indiana.html"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "投资约 40 亿美元用 702 兆瓦 Bloom 燃料电池给谷歌数据中心供电",
+      "url": "https://www.reuters.com/business/energy/american-electric-power-to-invest-4-billion-fuel-cell-project-power-google-2026-10-14/"
+    }
+  ],
+  "sources": [
+    [
+      "AEP 第三季度财报",
+      "https://www.nasdaq.com/press-release/aep-reports-third-quarter-2026-earnings-expands-capital-plan-and-increases-growth"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/aep/"
+    ]
+  ]
+}

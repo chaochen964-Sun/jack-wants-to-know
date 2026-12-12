@@ -1,0 +1,72 @@
+{
+  "symbol": "PANW",
+  "updated": "2026-12-12",
+  "about": "派拓网络（Palo Alto Networks）是全球市值最大的网络安全公司之一，总部在加州圣克拉拉。它卖下一代防火墙（硬件和虚拟版）、Prisma 云安全和 SASE 远程接入、Cortex 安全运营和 AI 安全产品，收入越来越多来自订阅，客户是大企业和政府。公司力推「平台化」，把多种安全产品打包销售，下一代安全（NGS）年度经常性收入已近 100 亿美元。",
+  "facts": [
+    [
+      "市值",
+      "约 3831 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "阿罗拉（Nikesh Arora）"
+    ],
+    [
+      "员工",
+      "约 22300 人"
+    ],
+    [
+      "上市",
+      "2012 年 7 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "网络安全软件和设备"
+    ],
+    [
+      "Beta",
+      "0.93"
+    ],
+    [
+      "股息",
+      "不派息"
+    ],
+    [
+      "NGS ARR",
+      "97.3 亿美元，增长 66%（11月18日公布）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-18",
+      "text": "2027 财年第一季度：营收 34.4 亿美元，同比增长 39%；调整后每股收益 1.05 美元（GAAP 0.57 美元），均好于预期。上调全年指引：营收 145.2–145.7 亿美元，调整后每股收益 4.26–4.30 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-30",
+      "title": "有报道称 Anthropic 发现抗量子加密漏洞，网络安全股大涨，派拓收涨 10.1%",
+      "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "据彭博报道，一名前高管指控公司会计造假，公司同时面临销售说法相关诉讼",
+      "url": "https://www.tipranks.com/news/the-fly/palo-alto-networks-former-exec-alleges-accounting-fraud-bloomberg-reports-thefly-news"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "第一季度营收增长 39%，上调全年指引，并宣布收购 AI 模型平台 Applied Compute",
+      "url": "https://www.stocktitan.net/news/PANW/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-z0ztbt5rypny.html"
+    }
+  ],
+  "sources": [
+    [
+      "派拓网络第一季度财报",
+      "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-reports-fiscal-first-quarter-2027-financial-results"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/panw/"
+    ]
+  ]
+}

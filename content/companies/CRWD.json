@@ -1,0 +1,81 @@
+{
+  "symbol": "CRWD",
+  "updated": "2026-12-12",
+  "about": "CrowdStrike 是美国网络安全公司，总部在得州奥斯汀，2019 年上市。它的 Falcon 平台用云端和 AI 保护终端（电脑、服务器）、云工作负载、身份和数据，按订阅收费，客户是企业和政府，也通过 AWS 云市场大量销售。2026 年 11 月宣布以约 439 亿美元全股票收购 Zscaler，要打造最大的 AI 安全平台。",
+  "facts": [
+    [
+      "市值",
+      "约 2755 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "库尔茨（George Kurtz）"
+    ],
+    [
+      "员工",
+      "约 12100 人"
+    ],
+    [
+      "上市",
+      "2019 年 6 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "网络安全软件"
+    ],
+    [
+      "Beta",
+      "1.17"
+    ],
+    [
+      "股息",
+      "不派息"
+    ],
+    [
+      "ARR",
+      "62.6 亿美元，增长 27%（11月23日公布）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-23",
+      "text": "2027 财年第三季度：营收 15.8 亿美元，同比增长 28%，高于预期的约 15.3 亿美元；调整后每股收益 0.34 美元（GAAP 0.02 美元）。净新增 ARR 创纪录 4.19 亿美元；全年营收指引 60.78–60.84 亿美元，调整后每股收益 1.28 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-02",
+      "title": "网络安全股因加密安全担忧大涨，CrowdStrike 等走高",
+      "url": "https://invezz.com/news/2026/12/03/why-are-cloudflare-crowdstrike-and-other-cybersecurity-stocks-rallying/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "在 AWS 云市场的累计销售额超过 50 亿美元",
+      "url": "https://stockanalysis.com/news/pr/176340-crowdstrike-surpasses-5-billion-in-aws-marketplace-sales/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "宣布以约 439 亿美元全股票收购 Zscaler（每股换 1.135 股）",
+      "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "第三季度营收增长 28%、净新增 ARR 创纪录",
+      "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+    }
+  ],
+  "sources": [
+    [
+      "CrowdStrike 第三季度财报",
+      "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-reports-third-quarter-fiscal-year-2027-financial"
+    ],
+    [
+      "GuruFocus 财报对比预期",
+      "https://www.gurufocus.com/news/9214586/crowdstrike-holdings-inc-reports-q3-fiscal-2027-earnings-revenue-of-158-billion-beats-estimates-gaap-eps-of-002-surpasses-expectations"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/crwd/"
+    ]
+  ]
+}

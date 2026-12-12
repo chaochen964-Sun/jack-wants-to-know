@@ -1,0 +1,54 @@
+{
+  "symbol": "BTC",
+  "updated": "2026-12-12",
+  "about": "比特币是 2009 年上线的第一种加密货币，由化名中本聪的人设计，没有发行公司或央行，靠全球矿工用工作量证明（挖矿）维护账本。总量上限 2100 万枚，大约每四年新币产出减半，所以常被称为「数字黄金」，主要用途是价值储存和投机交易。美国有多只现货比特币 ETF，机构资金进出对价格影响很大，波动远大于股票。",
+  "facts": [
+    [
+      "价格",
+      "约 47400 美元（12月12日，CoinGecko）"
+    ],
+    [
+      "市值",
+      "约 9540 亿美元，排名第一（12月12日）"
+    ],
+    [
+      "流通量",
+      "约 2012 万枚"
+    ],
+    [
+      "总量上限",
+      "2100 万枚"
+    ],
+    [
+      "上线",
+      "2009 年 1 月"
+    ],
+    [
+      "共识机制",
+      "工作量证明（挖矿）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-12",
+      "title": "富达比特币和以太坊现货 ETF 单日合计净流出 1.644 亿美元",
+      "url": "https://www.panewslab.com/en/articles/01a267f8-898d-7227-aa01-f5ad5880d801"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Coinbase：托管的比特币将在 1 月中旬前全部迁到抗量子保护",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64098549/coinbase-100-of-stored-bitcoin-to-be-quantum-resistant-by-mid-january"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "有报道称 Anthropic 发现抗量子加密算法漏洞，引发加密安全担忧",
+      "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
+    }
+  ],
+  "sources": [
+    [
+      "CoinGecko 比特币",
+      "https://www.coingecko.com/en/coins/bitcoin"
+    ]
+  ]
+}

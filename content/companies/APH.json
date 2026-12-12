@@ -1,0 +1,76 @@
+{
+  "symbol": "APH",
+  "updated": "2026-12-12",
+  "about": "安费诺（Amphenol）是全球最大的连接器和传感器制造商之一，总部在美国康涅狄格州。它生产电气、电子和光纤连接器、线缆和传感器，分为通信、恶劣环境和互连与传感三个业务部门，客户覆盖数据中心、通信、汽车、军工航空和工业。AI 服务器里的高速铜缆和连接器需求大增，是近年增长的主要动力。",
+  "facts": [
+    [
+      "市值",
+      "约 1912 亿美元（11月23日）"
+    ],
+    [
+      "CEO",
+      "诺维特（R. Adam Norwitt）"
+    ],
+    [
+      "员工",
+      "约 17 万人"
+    ],
+    [
+      "上市",
+      "1991 年 11 月，纽交所"
+    ],
+    [
+      "行业",
+      "电子元件（连接器、传感器）"
+    ],
+    [
+      "市盈率",
+      "约 33.7 倍（滚动，11月23日）"
+    ],
+    [
+      "Beta",
+      "1.28"
+    ],
+    [
+      "股息率",
+      "约 0.8%（年股息 0.60 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2026 年第三季度：营收 102 亿美元，高于预期的 94.9 亿美元；调整后每股收益 0.80 美元，高于预期的 0.73 美元。创纪录业绩，同时上调股息、推出 40 亿美元回购。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-03",
+      "title": "高盛把安费诺加入美国「确信买入」名单",
+      "url": "https://www.tipranks.com/news/the-fly/amphenol-added-to-us-conviction-list-at-goldman-sachs-thefly-news"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第三季度营收 102 亿美元创纪录，上调股息并宣布 40 亿美元回购",
+      "url": "https://www.businesswire.com/news/home/20261028544438/en/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "将从 Industrial Growth Partners 收购电路板厂商 AdvancedPCB",
+      "url": "https://www.tipranks.com/news/the-fly/industrial-growth-partners-to-sell-advancedpcb-to-amphenol-no-terms-disclosed-thefly-news"
+    }
+  ],
+  "sources": [
+    [
+      "安费诺第三季度财报",
+      "https://www.businesswire.com/news/home/20261028544438/en/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/aph/"
+    ],
+    [
+      "StockAnalysis 公司资料",
+      "https://stockanalysis.com/stocks/aph/company/"
+    ]
+  ]
+}
