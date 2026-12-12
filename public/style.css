@@ -1335,6 +1335,7 @@ dialog::backdrop {
 .w-chart polyline { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .w-chart figcaption { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); margin-top: 4px; }
 .w-chart figcaption span:nth-child(2) { text-align: center; }
+.w-chart figcaption span:first-child, .w-chart figcaption span:last-child { white-space: nowrap; }
 .w-chart .w-ref { stroke: var(--muted); stroke-dasharray: 4 4; opacity: 0.7; }
 @media (max-width: 480px) {
   .w-main th, .w-main td { padding: 7px 2px; }
