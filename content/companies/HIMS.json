@@ -1,0 +1,72 @@
+{
+  "symbol": "HIMS",
+  "updated": "2026-12-12",
+  "about": "Hims & Hers 是美国线上医疗健康平台，用户通过网站和 App 问诊持牌医生，购买处方药和非处方药，涵盖脱发、性健康、减肥（GLP-1 类药物）、皮肤护理、心理健康和男性睾酮治疗等，并拓展到海外。收入主要来自订阅制处方服务。",
+  "facts": [
+    [
+      "市值",
+      "约 64.4 亿美元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Andrew Dudum（联合创始人）"
+    ],
+    [
+      "员工",
+      "约 2442 人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "专科与仿制药 / 远程医疗"
+    ],
+    [
+      "预期市盈率",
+      "约 80 倍（10月26日）"
+    ],
+    [
+      "Beta",
+      "2.43"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-09",
+      "text": "2026 年第三季度：营收 8.904 亿美元，同比增长 49%，但低于预期；GAAP 每股亏损 0.14 美元，差于预期；下调 2026 年利润指引。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-09",
+      "title": "第三季度营收增长 49% 但不及预期，下调全年利润指引",
+      "url": "https://www.gurufocus.com/news/9185982/hims-hers-health-inc-reports-q3-2026-results-revenue-of-8904-million-misses-estimates-gaap-eps-at-014-below-expectations"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "请求法官驳回 FTC 关于订阅扣费和用户数据的诉讼",
+      "url": "https://www.tipranks.com/news/hims-hers-asks-judge-to-toss-ftc-lawsuit-over-subscription-payments-and-user-data"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "推出注射和口服睾酮治疗，是最大的男性健康新品",
+      "url": "https://www.businesswire.com/news/home/20261021048006/en/Hims-Expands-Testosterone-Care-with-Injectable-and-Oral-TRT-Its-Largest-Men%E2%80%99s-Health-Launch-to-Date/"
+    }
+  ],
+  "sources": [
+    [
+      "Hims & Hers 第三季度财报",
+      "https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/hims/"
+    ]
+  ]
+}

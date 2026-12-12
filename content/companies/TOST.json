@@ -1,0 +1,72 @@
+{
+  "symbol": "TOST",
+  "updated": "2026-12-12",
+  "about": "Toast 是美国餐厅云软件和支付平台，为餐厅提供收银 POS 系统、在线点餐、外卖、工资、库存管理和 AI 助手 Toast IQ，并扩展到零售和便利店。收入主要来自按交易额收取的支付处理费，以及软件订阅费，客户主要是美国中小餐厅。",
+  "facts": [
+    [
+      "市值",
+      "约 186 亿美元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Aman Narang"
+    ],
+    [
+      "员工",
+      "约 6500 人"
+    ],
+    [
+      "上市",
+      "2021 年 9 月，纽交所"
+    ],
+    [
+      "行业",
+      "基础设施软件 / 餐饮科技"
+    ],
+    [
+      "市盈率",
+      "约 41 倍（滚动），预期约 20.6 倍（10月26日）"
+    ],
+    [
+      "Beta",
+      "1.74"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-03",
+      "text": "2026 年第三季度：营收符合预期，财报后股价下跌；全年调整后 EBITDA 指引上调至 8.4–8.5 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-03",
+      "title": "第三季度营收符合预期但股价下跌，上调全年 EBITDA 指引",
+      "url": "https://stockstory.org/us/stocks/nyse/tost/news/earnings/toasts-nysetost-q3-2026-earnings-results-revenue-in-line-with-expectations-but-stock-drops"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "推出 Toast IQ 团队和扩展版 Toast IQ Grow",
+      "url": "https://www.businesswire.com/news/home/20261006538986/en/New-Toast-IQ-Team-and-Expanded-Toast-IQ-Grow-Help-Businesses-Drive-Profits-Attract-Guests-and-Manage-Labor/"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "推出面向便利店和加油站的 Toast Fuel",
+      "url": "https://www.businesswire.com/news/home/20260929431134/en/Introducing-Toast-Fuel-Powering-Convenience-Stores-From-the-Counter-to-the-Pump/"
+    }
+  ],
+  "sources": [
+    [
+      "Toast 第三季度财报",
+      "https://www.nasdaq.com/press-release/toast-announces-third-quarter-2026-financial-results-2026-11-03"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/tost/"
+    ]
+  ]
+}

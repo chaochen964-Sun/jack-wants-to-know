@@ -1,0 +1,68 @@
+{
+  "symbol": "UUUU",
+  "updated": "2026-12-12",
+  "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa），同时生产钒、稀土（包括重稀土氧化物）和重矿砂，在澳洲、马达加斯加和巴西有矿砂和稀土项目。收入来自铀和稀土销售，受核电和美国关键矿产政策推动。",
+  "facts": [
+    [
+      "市值",
+      "约 18.9 亿美元（10月26日）"
+    ],
+    [
+      "员工",
+      "约 1069 人"
+    ],
+    [
+      "上市",
+      "纽交所美国板（NYSE American）"
+    ],
+    [
+      "行业",
+      "铀矿 / 稀土"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "1.87"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-04",
+      "text": "2026 年第三季度：营收 2918 万美元，高于预期；净亏损约 5220 万美元（含证券投资损失），每股亏损 0.20 美元，差于预期。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-04",
+      "title": "第三季度营收超预期但每股亏损差于预期",
+      "url": "https://www.gurufocus.com/news/9173771/energy-fuels-inc-uuuu-reports-q3-revenue-beat-despite-eps-miss"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "澳洲 Donald 稀土和矿砂项目取得政府融资重要进展",
+      "url": "https://www.prnewswire.com/news-releases/donald-rare-earth-and-mineral-sands-project-achieves-major-government-financing-milestone-302920145.html"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "宣布 5 亿美元按市价增发（ATM）计划，股价跌近 10%",
+      "url": "https://www.gurufocus.com/news/9123599/energy-fuels-uuuu-shares-drop-nearly-10-after-500m-atm-equity-program-announcement"
+    }
+  ],
+  "sources": [
+    [
+      "Energy Fuels 第三季度财报",
+      "https://www.nasdaq.com/press-release/energy-fuels-announces-q3-2026-results-2026-11-04"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/uuuu/"
+    ]
+  ]
+}

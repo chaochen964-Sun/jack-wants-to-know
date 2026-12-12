@@ -1,0 +1,77 @@
+{
+  "symbol": "APLD",
+  "updated": "2026-12-12",
+  "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区），长期租给 CoreWeave 和超大规模云厂商，另有为加密矿企供电托管的业务。收入来自数据中心租金和托管费，扩张主要靠举债和股权融资。",
+  "facts": [
+    [
+      "市值",
+      "约 58.5 亿美元（10月27日）"
+    ],
+    [
+      "CEO",
+      "Wes Cummins（联合创始人）"
+    ],
+    [
+      "员工",
+      "约 256 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "IT 服务 / AI 数据中心"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "约 6（波动极大）"
+    ],
+    [
+      "已签租约",
+      "累计约 410 亿美元（2026 年 11 月）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-07",
+      "text": "2027 财年第一季度：营收约 3.419 亿美元，同比增长 322%；调整后 EBITDA 6440 万美元；净亏损扩大。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-26",
+      "title": "签下最大一笔租约：与超大规模云厂商签 18 年、150 兆瓦租约，总值约 54 亿美元，同时增加融资",
+      "url": "https://www.minichart.com.sg/2026/11/26/mc-hkex-2b529f5a6c35f0ecb64057004695bbb5-applied-digital-apld-8-k-new-18-year-150-mw-lease-increased-2-5b-equity-commitment-300m-bridge-loan/"
+    },
+    {
+      "date": "2026-10-24",
+      "title": "联合创始人在股价跌至一年低点时买入约 670 万美元股票",
+      "url": "https://www.barrons.com/articles/applied-digital-stock-insider-buying-20bfc2c5"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "在芬兰取得最多 1 吉瓦电力容量，首个海外项目",
+      "url": "https://www.globenewswire.com/news-release/2026/10/06/3375266/0/en/applied-digital-secures-up-to-1-gw-of-potential-power-capacity-in-finland-marking-first-international-development-in-the-nordics.html"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "Polaris Forge 1 新增 75 兆瓦投入运营，总计 250 兆瓦",
+      "url": "https://www.globenewswire.com/news-release/2026/10/02/3373779/0/en/applied-digital-brings-an-additional-75-mw-of-ai-infrastructure-online-at-polaris-forge-1.html"
+    }
+  ],
+  "sources": [
+    [
+      "Applied Digital 第一财季业绩",
+      "https://www.globenewswire.com/news-release/2026/10/07/3376854/0/en/applied-digital-reports-fiscal-first-quarter-2027-results.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/apld/"
+    ]
+  ]
+}

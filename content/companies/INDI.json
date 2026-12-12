@@ -1,0 +1,68 @@
+{
+  "symbol": "INDI",
+  "updated": "2026-12-12",
+  "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件，包括雷达、超声波传感器、摄像头处理器和光子器件。客户主要是汽车一级供应商和车企，营收在增长但仍亏损。",
+  "facts": [
+    [
+      "市值",
+      "约 3.94 亿美元（10月27日）"
+    ],
+    [
+      "CEO",
+      "Donald McClymont（联合创始人）"
+    ],
+    [
+      "员工",
+      "约 800 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "半导体 / 汽车芯片"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "2.98"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：营收 7020 万美元，同比增长 31%；GAAP 每股亏损 0.18 美元，差于预期；第四季度营收指引中值 7700 万美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-05",
+      "title": "第三季度营收增长 31%，第四季度指引中值 7700 万美元",
+      "url": "https://stockhouse.com/news/press-releases/2026/11/05/indie-reports-third-quarter-2026-results-delivering-31-year-over-year-revenue"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "入选航天级卫星项目，进入高可靠光子器件市场",
+      "url": "https://www.businesswire.com/news/home/20261021415025/en/indie-Selected-for-Space-Qualified-Satellite-Program-Expanding-Presence-in-High-Reliability-Photonics-Markets/"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "车内监控芯片加感知软件方案获「年度座舱方案」奖",
+      "url": "https://www.businesswire.com/news/home/20261015802029/en/indies-Combined-SoC-and-Perception-Software-for-Advanced-DMSOMS-Awarded-In-Cabin-Solution-of-the-Year/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/indi/"
+    ]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "symbol": "CRNC",
+  "updated": "2026-12-12",
+  "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来，为全球大部分主要车企提供车载语音助手、语音识别、自然语言理解、语音合成和生成式 AI（Cerence xUI），装在数亿辆汽车上。收入来自按车收取的授权费和云服务订阅，客户集中在车企。",
+  "facts": [
+    [
+      "市值",
+      "约 3.85 亿美元（10月26日）"
+    ],
+    [
+      "CEO",
+      "Brian Krzanich"
+    ],
+    [
+      "员工",
+      "约 1300 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "应用软件 / 车载 AI"
+    ],
+    [
+      "预期市盈率",
+      "约 11 倍（10月26日）"
+    ],
+    [
+      "Beta",
+      "3.05"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-18",
+      "text": "2026 财年第四季度：营收 6290 万美元，低于预期；GAAP 每股收益 0.04 美元，低于预期的 0.09 美元；全年营收创纪录，因新财年展望较好，股价上涨。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-18",
+      "title": "第四财季每股收益不及预期，但新财年展望带动股价上涨",
+      "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-cerence-q4-2026-stock-jumps-on-outlook-despite-eps-miss-93CH-4989183"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "在 Frost Radar 车载 AI 助手评估中位列增长和创新双领先",
+      "url": "https://www.globenewswire.com/news-release/2026/10/19/3383501/0/en/cerence-ai-named-growth-and-innovation-index-leader-in-frost-radar-for-ai-powered-in-car-assistants.html"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "与吉利合作开发机器人人机交互技术服务",
+      "url": "https://www.globenewswire.com/news-release/2026/10/15/3381290/0/en/cerence-ai-and-geely-advance-human-machine-interaction-through-robotics-technology-services-partnership.html"
+    }
+  ],
+  "sources": [
+    [
+      "Cerence 第四财季新闻稿",
+      "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/cerenceaiq4fy26pressrele.htm"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/crnc/"
+    ]
+  ]
+}

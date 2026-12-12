@@ -1,0 +1,73 @@
+{
+  "symbol": "SERV",
+  "updated": "2026-12-12",
+  "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来，用自动驾驶小车在洛杉矶、迈阿密、芝加哥等城市为 Uber Eats 和 DoorDash 配送外卖。英伟达和 Uber 是股东。收入很小，主要来自配送服务和品牌广告，仍处于扩张车队阶段。",
+  "facts": [
+    [
+      "市值",
+      "约 2.15 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "Ali Kashani（联合创始人）"
+    ],
+    [
+      "员工",
+      "约 380 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "配送机器人"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "3.00"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：营收 284 万美元，高于预期的 165 万美元；每股亏损 0.50 美元；全年营收指引上调至 1200 万美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-02",
+      "title": "发布人行道端到端自动驾驶基础模型",
+      "url": "https://stockanalysis.com/news/pr/247748-serve-robotics-launches-shared-space-foundation-model-bringing-end-to-end-autonomy-to-sidewalks/"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "业务扩展到芝加哥南区",
+      "url": "https://stockanalysis.com/news/pr/202590-serve-robotics-expands-operations-to-chicago-s-south-side/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "推出 Physical AI 服务，向其他公司开放机器人车队技术",
+      "url": "https://stockanalysis.com/news/pr/942-serve-robotics-launches-physical-ai-services-opening-technology-behind-its-robot-fleets-to-leading-physical-ai-companies/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "公布 2026 年第三季度业绩",
+      "url": "https://stockanalysis.com/news/pr/968-serve-robotics-announces-third-quarter-2026-results/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/serv/"
+    ]
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "symbol": "GRAB",
+  "updated": "2026-12-12",
+  "about": "Grab 是东南亚最大的超级应用，总部在新加坡，在 8 个国家提供网约车、外卖（GrabFood）、生鲜和商品配送（GrabMart），以及支付、贷款和数字银行等金融服务。收入来自出行和配送抽成、广告和金融服务，2025 年起实现盈利。",
+  "facts": [
+    [
+      "市值",
+      "约 111 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "陈炳耀（Anthony Tan，联合创始人）"
+    ],
+    [
+      "员工",
+      "约 12012 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "应用软件 / 出行与配送平台"
+    ],
+    [
+      "市盈率",
+      "约 27.7 倍（滚动），预期约 19.7 倍（11月20日）"
+    ],
+    [
+      "Beta",
+      "0.83"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-02",
+      "text": "2026 年第三季度：营收 11.1 亿美元，略高于预期的 11.0 亿美元；调整后 EBITDA 2.37 亿美元（去年同期 1.36 亿美元）；上调 2026 年预测。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-09",
+      "title": "投入 7.5 亿美元在马来西亚建设 AI 设施",
+      "url": "https://www.tipranks.com/news/the-fly/grab-puts-750m-into-development-agreements-for-ai-build-in-malaysia-thefly-news"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "外卖和网约车需求强劲，上调 2026 年预测（路透）",
+      "url": "https://www.reuters.com/business/retail-consumer/grab-holdings-boosts-2026-forecasts-strong-delivery-ride-hailing-demand-2026-11-02/"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "收购 Atome 后股价跌至三年低点，高管买入股票",
+      "url": "https://www.reuters.com/legal/transactional/grab-execs-buy-back-shares-after-stock-hits-3-year-low-atome-deal-2026-09-23/"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "收购先买后付平台 Atome，加码金融服务",
+      "url": "https://www.cnbc.com/2026/09/16/grab-financial-services-atome-purchase-.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/grab/"
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "symbol": "PAYO",
+  "updated": "2026-12-12",
+  "about": "Payoneer 是跨境支付金融科技公司，为全球中小企业、跨境电商卖家和自由职业者提供多币种账户、收付款、换汇、营运资金贷款和员工薪酬管理。收入来自交易手续费和客户资金利息。2026 年 6 月支付公司 Nuvei 同意以每股 7.40 美元现金（约 27.5 亿美元）收购它，交易完成后将退市。",
+  "facts": [
+    [
+      "市值",
+      "约 24.2 亿美元（10月23日）"
+    ],
+    [
+      "CEO",
+      "John Caplan"
+    ],
+    [
+      "员工",
+      "约 2540 人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "基础设施软件 / 跨境支付"
+    ],
+    [
+      "市盈率",
+      "约 50.8 倍（滚动，10月23日）"
+    ],
+    [
+      "Beta",
+      "0.88"
+    ],
+    [
+      "收购价",
+      "每股 7.40 美元现金（Nuvei）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-08-06",
+      "text": "2026 年第二季度：营收 2.743 亿美元，高于预期的 2.71 亿美元；每股收益 0.01 美元；因收购交易撤回全年指引。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-09-30",
+      "title": "与 Etsy 的合作续签到 2029 年",
+      "url": "https://www.prnewswire.com/news-releases/payoneer-renews-partnership-with-etsy-through-2029-302892969.html"
+    },
+    {
+      "date": "2026-07-13",
+      "title": "在印度开设技术中心并扩招",
+      "url": "https://www.reuters.com/world/india/us-based-fintech-firm-payoneer-opens-tech-hub-india-boosts-hiring-2026-07-13/"
+    },
+    {
+      "date": "2026-06-15",
+      "title": "Nuvei 宣布以约 27.5 亿美元（每股 7.40 美元现金）收购 Payoneer",
+      "url": "https://www.nuvei.com/posts/nuvei-to-acquire-payoneer-for-2-75-billion-creating-a-leading-global-platform-for-local-and-cross-border-commerce"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/payo/"
+    ]
+  ]
+}

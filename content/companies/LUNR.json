@@ -1,0 +1,58 @@
+{
+  "symbol": "LUNR",
+  "updated": "2026-12-12",
+  "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面，并提供月球数据传输网络和太空基础设施服务。2026 年收购卫星制造商 Lanteris 后订单大增。收入主要来自 NASA 等政府合同。",
+  "facts": [
+    [
+      "CEO",
+      "Stephen Altemus（联合创始人）"
+    ],
+    [
+      "成立",
+      "2013 年；纳斯达克上市"
+    ],
+    [
+      "行业",
+      "航天"
+    ],
+    [
+      "在手订单",
+      "约 19 亿美元（2026 年 9 月 30 日）"
+    ],
+    [
+      "Beta",
+      "1.41"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-12",
+      "text": "2026 年第三季度：营收创纪录 2.69 亿美元，净亏损收窄至约 400 万美元，好于预期，并实现正现金流；在手订单约 19 亿美元，股价当天涨约 14%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-12",
+      "title": "第三季度营收、利润、现金流和订单均创纪录，股价大涨",
+      "url": "https://www.investing.com/news/company-news/intuitive-machines-q3-2026-slides-record-revenue-19b-backlog-93CH-5022363"
+    }
+  ],
+  "sources": [
+    [
+      "StockTitan：Intuitive Machines 第三季度",
+      "https://www.stocktitan.net/news/LUNR/intuitive-machines-reports-third-quarter-2026-financial-results-01864qyu9eav.html"
+    ],
+    [
+      "24/7 Wall St：收购 Lanteris 后订单",
+      "https://247wallst.com/cards/intuitive-machines-q3-2026-earnings-lunr-01m77w5xy18kfr25tebzx9sp6b"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/lunr/"
+    ]
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "symbol": "ASTS",
+  "updated": "2026-12-12",
+  "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。与 AT&T、Verizon、沃达丰等运营商合作，按收入分成。目前仍处于发射卫星、建设网络阶段，营收很小、持续亏损，股价对发射进度非常敏感。",
+  "facts": [
+    [
+      "CEO",
+      "Abel Avellan（创始人）"
+    ],
+    [
+      "成立",
+      "2017 年，总部得州米德兰"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "卫星通信"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "1.56"
+    ],
+    [
+      "今年以来",
+      "股价下跌约 67%（截至 12月11日，发射延误拖累）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-10",
+      "text": "2026 年第三季度：营收 4230 万美元，同比增长 187%，但低于预期；每股亏损 0.44 美元，差于预期，股价下跌。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-11",
+      "title": "发射延误拖累，股价一个月跌 28%、今年以来跌 67%",
+      "url": "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "第三季度营收和盈利双双不及预期",
+      "url": "https://www.zacks.com/stock/news/3027112/asts-q3-earnings-miss-estimates-as-higher-costs-offset-revenue-growth"
+    }
+  ],
+  "sources": [
+    [
+      "GuruFocus：AST SpaceMobile 第三季度",
+      "https://www.gurufocus.com/news/9186263/ast-spacemobile-inc-reports-q3-2026-loss-of-044-per-share-on-revenue-of-423-million-missing-estimates"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/asts/"
+    ]
+  ]
+}

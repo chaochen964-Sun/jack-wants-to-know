@@ -1,0 +1,73 @@
+{
+  "symbol": "PONY",
+  "updated": "2026-12-12",
+  "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。与丰田合作量产 Robotaxi，与 Uber 合作进军海外（包括伦敦）。2024 年在纳斯达克上市，营收快速增长但仍亏损。",
+  "facts": [
+    [
+      "市值",
+      "约 13.6 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "彭军（James Peng，联合创始人）"
+    ],
+    [
+      "员工",
+      "约 1669 人"
+    ],
+    [
+      "上市",
+      "2024 年 11 月，纳斯达克（另在港交所）"
+    ],
+    [
+      "行业",
+      "自动驾驶"
+    ],
+    [
+      "市盈率",
+      "亏损"
+    ],
+    [
+      "Beta",
+      "4.16"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-18",
+      "text": "2026 年第三季度：总营收 4460 万美元，同比增长 75.2%，其中 Robotaxi 服务收入增长 165.4%；每股亏损 0.11 美元（去年同期亏损 0.15 美元）。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-30",
+      "title": "获准在长沙开展 Robotaxi 道路测试",
+      "url": "https://stockanalysis.com/news/pr/280766-pony-ai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-china-s-changsha/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "第三季度营收增长 75%，Robotaxi 收入增长 165%",
+      "url": "https://stockanalysis.com/news/pr/4229-pony-ai-inc-reports-third-quarter-2026-financial-results-total-revenues-up-75-2-yoy-to-us-44-6-million-with-robotaxi-services-revenues-growing-by-165-4-yoy/"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "与丰田用第七代 bZ4X Robotaxi 推出全无人商业服务",
+      "url": "https://stockanalysis.com/news/pr/274278-pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "与 Uber 计划在伦敦推出 Robotaxi",
+      "url": "https://techcrunch.com/2026/10/08/uber-and-chinas-pony-ai-plan-to-launch-robotaxis-in-london/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/pony/"
+    ]
+  ]
+}
