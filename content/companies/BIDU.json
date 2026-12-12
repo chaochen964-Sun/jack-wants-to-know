@@ -1,0 +1,73 @@
+{
+  "symbol": "BIDU",
+  "updated": "2026-12-12",
+  "about": "百度（Baidu）是中国最大的搜索引擎公司，正在转型为 AI 公司：业务包括搜索和在线广告、百度智能云（AI 算力和大模型服务，文心大模型）、自动驾驶（萝卜快跑无人驾驶出租车）和视频平台爱奇艺。广告收入下滑，AI 云是主要增长点。",
+  "facts": [
+    [
+      "市值",
+      "约 204 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "李彦宏（Robin Li，创始人）"
+    ],
+    [
+      "员工",
+      "约 3.35 万人"
+    ],
+    [
+      "上市",
+      "2005 年 8 月，纳斯达克（另在港交所）"
+    ],
+    [
+      "行业",
+      "互联网内容与信息"
+    ],
+    [
+      "市盈率",
+      "约 18.8 倍（滚动，11月20日）"
+    ],
+    [
+      "Beta",
+      "0.58"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-16",
+      "text": "2026 年第三季度：营收同比下降约 1%，连续第六个季度下滑；AI 云基础设施收入同比增长 94%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-20",
+      "title": "中国结束欢聚（Joyy）反垄断案，百度被罚 7.5 万美元",
+      "url": "https://www.scmp.com/tech/big-tech/article/3375283/baidu-fined-us75000-china-wraps-joyy-antitrust-case"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "AI 云增长 94% 但股价跌至五年低点",
+      "url": "https://invezz.com/news/2026/11/17/why-is-baidu-stock-crashing-to-a-five-year-low-despite-94-ai-cloud-growth/"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "李彦宏称 AI 投资必须带来利润才能避免泡沫（路透）",
+      "url": "https://www.reuters.com/business/media-telecom/baidu-ceo-says-ai-investment-must-deliver-profits-avoid-bubble-2026-11-17/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "公布 2026 年第三季度业绩",
+      "url": "https://stockanalysis.com/filings/HKG:9888/3998642/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/bidu/"
+    ]
+  ]
+}

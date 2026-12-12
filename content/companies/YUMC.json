@@ -1,0 +1,67 @@
+{
+  "symbol": "YUMC",
+  "updated": "2026-12-12",
+  "about": "百胜中国（Yum China）是中国最大的餐饮公司，拥有肯德基和必胜客在中国大陆的独家经营权（2026 年买下必胜客中国品牌所有权），还经营塔可贝尔、Lavazza 咖啡和小肥羊。门店超过 1.6 万家，收入主要来自自营门店销售，在纽交所和港交所上市。",
+  "facts": [
+    [
+      "市值",
+      "约 154 亿美元（10月27日）"
+    ],
+    [
+      "CEO",
+      "屈翠容（Joey Wat）"
+    ],
+    [
+      "员工",
+      "约 29 万人"
+    ],
+    [
+      "上市",
+      "纽交所（另在港交所）"
+    ],
+    [
+      "行业",
+      "餐饮"
+    ],
+    [
+      "市盈率",
+      "约 16.6 倍（滚动，10月27日）"
+    ],
+    [
+      "Beta",
+      "0.06"
+    ],
+    [
+      "股息率",
+      "约 2.6%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-03",
+      "text": "2026 年第三季度：营收增长 8%，单季净新增门店创纪录 692 家，经营利润率提升；同店销售小幅下降；上调开店目标。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-03",
+      "title": "第三季度营收增 8%，净新增 692 家店创纪录",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261103cn86494/yum-china-reports-third-quarter-2026-results"
+    },
+    {
+      "date": "2026-08-07",
+      "title": "完成收购必胜客品牌在中国大陆的所有权",
+      "url": "https://www.prnewswire.com/news-releases/yum-china-completes-the-acquisition-of-ownership-of-the-pizza-hut-brand-in-mainland-china-302845959.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockTitan：百胜中国第三季度",
+      "https://www.stocktitan.net/news/YUMC/yum-china-reports-third-quarter-2026-vgrfocpgb7au.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/yumc/"
+    ]
+  ]
+}

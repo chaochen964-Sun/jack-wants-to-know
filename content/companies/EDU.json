@@ -1,0 +1,64 @@
+{
+  "symbol": "EDU",
+  "updated": "2026-12-12",
+  "about": "新东方（New Oriental）是中国最大的民办教育公司，提供出国考试培训、留学咨询、成人和大学生课程、素质教育和教材，并通过东方甄选做直播电商。2021 年「双减」后停掉义务教育学科培训，转型后业务恢复增长。财年截至每年 5 月 31 日。",
+  "facts": [
+    [
+      "市值",
+      "约 90.5 亿美元（10月23日）"
+    ],
+    [
+      "员工",
+      "约 8.1 万人"
+    ],
+    [
+      "上市",
+      "2006 年 9 月，纽交所（另在港交所）"
+    ],
+    [
+      "行业",
+      "教育培训"
+    ],
+    [
+      "市盈率",
+      "约 19.7 倍（滚动，10月23日）"
+    ],
+    [
+      "Beta",
+      "0.18"
+    ],
+    [
+      "股息率",
+      "约 2.1%（年股息 1.20 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2027 财年第一季度（截至 8 月 31 日）：营收 18.75 亿美元，同比增长 23.1%，高于预期；但美股盘前大跌超过 13%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-13",
+      "title": "召开年度股东大会",
+      "url": "https://www.prnewswire.com/news-releases/new-oriental-to-hold-annual-general-meeting-on-november-13-2026-302902285.html"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第一财季营收增长 23%，股价盘前仍大跌 13%",
+      "url": "https://finance.biggo.com/news/a1b4f69e-8774-49b1-8827-431d33ae0148"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "公布截至 8 月 31 日的第一财季业绩",
+      "url": "https://www.nasdaq.com/press-release/new-oriental-announces-results-first-fiscal-quarter-ended-august-31-2026-2026-10-28"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/edu/"
+    ]
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "symbol": "TME",
+  "updated": "2026-12-12",
+  "about": "腾讯音乐娱乐（Tencent Music）是中国最大的在线音乐平台，旗下有 QQ 音乐、酷狗音乐、酷我音乐和全民 K 歌，并于 2025 年收购音频平台喜马拉雅。收入主要来自音乐会员订阅（含超级会员 SVIP），另有社交娱乐、演出和周边。腾讯是控股股东。",
+  "facts": [
+    [
+      "市值",
+      "约 140 亿美元（10月27日）"
+    ],
+    [
+      "员工",
+      "约 5690 人"
+    ],
+    [
+      "上市",
+      "2018 年 12 月，纽交所（另在港交所）"
+    ],
+    [
+      "行业",
+      "互联网内容与信息 / 在线音乐"
+    ],
+    [
+      "市盈率",
+      "约 10 倍（滚动，10月27日）"
+    ],
+    [
+      "Beta",
+      "0.75"
+    ],
+    [
+      "股息率",
+      "约 2.8%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-17",
+      "text": "2026 年第三季度：营收 89.4 亿元人民币，同比增长 5.6%（喜马拉雅并表、演出和超级会员增长推动），低于预期，盘前股价下跌。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-17",
+      "title": "第三季度营收增长 5.6% 但不及预期",
+      "url": "https://www.musicbusinessworldwide.com/tencent-music-generated-1-33b-in-q3-up-5-6-yoy-driven-by-ximalaya-acquisition-concerts-merch-and-super-vip-growth/"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "宣布 4 亿美元股票回购计划",
+      "url": "https://www.fool.com/coverage/moneyball/2026/09/16/tencent-musics-2026-outlook-400-million-share-repurchase-program-reflects-financial-discipline/"
+    },
+    {
+      "date": "2026-09-10",
+      "title": "完成 10 亿美元票据发行",
+      "url": "https://www.prnewswire.com/news-releases/tencent-music-entertainment-group-announces-closing-of-us1-000-million-notes-offering-302875462.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockTitan：腾讯音乐第三季度",
+      "https://www.stocktitan.net/news/TME/tencent-music-entertainment-group-announces-third-quarter-2026-hmuej8w68pkt.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/tme/"
+    ]
+  ]
+}

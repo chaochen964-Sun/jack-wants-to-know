@@ -1,0 +1,68 @@
+{
+  "symbol": "PDD",
+  "updated": "2026-12-12",
+  "about": "拼多多控股（PDD Holdings）在中国经营电商平台拼多多（以低价和农产品起家），在海外经营跨境电商平台 Temu，覆盖美国、欧洲等几十个国家。收入主要来自商家的在线营销（广告）服务费和交易服务费。总部注册在爱尔兰都柏林，在纳斯达克上市。",
+  "facts": [
+    [
+      "市值",
+      "约 1195 亿美元（12月4日）"
+    ],
+    [
+      "员工",
+      "约 25474 人"
+    ],
+    [
+      "上市",
+      "2018 年 7 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "互联网零售"
+    ],
+    [
+      "市盈率",
+      "约 9 倍（滚动），预期约 6.9 倍（12月4日）"
+    ],
+    [
+      "Beta",
+      "-0.11"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-19",
+      "text": "2026 年第三季度：营收 1083 亿元人民币，同比持平，低于预期的 1155 亿元；每股收益 21.04 元，高于预期的 18.84 元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-26",
+      "title": "欧盟称 Temu 承诺修改部分商业做法",
+      "url": "https://www.reuters.com/business/retail-consumer/temu-commits-changing-some-its-commercial-practices-eu-commission-says-2026-11-26/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "第三季度营收不及预期，调整后利润超预期（路透）",
+      "url": "https://www.reuters.com/business/retail-consumer/temu-owner-pdd-misses-third-quarter-revenue-estimates-2026-11-19/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "欧盟初步认定 Temu 违反《数字服务法》",
+      "url": "https://www.tipranks.com/news/the-fly/eu-preliminarily-finds-pdds-temu-in-breach-of-dsa-thefly-news"
+    }
+  ],
+  "sources": [
+    [
+      "拼多多第三季度财报",
+      "https://stockanalysis.com/news/pr/4546-pdd-holdings-announces-third-quarter-2026-unaudited-financial-results/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/pdd/"
+    ]
+  ]
+}

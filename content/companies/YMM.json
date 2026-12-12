@@ -1,0 +1,68 @@
+{
+  "symbol": "YMM",
+  "updated": "2026-12-12",
+  "about": "满帮集团（Full Truck Alliance）是中国最大的数字货运平台，通过运满满和货车帮 App 匹配货主和卡车司机，覆盖中国大部分整车运输市场。收入来自交易佣金、会员费，以及信贷、保险经纪和 ETC 等增值服务。",
+  "facts": [
+    [
+      "市值",
+      "约 86.6 亿美元（10月26日）"
+    ],
+    [
+      "员工",
+      "约 8251 人"
+    ],
+    [
+      "上市",
+      "2021 年 6 月，纽交所"
+    ],
+    [
+      "行业",
+      "应用软件 / 数字货运"
+    ],
+    [
+      "市盈率",
+      "约 14 倍（滚动，10月26日）"
+    ],
+    [
+      "Beta",
+      "0.21"
+    ],
+    [
+      "股息率",
+      "约 4.0%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-19",
+      "text": "2026 年第三季度：业绩好于预期，净利润增长约 49%（税费下降）；批准约 8750 万美元现金分红，约 1 月 21 日派发。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-19",
+      "title": "第三季度利润增长 49%，超出预期，股价上涨",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-full-truck-alliance-tops-q3-2026-estimates-shares-rise-93CH-5038494"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "公布 2026 年第三季度未经审计业绩",
+      "url": "https://www.prnewswire.com/news-releases/full-truck-alliance-co-ltd-announces-third-quarter-2026-unaudited-financial-results-302945142.html"
+    },
+    {
+      "date": "2026-08-19",
+      "title": "第二季度营收 33.8 亿元，超出预期",
+      "url": "https://www.prnewswire.com/news-releases/full-truck-alliance-co-ltd-announces-second-quarter-2026-unaudited-financial-results-302855087.html"
+    }
+  ],
+  "sources": [
+    [
+      "Securities.io：满帮第三季度",
+      "https://www.securities.io/full-truck-alliance-q3-profit-rises-49-as-tax-costs-fall/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ymm/"
+    ]
+  ]
+}

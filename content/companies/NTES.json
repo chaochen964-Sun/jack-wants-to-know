@@ -1,0 +1,68 @@
+{
+  "symbol": "NTES",
+  "updated": "2026-12-12",
+  "about": "网易（NetEase）是中国第二大游戏公司，自研和运营《梦幻西游》《蛋仔派对》《永劫无间》《燕云十六声》等手游和端游，并代理海外游戏。另有网易云音乐、有道教育和电商等创新业务。游戏收入占大部分，现金充裕、长期派息。",
+  "facts": [
+    [
+      "市值",
+      "约 701 亿美元（10月27日）"
+    ],
+    [
+      "CEO",
+      "丁磊（William Ding，创始人）"
+    ],
+    [
+      "员工",
+      "约 25382 人"
+    ],
+    [
+      "上市",
+      "2000 年 6 月，纳斯达克（另在港交所）"
+    ],
+    [
+      "行业",
+      "电子游戏与多媒体"
+    ],
+    [
+      "市盈率",
+      "约 15.4 倍（滚动，10月27日）"
+    ],
+    [
+      "Beta",
+      "0.77"
+    ],
+    [
+      "股息率",
+      "约 2.6%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-19",
+      "text": "2026 年第三季度：营收 279 亿元人民币，同比下降 1.8%，低于预期；游戏收入两年来首次下滑；净利润 84 亿元，利润率提升。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-19",
+      "title": "第三季度营收下降 1.8%，游戏收入两年来首次下滑，股价下跌",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/netease-reports-1-8-decline-152327325.html"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "公布 2026 年第三季度未经审计业绩",
+      "url": "https://www.prnewswire.com/news-releases/netease-announces-third-quarter-2026-unaudited-financial-results-302945011.html"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "网易云音乐与 gamma 签订多年战略合作",
+      "url": "https://www.tipranks.com/news/the-fly/netease-cloud-music-gamma-announce-new-multi-year-partnership-thefly-news"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ntes/"
+    ]
+  ]
+}

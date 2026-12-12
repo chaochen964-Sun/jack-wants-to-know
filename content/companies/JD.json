@@ -1,0 +1,72 @@
+{
+  "symbol": "JD",
+  "updated": "2026-12-12",
+  "about": "京东（JD.com）是中国最大的自营电商和零售科技公司之一，业务分为京东零售（家电、电子产品、日用品、超市）、京东物流和新业务（外卖、海外等）。以自建物流和正品自营著称，收入主要来自商品销售和平台服务费。2026 年完成要约收购德国电子零售商 Ceconomy（MediaMarkt 母公司），进军欧洲。",
+  "facts": [
+    [
+      "市值",
+      "约 375 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "许冉（Sandy Xu）"
+    ],
+    [
+      "员工",
+      "约 90 万人（含物流）"
+    ],
+    [
+      "上市",
+      "2014 年 5 月，纳斯达克（另在港交所）"
+    ],
+    [
+      "行业",
+      "互联网零售"
+    ],
+    [
+      "市盈率",
+      "约 19 倍（滚动），预期约 7.7 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "0.30"
+    ],
+    [
+      "股息率",
+      "约 3.6%（年股息 1 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-17",
+      "text": "2026 年第三季度：营收同比增长 3.5%，恢复增长并好于预期；非美国通用会计准则利润增长 43.7%，零售毛利率创纪录 20.1%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-17",
+      "title": "第三季度营收恢复增长 3.5%，非 GAAP 利润增 43.7%",
+      "url": "https://www.globenewswire.com/news-release/2026/11/17/3404344/0/en/jd-com-announces-third-quarter-2026-results.html"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "完成对德国 Ceconomy 的自愿公开收购要约",
+      "url": "https://www.globenewswire.com/news-release/2026/11/12/3401429/0/en/jd-com-completes-voluntary-public-takeover-offer-of-ceconomy.html"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "京东借 Ceconomy 交易争当欧洲线上电子零售龙头（路透）",
+      "url": "https://www.reuters.com/business/retail-consumer/jdcom-seeks-lead-europes-online-electronics-retail-with-ceconomy-deal-2026-11-12/"
+    }
+  ],
+  "sources": [
+    [
+      "BigGo：京东第三季度业绩会",
+      "https://finance.biggo.com/news/US_JD_2026-11-17"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/jd/"
+    ]
+  ]
+}

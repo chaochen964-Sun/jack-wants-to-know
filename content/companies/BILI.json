@@ -1,0 +1,67 @@
+{
+  "symbol": "BILI",
+  "updated": "2026-12-12",
+  "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。收入来自增值服务（大会员、直播打赏）、广告、手游和电商，日活用户超过 1.2 亿。",
+  "facts": [
+    [
+      "市值",
+      "约 55.8 亿美元（10月26日）"
+    ],
+    [
+      "CEO",
+      "陈睿（董事长兼 CEO）"
+    ],
+    [
+      "员工",
+      "约 8287 人"
+    ],
+    [
+      "上市",
+      "2018 年 3 月，纳斯达克（另在港交所）"
+    ],
+    [
+      "行业",
+      "互联网内容与信息"
+    ],
+    [
+      "市盈率",
+      "约 26 倍（滚动，10月26日）"
+    ],
+    [
+      "Beta",
+      "0.65"
+    ],
+    [
+      "日活用户",
+      "1.235 亿（2026 年第三季度）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-24",
+      "text": "2026 年第三季度：营收 83.2 亿元人民币，同比增长 8%；广告收入增长 20%；净利润 5.041 亿元；日活用户 1.235 亿，用户使用时长增长 14%。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-24",
+      "title": "第三季度营收增长 8%，广告收入增长 20%",
+      "url": "https://www.globenewswire.com/news-release/2026/11/24/3409058/0/en/bilibili-inc-announces-third-quarter-2026-financial-results.html"
+    },
+    {
+      "date": "2026-09-09",
+      "title": "完成 5 亿美元可转债发行，同时配售股票并回购",
+      "url": "https://www.globenewswire.com/news-release/2026/09/09/3358511/0/en/bilibili-inc-announces-completion-of-us-500-million-marketed-convertible-senior-notes-offering-concurrent-equity-placement-and-concurrent-delta-repurchase.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockTitan：B 站第三季度",
+      "https://www.stocktitan.net/news/BILI/bilibili-inc-announces-third-quarter-2026-financial-53kmgjtksgii.html"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/bili/"
+    ]
+  ]
+}
