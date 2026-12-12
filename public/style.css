@@ -1246,9 +1246,18 @@ dialog::backdrop {
 }
 .clockbar .clk small,
 .clockbar .mkt small {
-  opacity: 0.8;
   margin-right: 5px;
   font-size: 14px;
+}
+/* 「布里斯班」「美东」标签：深底上用亮金色，看得清 */
+.clockbar .clk small {
+  color: #ffd27a;
+  font-weight: 700;
+  opacity: 1;
+}
+.clockbar .mkt small {
+  color: #f3eee6;
+  opacity: 0.9;
 }
 .clockbar .clk b {
   font-weight: 700;

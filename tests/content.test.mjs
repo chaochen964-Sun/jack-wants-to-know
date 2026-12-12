@@ -74,6 +74,14 @@ test("每日涨跌榜：校验格式，渲染涨跌两栏、公司介绍和 AI �
   const evil = { note: "", boards: [{ ...data.movers.boards[0], gainers: [{ ...data.movers.boards[0].gainers[0], name: "<img src=x>" }], losers: [] }] };
   assert.doesNotMatch(m.moversHtml(evil, esc), /<img/);
   assert.ok(m.pages.some(([id]) => id === "movers"));
+  // 顶部跳转按钮：市场总览 + 每个榜，锚点带交易日，和榜的 id 对得上。
+  const day = { session: "2026-12-11", movers: data.movers };
+  const nav = m.jumpNav(day, esc);
+  assert.match(nav, /data-jump="day-2026-12-11"/);
+  for (const b of data.movers.boards) {
+    assert.ok(nav.includes('data-jump="' + m.boardAnchor("2026-12-11", b.id) + '"'));
+    assert.ok(m.moversHtml(data.movers, esc, "", "2026-12-11").includes('id="' + m.boardAnchor("2026-12-11", b.id) + '"'));
+  }
 });
 
 test("往日记录：当前总览和涨跌榜必须存进 history，旧日子保留并可切换", async () => {
