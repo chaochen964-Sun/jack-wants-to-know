@@ -1,0 +1,73 @@
+{
+  "symbol": "TMUS",
+  "updated": "2026-12-12",
+  "about": "T-Mobile 美国是美国第二大无线运营商，为个人和企业提供手机通话、短信和 5G 数据服务（后付费、预付费 Metro 和批发），并销售手机、提供分期付款和保险，近年扩展家庭宽带和光纤。收入主要来自月费套餐，5G 网络覆盖领先。大股东是德国电信。",
+  "facts": [
+    [
+      "市值",
+      "约 1716 亿美元（11月6日）"
+    ],
+    [
+      "CEO",
+      "Srini Gopalan"
+    ],
+    [
+      "员工",
+      "约 7.5 万人"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "电信服务"
+    ],
+    [
+      "市盈率",
+      "约 15.7 倍（滚动），预期约 11.8 倍（11月6日）"
+    ],
+    [
+      "Beta",
+      "0.38"
+    ],
+    [
+      "股息率",
+      "约 2.9%（年股息 4.68 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2026 年第三季度：后付费账户净增 27.4 万，每账户收入增长超过 4%，上调全年 EBITDA 和调整后自由现金流指引。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-03",
+      "title": "Amdocs 宣布与 T-Mobile 发生软件服务纠纷",
+      "url": "https://www.tipranks.com/news/the-fly/amdocs-announces-software-services-dispute-with-t-mobile-thefly-news"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "SpaceX 据报有意收购 Boost Mobile，进军美国移动市场",
+      "url": "https://techcrunch.com/2026/11/02/spacex-reportedly-wants-to-buy-boost-mobile-to-compete-with-att-t-mobile-and-verizon/"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "T-Mobile 光纤推出 5G 比特套餐并保价 10 年",
+      "url": "https://www.businesswire.com/news/home/20261030974904/en/T-Mobile-Fiber-Unveils-Its-Fastest-Plan-Yet-%E2%80%94-5-Gig-with-a-10-year-Price-Guarantee/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "第三季度业绩会：上调全年指引",
+      "url": "https://stockanalysis.com/stocks/tmus/transcripts/713930-q3-2026/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/tmus/"
+    ]
+  ]
+}

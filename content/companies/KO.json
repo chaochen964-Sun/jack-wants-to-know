@@ -1,0 +1,63 @@
+{
+  "symbol": "KO",
+  "updated": "2026-12-12",
+  "about": "可口可乐（Coca-Cola）是全球最大的非酒精饮料公司，品牌包括可口可乐、雪碧、芬达、美汁源、Smartwater、Costa 咖啡等。它主要向全球装瓶商出售浓缩液和糖浆，由装瓶商生产和分销，因此利润率高、资本开支轻。产品销往 200 多个国家，是典型的防御型消费股和长期派息股。",
+  "facts": [
+    [
+      "市值",
+      "约 4118 亿美元（12月4日）"
+    ],
+    [
+      "员工",
+      "约 6.59 万人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "非酒精饮料"
+    ],
+    [
+      "市盈率",
+      "约 28.2 倍（滚动，12月4日）"
+    ],
+    [
+      "Beta",
+      "0.26"
+    ],
+    [
+      "股息率",
+      "约 2.2%（年股息 2.12 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-02",
+      "title": "赢得院线 Regal 的全球饮料合约，百事失去这一客户",
+      "url": "https://www.reuters.com/business/media-telecom/coca-cola-wins-deal-with-cinema-owner-regal-pepsico-setback-2026-12-02/"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "完成向 Coca-Cola HBC 出售非洲装瓶公司 75% 控股权",
+      "url": "https://stockanalysis.com/news/pr/295073-the-coca-cola-company-and-gutsche-family-investments-close-on-sale-of-controlling-interest-in-coca-cola-beverages-africa-to-coca-cola-hbc-ag/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "任命 David Elkins 为下任 CFO，2027 年 4 月接替 John Murphy",
+      "url": "https://www.reuters.com/business/coca-cola-names-david-elkins-next-cfo-2026-11-23/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "欧盟调查一家可口可乐装瓶商涉嫌滥用市场支配地位",
+      "url": "https://www.wsj.com/world/europe/eu-probes-coca-cola-bottler-citing-antitrust-concerns-7717c957"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ko/"
+    ]
+  ]
+}

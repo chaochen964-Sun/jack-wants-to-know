@@ -1,0 +1,68 @@
+{
+  "symbol": "BKNG",
+  "updated": "2026-12-12",
+  "about": "Booking Holdings 是全球最大的在线旅游公司，旗下有 Booking.com、Priceline、Agoda、KAYAK 和 OpenTable。主要提供酒店和民宿预订，也做机票、租车、度假套餐和餐厅预订。收入主要来自酒店等住宿预订的佣金和商户模式收入，以及广告，欧洲是最大市场。",
+  "facts": [
+    [
+      "市值",
+      "约 1170 亿美元（11月3日）"
+    ],
+    [
+      "CEO",
+      "Glenn Fogel"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "在线旅游"
+    ],
+    [
+      "市盈率",
+      "约 17.2 倍（滚动，11月3日）"
+    ],
+    [
+      "Beta",
+      "1.40"
+    ],
+    [
+      "股息",
+      "季度股息每股 0.42 美元（12月11日除息）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-03",
+      "text": "2026 年第三季度：季末国际旅行需求转弱，公司把 2026 年调整后 EBITDA 增长指引调整为「高个位数」。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-09",
+      "title": "宣布季度股息每股 0.42 美元，12月31日发放",
+      "url": "https://www.marketbeat.com/instant-alerts/dividend-booking-holdings-inc-nasdaq-bkng-to-issue-quarterly-dividend-of-042-2026-12-09/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "在纳斯达克伦敦大会上表示中长期增长计划不变",
+      "url": "https://www.investing.com/news/transcripts/booking-holdings-at-nasdaq-london-conference-growth-plan-stays-intact-93CH-5073397"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "第三季度后期国际旅行需求走软，下调全年 EBITDA 增长预期",
+      "url": "https://www.gurufocus.com/news/9167101/booking-holdings-bkng-lowers-2026-ebitda-outlook-amid-mixed-travel-demand"
+    }
+  ],
+  "sources": [
+    [
+      "GuruFocus：Booking 第三季度",
+      "https://www.gurufocus.com/news/9167101/booking-holdings-bkng-lowers-2026-ebitda-outlook-amid-mixed-travel-demand"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/bkng/"
+    ]
+  ]
+}

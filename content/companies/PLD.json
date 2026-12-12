@@ -1,0 +1,68 @@
+{
+  "symbol": "PLD",
+  "updated": "2026-12-12",
+  "about": "普洛斯（Prologis）是全球最大的物流地产信托（REIT），在近 20 个国家拥有和开发仓库、配送中心等物流设施，租户包括亚马逊等电商、零售商和第三方物流公司。收入主要来自租金，并在扩展数据中心和屋顶太阳能等清洁能源业务。",
+  "facts": [
+    [
+      "市值",
+      "约 1231 亿美元（11月6日）"
+    ],
+    [
+      "CEO",
+      "Dan Letter"
+    ],
+    [
+      "员工",
+      "约 2802 人"
+    ],
+    [
+      "上市",
+      "1994 年 3 月，纽交所"
+    ],
+    [
+      "行业",
+      "工业 / 物流地产 REIT"
+    ],
+    [
+      "市盈率",
+      "约 28 倍（滚动，11月6日）"
+    ],
+    [
+      "Beta",
+      "1.30"
+    ],
+    [
+      "股息率",
+      "约 3.4%（年股息 4.28 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-15",
+      "text": "2026 年第三季度：核心 FFO 每股 1.60 美元，高于预期的 1.58 美元；营收 23.9 亿美元，高于预期的 22.1 亿美元；全年核心 FFO 指引收窄为 6.25–6.29 美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-10-28",
+      "title": "与 Gaming and Leisure Properties 成立芝加哥 Joliet 赌场项目合资公司",
+      "url": "https://www.tipranks.com/news/the-fly/gaming-and-leisure-properties-enters-hollywood-casino-joliet-jv-with-prologis-thefly-news"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "公布 2026 年第三季度业绩",
+      "url": "https://www.prnewswire.com/news-releases/prologis-reports-third-quarter-2026-results-302909334.html"
+    },
+    {
+      "date": "2026-09-02",
+      "title": "宣布季度股息",
+      "url": "https://www.prnewswire.com/news-releases/prologis-declares-quarterly-dividend-302868158.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/pld/"
+    ]
+  ]
+}

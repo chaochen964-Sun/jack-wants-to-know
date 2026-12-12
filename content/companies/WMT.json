@@ -1,0 +1,73 @@
+{
+  "symbol": "WMT",
+  "updated": "2026-12-12",
+  "about": "沃尔玛（Walmart）是全球营收最大的零售商，经营沃尔玛超市、山姆会员店和电商平台，业务分为沃尔玛美国、国际（墨西哥、加拿大、印度 Flipkart 等）和山姆会员店三块。收入以食品杂货为主，近年电商、广告和 Walmart+ 会员增长很快。2026 年 2 月起由 John Furner 接任 CEO。",
+  "facts": [
+    [
+      "市值",
+      "约 1.02 万亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "John Furner"
+    ],
+    [
+      "员工",
+      "约 210 万人"
+    ],
+    [
+      "上市",
+      "纳斯达克（2025 年从纽交所转板）"
+    ],
+    [
+      "行业",
+      "折扣零售"
+    ],
+    [
+      "市盈率",
+      "约 48.9 倍（滚动，11月20日）"
+    ],
+    [
+      "Beta",
+      "0.53"
+    ],
+    [
+      "股息率",
+      "约 0.8%（年股息 0.99 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-19",
+      "text": "2027 财年第三季度：每股收益小幅超预期，并上调全年销售预测；公司称燃油成本今年增加约 20 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-19",
+      "title": "上调全年销售预测，但警告高油价威胁低价目标",
+      "url": "https://nypost.com/2026/11/19/business/walmart-warns-of-fuel-cost-pressure-lifts-sales-forecast-ahead-of-holidays/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "科技系统故障后美国消费者到沃尔玛囤货",
+      "url": "https://www.reuters.com/business/finance/walmart-says-us-shoppers-stocked-up-after-tech-outages-2026-11-19/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Walmart+ 会员增长，并推进 AI 购物代理",
+      "url": "https://www.pymnts.com/earnings/2026/walmart-pairs-membership-growth-with-an-ai-agent-push/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "扩大线上点餐网络，开始配送快餐",
+      "url": "https://www.marketwatch.com/story/why-walmart-is-making-a-bigger-bet-on-fast-food-delivery-27263735"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/wmt/"
+    ]
+  ]
+}

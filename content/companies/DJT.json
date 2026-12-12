@@ -1,0 +1,73 @@
+{
+  "symbol": "DJT",
+  "updated": "2026-12-12",
+  "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 Truth.Fi，并把大量资金投入比特币等数字资产（比特币储备策略）。公司广告收入很小，利润主要受比特币等投资损益影响。2026 年宣布与核聚变公司 TAE Technologies 合并。股价波动大，常随政治新闻变动。",
+  "facts": [
+    [
+      "市值",
+      "约 11 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "德温·努内斯（Devin Nunes）"
+    ],
+    [
+      "员工",
+      "约 31 人"
+    ],
+    [
+      "成立",
+      "2021 年；纳斯达克上市"
+    ],
+    [
+      "行业",
+      "互联网内容与信息"
+    ],
+    [
+      "市盈率",
+      "无意义（营收很小）"
+    ],
+    [
+      "Beta",
+      "1.31"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-09",
+      "text": "2026 年第三季度：营收约 300 万美元，是去年同期三倍多；净利润 4.097 亿美元，主要来自比特币相关收益。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-17",
+      "title": "回购 1 亿美元未偿还可转债",
+      "url": "https://stockanalysis.com/news/pr/4075-trump-media-repurchases-100-million-in-outstanding-convertible-notes/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "第三季度营收增长两倍多，比特币收益带来大额净利润（路透）",
+      "url": "https://www.reuters.com/business/trump-medias-revenue-more-than-triples-third-quarter-2026-11-09/"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "与 TAE Technologies 提交合并案修订版 S-4 注册文件",
+      "url": "https://stockanalysis.com/news/pr/28491-trump-media-and-technology-group-and-tae-technologies-file-amended-form-s-4-registration-statement-for-proposed-merger/"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "彭博和两家交易公司同意付费以更快获取总统在 Truth Social 上的帖子（路透）",
+      "url": "https://www.reuters.com/business/finance/bloomberg-two-trading-firms-agree-pay-trumps-truth-social-faster-access-2026-10-29/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/djt/"
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "symbol": "JNJ",
+  "updated": "2026-12-12",
+  "about": "强生（Johnson & Johnson）是全球最大的医疗健康公司之一。2023 年剥离消费品业务（Kenvue）后，只剩两大板块：创新药（肿瘤、免疫、神经科学、心血管等，如 Darzalex、Stelara、Tremfya、Rybrevant）和医疗器械（骨科、手术、心脏介入、眼科）。收入来自全球药品和器械销售，是连续 60 多年加息的派息股。",
+  "facts": [
+    [
+      "市值",
+      "约 6879 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "华金·杜阿托（Joaquin Duato）"
+    ],
+    [
+      "员工",
+      "约 13.8 万人"
+    ],
+    [
+      "上市",
+      "纽交所"
+    ],
+    [
+      "行业",
+      "制药与医疗器械"
+    ],
+    [
+      "市盈率",
+      "约 43 倍（滚动），预期约 25.7 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "0.20"
+    ],
+    [
+      "股息率",
+      "约 1.9%（年股息 5.36 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-08",
+      "title": "举办企业业务回顾投资者活动",
+      "url": "https://www.businesswire.com/news/home/20261026863108/en/Johnson-Johnson-to-Host-Enterprise-Business-Review/"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Caplyta 治疗双相躁狂第二个三期试验成功，计划向美国申报",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-eyes-us-nod-caplyta-bipolar-mania-after-second-trial-win-2026-11-10/"
+    },
+    {
+      "date": "2026-11-07",
+      "title": "口服药 ICOTYDE 治疗银屑病关节炎三期试验达标",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/jjs-once-daily-pill-eases-psoriatic-arthritis-symptoms-late-stage-trial-2026-11-07/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "RYBREVANT FASPRO 获 FDA 加速批准用于晚期头颈癌",
+      "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-us-fda-approval-of-rybrevant-faspro-amivantamab-and-hyaluronidase-lpuj-as-first-and-only-dual-targeted-therapy-for-advanced-head-and-neck-cancer-302931583.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/jnj/"
+    ]
+  ]
+}

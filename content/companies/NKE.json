@@ -1,0 +1,74 @@
+{
+  "symbol": "NKE",
+  "updated": "2026-12-12",
+  "about": "耐克（Nike）是全球最大的运动鞋服公司，旗下有 Nike、Jordan 和 Converse 品牌，设计并销售运动鞋、服装和装备。通过批发给零售商和自营门店、官网及 App 直销，北美、欧洲和大中华区是主要市场。近两年销售下滑，正在推进扭转计划。",
+  "facts": [
+    [
+      "市值",
+      "约 489 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "Elliott Hill"
+    ],
+    [
+      "员工",
+      "约 7.3 万人"
+    ],
+    [
+      "上市",
+      "1980 年 12 月，纽交所"
+    ],
+    [
+      "行业",
+      "鞋类与配饰"
+    ],
+    [
+      "市盈率",
+      "约 15.8 倍（滚动），预期约 26.7 倍（11月20日）"
+    ],
+    [
+      "Beta",
+      "1.03"
+    ],
+    [
+      "股息率",
+      "约 5.0%（季度股息 0.41 美元）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2026-12-17",
+      "confirmed": true,
+      "text": "2027 财年第二季度财报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-20",
+      "title": "公布 12月17日发布第二财季业绩",
+      "url": "https://www.businesswire.com/news/home/20261120806497/en/NIKE-Inc.-Announces-Second-Quarter-Fiscal-2027-Earnings-and-Conference-Call/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "宣布季度股息每股 0.41 美元",
+      "url": "https://www.businesswire.com/news/home/20261119244321/en/NIKE-Inc.-Declares-0.41-Quarterly-Dividend/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "计划一半中国市场产品在本地设计，扭转销售下滑",
+      "url": "https://www.reuters.com/business/retail-consumer/nike-aims-design-half-its-china-sportswear-products-locally-2026-11-18/"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "公布「Full Stride Ahead」计划，目标到 2031 财年新增约 50 亿美元营收",
+      "url": "https://invezz.com/news/2026/11/17/nike-outlines-5b-growth-plan-as-turnaround-faces-challenges-in-china-and-sportswear/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/nke/"
+    ]
+  ]
+}

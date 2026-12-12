@@ -1,0 +1,72 @@
+{
+  "symbol": "UNH",
+  "updated": "2026-12-12",
+  "about": "联合健康（UnitedHealth Group）是美国最大的医疗保险和医疗服务公司。UnitedHealthcare 提供商业保险、联邦医保优势计划（Medicare Advantage）和医疗补助；Optum 提供诊所和医疗服务（Optum Health）、医疗数据与技术（Optum Insight）和药品福利管理（Optum Rx）。收入主要来自保费和医疗服务费，受政府医保政策影响大。",
+  "facts": [
+    [
+      "市值",
+      "约 3245 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "斯蒂芬·赫姆斯利（Stephen Hemsley）"
+    ],
+    [
+      "员工",
+      "约 39 万人"
+    ],
+    [
+      "上市",
+      "1984 年 10 月，纽交所"
+    ],
+    [
+      "行业",
+      "医疗保险"
+    ],
+    [
+      "市盈率",
+      "约 20.7 倍（滚动），预期约 16 倍（12月4日）"
+    ],
+    [
+      "Beta",
+      "0.56"
+    ],
+    [
+      "股息率",
+      "约 2.6%（季度股息 2.32 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-23",
+      "title": "政府提议更严格的联邦医保优势计划评级，联合健康、Humana、CVS 下跌",
+      "url": "https://stockanalysis.com/news/unitedhealth-humana-cvs-medicare-advantage-exposure/"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "起诉美国政府后股价上涨",
+      "url": "https://www.tipranks.com/news/unitedhealth-stock-unh-rises-after-the-healthcare-company-filed-a-lawsuit-against-the-u-s-government"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "CMS 提议扩大医保优势计划审计，联合健康单日跌 10%",
+      "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Madeline Bell 加入董事会",
+      "url": "https://stockanalysis.com/news/pr/292673-madeline-bell-joins-unitedhealth-group-board-of-directors/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "宣布季度股息每股 2.32 美元",
+      "url": "https://stockanalysis.com/news/pr/291987-unitedhealth-group-board-authorizes-payment-of-quarterly-dividend/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/unh/"
+    ]
+  ]
+}
