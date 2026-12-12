@@ -2,6 +2,727 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "oracle-q2-preview-2026-12-13",
+    "time": "2026-12-13T02:03:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ORCL"
+    ],
+    "title": "甲骨文周一盘后发财报：预期营收约 213–218 亿美元，股价今年已跌约 51%，信用违约掉期创纪录",
+    "summary": "甲骨文将在美东 12 月 14 日周一盘后公布 2027 财年第二季度业绩，市场预期营收约 213 亿–218 亿美元、同比增三成多，每股盈利约 1.89–1.93 美元。公司上季剩余履约义务（RPO）达创纪录的 6640 亿美元，但约一半据报依赖 OpenAI，上季自由现金流为负 50 亿美元。股价 12 月 10 日收 96.76 美元，今年已跌约 50.7%；5 年期信用违约掉期（CDS）上周升到创纪录的约 385 个基点。这份财报被视为检验「AI 基础设施能否赚回钱」的关键一战，期权市场预计财报后上下波动约 14%。",
+    "sources": [
+      [
+        "The Bay Area Brief",
+        "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+      ],
+      [
+        "CMC Markets 下周前瞻",
+        "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+      ],
+      [
+        "Yahoo Finance / GuruFocus",
+        "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html"
+      ]
+    ],
+    "body": [
+      [
+        "看什么",
+        "市场预期第二财季营收约 213 亿美元（CMC 引分析师）到 217.5 亿美元（GuruFocus），每股盈利 1.89–1.93 美元，资本开支约 215 亿美元、同比增约 79%。公司此前指引本季营收增长 30%–34%，全年营收至少 900 亿美元。",
+        [
+          [
+            "CMC Markets 下周前瞻",
+            "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+          ],
+          [
+            "Yahoo Finance / GuruFocus",
+            "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html"
+          ],
+          [
+            "The Bay Area Brief",
+            "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+          ]
+        ]
+      ],
+      [
+        "压力在哪",
+        "上季 RPO 6640 亿美元，其中约一半据报来自 OpenAI；过去十二个月资本开支约 757 亿美元，上季自由现金流为负 50 亿美元。标普给甲骨文的评级是 BBB-，只比垃圾级高一档，2036 年到期债券收益率一度到 8.91%，5 年期 CDS 收在约 384.87 个基点的纪录高位。",
+        [
+          [
+            "The Bay Area Brief",
+            "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+          ],
+          [
+            "Yahoo Finance / GuruFocus",
+            "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html"
+          ]
+        ]
+      ],
+      [
+        "股价",
+        "甲骨文 12 月 10 日收 96.76 美元，今年已跌约 50.7%，是 2023 年以来首次跌破 100 美元。CMC 称期权隐含的财报后波动约 14%。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "The Bay Area Brief",
+            "https://thebayareabrief.com/articles/oracle-earnings-preview-fiscal-q2-2027-dec-14-stock-down-50-percent-capex-664-billion-backlog-openai"
+          ],
+          [
+            "CMC Markets 下周前瞻",
+            "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "micron-q1-preview-2026-12-13",
+    "time": "2026-12-12T21:44:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SNDK",
+      "SKHY"
+    ],
+    "title": "美光周四盘后发财报：华尔街预期营收约 618 亿美元、同比增约 355%，每股盈利约 38.27 美元",
+    "summary": "美光将在 12 月 17 日周四盘后公布 2027 财年第一季度业绩，分析师预期营收约 618.1 亿美元、同比增逾 355%，每股盈利 38.27 美元（去年同期 4.78 美元）。公司自己的指引是营收 615 亿美元上下 15 亿美元、调整后毛利率约 86.25%，管理层称这是 2027 财年的毛利率底线。上季营收 542.3 亿美元、同比增 379%。在存储股本周大起大落之后，这份财报是判断 AI 存储景气能否延续的关键。",
+    "sources": [
+      [
+        "Benzinga",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64037162/micron-earnings-preview-street-expects-61-8-billion-revenue-up-355"
+      ],
+      [
+        "Opening Bell Daily 下周财报",
+        "https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026"
+      ]
+    ],
+    "body": [
+      [
+        "预期与指引",
+        "分析师预期营收约 618.1 亿美元、每股盈利 38.27 美元，略高于公司给出的 615 亿美元（±15 亿美元）和非 GAAP 每股盈利 38.15 美元的指引。调整后毛利率指引约 86.25%，低于上季的 87%，本季约 10 亿美元的激励薪酬和投产费用拖累毛利率。",
+        [
+          [
+            "Benzinga",
+            "https://www.benzinga.com/trading-ideas/movers/26/12/64037162/micron-earnings-preview-street-expects-61-8-billion-revenue-up-355"
+          ]
+        ]
+      ],
+      [
+        "底气",
+        "截至 9 月底，客户已锁定 2027 财年计划出货量的 75% 以上；2026 财年末现金及投资约 734.8 亿美元，债务约 52 亿美元。",
+        [
+          [
+            "Benzinga",
+            "https://www.benzinga.com/trading-ideas/movers/26/12/64037162/micron-earnings-preview-street-expects-61-8-billion-revenue-up-355"
+          ]
+        ]
+      ],
+      [
+        "同周财报",
+        "同一周还有：周一甲骨文、周二 HEICO，周四埃森哲（盘前）、Cintas、耐克（盘后），周五嘉年华邮轮和 Darden。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Opening Bell Daily 下周财报",
+            "https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "openai-gpt-6-3-astra-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "ai",
+    "tickers": [
+      "MSFT"
+    ],
+    "title": "OpenAI 发布 GPT-6.3 Astra：新增可连续工作数小时的「持久模式」，API 价格不变",
+    "summary": "OpenAI 美东 12 月 11 日推出 GPT-6.3 Astra，开始在 ChatGPT 和 Codex 中上线，新增原生音频和视频理解，以及能在一个任务上连续工作数小时甚至更久的「持久模式」。官方公布的智能体编程测试 Terminal-Bench 4.1 得分 67.3%，略高于 Claude Opus 5.5 和 Fable 5.2 的 65.8%。API 价格维持每百万输入 token 8 美元、输出 40 美元，与 GPT-6.2 Astra 相同。前沿模型竞争仍在加速，也继续推高对算力的需求。",
+    "sources": [
+      [
+        "OpenAI",
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      [
+        "AI Daily Digest 12-12",
+        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
+      ]
+    ]
+  },
+  {
+    "id": "anthropic-pretraining-delay-2026-12-13",
+    "time": "2026-12-11",
+    "sector": "ai",
+    "tickers": [
+      "ANT"
+    ],
+    "title": "Anthropic 把下一代前沿模型的预训练推迟到 1 月，「自动化 AI 研发」风险上调为「不确定」",
+    "summary": "Anthropic 12 月 10 日更新风险报告：对齐风险从「很低」上调为「低」，自动化 AI 研发风险从「低」改为「不确定」，理由之一是目前没有任何前沿开发者的安全防护足以阻止最顶级的攻击者窃取模型权重。公司把原本预计 11 月开始的下一代前沿模型预训练推迟到 1 月，并表示安全和对齐进展不够时还会再推迟；小规模实验和现有模型的后训练不受影响。这意味着 Anthropic 的新模型节奏可能放慢，也是 AI 行业少见的主动「踩刹车」。",
+    "sources": [
+      [
+        "Anthropic",
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      [
+        "AI Daily Digest 12-12",
+        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-12-2026-gpt-63-astra-ships-anthropic-slows-the-frontier-nvidia-keeps-5he6"
+      ]
+    ]
+  },
+  {
+    "id": "central-banks-super-thursday-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "world",
+    "tickers": [],
+    "title": "本周央行密集加息周：欧洲央行、英国央行周四决议，日本央行料把利率升到 1.5%",
+    "summary": "在美联储 12 月 9 日加息后，本周轮到欧洲、英国和日本：欧洲央行 12 月 17 日决议，市场预期今年第三次加息；英国央行同日决议，货币市场计入近九成的加息 25 个基点概率，英国 11 月通胀预计升到 3.9%；日本央行 18 日决议，普遍预期加息 25 个基点到 1.5%。瑞典、挪威央行也在本周开会。全球同步收紧会继续压制高估值科技股，也影响美元和日元套息交易。",
+    "sources": [
+      [
+        "Trading Economics 下周前瞻",
+        "https://tradingeconomics.com/articles/12112026162654.htm"
+      ],
+      [
+        "CMC Markets 下周前瞻",
+        "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+      ]
+    ],
+    "body": [
+      [
+        "欧洲和英国",
+        "欧洲央行 12 月 17 日公布决议，通胀接近 2% 目标的两倍，市场预期今年第三次加息。英国央行同日决议，货币市场计入近 90% 的加息 25 个基点概率，英国 11 月 CPI 预计升到 3.9%、为 2024 年 1 月以来最高，也有分析师认为会按兵不动。",
+        [
+          [
+            "Trading Economics 下周前瞻",
+            "https://tradingeconomics.com/articles/12112026162654.htm"
+          ],
+          [
+            "CMC Markets 下周前瞻",
+            "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+          ]
+        ]
+      ],
+      [
+        "日本",
+        "日本央行 12 月 18 日决议，市场普遍预期加息 25 个基点到 1.5%；同周还有短观调查和通胀数据，核心通胀预计加速到 2.6%。",
+        [
+          [
+            "Trading Economics 下周前瞻",
+            "https://tradingeconomics.com/articles/12112026162654.htm"
+          ],
+          [
+            "CMC Markets 下周前瞻",
+            "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "美国、欧洲、英国、日本同步加息，全球资金成本继续上升，对估值高、依赖融资的 AI 基础设施公司压力最大；日本加息还可能引发日元套息交易平仓。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Trading Economics 下周前瞻",
+            "https://tradingeconomics.com/articles/12112026162654.htm"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "us-data-week-ahead-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "world",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "本周美国数据：11 月零售销售预期持平、PPI 预期降 0.1%，商务部长卢特尼克就芯片出口管制作证",
+    "summary": "本周美国将公布 11 月零售销售（12 月 16 日，预期持平，10 月增 0.2%）、生产者价格指数（预期环比降 0.1%、核心增 0.2%）和工业产出（预期增 0.1%），还有 12 月 PMI 初值和住房开工。商务部长卢特尼克将在参议院银行委员会就出口管制作证，正值国会推动收紧对华芯片出口。上周 CPI 同比 3.7%、11 月非农减少约 6000 人，这些数据会影响市场对美联储 1 月是否再加息的判断。",
+    "sources": [
+      [
+        "Trading Economics 下周前瞻",
+        "https://tradingeconomics.com/articles/12112026162654.htm"
+      ],
+      [
+        "CMC Markets 下周前瞻",
+        "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-central-banks-us-retail-sales-oracle-earnings"
+      ]
+    ]
+  },
+  {
+    "id": "mideast-eisenkot-houthi-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "中东局势：以色列艾森科特新政府上台，胡塞无人机再袭沙特，霍尔木兹通行量仍比冲突前低约八成",
+    "summary": "以色列议会周四批准加迪·艾森科特组阁，接替内塔尼亚胡出任总理；内塔尼亚胡号召支持者周六晚在特拉维夫集会。市场认为新政府降低了以色列单方面打击伊朗的风险，这是周五布伦特油价跌到 85 美元下方、创 8 月以来新低的原因之一。不过沙特 11 日又拦截多架胡塞无人机，美军中央司令部称已在对伊朗封锁中改道 170 艘商船，霍尔木兹海峡通行量仍比冲突前低约 80%。",
+    "sources": [
+      [
+        "Gulf News",
+        "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+      ],
+      [
+        "Haaretz",
+        "https://www.haaretz.com/middle-east-news/2026-12-12/ty-article/oil-prices-fall-as-new-israeli-government-eases-risk-of-unilateral-iran-attack/000001a2-68a0-d54c-aff7-efb02daf0000"
+      ]
+    ]
+  },
+  {
+    "id": "jefferies-ercot-large-load-2026-12-13",
+    "time": "2026-12-12T19:12:00+10:00",
+    "sector": "power",
+    "tickers": [],
+    "title": "杰富瑞：德州电网核实 72.8 吉瓦大负荷项目，数据中心自建发电和储能越来越重要",
+    "summary": "杰富瑞报告称，德州电网运营商 ERCOT 在 12 月 10 日审计后核实了 208 个、合计 72.8 吉瓦的大型用电项目，高于原先分类下的 66.4 吉瓦；受访方设想满建后投资约 4 万亿美元。这些设施申报了 185 吉瓦现场发电，但只有约 60.4 吉瓦被归为主力电源，到 2032 年只有 14 个设施预计不从电网净取电。杰富瑞认为，并网慢会推动 50 兆瓦以下的分布式电站、现场发电和储能，但融资和执行风险仍决定最终能建成多少。",
+    "sources": [
+      [
+        "The Tribune / ANI",
+        "https://tribuneindia.com/news/business/us-data-centre-boom-to-accelerate-demand-for-power-infrastructure-as-grid-constraints-reshape-expansion-jefferies"
+      ]
+    ]
+  },
+  {
+    "id": "nuclear-smallcaps-slide-2026-12-13",
+    "time": "2026-12-12T05:08:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "OKLO",
+      "SMR",
+      "NNE"
+    ],
+    "title": "核电小盘股一个月大跌：Oklo 跌 26% 到 18.58 美元、今年跌 74%，NuScale 一个月跌 45%",
+    "summary": "受美联储加息和 3.7% 通胀压制，尚无收入的核电股持续走弱：Oklo 过去一个月跌约 26%，周四下午约 18.58 美元，今年已跌约 74%，距 52 周高点 115.72 美元很远。同期 NuScale 跌约 45% 到 2.86 美元，Nano Nuclear 跌约 37% 到 7.24 美元。美银本月初已把 Oklo 目标价从 80 美元腰斩到 40 美元，理由是 Aurora 反应堆推迟一年、首堆预计 2029 年投运。这说明 AI 电力题材里，离赚钱还远的公司对利率最敏感。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/11/oklo-has-lost-26-in-a-month-despite-teaming-up-with-nvidia-and-los-alamos-to-speed-up-nuclear-fuel-development-what-will-it-take-to-get-oklo-stock-back-to-25/"
+      ],
+      [
+        "Yahoo Finance（12-02）",
+        "https://finance.yahoo.com/markets/stocks/articles/oklo-soars-19-week-nuscale-153617519.html"
+      ]
+    ],
+    "body": [
+      [
+        "跌了多少",
+        "Oklo 11 月 10 日收 25.09 美元、12 月 3 日收 22.72 美元，到 12 月 11 日下午约 18.58 美元，一个月跌约 26%，今年跌约 74%，要涨约 34.6% 才能回到 25 美元。NuScale 一个月跌约 45% 到 2.86 美元，Nano Nuclear 跌约 37% 到 7.24 美元。",
+        [
+          [
+            "24/7 Wall St.",
+            "https://247wallst.com/investing/2026/12/11/oklo-has-lost-26-in-a-month-despite-teaming-up-with-nvidia-and-los-alamos-to-speed-up-nuclear-fuel-development-what-will-it-take-to-get-oklo-stock-back-to-25/"
+          ]
+        ]
+      ],
+      [
+        "原因",
+        "24/7 Wall St. 认为主要是利率：美联储 12 月 9 日加息 25 个基点，叠加 3.7% 的通胀读数。美银此前把 Oklo 目标价从 80 美元降到 40 美元、NuScale 从 12 美元降到 4 美元，前者因 Aurora 反应堆推迟一年，后者因稀释和缺少确定订单。Oklo 9 月底有约 31 亿美元现金和证券。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "24/7 Wall St.",
+            "https://247wallst.com/investing/2026/12/11/oklo-has-lost-26-in-a-month-despite-teaming-up-with-nvidia-and-los-alamos-to-speed-up-nuclear-fuel-development-what-will-it-take-to-get-oklo-stock-back-to-25/"
+          ],
+          [
+            "Yahoo Finance（12-02）",
+            "https://finance.yahoo.com/markets/stocks/articles/oklo-soars-19-week-nuscale-153617519.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-weekend-streak-2026-12-13",
+    "time": "2026-12-12T23:38:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "BITX",
+      "BITU"
+    ],
+    "title": "比特币周六反弹到约 4.77 万美元，周日收在 46492 美元上方就能结束九连跌；现货 ETF 周五流出 1.97 亿美元",
+    "summary": "比特币周六 24 小时涨约 2.3% 到约 4.77 万美元，此前一度跌到约 4.5 万美元。若周日周线收在 46492 美元上方，就能终结连续九周下跌；若收在下方，将创纪录地连跌十周。过去九周比特币累计跌约 46%。美国现货比特币 ETF 周五净流出 1.972 亿美元，连续第二天流出，12 月累计流出约 8 亿美元，11 月流出创纪录的 62 亿美元。",
+    "sources": [
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      ]
+    ],
+    "body": [
+      [
+        "周线关口",
+        "比特币周六涨约 2.3% 到约 4.77 万美元，较约 4.5 万美元的低点反弹。周日周线收在 46492 美元上方就能结束九连跌，否则将是创纪录的第十周下跌。九周累计跌约 46%，上周单周跌约 22%。",
+        [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+          ]
+        ]
+      ],
+      [
+        "资金流",
+        "美国现货比特币 ETF 周五净流出 1.972 亿美元，连续两天流出；12 月迄今流出约 8 亿美元，11 月流出 62 亿美元创纪录。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "CoinDesk",
+            "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "hashicorp-hcp-terraform-breach-2026-12-13",
+    "time": "2026-12-12T16:41:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "IBM"
+    ],
+    "title": "IBM 旗下 HashiCorp 证实 HCP Terraform 云服务遭入侵，服务仍暂停、正查签名凭证是否外泄",
+    "summary": "HashiCorp 证实其云端基础设施管理服务 HCP Terraform 遭未授权访问，影响「一小部分客户」，已直接通知受影响客户。公司约在 12 月 5 日发现 CI 系统异常，9 日暂停服务，截至 11 日最新更新服务仍未恢复，仍在调查攻击者是否接触到用于构建、签名和分发软件的凭证。公司称自建部署的 Terraform、Vault 等产品不受影响，也未发现签名密钥被盗。这类软件供应链入侵是企业网安支出持续增长的原因之一。",
+    "sources": [
+      [
+        "GBHackers",
+        "https://gbhackers.com/hashicorp-confirms-terraform-cloud-security-breach/"
+      ],
+      [
+        "Cyber Week in Review",
+        "https://andrewbaker.ninja/2026/12/11/cyber-week-in-review-nemesiis-the-hcp-terraform-breach-chromes-p-256-distrust-and-artex/"
+      ]
+    ]
+  },
+  {
+    "id": "td-cowen-btc-target-2026-12-13",
+    "time": "2026-12-11",
+    "sector": "crypto",
+    "tickers": [
+      "BTC"
+    ],
+    "title": "TD Cowen 把 2027 年底比特币目标价下调到约 10.4 万美元，同时下调五家加密储备公司目标价",
+    "summary": "据 The Block 报道，TD Cowen 把 2027 年底的比特币目标价下调到约 10.4 万美元，理由是近期量子计算担忧带来的回调和整体波动，同时下调了五家「加密资产储备」上市公司的目标价。此前渣打已在 12 月 4 日把 2027 年底目标减半到 10 万美元，摩根大通最新 2027 年展望里则没有提比特币。目标虽仍是现价约两倍，但多家机构接连下调，反映看多情绪在降温。",
+    "sources": [
+      [
+        "Bitkub（引 The Block）",
+        "https://www.bitkub.com/en/blog/td-cowen-cuts-2027-bitcoin-target-to-104000-pQi9IxrwxUqqAN08tXMICA"
+      ],
+      [
+        "WiseVoter",
+        "https://wisevoter.com/world/2026/12/11/jpmorgan-2027-sp500-gold-targets"
+      ]
+    ]
+  },
+  {
+    "id": "fed-basel-capital-final-2026-12-13",
+    "time": "2026-12-10T21:26:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JPM",
+      "BAC",
+      "GS",
+      "MS",
+      "WFC"
+    ],
+    "title": "美联储 4 比 3 通过新版银行资本规则：大型银行资本要求降约 4.1%，2028 年起生效",
+    "summary": "美联储理事会以 4 比 3 通过《巴塞尔 III》最终版资本规则，库克、巴尔和杰斐逊投反对票。美联储估计大型全球性银行资本要求降约 4.1%、大型区域银行降约 5.2%，货币监理署估计其监管银行合计少提约 620 亿美元、近 6%，新规 2028 年 1 月 1 日生效，自持房贷的风险权重降三成以上。这是华尔街争取多年的松绑，理论上释放回购和放贷空间，但大行股本周仍因加息和 AI 融资担忧跌入熊市。",
+    "sources": [
+      [
+        "piQ Markets",
+        "https://piqmarkets.com/story/fed-finalizes-basel-iii-capital-overhaul-in-4-3-vote"
+      ],
+      [
+        "美联储：Barr 声明",
+        "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/barr-statement-20261210.pdf"
+      ],
+      [
+        "Yahoo Finance / TIKR",
+        "https://finance.yahoo.com/markets/stocks/articles/trump-fed-killing-market-eight-032243922.html"
+      ]
+    ],
+    "body": [
+      [
+        "规则内容",
+        "美联储理事会 12 月 10 日以 4 比 3 通过最终规则，理事库克、巴尔和杰斐逊反对。美联储估计大型全球性银行资本要求下降约 4.1%，大型区域银行约 5.2%；货币监理署估计其监管银行合计减少约 620 亿美元、近 6%。新规 2028 年 1 月 1 日生效，部分条款有过渡期；银行自持住房按揭的风险权重下降逾 30%。",
+        [
+          [
+            "piQ Markets",
+            "https://piqmarkets.com/story/fed-finalizes-basel-iii-capital-overhaul-in-4-3-vote"
+          ],
+          [
+            "美联储：Barr 声明",
+            "https://www.federalreserve.gov/aboutthefed/boardmeetings/files/barr-statement-20261210.pdf"
+          ]
+        ]
+      ],
+      [
+        "市场背景",
+        "据 Yahoo Finance 引库克的声明，最大型银行的普通股一级资本（CET1）要求预计降约 4.1%、约 350 亿美元。但同一周美联储加息、特朗普发文称「美联储在扼杀市场」，美国十大银行中有八家较高点跌逾 20%，美银、高盛分别跌约 30% 和 31%，摩根大通距 8 月高点跌 19.7%。美银 CEO 莫伊尼汉称公司计划已假设包括这次在内共三次加息。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Yahoo Finance / TIKR",
+            "https://finance.yahoo.com/markets/stocks/articles/trump-fed-killing-market-eight-032243922.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "jpmorgan-2027-outlook-2026-12-13",
+    "time": "2026-12-11T16:11:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JPM"
+    ],
+    "title": "摩根大通 2027 年展望：标普 500 目标 8200 点、金价 4500 美元，预计美联储 12 月、1 月、3 月连续加息",
+    "summary": "摩根大通全球研究部 12 月 10 日发布 2027 年展望，给出标普 500 指数 8200 点的目标，比周五收盘 7066 点高约 16%；金价目标 2027 年四季度 4500 美元，比当时约 3738 美元高约 20%。报告预计美联储在 12 月、明年 1 月和 3 月连续加息，认为油价回落和美联储最终暂停加息会带动黄金回升。值得注意的是，报告完全没有提到比特币。",
+    "sources": [
+      [
+        "WiseVoter",
+        "https://wisevoter.com/world/2026/12/11/jpmorgan-2027-sp500-gold-targets"
+      ],
+      [
+        "The Closing Look 12-11",
+        "https://closinglook.substack.com/p/friday-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "trump-xi-miami-dinner-2026-12-13",
+    "time": "2026-12-13T01:04:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD",
+      "BIDU",
+      "NVDA"
+    ],
+    "title": "白宫：特朗普周二在迈阿密 G20 期间设小范围晚宴款待习近平，「不预期有任何宣布」",
+    "summary": "白宫周六宣布，特朗普将于周二晚在迈阿密特朗普多拉尔度假村为习近平举行小范围双边晚宴，G20 峰会周一、周二在当地举行；这是两人今年第四次见面，回请 11 月深圳的午宴。美方官员称晚宴「相当随意」，预计讨论延长 1 月 10 日到期的贸易休战，但不预期有任何宣布，也不太会细谈 AI。中方确认习近平 12 月 13–16 日赴美。对中概股来说，休战能否顺利延长是年底最大的政策变量。",
+    "sources": [
+      [
+        "Reuters / Investing.com",
+        "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+      ],
+      [
+        "南华早报",
+        "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+      ],
+      [
+        "Particle",
+        "https://particle.news/story/trump-says-us-will-extend-china-trade-truce-as-xi-heads-to-miami-g20"
+      ]
+    ],
+    "body": [
+      [
+        "安排",
+        "白宫周六宣布，特朗普周二晚在特朗普多拉尔迈阿密度假村为习近平设小范围双边晚宴，回请 11 月 19 日特朗普访问深圳时的午宴。这是两人今年第四次会面，也是特朗普重返白宫近两年来的第五次。白宫称「和深圳一样，我们不预期这次会有任何宣布」。",
+        [
+          [
+            "Reuters / Investing.com",
+            "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+          ],
+          [
+            "南华早报",
+            "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+          ]
+        ]
+      ],
+      [
+        "议题",
+        "美方官员预计会谈到延长 1 月 10 日到期的美中贸易休战，并回顾整体贸易关系；摩擦点包括美国对英伟达等先进 AI 芯片的出口限制，以及美方对中国产能过剩的抱怨。此前报道提到的选项包括把新增关税上限维持在约 20%、对约 300 亿美元非战略商品降税，以及中方增购大豆、放松稀土管制。",
+        [
+          [
+            "Reuters / Investing.com",
+            "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+          ],
+          [
+            "Particle",
+            "https://particle.news/story/trump-says-us-will-extend-china-trade-truce-as-xi-heads-to-miami-g20"
+          ]
+        ]
+      ],
+      [
+        "看点",
+        "同一周商务部长卢特尼克将在参议院就出口管制作证，国会也在推动收紧对华芯片设备出口。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Trading Economics 下周前瞻",
+            "https://tradingeconomics.com/articles/12112026162654.htm"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "china-nov-data-preview-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "JD",
+      "PDD",
+      "YUMC"
+    ],
+    "title": "本周中国公布 11 月经济数据：预期工业增加值增 4.9%，社会消费品零售只增 0.7%，固定资产投资继续收缩",
+    "summary": "Trading Economics 前瞻称，中国本周公布 11 月数据，预期工业增加值同比增 4.9%，社会消费品零售总额只增 0.7%，固定资产投资继续同比收缩。消费疲软直接关系到阿里、京东、拼多多和百胜中国的业绩。中央经济工作会议刚定调继续「适度宽松」并把扩大内需放在突出位置，数据若继续偏弱，市场对降准降息的预期会升温。",
+    "sources": [
+      [
+        "Trading Economics 下周前瞻",
+        "https://tradingeconomics.com/articles/12112026162654.htm"
+      ]
+    ]
+  },
+  {
+    "id": "stitch-fix-surge-2026-12-13",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "SFIX"
+    ],
+    "title": "Stitch Fix 周五暴涨 55% 收 3.45 美元：季度营收和亏损好于预期，下季指引高于市场",
+    "summary": "线上服装搭配公司 Stitch Fix 第一财季营收 3.294 亿美元、同比降 3.7%，但高于预期的 3.257 亿美元；每股亏损 0.03 美元，好于预期的亏损 0.06 美元。第二季度营收指引 3.40 亿–3.45 亿美元，高于市场预期的 3.337 亿美元，每位活跃客户收入增 5.2%。股价周五收涨约 55.4% 至 3.45 美元，市值约 4.4 亿美元，是低预期小盘股「业绩超预期」的典型反弹。",
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/11/why-stitch-fix-stock-popped-today/"
+      ],
+      [
+        "The Closing Look 12-11",
+        "https://closinglook.substack.com/p/friday-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "cable-one-interest-paid-2026-12-13",
+    "time": "2026-12-12T07:00:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "CABO"
+    ],
+    "title": "Cable One 补付 1000 万美元利息暂避违约，股价周五暴涨约 169%",
+    "summary": "宽带运营商 Cable One 12 月 11 日补付了 11 月未付的约 1000 万美元 2030 年到期票据利息，赶在 12 月 15 日宽限期前避免违约；否则持有人可要求约 5.03 亿美元票据立即到期。公司仍在和债权人谈判，9 月底总债务 35.5 亿美元、现金约 6.75 亿美元，并称四季度宽带用户流失将收窄。股价前一天收 1.47 美元、一年跌了约 99%，周五收涨约 169%，属于高风险的困境反转博弈。",
+    "sources": [
+      [
+        "The Company Chronicle",
+        "https://thecompanychronicle.com/story/cable-one-pays-interest-avoids-default-december-11-2026"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9252901/cable-one-cabo-stock-soars-113-as-it-funds-10m-interest-payment-to-lenders"
+      ],
+      [
+        "The Closing Look 12-11",
+        "https://closinglook.substack.com/p/friday-december-11-2026"
+      ]
+    ]
+  },
+  {
+    "id": "wells-fargo-cuts-uber-lyft-2026-12-13",
+    "time": "2026-12-11T23:06:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "UBER",
+      "LYFT",
+      "TSLA",
+      "GOOGL"
+    ],
+    "title": "富国银行下调优步和 Lyft 评级：称特斯拉、Waymo 无人出租车到 2028 年将拿下 13% 美国网约车份额",
+    "summary": "富国银行分析师 Ken Gawrelski 把优步从「增持」下调到「持平」、目标价从 87 美元降到 64 美元，把 Lyft 下调到「减持」、目标价从 17 美元降到 14 美元。他预计 Waymo 和特斯拉在美国网约车的合计份额从 2026 年的 2% 升到 2028 年的 13%，优步和 Lyft 合计份额降到 87%；特斯拉在奥斯汀的报价比 UberX 低 20% 以上。彭博报道当天还有其他分析师称优步「不可投资」、Lyft 可做空。",
+    "sources": [
+      [
+        "Investing.com",
+        "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+      ],
+      [
+        "Bloomberg",
+        "https://www.bloomberg.com/news/articles/2026-12-11/uber-uninvestable-lyft-a-short-analysts-warn-on-rideshares"
+      ]
+    ],
+    "body": [
+      [
+        "评级变化",
+        "富国银行把优步从「增持」降到「持平」，目标价 87→64 美元；Lyft 从「持平」降到「减持」，目标价 17→14 美元。优步 2027、2028 年出行业务 EBITDA 预测分别下调 4% 和 8%，Lyft 分别下调 14% 和 31%。",
+        [
+          [
+            "Investing.com",
+            "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+          ]
+        ]
+      ],
+      [
+        "核心逻辑",
+        "Waymo 车队预计从 2026 年底的 8000 辆增到 2028 年底的 4.4 万辆，特斯拉从 3000 辆增到 8.6 万辆。以一单约 23 美元的美国行程估算，特斯拉无人车每单可赚约 9 美元，人类司机网约车约 3 美元，Waymo 约 1 美元。富国估计优步市值中约 260 亿美元（约 20%）来自美国出行业务。本文仅整理公开报道，不构成投资建议。",
+        [
+          [
+            "Investing.com",
+            "https://ca.investing.com/news/stock-market-news/wells-fargo-cuts-uber-lyft-on-tesla-waymo-robotaxi-threat-to-us-rideshare-5009388"
+          ],
+          [
+            "Bloomberg",
+            "https://www.bloomberg.com/news/articles/2026-12-11/uber-uninvestable-lyft-a-short-analysts-warn-on-rideshares"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "piper-downgrades-netflix-2026-12-13",
+    "time": "2026-12-11T22:20:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "NFLX"
+    ],
+    "title": "Piper Sandler 把奈飞下调到「中性」、目标价 78→70 美元：Tudum 榜单观看时长同比降 23%",
+    "summary": "Piper Sandler 分析师 Thomas Champion 把奈飞从「增持」下调到「中性」，目标价从 78 美元降到 70 美元。他指出奈飞 Tudum 前十榜单的观看时长本季迄今同比下降 23%，已连续第五个季度放缓，电视和流媒体竞争（尤其 YouTube）加剧。Piper 对 2027 财年 10.5% 的营收增速预测已与市场一致，认为上行空间有限。这是 Piper 年底调整互联网股名单的一部分。",
+    "sources": [
+      [
+        "TipRanks / The Fly",
+        "https://www.tipranks.com/news/the-fly/netflix-downgraded-to-neutral-at-piper-sandler-amid-hours-watched-deceleration-thefly-news"
+      ],
+      [
+        "TradingView",
+        "https://www.tradingview.com/news/tradingview:20185842f38e3:0-piper-sandler-downgrades-netflix-to-neutral-from-overweight-lowers-price-target-to-70-from-78/"
+      ]
+    ]
+  },
+  {
+    "id": "lilly-dividend-hike-2026-12-13",
+    "time": "2026-12-12T08:01:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "LLY"
+    ],
+    "title": "礼来季度股息上调 15% 到 1.99 美元，并落实 300 亿美元回购",
+    "summary": "礼来宣布季度股息从 1.73 美元上调 15% 到 1.99 美元，2 月 12 日登记、3 月 10 日派发，同时公告 300 亿美元的股票回购授权（彭博 12 月 7 日首先报道这一计划）。按约 1374.86 美元的股价计算，股息率约 0.58%。减重药带来的大量现金让礼来加大股东回报，公司市值已超过 1.2 万亿美元。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://gurufocus.com/news/9253316/eli-lilly-lly-raises-quarterly-dividend-15-to-199-authorizes-30b-buyback"
+      ],
+      [
+        "Bloomberg（12-07）",
+        "https://bloomberg.com/news/articles/2026-12-07/eli-lilly-to-buy-back-30-billion-in-stock-after-glp-1-windfall"
+      ]
+    ]
+  },
+  {
+    "id": "nike-q2-preview-2026-12-13",
+    "time": "2026-12-12",
+    "sector": "general",
+    "tickers": [
+      "NKE"
+    ],
+    "title": "耐克周四盘后发财报：预期每股盈利 0.34 美元、营收约 111 亿美元，均低于去年同期",
+    "summary": "耐克将于 12 月 17 日周四盘后公布 2027 财年第二季度业绩，Zacks 预期每股盈利 0.34 美元（去年同期 0.53 美元）、营收 111.2 亿美元（去年约 124 亿美元）。公司在 11 月投资者日维持全年营收降高个位数、每股盈利 1.15–1.35 美元的指引，上季大中华区营收降 26%。股价周四收 34.09 美元，比 2021 年高点 177.51 美元低约 81%，期权隐含财报后波动约 7%–9%。",
+    "sources": [
+      [
+        "TradingKey",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262345687-nike-earnings-preview-nke-32-99-support-q2-fiscal-2027-december-12-2026-tradingkey"
+      ],
+      [
+        "Opening Bell Daily 下周财报",
+        "https://www.openingbelldailynews.com/p/micron-oracle-earnings-week-ahead-dec-12-2026"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chips-rebound-oil-plunge-2026-12-11",
     "time": "2026-12-12T07:00:00+10:00",
     "sector": "ai",
