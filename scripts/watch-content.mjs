@@ -51,6 +51,11 @@ export function validateWatch(w, check) {
       check(b[2] >= Math.max(b[1], b[4]) - 1e-6 && b[3] <= Math.min(b[1], b[4]) + 1e-6, "收盘价 " + sym + " " + b[0] + " 的最高/最低价不合理");
       prev = b[0];
     }
+    if (p.intraday) {
+      const d = p.intraday;
+      check(day(d.date) && Array.isArray(d.points) && d.points.every((x) => /^\d\d:\d\d$/.test(x[0]) && Number.isFinite(x[1])) &&
+        (d.prevClose === null || Number.isFinite(d.prevClose)), "收盘价 " + sym + " 的当日走势 intraday 格式不对");
+    }
   }
   for (const [sym, c] of Object.entries(w.companies)) {
     const where = "公司资料 " + sym;
@@ -61,6 +66,24 @@ export function validateWatch(w, check) {
     check(Array.isArray(c.sources) && c.sources.length > 0, where + " 至少需要一个来源");
     for (const [label, url] of c.sources) check(text(label) && https(url), where + " 来源链接无效 " + url);
   }
+}
+
+// 周涨跌和年涨跌：第 k 根日线的收盘，和 days 天以前（日历日）最后一个收盘比。
+// 那时还没上市（上市不到一年 / 一周），就和上市第一天的开盘价比，并返回上市日期 since。
+// firstTrade 是 Yahoo 给的首个交易日；没有它时，如果最早一根日线离那天不到 7 天，就当作数据刚好从那天开始（不是新股）。
+const minusDays = (d, n) => new Date(Date.parse(d + "T00:00:00Z") - n * 86400000).toISOString().slice(0, 10);
+export function periodChange(bars, k, days, firstTrade = null) {
+  const b = bars[k];
+  if (!b) return null;
+  const cut = minusDays(b[0], days);
+  let ref = null;
+  for (let j = k; j >= 0; j--) if (bars[j][0] <= cut) { ref = bars[j]; break; }
+  const pct = (base) => (base > 0 ? Math.round((b[4] / base - 1) * 10000) / 100 : null);
+  if (ref) return { pct: pct(ref[4]) };
+  const first = bars[0];
+  const listedLater = firstTrade ? firstTrade > cut : minusDays(first[0], 7) > cut;
+  if (!listedLater) return firstTrade ? null : { pct: pct(first[4]) };
+  return { pct: pct(first[1]), since: first[0] };
 }
 
 // TradingView 的代码：交易所前缀 + 代码。
@@ -89,6 +112,12 @@ export function renderWatch(w, news = []) {
         symbol: i.symbol, name: i.name, market: i.market || "US",
         exchange: p?.exchange || "", currency: p?.currency || (i.market === "ASX" ? "AUD" : "USD"),
         bars: p ? p.bars.slice(-(RECENT + 1)).map((b) => b.slice(0, 5)) : [],
+        // 和 bars 一一对应：[周涨跌 %, 年涨跌 %, 上市日期（不到一年才有）]
+        moves: p ? p.bars.slice(-(RECENT + 1)).map((b, j, arr) => {
+          const k = p.bars.length - arr.length + j;
+          const wk = periodChange(p.bars, k, 7, p.firstTrade), yr = periodChange(p.bars, k, 365, p.firstTrade);
+          return [wk?.pct ?? null, yr?.pct ?? null, ...(yr?.since ? [yr.since] : [])];
+        }) : [],
         profile: Boolean(w.companies[i.symbol]),
       };
     }),
@@ -112,6 +141,7 @@ export function renderWatch(w, news = []) {
       tradingView: tradingViewSymbol(i, p),
       sectors: w.list.sectors.filter((s) => s.items.some((x) => x.symbol === i.symbol)).map((s) => s.id),
       bars: p?.bars || [],
+      intraday: p?.intraday || null,
       company: w.companies[i.symbol] || null,
       news: relatedNews(news, i.symbol),
     }) + "\n";

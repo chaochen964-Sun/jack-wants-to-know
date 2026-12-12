@@ -101,7 +101,7 @@ export function moversHtml(data, esc, focus = "") {
       '<p class="in-source">交易日 <time datetime="' + esc(b.session) + '">' + esc(b.session) + "</time>" + (b.sessionLabel ? "（" + esc(b.sessionLabel) + "）" : "") +
       " · 范围：" + esc(b.universe) + (b.index ? " · " + esc(b.index) : "") + " · " + out(b.url, "核对：" + b.source, esc) + "</p>" +
       '<p class="mv-summary">' + esc(b.summary) + "</p>" +
-      '<div class="mv-cols">' + [["涨幅前五", b.gainers, "in-up"], ["跌幅前五", b.losers, "in-down"]].map(([label, list, cls]) =>
+      '<div class="mv-cols">' + (b.threshold ? [["涨超 " + b.threshold + "%", b.gainers, "in-up"], ["跌超 " + b.threshold + "%", b.losers, "in-down"]] : [["涨幅前五", b.gainers, "in-up"], ["跌幅前五", b.losers, "in-down"]]).map(([label, list, cls]) =>
         '<div><h3 class="' + cls + '">' + label + "</h3>" + (list.length ? '<ol class="mv-list">' + list.map((m, i) => moverHtml(m, i + 1, esc)).join("") + "</ol>" : '<p class="pale">暂无。</p>') + "</div>").join("") +
       "</div></section>").join("");
 }

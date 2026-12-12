@@ -2,7 +2,9 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { loadContent, validate } from "../scripts/build-content.mjs";
 import { parseChart, yahooSymbol, format } from "../scripts/fetch-watch.mjs";
-import { tradingViewSymbol } from "../scripts/watch-content.mjs";
+import { tradingViewSymbol, periodChange } from "../scripts/watch-content.mjs";
+import { parseIntraday } from "../scripts/fetch-watch.mjs";
+import { jackMovers } from "../scripts/jack-movers.mjs";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
@@ -53,7 +55,8 @@ test("看盘页：板块标签、往日日期、OCHL 和点进详情", async () 
   const html = w.watchHtml("ai", esc);
   assert.match(html, /每日看盘/);
   for (const s of sectors) assert.ok(html.includes("#watch/" + s.id), "缺少板块 " + s.id);
-  assert.match(html, /开盘<\/th><th scope="col">收盘<\/th><th scope="col">最高<\/th><th scope="col">最低/);
+  assert.match(html, /开盘<\/th><th scope="col">收盘<\/th><th scope="col">涨跌<\/th><th scope="col">周涨跌<\/th><th scope="col">年涨跌/);
+  assert.doesNotMatch(html, /最高|最低/);
   assert.match(html, /href="#stock\/NVDA"/);
   assert.equal(w.watchHtml("nope", esc), w.watchHtml("ai", esc));
   const days = w.sectorDays(sectors[0]);
@@ -73,4 +76,39 @@ test("股票详情页：价格、走势、近 10 日和 TradingView 链接，内
   assert.match(w.stockHtml({ ...d, company: null }, esc), /每周更新/);
   const evil = w.stockHtml({ ...d, name: "<script>x</script>", company: { symbol: "NVDA", updated: "2026-12-09", about: "<img onerror=1>", sources: [["s", "javascript:alert(1)"]] } }, esc);
   assert.doesNotMatch(evil, /<script>|<img|href="javascript/);
+});
+
+test("周涨跌、年涨跌：和 7 天前 / 一年前收盘比，上市不到一年和首日开盘价比", () => {
+  const bars = [["2025-12-01", 9, 11, 8, 10], ["2025-12-05", 10, 12, 9, 11], ["2026-11-27", 19, 21, 18, 20], ["2026-12-02", 21, 23, 20, 22], ["2026-12-04", 23, 25, 22, 24]];
+  assert.deepEqual(periodChange(bars, 4, 7), { pct: 20 });       // 24 vs 11-27 的 20
+  assert.deepEqual(periodChange(bars, 4, 365, "2020-01-01"), { pct: 140 }); // 24 vs 一年前（≤2025-12-04 最后一根，12-01 的 10）
+  const ipo = [["2026-06-12", 150, 176, 149, 160], ["2026-12-11", 140, 146, 136, 144]];
+  assert.deepEqual(periodChange(ipo, 1, 365, "2026-06-12"), { pct: -4, since: "2026-06-12" });
+  assert.deepEqual(periodChange(ipo, 1, 365), { pct: -4, since: "2026-06-12" });
+});
+
+test("当日走势：只取最后一个交易日的 5 分钟点", () => {
+  const ts = (s) => Date.parse(s) / 1000;
+  const json = { chart: { result: [{ meta: { gmtoffset: -18000 }, timestamp: [ts("2026-12-10T20:55:00Z"), ts("2026-12-11T14:30:00Z"), ts("2026-12-11T14:35:00Z"), ts("2026-12-11T20:55:00Z")],
+    indicators: { quote: [{ close: [1, 2, null, 3] }] } }] } };
+  assert.deepEqual(parseIntraday(json, "2026-12-11", 1.5), { date: "2026-12-11", prevClose: 1.5, points: [["09:30", 2], ["15:55", 3]] });
+  assert.equal(parseIntraday(json, "2026-12-12", 1), null);
+});
+
+test("杰克关注候选：自选名单里涨跌超过 3.5% 的全部列出，不重复", () => {
+  const w = { list: { sectors: [{ id: "a", items: [{ symbol: "A", name: "甲" }, { symbol: "B", name: "乙" }] }, { id: "b", items: [{ symbol: "A", name: "甲" }, { symbol: "C", name: "丙" }] }] },
+    prices: { A: { bars: [["2026-12-10", 1, 1, 1, 100], ["2026-12-11", 1, 1, 1, 104]] }, B: { bars: [["2026-12-10", 1, 1, 1, 100], ["2026-12-11", 1, 1, 1, 96.4]] }, C: { bars: [["2026-12-10", 1, 1, 1, 100], ["2026-12-11", 1, 1, 1, 103]] } } };
+  const r = jackMovers(w, "2026-12-11");
+  assert.deepEqual(r.gainers.map((m) => [m.symbol, m.change]), [["A", "+4.00%"]]);
+  assert.deepEqual(r.losers.map((m) => [m.symbol, m.change]), [["B", "−3.60%"]]);
+});
+
+test("详情页「当日」走势图", async () => {
+  const w = await import("../public/watch.js");
+  const d = { symbol: "X", name: "X", bars: [], intraday: { date: "2026-12-11", prevClose: 10, points: [["09:30", 10.2], ["16:00", 9.5]] } };
+  const html = w.stockHtml(d, esc, "1d");
+  assert.match(html, /当日<\/a>/);
+  assert.match(html, /虚线＝前收 10\.00/);
+  assert.match(html, /w-down/);
+  assert.match(w.stockHtml({ ...d, intraday: null }, esc, "1d"), /还没有当日走势/);
 });

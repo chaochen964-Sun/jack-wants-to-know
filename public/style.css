@@ -1237,20 +1237,23 @@ dialog::backdrop {
   align-items: center;
   gap: 14px;
   flex-wrap: wrap;
-  min-height: 30px;
-  padding: 4px clamp(11px, 2.9vw, 48px);
+  min-height: 40px;
+  padding: 6px clamp(11px, 2.9vw, 48px);
   background: var(--ink);
   color: #f3eee6;
-  font-size: 12.5px;
+  font-size: 17px;
   font-variant-numeric: tabular-nums;
 }
 .clockbar .clk small,
 .clockbar .mkt small {
-  opacity: 0.78;
+  opacity: 0.8;
   margin-right: 5px;
+  font-size: 14px;
 }
 .clockbar .clk b {
-  font-weight: 650;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.01em;
 }
 .clockbar .mkt {
   margin-left: auto;
@@ -1262,8 +1265,8 @@ dialog::backdrop {
   margin: 0 0 0 4px;
 }
 .clockbar .mkt i {
-  width: 7px;
-  height: 7px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
   background: #8a8378;
 }
@@ -1276,11 +1279,18 @@ dialog::backdrop {
 }
 @media (max-width: 420px) {
   .clockbar {
-    gap: 10px;
-    font-size: 12px;
+    gap: 4px 12px;
+    font-size: 15px;
   }
   .clockbar .clk small {
     margin-right: 3px;
+    font-size: 13px;
+  }
+  .clockbar .clk b {
+    font-size: 18px;
+  }
+  .clockbar .mkt small {
+    font-size: 13px;
   }
 }
 
@@ -1323,7 +1333,15 @@ dialog::backdrop {
 .w-chart line { stroke: currentColor; stroke-width: 1; vector-effect: non-scaling-stroke; }
 .w-chart rect { fill: currentColor; }
 .w-chart polyline { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; }
-.w-chart figcaption { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.w-chart figcaption { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); margin-top: 4px; }
+.w-chart figcaption span:nth-child(2) { text-align: center; }
+.w-chart .w-ref { stroke: var(--muted); stroke-dasharray: 4 4; opacity: 0.7; }
+@media (max-width: 480px) {
+  .w-main th, .w-main td { padding: 7px 2px; }
+  .w-main { font-size: 12px; }
+  .w-main .w-name small { font-size: 11px; }
+}
+.w-since { display: block; font-size: 10.5px; font-weight: 500; color: var(--muted); }
 .w-days tbody th { font-size: 13px; }
 .w-facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; margin: 10px 0; }
 .w-facts div { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }

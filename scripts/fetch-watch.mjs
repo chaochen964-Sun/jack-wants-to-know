@@ -1,4 +1,5 @@
-// 每日看盘：抓自选名单（content/watch/list.json）里每只股票最近一年的日线（开、高、低、收、量），
+// 每日看盘：抓自选名单（content/watch/list.json）里每只股票最近 13 个月的日线（开、高、低、收、量，
+// 多抓一个月是为了算「年涨跌」时一年前那天也在），以及最近一个交易日的 5 分钟走势（详情页「当日」图），
 // 写进 content/watch/prices/<代码>.json，然后运行 npm run content 生成前端文件。
 // 由 GitHub Actions（.github/workflows/daily-watch.yml）在美股收盘后自动运行；本机也可以手动跑：
 //   node scripts/fetch-watch.mjs            全部
@@ -44,6 +45,9 @@ export function parseChart(json, item, now = Date.now()) {
   const live = item.market === "crypto" || (open && now / 1000 < open.end && now / 1000 >= open.start);
   if (live && bars.at(-1)?.[0] === today) bars.pop();
   if (!bars.length) throw Error("没有完整的日线");
+  // 只留最近 13 个月（年涨跌要用到一年前那天的收盘）。
+  const keep = new Date(Date.parse(bars.at(-1)[0] + "T00:00:00Z") - KEEP_DAYS * 86400000).toISOString().slice(0, 10);
+  const firstTrade = Number.isFinite(m.firstTradeDate) ? localDay(m.firstTradeDate, m.gmtoffset || 0) : null;
   return {
     symbol: item.symbol,
     source: "Yahoo Finance",
@@ -54,14 +58,36 @@ export function parseChart(json, item, now = Date.now()) {
     currency: m.currency || "USD",
     high52: round(m.fiftyTwoWeekHigh),
     low52: round(m.fiftyTwoWeekLow),
-    bars,
+    ...(firstTrade ? { firstTrade } : {}),
+    bars: bars.filter((b) => b[0] >= keep),
   };
+}
+export const KEEP_DAYS = 400;
+
+// 当日走势：5 分钟一个点，只取最后一根完整日线那一天（交易所当地时间）。
+// 返回 { date, prevClose, points: [["09:30", 价格], ...] }；没有那天的数据就返回 null。
+export function parseIntraday(json, day, prevClose) {
+  const r = json?.chart?.result?.[0];
+  if (!r || !day) return null;
+  const off = r.meta?.gmtoffset || 0;
+  const close = r.indicators?.quote?.[0]?.close || [];
+  const points = [];
+  (r.timestamp || []).forEach((ts, i) => {
+    const t = new Date((ts + off) * 1000).toISOString();
+    if (t.slice(0, 10) !== day || !Number.isFinite(close[i])) return;
+    const hm = t.slice(11, 16);
+    if (points.at(-1)?.[0] === hm) points[points.length - 1] = [hm, round(close[i])];
+    else points.push([hm, round(close[i])]);
+  });
+  if (points.length < 2) return null;
+  return { date: day, prevClose: Number.isFinite(prevClose) ? prevClose : null, points };
 }
 
 // 一行一根日线，每天只多一行，git 记录的改动小。
 export function format(data) {
-  const { bars, ...meta } = data;
-  return JSON.stringify(meta).slice(0, -1) + ',"bars":[\n' + bars.map((b) => JSON.stringify(b)).join(",\n") + "\n]}\n";
+  const { bars, intraday, ...meta } = data;
+  return JSON.stringify(meta).slice(0, -1) + (intraday ? ',\n"intraday":' + JSON.stringify(intraday) : "") +
+    ',"bars":[\n' + bars.map((b) => JSON.stringify(b)).join(",\n") + "\n]}\n";
 }
 
 async function getJson(url) {
@@ -80,18 +106,30 @@ async function getJson(url) {
   throw last;
 }
 
-export async function fetchOne(item) {
+const hosts = ["query1", "query2"];
+async function chart(item, query) {
   const y = encodeURIComponent(yahooSymbol(item));
-  const hosts = ["query1", "query2"];
   let err;
   for (const h of hosts) {
     try {
-      return parseChart(await getJson("https://" + h + ".finance.yahoo.com/v8/finance/chart/" + y + "?range=1y&interval=1d&includePrePost=false&events=div%2Csplit"), item);
+      return await getJson("https://" + h + ".finance.yahoo.com/v8/finance/chart/" + y + "?" + query);
     } catch (e) {
       err = e;
     }
   }
   throw err;
+}
+
+export async function fetchOne(item, old = null) {
+  const data = parseChart(await chart(item, "range=2y&interval=1d&includePrePost=false&events=div%2Csplit"), item);
+  const last = data.bars.at(-1), prev = data.bars.at(-2);
+  let intraday = null;
+  try {
+    intraday = parseIntraday(await chart(item, "range=5d&interval=5m&includePrePost=false"), last[0], prev?.[4]);
+  } catch {}
+  // 当日走势抓不到就留着上一次的（页面会标出是哪一天）。
+  intraday ||= old?.intraday || null;
+  return intraday ? { ...data, intraday } : data;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -106,8 +144,10 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   await Promise.all(Array.from({ length: 4 }, async () => {
     for (let item; (item = queue.shift()); ) {
       try {
-        const data = await fetchOne(item);
-        fs.writeFileSync(path.join(dir, item.symbol + ".json"), format(data));
+        const file = path.join(dir, item.symbol + ".json");
+        const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : null;
+        const data = await fetchOne(item, old);
+        fs.writeFileSync(file, format(data));
         ok++;
       } catch (e) {
         failed.push(item.symbol + "（" + e.message + "）");

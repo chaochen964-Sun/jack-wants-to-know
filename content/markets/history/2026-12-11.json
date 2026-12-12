@@ -118,8 +118,555 @@
     ]
   },
   "movers": {
-    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
     "boards": [
+      {
+        "id": "jack",
+        "title": "杰克关注",
+        "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+        "session": "2026-12-11",
+        "sessionLabel": "美东周五收盘，即布里斯班周六早上（澳股是周五澳交所收盘）",
+        "threshold": 3.5,
+        "summary": "AI 分析：自选名单里这天有 20 只涨超 3.5%、14 只跌超 3.5%，主要是三条线。一是芯片股反弹：费城半导体指数涨 4.24%，博通、美光、高意、阿斯麦、Astera Labs、Lumentum 和三倍做多 SOXL 大涨，三倍做空 SOXS 大跌。二是油价暴跌约 6%：航空股（联合、达美）大涨，石油股（雪佛龙、埃克森）大跌。三是 AI 基建融资担忧没散：英伟达对区域云改为只租不卖，戴尔、超微电脑和新云股（CoreWeave、Nebius、Applied Digital）继续大跌。另外中概股（理想、百度、拼多多、小马、满帮）在政策宽松预期下反弹，比特币跌破 4.7 万美元。",
+        "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+        "gainers": [
+          {
+            "symbol": "UAL",
+            "name": "联合航空",
+            "kind": "公司",
+            "change": "+10.81%",
+            "about": "美国最大的航空公司之一，以芝加哥、旧金山、纽约等枢纽经营国内和国际航线。",
+            "why": "油价当天暴跌约 6%（布伦特收 84.77 美元，8 月以来最低），燃油是航空公司最大的成本之一，航空股全线大涨，联合航空领涨标普 500。",
+            "sources": [
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ],
+              [
+                "Investing.com 油价报道",
+                "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+              ]
+            ]
+          },
+          {
+            "symbol": "SOXL",
+            "name": "三倍做多半导体 ETF",
+            "kind": "基金",
+            "change": "+10.37%",
+            "about": "三倍做多费城半导体指数的杠杆 ETF，指数涨 1%，它大约涨 3%。",
+            "why": "费城半导体指数周五反弹 4.24%（周四 AI 硬件股暴跌后的反弹），三倍杠杆放大到约 10%。",
+            "sources": [
+              [
+                "Yahoo Finance 收盘报道",
+                "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "AVGO",
+            "name": "博通",
+            "kind": "公司",
+            "change": "+8.72%",
+            "about": "做 AI 定制芯片（给谷歌、Meta 等做 ASIC）、网络交换芯片和企业软件（VMware）。",
+            "why": "周三财报 AI 芯片收入大增并上调 2027 财年 AI 收入目标，周五又宣布最多 200 亿美元的新回购、股息上调 11%，芯片股反弹时领涨。",
+            "sources": [
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ],
+              [
+                "JKN 博通收盘报道",
+                "https://news.jkn.co.kr/editions/english/post/1159767"
+              ]
+            ]
+          },
+          {
+            "symbol": "LI",
+            "name": "理想汽车",
+            "kind": "公司",
+            "change": "+7.89%",
+            "about": "中国新能源车公司，主打增程式和纯电 SUV，在纳斯达克和港股上市。",
+            "why": "中国电动车股周五集体走强（蔚来涨 6.05%、小鹏涨 4.33%）；中央经济工作会议定调「适度宽松」、扩大内需，中概股普遍反弹。没有查到理想自身的新消息。",
+            "sources": [
+              [
+                "Motley Fool 收盘报道",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-nio-rises-on-firefly-collector-edition-reveal/"
+              ],
+              [
+                "中央经济工作会议（Longbridge）",
+                "https://longbridge.com/en/news/308333076"
+              ]
+            ]
+          },
+          {
+            "symbol": "COHR",
+            "name": "Coherent 高意",
+            "kind": "公司",
+            "change": "+6.96%",
+            "about": "做光通信器件（数据中心光模块）、激光器和工业材料，是 AI 数据中心光互联的供应商。",
+            "why": "没有查到公司自身的消息；周四 AI 硬件股暴跌后，光通信和半导体板块周五集体反弹，费城半导体指数涨 4.24%。",
+            "sources": [
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ]
+            ]
+          },
+          {
+            "symbol": "BIDU",
+            "name": "百度",
+            "kind": "公司",
+            "change": "+6.94%",
+            "about": "中国最大的搜索引擎公司，也做文心大模型、AI 云和萝卜快跑无人驾驶出租车。",
+            "why": "董事会批准公司史上首次现金股息（每股普通股 0.06 美元，约 1.5 亿美元）；加上中央经济工作会议定调宽松、中概股普遍反弹。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64085615/baidu-stock-rallies-as-chinese-tech-shares-gain-on-policy-optimism-whats-happening"
+              ]
+            ]
+          },
+          {
+            "symbol": "DAL",
+            "name": "达美航空",
+            "kind": "公司",
+            "change": "+6.76%",
+            "about": "美国三大航空公司之一，以亚特兰大为最大枢纽。",
+            "why": "和联合航空同一原因：油价暴跌约 6%，燃油成本预期下降，航空股全线大涨。",
+            "sources": [
+              [
+                "航空股收盘报道",
+                "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+              ],
+              [
+                "Investing.com 油价报道",
+                "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+              ]
+            ]
+          },
+          {
+            "symbol": "MU",
+            "name": "美光",
+            "kind": "公司",
+            "change": "+6.62%",
+            "about": "美国最大的存储芯片公司，做 DRAM、NAND 和 AI 用的高带宽内存（HBM）。",
+            "why": "收复周四跌幅：瑞银看好 DRAM 和 HBM 前景，公司又推出车用 AI 内存芯片；12 月 17 日（美东）公布财报。",
+            "sources": [
+              [
+                "Motley Fool 午盘报道",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-midday-dec-11-tech-shares-rebound-slightly-micron-climbs/"
+              ],
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ]
+            ]
+          },
+          {
+            "symbol": "PONY",
+            "name": "小马智行",
+            "kind": "公司",
+            "change": "+6.25%",
+            "about": "小马智行，中国自动驾驶公司，做无人驾驶出租车（Robotaxi）和自动驾驶卡车，在纳斯达克和港股上市。",
+            "why": "没有查到公司自身的新消息；当天中概股普遍反弹。12 月 9 日中金公司首次覆盖给「强烈买入」。",
+            "sources": [
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-pony-ai-nasdaq-pony-shares-gap-up-should-you-buy-2026-12-11/"
+              ],
+              [
+                "Defense World（中金首次覆盖）",
+                "https://www.defenseworld.net/2026/12/09/pony-ai-nasdaqpony-stock-rated-strong-buy-in-new-coverage-at-china-intl-cap.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "META",
+            "name": "Meta",
+            "kind": "公司",
+            "change": "+5.85%",
+            "about": "Facebook、Instagram、WhatsApp 的母公司，收入主要来自广告，正在大举投资 AI。",
+            "why": "摩根大通把 Meta 列为 2027 年互联网首选股，认为 2027 年是 AI 资本开支「烧钱高峰」、2028 年起自由现金流改善。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "ASML",
+            "name": "阿斯麦",
+            "kind": "公司",
+            "change": "+5.30%",
+            "about": "荷兰光刻机公司，全球唯一能造 EUV 光刻机的厂商，台积电、三星、英特尔都是客户。",
+            "why": "没有查到公司自身的消息；周五芯片股反弹，费城半导体指数涨 4.24%。",
+            "sources": [
+              [
+                "Yahoo Finance 收盘报道",
+                "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic",
+            "kind": "公司",
+            "change": "+4.68%",
+            "about": "Claude 大模型的开发公司，11 月 19 日在美股上市（发行价 83 美元）。",
+            "why": "没有查到当天公司自身的消息；周五科技股反弹、纳指涨 1.09%。报道提醒 12 月 15 日起分批解禁，可能带来卖压。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/investing/2026/12/11/should-long-term-investors-wait-for-an-anthropic-pullback-before-buying/"
+              ],
+              [
+                "Yahoo Finance 收盘报道",
+                "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "PDD",
+            "name": "拼多多",
+            "kind": "公司",
+            "change": "+4.64%",
+            "about": "拼多多和海外电商 Temu 的母公司。",
+            "why": "中央经济工作会议把扩大内需放在突出位置、货币政策「适度宽松」，叠加「双十二」购物节，中概股普遍反弹；中方确认习近平出席 G20 峰会。",
+            "sources": [
+              [
+                "中央经济工作会议（Longbridge）",
+                "https://longbridge.com/en/news/308333076"
+              ],
+              [
+                "Benzinga 中概股报道",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64085615/baidu-stock-rallies-as-chinese-tech-shares-gain-on-policy-optimism-whats-happening"
+              ]
+            ]
+          },
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs",
+            "kind": "公司",
+            "change": "+4.22%",
+            "about": "做 AI 服务器里的高速互联芯片（PCIe/CXL 重定时器、交换芯片）。",
+            "why": "没有查到公司自身的消息；AI 芯片股周五集体反弹，费城半导体指数涨 4.24%。",
+            "sources": [
+              [
+                "Yahoo Finance 收盘报道",
+                "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "ETHD",
+            "name": "两倍做空以太坊 ETF",
+            "kind": "基金",
+            "change": "+4.06%",
+            "about": "两倍做空以太坊的 ETF：以太坊跌 1%，它大约涨 2%。",
+            "why": "以太坊当天走弱（约 1449 美元，24 小时跌约 1.4%），做空 ETF 上涨。加密币受 AI 股抛售、美联储加息和比特币 ETF 资金流出拖累。",
+            "sources": [
+              [
+                "The Company Chronicle 加密币报道",
+                "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "LITE",
+            "name": "Lumentum",
+            "kind": "公司",
+            "change": "+4.01%",
+            "about": "做光通信器件和激光器，给 AI 数据中心提供光模块和光芯片。",
+            "why": "没有查到公司自身的消息；光通信和半导体板块随芯片股反弹（费城半导体指数涨 4.24%）。",
+            "sources": [
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ]
+            ]
+          },
+          {
+            "symbol": "SPCX",
+            "name": "SpaceX 太空探索",
+            "kind": "公司",
+            "change": "+3.98%",
+            "about": "SpaceX 太空探索，做火箭发射和星链卫星互联网，2026 年 6 月上市。",
+            "why": "和特斯拉的合并谈判告吹，消除了不确定性；发射业务推进，并推出给航空公司实时发布火箭发射信息的 Cleared 平台。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/"
+              ]
+            ]
+          },
+          {
+            "symbol": "YMM",
+            "name": "满帮",
+            "kind": "公司",
+            "change": "+3.69%",
+            "about": "满帮集团，中国最大的数字货运平台，撮合货车司机和货主。",
+            "why": "没有查到公司自身的消息；中央经济工作会议定调宽松后，中概股周五普遍反弹。",
+            "sources": [
+              [
+                "Benzinga 中概股报道",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64085615/baidu-stock-rallies-as-chinese-tech-shares-gain-on-policy-optimism-whats-happening"
+              ]
+            ]
+          },
+          {
+            "symbol": "DASH",
+            "name": "DoorDash",
+            "kind": "公司",
+            "change": "+3.60%",
+            "about": "美国最大的外卖配送平台，也做超市和零售配送。",
+            "why": "没有查到公司自身的消息；报道认为是外卖配送板块整体走强。",
+            "sources": [
+              [
+                "JKN",
+                "https://news.jkn.co.kr/editions/english/post/1159570"
+              ]
+            ]
+          },
+          {
+            "symbol": "SBIT",
+            "name": "两倍做空比特币 ETF",
+            "kind": "基金",
+            "change": "+3.51%",
+            "about": "两倍做空比特币的 ETF：比特币跌 1%，它大约涨 2%。",
+            "why": "比特币跌破 4.7 万美元（24 小时跌约 3%），做空 ETF 上涨；AI 股抛售、美联储加息和比特币现货 ETF 资金流出拖累加密币。",
+            "sources": [
+              [
+                "The Company Chronicle 加密币报道",
+                "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "SOXS",
+            "name": "三倍做空半导体 ETF",
+            "kind": "基金",
+            "change": "−11.29%",
+            "about": "三倍做空费城半导体指数的杠杆 ETF：指数涨 1%，它大约跌 3%。",
+            "why": "费城半导体指数周五反弹 4.24%，三倍做空就跌了约 11%。",
+            "sources": [
+              [
+                "Yahoo Finance 收盘报道",
+                "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "DELL",
+            "name": "戴尔",
+            "kind": "公司",
+            "change": "−8.85%",
+            "about": "做电脑、服务器和存储，是 AI 服务器的主要组装商之一。",
+            "why": "英伟达表示不再把最先进的 AI 系统卖给区域云厂商、改为只租不卖，打击 AI 服务器组装商；市场还担心数据中心项目融资，跌幅居标普 500 之首。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/dell-sinks-9-nvidia-rents-144142230.html"
+              ],
+              [
+                "路透社收盘报道（MarketScreener）",
+                "https://www.marketscreener.com/news/nasdaq-s-p-500-end-higher-with-pause-in-tech-selling-decline-in-oil-ce7850d9d88bf627"
+              ]
+            ]
+          },
+          {
+            "symbol": "APLD",
+            "name": "Applied Digital",
+            "kind": "公司",
+            "change": "−8.38%",
+            "about": "Applied Digital，建 AI 数据中心并出租给云厂商（如 CoreWeave）。",
+            "why": "AI 新云和数据中心股再遭抛售：英伟达 10-Q 披露对新云伙伴的大额担保、同行 Nscale 因融资未到位暂停西弗吉尼亚园区施工，加上美联储加息推高借贷成本，股价跌到一年新低，一周跌约三成。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64089488/applied-digital-stock-tumbles-amid-renewed-ai-financing-concerns"
+              ],
+              [
+                "24/7 Wall St.",
+                "https://247wallst.com/investing/2026/12/11/applied-digital-slides-6-and-is-down-32-in-a-week-despite-a-new-1-billion-ai-data-center-lease-as-debt-worries-weigh-on-the-stock/"
+              ]
+            ]
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "kind": "公司",
+            "change": "−7.24%",
+            "about": "CoreWeave，AI 云（新云）公司，出租英伟达 GPU 算力，客户包括微软、OpenAI。",
+            "why": "博通称新云需求「开始收缩」、英伟达提示新云伙伴融资受阻，加上美联储加息，市场担心它约 475 亿美元的债务。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
+              ],
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64082288/why-is-coreweave-stock-falling-friday-2"
+              ]
+            ]
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius",
+            "kind": "公司",
+            "change": "−6.58%",
+            "about": "Nebius，荷兰的 AI 云（新云）公司，出租 GPU 算力。",
+            "why": "同行 Nscale 暂停建设、英伟达 10-Q 披露对新云伙伴最高 95 亿美元的信用担保并被分析师点名，新云股连续第二天大跌。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
+              ],
+              [
+                "Longbridge",
+                "https://longbridge.com/en/news/308503191"
+              ]
+            ]
+          },
+          {
+            "symbol": "NET",
+            "name": "Cloudflare",
+            "kind": "公司",
+            "change": "−6.48%",
+            "about": "Cloudflare，做内容分发网络、网络安全和边缘计算。",
+            "why": "网安股回吐月初涨幅（Okta 跌约 7%、CrowdStrike 跌约 6%）；「大空头」伯里披露做空部分网安股，压低板块估值。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/technology/ai/articles/never-seen-threat-environment-palo-082943667.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "CVX",
+            "name": "雪佛龙",
+            "kind": "公司",
+            "change": "−5.53%",
+            "about": "美国第二大石油公司，做油气开采、炼油和化工。",
+            "why": "油价暴跌约 6%，能源股成为标普 500 最差板块；国际能源署预计 2027 年石油严重过剩。",
+            "sources": [
+              [
+                "能源股收盘报道",
+                "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+              ],
+              [
+                "Investing.com 油价报道",
+                "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+              ]
+            ]
+          },
+          {
+            "symbol": "XOM",
+            "name": "埃克森美孚",
+            "kind": "公司",
+            "change": "−5.26%",
+            "about": "美国最大的石油公司，做油气开采、炼油和化工。",
+            "why": "和雪佛龙同一原因：油价单日暴跌约 6%，能源板块跌 4.8%。",
+            "sources": [
+              [
+                "能源股收盘报道",
+                "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+              ],
+              [
+                "Investing.com 油价报道",
+                "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+              ]
+            ]
+          },
+          {
+            "symbol": "VST",
+            "name": "Vistra 维斯特拉",
+            "kind": "公司",
+            "change": "−4.69%",
+            "about": "Vistra，美国大型发电公司，有核电和燃气电厂，给数据中心供电。",
+            "why": "公用事业板块周五跌约 2.5%：美联储加息并暗示 2027 年继续加息，AI 交易降温，压低电力股估值。没有查到公司自身的消息。",
+            "sources": [
+              [
+                "Investing.com",
+                "https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-sliding-today-93CH-5082283"
+              ]
+            ]
+          },
+          {
+            "symbol": "LUNR",
+            "name": "Intuitive Machines",
+            "kind": "公司",
+            "change": "−4.66%",
+            "about": "Intuitive Machines，做月球着陆器和太空数据服务，接 NASA 合同。",
+            "why": "没有查到当天公司自身的消息；本周有董事按预设计划小额减持，股价连日走弱。",
+            "sources": [
+              [
+                "Defense World",
+                "https://www.defenseworld.net/2026/12/11/intuitive-machines-nasdaqlunr-stock-price-down-3-7-following-insider-selling.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "BHP",
+            "name": "必和必拓",
+            "kind": "公司",
+            "change": "−4.22%",
+            "about": "必和必拓，全球最大的矿业公司，主要做铁矿石、铜和煤（这里是澳交所股价）。",
+            "why": "没有查到公司自身的消息；周四美股 AI 股暴跌后亚洲市场周五跟跌，此前股价刚经历一轮反弹。",
+            "sources": [
+              [
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9251259/bhp-group-ltd-bhp-shares-fall-45-gf-value-says-still-overvalued"
+              ]
+            ]
+          },
+          {
+            "symbol": "ASTS",
+            "name": "AST 太空移动",
+            "kind": "公司",
+            "change": "−4.09%",
+            "about": "AST SpaceMobile，做卫星直连普通手机的通信网络。",
+            "why": "卫星发射一再推迟：BlueBird 14–16 号还没确定 SpaceX 发射日期，在轨约 45 颗卫星的目标推迟到 2027 年年中，一个月跌 28%。",
+            "sources": [
+              [
+                "24/7 Wall St.",
+                "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30/"
+              ]
+            ]
+          },
+          {
+            "symbol": "BITU",
+            "name": "两倍做多比特币 ETF（ProShares）",
+            "kind": "基金",
+            "change": "−3.82%",
+            "about": "ProShares 两倍做多比特币的 ETF：比特币涨 1%，它大约涨 2%。",
+            "why": "比特币跌破 4.7 万美元，两倍做多放大跌幅；AI 股抛售、美联储加息和比特币 ETF 资金流出拖累加密币。",
+            "sources": [
+              [
+                "The Company Chronicle 加密币报道",
+                "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "SMCI",
+            "name": "超微电脑",
+            "kind": "公司",
+            "change": "−3.53%",
+            "about": "超微电脑，做 AI 服务器和数据中心整机。",
+            "why": "和戴尔同一原因：英伟达对区域云厂商改为只租不卖，AI 服务器组装商承压；没有查到公司自身的消息。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/dell-sinks-9-nvidia-rents-144142230.html"
+              ]
+            ]
+          }
+        ]
+      },
       {
         "id": "us",
         "title": "美股 · 标普 500",
