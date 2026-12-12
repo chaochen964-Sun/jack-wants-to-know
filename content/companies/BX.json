@@ -1,0 +1,67 @@
+{
+  "symbol": "BX",
+  "updated": "2026-12-12",
+  "about": "黑石（Blackstone）是全球最大的另类资产管理公司，管理私募股权、房地产、私募信贷、对冲基金组合等策略，并提供资本市场服务。投资者包括养老金、主权基金、保险公司和高净值个人（如 BREIT、BCRED 等面向个人的产品）。收入来自管理费和投资业绩分成。",
+  "facts": [
+    [
+      "市值",
+      "约 1486 亿美元（11月6日）"
+    ],
+    [
+      "CEO",
+      "苏世民（Stephen Schwarzman，董事长兼 CEO）"
+    ],
+    [
+      "员工",
+      "约 5285 人"
+    ],
+    [
+      "上市",
+      "2007 年 6 月，纽交所"
+    ],
+    [
+      "行业",
+      "资产管理 / 另类投资"
+    ],
+    [
+      "市盈率",
+      "约 26.6 倍（滚动），预期约 18 倍（11月6日）"
+    ],
+    [
+      "Beta",
+      "1.53"
+    ],
+    [
+      "股息率",
+      "约 4.0%（年派息 4.74 美元，按季浮动）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-05",
+      "title": "与怡安合作推出劳合社再保险资本平台 Cortina",
+      "url": "https://www.prnewswire.com/news-releases/aon-and-funds-managed-by-blackstone-launch-cortina-a-new-lloyds-syndicate-offering-efficient-long-term-capital-to-reinsurance-clients-302932137.html"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "完成发行 11 亿美元优先票据",
+      "url": "https://www.businesswire.com/news/home/20261102406201/en/Blackstone-Completes-Senior-Notes-Offering/"
+    },
+    {
+      "date": "2026-11-01",
+      "title": "联合加拿大机构投资者出资 31 亿美元，入股三菱商事的加拿大 LNG 项目权益 49.9%",
+      "url": "https://www.businesswire.com/news/home/20261101011679/en/Blackstone-and-Leading-Canadian-Institutional-Investors-Announce-3.1B-Investment-in-Mitsubishi-Corporation%E2%80%99s-Interest-in-LNG-Canada/"
+    },
+    {
+      "date": "2026-10-26",
+      "title": "与美银、花旗、摩根士丹利为博通 AI 算力推出 630 亿美元融资结构",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-blackstone-citi-and-morgan-stanley-announce-landmark-63-billion-financing-structure-to-enable-ai-compute-capacity-in-partnership-with-broadcom-302919849.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/bx/"
+    ]
+  ]
+}

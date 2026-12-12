@@ -1,0 +1,71 @@
+{
+  "symbol": "BRK.B",
+  "updated": "2026-12-12",
+  "about": "伯克希尔·哈撒韦（Berkshire Hathaway）是巴菲特打造的综合控股集团，BRK.B 是其 B 类股。核心业务包括保险和再保险（GEICO 等）、北美货运铁路 BNSF、电力和天然气管道公用事业（伯克希尔能源），以及众多制造、零售和服务企业；另持有苹果、美国运通、可口可乐等大量股票。2026 年起由 Greg Abel 接任 CEO。",
+  "facts": [
+    [
+      "市值",
+      "约 1.23 万亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "Greg Abel"
+    ],
+    [
+      "员工",
+      "约 38.8 万人"
+    ],
+    [
+      "上市",
+      "纽交所（BRK.A / BRK.B）"
+    ],
+    [
+      "行业",
+      "综合保险 / 多元化控股"
+    ],
+    [
+      "市盈率",
+      "约 16.3 倍（滚动，11月27日）"
+    ],
+    [
+      "Beta",
+      "0.57"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-28",
+      "title": "旗下公用事业 PacifiCorp 的野火索赔案进入俄勒冈州最高法院审理，涉及数十亿美元",
+      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "巴菲特将部分伯克希尔股票捐给四个家族基金会",
+      "url": "https://www.reuters.com/business/retail-consumer/warren-buffett-donate-portion-berkshire-shares-four-family-foundations-2026-11-16/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "13F 显示第三季度增持达美航空约 12%，减持美国银行",
+      "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "第四季度累计上涨约 19%，股价创历史新高",
+      "url": "https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html"
+    }
+  ],
+  "sources": [
+    [
+      "伯克希尔新闻稿",
+      "https://www.businesswire.com/news/home/20261116814488/en/Berkshire-Hathaway-Inc.-News-Release/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/brk.b/"
+    ]
+  ]
+}

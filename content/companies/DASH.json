@@ -1,0 +1,67 @@
+{
+  "symbol": "DASH",
+  "updated": "2026-12-12",
+  "about": "DoorDash 是美国最大的外卖和本地配送平台，连接商户、消费者和配送员，旗下还有 Wolt 和 Deliveroo 等海外平台。除餐厅外卖外，也配送生鲜、零售商品，并经营 DashPass 会员和广告业务。收入来自佣金、配送费、会员费和广告。2026 年 10 月宣布约 170 亿美元收购 Instacart。",
+  "facts": [
+    [
+      "市值",
+      "约 748 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "徐迅（Tony Xu，联合创始人）"
+    ],
+    [
+      "员工",
+      "约 3.14 万人"
+    ],
+    [
+      "上市",
+      "2020 年 12 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "互联网零售 / 本地配送"
+    ],
+    [
+      "市盈率",
+      "约 71 倍（滚动），预期约 25 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "1.97"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-07",
+      "title": "亚马逊与 Uber Eats 合作为 Prime 会员免费送餐，DoorDash 投资者担忧",
+      "url": "https://www.pymnts.com/news/delivery/2026/amazon-uber-eats-deal-leaves-doordash-investors-queasy/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Lyft 推出含 DoorDash 会员的 9.99 美元联合会员",
+      "url": "https://www.pymnts.com/partnerships/2026/lyft-debuts-joint-membership-program-with-doordash/"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "业绩会称来自第三方 AI 代理的订单目前只有几百单",
+      "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/"
+    },
+    {
+      "date": "2026-10-28",
+      "title": "宣布以约 170 亿美元（每股 65 美元，现金加股票）收购 Instacart，预计 2027 年底或 2028 年上半年完成",
+      "url": "https://stockanalysis.com/news/doordash-acquires-instacart/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/dash/"
+    ]
+  ]
+}

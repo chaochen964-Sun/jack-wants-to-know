@@ -1,0 +1,73 @@
+{
+  "symbol": "SPGI",
+  "updated": "2026-12-12",
+  "about": "标普全球（S&P Global）是金融数据和基准指数公司。四大业务：评级（标普信用评级）、市场情报（数据、分析和工作流程软件）、能源（普氏 Platts 大宗商品价格与分析）和标普道琼斯指数（标普 500 等指数授权）。收入来自评级费、数据订阅和指数授权费，客户是银行、资管、企业和政府。",
+  "facts": [
+    [
+      "市值",
+      "约 1274 亿美元（11月20日）"
+    ],
+    [
+      "CEO",
+      "Martina Cheung"
+    ],
+    [
+      "员工",
+      "约 4.45 万人"
+    ],
+    [
+      "成立",
+      "1860 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "金融数据与交易所"
+    ],
+    [
+      "市盈率",
+      "约 26.2 倍（滚动），预期约 22.7 倍（11月20日）"
+    ],
+    [
+      "Beta",
+      "1.03"
+    ],
+    [
+      "股息率",
+      "约 0.9%（年股息 3.88 美元）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-27",
+      "text": "2026 年第三季度业绩好于预期（巴伦周刊）。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-17",
+      "title": "任命 Kfir Godrich 为董事，2027 年 1 月 1 日生效",
+      "url": "https://www.prnewswire.com/news-releases/sp-global-adds-kfir-godrich-to-its-board-of-directors-302941197.html"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "发行三档共 20 亿美元优先票据（2031、2034、2036 年到期）",
+      "url": "https://www.prnewswire.com/news-releases/sp-global-announces-pricing-of-public-offering-of-750-000-000-senior-notes-due-2031--600-000-000-senior-notes-due-2034-and-650-000-000-senior-notes-due-2036--302941155.html"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "市场情报部门扩大与瑞穗的客户生命周期管理合作",
+      "url": "https://www.prnewswire.com/news-releases/sp-global-market-intelligence-expands-strategic-partnership-with-mizuho-to-modernize-global-client-lifecycle-management-302937867.html"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "第三季度业绩超预期，并可能调整金融数据业务（巴伦周刊）",
+      "url": "https://www.barrons.com/articles/sp-global-earnings-stock-price-26865571"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/spgi/"
+    ]
+  ]
+}

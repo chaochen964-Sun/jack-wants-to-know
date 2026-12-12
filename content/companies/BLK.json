@@ -1,0 +1,79 @@
+{
+  "symbol": "BLK",
+  "updated": "2026-12-12",
+  "about": "贝莱德（BlackRock）是全球最大的资产管理公司，旗下有 iShares ETF 系列。客户包括养老金、保险公司、主权基金、政府和个人投资者，产品覆盖股票、债券、多资产、另类投资和私募市场，并通过 Aladdin 平台提供风险管理和投资科技服务。收入主要来自按管理资产收取的管理费和技术服务费。",
+  "facts": [
+    [
+      "市值",
+      "约 1891 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "拉里·芬克（Larry Fink，董事长兼 CEO）"
+    ],
+    [
+      "员工",
+      "约 2.6 万人"
+    ],
+    [
+      "上市",
+      "1999 年 10 月，纽交所"
+    ],
+    [
+      "行业",
+      "资产管理"
+    ],
+    [
+      "市盈率",
+      "约 26.5 倍（滚动），预期约 18.6 倍（11月27日）"
+    ],
+    [
+      "Beta",
+      "1.38"
+    ],
+    [
+      "股息率",
+      "约 2.0%（季度股息 5.73 美元）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-14",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计）"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-19",
+      "title": "纽约邮报：芬克考虑出任阿布扎比 AI 公司 G42 董事（报道，未确认）",
+      "url": "https://nypost.com/2026/11/19/business/larry-finks-next-major-move-could-be-an-ai-play-with-deep-pocketed-partners-in-the-middle-east/"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "宣布季度股息每股 5.73 美元",
+      "url": "https://www.businesswire.com/news/home/20261118189291/en/BlackRock-Declares-Quarterly-Dividend-of-5.73-on-Common-Stock/"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "英国把贝莱德和彭博列为金融业「关键第三方」，纳入监管",
+      "url": "https://www.reuters.com/business/autos-transportation/uk-designates-blackrock-bloomberg-critical-third-parties-2026-11-17/"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "推出主动管理型机器人 ETF（RBTX）",
+      "url": "https://www.businesswire.com/news/home/20261021050713/en/BlackRock-Introduces-Active-Robotics-ETF-Building-on-Leadership-in-AI-Investing/"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "参与竞投 Jio Platforms IPO 基石投资（CNBC）",
+      "url": "https://www.cnbc.com/2026/10/20/jio-ipo-gic-blackrock-.html"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/blk/"
+    ]
+  ]
+}

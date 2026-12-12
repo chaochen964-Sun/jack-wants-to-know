@@ -1,0 +1,77 @@
+{
+  "symbol": "CME",
+  "updated": "2026-12-12",
+  "about": "芝商所（CME Group）是全球最大的期货和期权交易所集团，旗下有 CME、CBOT、NYMEX 和 COMEX。交易品种覆盖利率、股指、外汇、农产品、能源、金属和加密货币期货，并提供清算结算服务，另有 BrokerTec 国债交易和 EBS 外汇平台。收入主要来自交易和清算手续费以及市场数据费。",
+  "facts": [
+    [
+      "市值",
+      "约 1138 亿美元（2026 年 11 月数据）"
+    ],
+    [
+      "CEO",
+      "特里·达菲（Terry Duffy，董事长兼 CEO）"
+    ],
+    [
+      "上市",
+      "纳斯达克"
+    ],
+    [
+      "行业",
+      "金融交易所"
+    ],
+    [
+      "市盈率",
+      "约 26 倍（滚动）"
+    ],
+    [
+      "Beta",
+      "0.18"
+    ],
+    [
+      "股息率",
+      "约 3.6%（含年度特别股息，年合计 11.35 美元）"
+    ],
+    [
+      "11月日均成交量",
+      "3950 万张，同比 +19%"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-21",
+      "text": "2026 年第三季度：调整后每股收益 3.02 美元，高于预期的 2.99 美元；营收 17.4 亿美元，高于预期的 17.2 亿美元，创第三季度纪录。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-09",
+      "title": "将推出中国硫磺和硫酸铵期货",
+      "url": "https://www.stocktitan.net/news/CME/cme-group-to-launch-china-sulfur-and-ammonium-sulphate-futures-as-ppw27l7479gl.html"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "推出 CME 证券清算业务，迎接美国国债集中清算新规",
+      "url": "https://www.stocktitan.net/news/CME/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-bmumcvpuywol.html"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "完成全球首笔钨期货交易",
+      "url": "https://www.stocktitan.net/news/CME/cme-group-announces-world-s-first-trades-of-tungsten-2rqocbda7ef1.html"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "11 月日均成交 3950 万张合约，同比增 19%，创 11 月纪录；股指和国债产品创月度新高",
+      "url": "https://www.stocktitan.net/news/CME/cme-group-hits-record-november-adv-of-39-5-million-contracts-up-19-zu87xotvnshq.html"
+    }
+  ],
+  "sources": [
+    [
+      "CME 投资者新闻",
+      "https://cmegroupinc.gcs-web.com/press-releases2"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/cme/"
+    ]
+  ]
+}

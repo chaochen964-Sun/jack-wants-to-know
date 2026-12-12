@@ -1,0 +1,83 @@
+{
+  "symbol": "JPM",
+  "updated": "2026-12-12",
+  "about": "摩根大通（JPMorgan Chase）是美国资产规模最大的银行和金融控股公司，业务遍及全球。分为三大板块：消费者与社区银行（Chase 零售银行、信用卡、房贷车贷）、商业与投资银行（投行、交易、企业贷款、支付）以及资产与财富管理。收入来自利息收入和投行、交易、管理费等非利息收入。",
+  "facts": [
+    [
+      "市值",
+      "约 8577 亿美元（11月27日）"
+    ],
+    [
+      "CEO",
+      "杰米·戴蒙（Jamie Dimon，董事长兼 CEO）"
+    ],
+    [
+      "员工",
+      "约 32.3 万人"
+    ],
+    [
+      "成立",
+      "1799 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "多元化银行"
+    ],
+    [
+      "市盈率",
+      "约 13.6 倍（滚动，11月27日）"
+    ],
+    [
+      "Beta",
+      "1.02"
+    ],
+    [
+      "股息率",
+      "约 2.0%（年股息 6.60 美元）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-14",
+      "confirmed": false,
+      "text": "2026 年第四季度财报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-26",
+      "title": "多家银行接近就市政债券操纵价格指控达成约 4 亿美元和解（彭博，经 TipRanks）",
+      "url": "https://www.tipranks.com/news/the-fly/banks-near-400m-settlement-over-muni-bond-price-fixing-charges-bloomberg-says-thefly-news"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "外部供应商遭网络攻击，部分摩根大通客户数据被泄露",
+      "url": "https://www.businessinsider.com/jpmorgan-vendor-cyberattack-customer-data-exposed-2026-11"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "与现代卡合作测试无需人工参与的 AI 代理支付交易",
+      "url": "https://www.cnbc.com/2026/11/18/jpmorgan-hyundai-card-ai-agents-payments.html"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "任命内部高管 Bregje de Best 接替 Jeremy Barnum 出任 CFO",
+      "url": "https://www.reuters.com/business/finance/jpmorgan-says-insider-bregje-de-best-will-succeed-barnum-cfo-2026-11-17/"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "系统技术故障导致美国多家大银行网银延迟",
+      "url": "https://techxplore.com/news/2026-11-technical-issue-jpmorgan-triggers-online.html"
+    }
+  ],
+  "sources": [
+    [
+      "路透：摩根大通任命新 CFO",
+      "https://www.reuters.com/business/finance/jpmorgan-says-insider-bregje-de-best-will-succeed-barnum-cfo-2026-11-17/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/jpm/"
+    ]
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "symbol": "IBKR",
+  "updated": "2026-12-12",
+  "about": "盈透证券（Interactive Brokers）是全球性的自动化电子券商，让客户在 150 多个市场交易股票、期权、期货、外汇、债券、贵金属和加密货币，并提供托管、主经纪和融资融券。以低佣金和高自动化著称，客户包括个人投资者、对冲基金、自营交易商和其他券商。收入来自佣金和客户资金、融资的净利息收入。",
+  "facts": [
+    [
+      "市值",
+      "约 340 亿美元（12月4日，按 A 类流通股）"
+    ],
+    [
+      "董事长",
+      "Thomas Peterffy（创始人）"
+    ],
+    [
+      "CEO",
+      "Milan Galik"
+    ],
+    [
+      "员工",
+      "约 3283 人"
+    ],
+    [
+      "上市",
+      "2007 年 5 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "资本市场 / 券商"
+    ],
+    [
+      "市盈率",
+      "约 28.7 倍（滚动，12月4日）"
+    ],
+    [
+      "Beta",
+      "1.36"
+    ],
+    [
+      "股息",
+      "季度股息 0.15 美元（10月上调）"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-15",
+      "text": "2026 年第三季度：GAAP 每股收益 0.69 美元，调整后 0.67 美元；GAAP 净收入 19.1 亿美元，调整后 18.7 亿美元；季度股息从 0.0875 美元提高到 0.15 美元。"
+    },
+    "next": {
+      "date": "2027-01-19",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计）"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-01",
+      "title": "公布 11 月经纪业务数据",
+      "url": "https://stockanalysis.com/news/pr/188808-interactive-brokers-group-reports-brokerage-metrics-and-other-financial-information-for-november-2026-includes-reg-nms-execution-statistics/"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "向符合条件的客户开放 Anthropic IPO 认购",
+      "url": "https://stockanalysis.com/news/pr/293721-interactive-brokers-offers-eligible-clients-access-to-the-anthropic-pbc-initial-public-offering/"
+    },
+    {
+      "date": "2026-10-24",
+      "title": "推出自主交易（Autonomous Trading）功能",
+      "url": "https://stockanalysis.com/news/pr/289217-interactive-brokers-introduces-autonomous-trading/"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "公布 2026 年第三季度业绩并上调股息",
+      "url": "https://stockanalysis.com/news/pr/288382-interactive-brokers-group-announces-3q2026-results/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ibkr/"
+    ]
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "symbol": "WFC",
+  "updated": "2026-12-12",
+  "about": "富国银行（Wells Fargo）是美国四大银行之一，为美国个人和企业提供存贷款、房贷、信用卡、投资和财富管理服务。业务分为消费者银行与贷款、商业银行、企业与投资银行、财富与投资管理四块。2025 年美联储解除了对它实施多年的资产上限，公司转向扩张业务和提高回报。",
+  "facts": [
+    [
+      "CEO",
+      "查尔斯·沙夫（Charles Scharf）"
+    ],
+    [
+      "员工",
+      "约 21.7 万人（2025 年数据）"
+    ],
+    [
+      "成立",
+      "1852 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "多元化银行"
+    ],
+    [
+      "Beta",
+      "1.24"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-12-10",
+      "title": "管理层称近期回购将放缓、第四季度计入裁员重组费用，股价当天跌 3.2%",
+      "url": "https://www.tradingkey.com/news/market-movers/262344650-market-movers-wfc-20261210"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "在高盛金融服务大会上介绍回报提升和风险（网络安全列为首要风险）",
+      "url": "https://www.investing.com/news/transcripts/wells-fargo-at-goldman-sachs-conference-returns-rise-risks-stay-93CH-5076571"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "摩根士丹利给出 105 美元目标价",
+      "url": "https://www.defenseworld.net/2026/12/05/wells-fargo-company-nysewfc-given-new-105-00-price-target-at-morgan-stanley.html"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "扩充大宗商品交易团队，招聘多名资深交易员",
+      "url": "https://www.gurufocus.com/news/9230442/wfc-wells-fargo-expands-commodities-trading-with-senior-hires"
+    }
+  ],
+  "sources": [
+    [
+      "Investing.com 高盛大会纪要",
+      "https://www.investing.com/news/transcripts/wells-fargo-at-goldman-sachs-conference-returns-rise-risks-stay-93CH-5076571"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/wfc/"
+    ]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "symbol": "ABNB",
+  "updated": "2026-12-12",
+  "about": "爱彼迎（Airbnb）是全球最大的民宿和短租平台，连接房东和旅客，也提供当地体验和服务（如餐饮、洗衣、租车），并在扩展精品酒店。收入主要来自按预订额向房东和房客收取的服务费，业务遍布全球 220 多个国家和地区。",
+  "facts": [
+    [
+      "市值",
+      "约 969 亿美元（10月30日）"
+    ],
+    [
+      "CEO",
+      "布莱恩·切斯基（Brian Chesky，联合创始人）"
+    ],
+    [
+      "员工",
+      "约 8200 人"
+    ],
+    [
+      "上市",
+      "2020 年 12 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "旅游服务"
+    ],
+    [
+      "市盈率",
+      "约 37 倍（滚动，10月30日）"
+    ],
+    [
+      "Beta",
+      "1.24"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：营收约 49 亿美元，同比增长 19%；预订总额 277 亿美元，增长 21%；净利润 19 亿美元；新增最多 120 亿美元回购授权；预计第四季度营收 32.2–32.8 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-05",
+      "title": "第三季度营收增长 19%，宣布 120 亿美元回购，AI 行程规划助手计划 2027 年上半年推出",
+      "url": "https://travelprnews.com/article/airbnb-reports-19-q3-revenue-growth-as-hotels-and-ai-travel-tools-expand/"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "与美国运通独家合作，100 多万套房源上架美国运通旅行平台",
+      "url": "https://www.businesswire.com/news/home/20261022795632/en/American-Express-and-Airbnb-Launch-Exclusive-Partnership-Bringing-Over-1-Million-Listings-to-American-Express-Travel%C2%AE/"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "限制房东要求房客退房前做家务，引发房东不满",
+      "url": "https://techcrunch.com/2026/10/21/airbnb-limits-chores-for-guests-sparking-backlash-from-hosts/"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "上线 AI 搜索和更多社交功能",
+      "url": "https://techcrunch.com/2026/09/30/airbnb-adds-ai-search-more-social-features/"
+    }
+  ],
+  "sources": [
+    [
+      "Travel PR News：爱彼迎第三季度",
+      "https://travelprnews.com/article/airbnb-reports-19-q3-revenue-growth-as-hotels-and-ai-travel-tools-expand/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/abnb/"
+    ]
+  ]
+}

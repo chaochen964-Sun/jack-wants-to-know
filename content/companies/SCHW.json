@@ -1,0 +1,62 @@
+{
+  "symbol": "SCHW",
+  "updated": "2026-12-12",
+  "about": "嘉信理财（Charles Schwab）是美国最大的上市券商和财富管理公司之一，提供证券经纪、银行、资管、托管和投资顾问服务。业务分为个人投资者服务和面向独立理财顾问的托管服务两块。收入主要来自客户现金的净利息收入、资管费和交易收入。",
+  "facts": [
+    [
+      "市值",
+      "约 1605 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "Rick Wurster"
+    ],
+    [
+      "员工",
+      "约 3.39 万人"
+    ],
+    [
+      "上市",
+      "1987 年 9 月，纽交所"
+    ],
+    [
+      "行业",
+      "资本市场 / 券商"
+    ],
+    [
+      "市盈率",
+      "约 15.9 倍（滚动），预期约 12.4 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "0.75"
+    ],
+    [
+      "股息率",
+      "约 1.4%（年股息 1.28 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-13",
+      "title": "公布 10 月业务数据",
+      "url": "https://www.businesswire.com/news/home/20261113478235/en/Schwab-Reports-Monthly-Activity-Highlights/"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Schwab Crypto 账户新增 Solana、Avalanche 和 Chainlink 交易",
+      "url": "https://www.businesswire.com/news/home/20261109176762/en/Charles-Schwab-Makes-Solana-Avalanche-and-Chainlink-Available-to-Trade-Through-Schwab-Crypto%E2%84%A2-Accounts/"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "宣布季度普通股和优先股股息",
+      "url": "https://www.businesswire.com/news/home/20261022366235/en/Schwab-Declares-Quarterly-Common-Stock-Dividend-and-Declares-Preferred-Stock-Dividends/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/schw/"
+    ]
+  ]
+}

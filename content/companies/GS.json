@@ -1,0 +1,67 @@
+{
+  "symbol": "GS",
+  "updated": "2026-12-12",
+  "about": "高盛（Goldman Sachs）是美国顶级投资银行，为企业、金融机构、政府和高净值个人提供服务。业务分三块：全球银行与市场（并购顾问、承销、股票和固定收益交易）、资产与财富管理，以及平台解决方案（信用卡合作等）。收入主要来自投行手续费、交易收入和管理费。",
+  "facts": [
+    [
+      "市值",
+      "约 2750 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "大卫·所罗门（David Solomon）"
+    ],
+    [
+      "员工",
+      "约 4.75 万人"
+    ],
+    [
+      "上市",
+      "1999 年 5 月，纽交所"
+    ],
+    [
+      "行业",
+      "资本市场 / 投资银行"
+    ],
+    [
+      "市盈率",
+      "约 13.2 倍（滚动，11月13日）"
+    ],
+    [
+      "Beta",
+      "1.27"
+    ],
+    [
+      "股息率",
+      "约 2.2%（年股息 20 美元）"
+    ]
+  ],
+  "events": [
+    {
+      "date": "2026-11-11",
+      "title": "高盛、花旗等银行承诺出资 2.7 亿美元建联合稳定币（彭博，经 TipRanks）",
+      "url": "https://www.tipranks.com/news/the-fly/goldman-citi-banks-commit-270m-for-joint-stablecoin-bloomberg-says-thefly-news"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "CEO 所罗门称 AI 融资需求依然强劲",
+      "url": "https://www.cnbc.com/2026/11/09/goldman-ceo-ai-financing-market.html"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Cerberus 委托高盛筹划出售法国银行 CCF（路透）",
+      "url": "https://www.reuters.com/business/finance/cerberus-working-with-goldman-possible-sale-french-bank-ccf-sources-2026-11-02/"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "投入 5 亿美元成立小企业 AI 学院",
+      "url": "https://www.businesswire.com/news/home/20261022993682/en/Goldman-Sachs-Commits-500-Million-to-Launch-Small-Business-AI-Institute-and-Expand-10000-Small-Businesses/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/gs/"
+    ]
+  ]
+}

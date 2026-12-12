@@ -1,0 +1,74 @@
+{
+  "symbol": "BAC",
+  "updated": "2026-12-12",
+  "about": "美国银行（Bank of America）是美国第二大银行，为个人、企业、机构和政府提供金融服务。四大业务：消费者银行（存款、信用卡、房贷）、全球财富与投资管理（美林、美银私人银行）、全球银行（企业贷款和投行）和全球市场（交易）。收入主要来自净利息收入和财富管理、投行、交易等手续费。",
+  "facts": [
+    [
+      "市值",
+      "约 3229 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "布莱恩·莫伊尼汉（Brian Moynihan）"
+    ],
+    [
+      "员工",
+      "约 21 万人"
+    ],
+    [
+      "成立",
+      "1784 年；纽交所上市"
+    ],
+    [
+      "行业",
+      "多元化银行"
+    ],
+    [
+      "市盈率",
+      "约 11.1 倍（滚动，12月4日）"
+    ],
+    [
+      "Beta",
+      "1.19"
+    ],
+    [
+      "股息率",
+      "约 2.7%（年股息 1.28 美元）"
+    ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-15",
+      "confirmed": false,
+      "text": "2026 年第四季度财报"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-04",
+      "title": "华尔街日报：部分机构投资者私下讨论莫伊尼汉是否应卸任 CEO",
+      "url": "https://www.wsj.com/finance/banking/bank-of-america-ceo-brian-moynihan-92863ef5"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "企业现金管理平台 CashPro 推出账户管理新功能",
+      "url": "https://stockanalysis.com/news/pr/249583-bank-of-america-enhances-cashpro-with-new-features-to-simplify-account-administration/"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "面临证券集体诉讼，首席原告申请截止日为 12月15日",
+      "url": "https://www.newsfilecorp.com/release/325323/Kaplan-Fox-Alerts-Bank-of-America-Corporation-BAC-Investors-to-an-Approaching-Lead-Plaintiff-Deadline-on-December-15-2026"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "副董事长 Stewart Barry 将离职加入 Allen & Company（路透）",
+      "url": "https://www.reuters.com/business/finance/bank-america-banker-stewart-barry-join-allen-company-sources-say-2026-11-19/"
+    }
+  ],
+  "sources": [
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/bac/"
+    ]
+  ]
+}

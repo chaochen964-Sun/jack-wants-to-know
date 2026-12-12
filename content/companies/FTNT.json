@@ -1,0 +1,77 @@
+{
+  "symbol": "FTNT",
+  "updated": "2026-12-12",
+  "about": "飞塔（Fortinet）是美国网络安全公司，以防火墙起家，核心是自研的 FortiOS 操作系统和 ASIC 安全芯片。产品覆盖下一代防火墙、SD-WAN、零信任访问、云安全、终端防护和 AI 安全（FortiAI、FortiCloud、FortiEndpoint），收入来自硬件销售和订阅服务。客户是全球各类企业、运营商和政府机构。",
+  "facts": [
+    [
+      "市值",
+      "约 1310 亿美元（12月4日）"
+    ],
+    [
+      "CEO",
+      "谢青（Ken Xie，创始人）"
+    ],
+    [
+      "员工",
+      "约 15540 人"
+    ],
+    [
+      "上市",
+      "2009 年 11 月，纳斯达克"
+    ],
+    [
+      "行业",
+      "基础设施软件 / 网络安全"
+    ],
+    [
+      "市盈率",
+      "约 58 倍（滚动），预期约 47 倍（12月4日）"
+    ],
+    [
+      "Beta",
+      "1.01"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-28",
+      "text": "2026 年第三季度：营收同比增长约 20%，账单额（billings）增长约 29%，并上调全年指引；但产品收入放缓，财报后股价下跌。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-12-02",
+      "title": "在瑞银科技与 AI 大会上介绍统一操作系统平台和 2027 年规划",
+      "url": "https://stockanalysis.com/stocks/ftnt/transcripts/801121-30th-annual-ubs-global-technology-and-ai-conference/"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "在 AWS re:Invent 发布新的云端 AI 安全功能",
+      "url": "https://stockanalysis.com/news/pr/172636-fortinet-advances-ai-and-cloud-security-at-aws-re-invent-2026/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "与 Equinix 合作，在其分布式 AI 枢纽上部署 FortiAIGate",
+      "url": "https://stockanalysis.com/news/pr/819-fortinet-and-equinix-secure-distributed-ai-at-scale/"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "财报未达市场高预期，软件股随飞塔、ServiceNow 下跌（路透）",
+      "url": "https://www.reuters.com/technology/software-stocks-slide-fortinet-servicenow-fail-meet-lofty-investor-expectations-2026-10-29/"
+    }
+  ],
+  "sources": [
+    [
+      "飞塔 2026 Q3 业绩会",
+      "https://stockanalysis.com/stocks/ftnt/transcripts/718650-q3-2026/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/ftnt/"
+    ]
+  ]
+}

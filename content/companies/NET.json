@@ -1,0 +1,72 @@
+{
+  "symbol": "NET",
+  "updated": "2026-12-12",
+  "about": "Cloudflare 是美国云网络与安全公司，在全球数百个城市运营边缘网络。主要产品包括 CDN 加速、DDoS 防护、网页应用防火墙、机器人管理、API 安全、零信任办公网络，以及面向开发者的 Workers 边缘计算和 AI 推理平台。收入主要来自企业订阅，客户从个人网站到大型企业和政府。",
+  "facts": [
+    [
+      "市值",
+      "约 1096 亿美元（11月13日）"
+    ],
+    [
+      "CEO",
+      "马修·普林斯（Matthew Prince，联合创始人）"
+    ],
+    [
+      "员工",
+      "约 5483 人"
+    ],
+    [
+      "上市",
+      "2019 年 9 月，纽交所"
+    ],
+    [
+      "行业",
+      "基础设施软件 / 网络安全"
+    ],
+    [
+      "市盈率",
+      "尚未盈利（GAAP）；预期市盈率约 174 倍（11月13日）"
+    ],
+    [
+      "Beta",
+      "1.37"
+    ],
+    [
+      "股息",
+      "不派息"
+    ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：调整后每股收益 0.38 美元，高于预期的 0.34 美元；营收 7.825 亿美元，同比增长 39%，高于预期的 7.397 亿美元；全年营收指引上调至约 29.6 亿美元。"
+    }
+  },
+  "events": [
+    {
+      "date": "2026-11-13",
+      "title": "入选 Gartner 2026 边缘分发平台魔力象限领导者",
+      "url": "https://www.businesswire.com/news/home/20261113819679/en/Cloudflare-Placed-in-2026-Gartner%C2%AE-Magic-Quadrant%E2%84%A2-for-Edge-Distribution-Platforms/"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "与英伟达、AMD、英特尔、谷歌、Meta 等加入 SGLang 开源 AI 推理联盟",
+      "url": "https://www.businesswire.com/news/home/20261112052367/en/LMSYS-Org-Launches-SGLang-Consortium-with-NVIDIA-AMD-Intel-Google-Meta-Cloudflare-Modal-and-RadixArk-to-Advance-Open-Source-AI-Inference/"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "第三季度营收增长 39% 并上调全年指引，股价大涨（华尔街日报）",
+      "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf"
+    }
+  ],
+  "sources": [
+    [
+      "Cloudflare 2026 Q3 业绩会",
+      "https://stockanalysis.com/stocks/net/transcripts/726816-q3-2026/"
+    ],
+    [
+      "StockAnalysis 概览",
+      "https://stockanalysis.com/stocks/net/"
+    ]
+  ]
+}
