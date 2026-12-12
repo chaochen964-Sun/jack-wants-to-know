@@ -91,13 +91,15 @@ function moverHtml(m, rank, esc) {
     '<p class="in-source">' + m.sources.map(([label, url]) => out(url, label, esc)).join(" · ") + "</p>" +
     (links.length ? '<p class="in-links">' + links.join("") + "</p>" : "") + "</li>";
 }
-export function moversHtml(data, esc, focus = "") {
+// 每个榜的锚点带交易日，往日记录里同名的榜不会冲突。
+export const boardAnchor = (session, id) => "movers-" + (session ? session + "-" : "") + id;
+export function moversHtml(data, esc, focus = "", session = "") {
   const boards = data.boards;
   return '<p class="in-note">' + esc(data.note) + "</p>" +
-    (boards.length > 1 ? '<nav class="in-chips" aria-label="市场">' + boards.map((b) => '<a href="#movers/' + esc(b.id) + '"' + (b.id === focus ? ' aria-current="true"' : "") + ">" + esc(b.title) + "</a>").join("") + "</nav>" : "") +
+    (boards.length > 1 ? '<nav class="in-chips" aria-label="市场">' + boards.map((b) => '<button type="button" class="in-jump" data-jump="' + esc(boardAnchor(session, b.id)) + '"' + (b.id === focus ? ' aria-current="true"' : "") + ">" + esc(b.title) + "</button>").join("") + "</nav>" : "") +
     (boards.length ? "" : '<section class="panel"><p>还没有整理好的涨跌榜。</p></section>') +
     boards.map((b) =>
-      '<section class="panel mv-board' + (b.id === focus ? " in-focus" : "") + '" id="movers-' + esc(b.id) + '"><h2>' + esc(b.title) + "</h2>" +
+      '<section class="panel mv-board' + (b.id === focus ? " in-focus" : "") + '" id="' + esc(boardAnchor(session, b.id)) + '"><h2>' + esc(b.title) + "</h2>" +
       '<p class="in-source">交易日 <time datetime="' + esc(b.session) + '">' + esc(b.session) + "</time>" + (b.sessionLabel ? "（" + esc(b.sessionLabel) + "）" : "") +
       " · 范围：" + esc(b.universe) + (b.index ? " · " + esc(b.index) : "") + " · " + out(b.url, "核对：" + b.source, esc) + "</p>" +
       '<p class="mv-summary">' + esc(b.summary) + "</p>" +
@@ -152,8 +154,27 @@ export function marketDaysHtml(days, lessonTitles, esc) {
       (i ? "" : '<span class="in-latest">最新</span>') + esc(dayLabel(d.session)) + "</h2>" +
       (sp?.change ? '<span class="in-day-sp">标普 500 ' + esc(sp.change) + "</span>" : "") + "</summary>" +
       '<h3 class="in-sub">市场总览</h3>' + overviewHtml(d.overview, lessonTitles, esc) +
-      '<h3 class="in-sub" id="movers-' + esc(d.session) + '">涨跌榜</h3>' + moversHtml(d.movers, esc) + "</details>";
+      '<h3 class="in-sub" id="movers-' + esc(d.session) + '">涨跌榜</h3>' + moversHtml(d.movers, esc, "", d.session) + "</details>";
   }).join("");
+}
+// 页面最上面的跳转按钮：最新一天的市场总览和每个涨跌榜（杰克关注、标普 500、纳指 100），不用往下翻。
+export function jumpNav(day, esc) {
+  if (!day) return "";
+  const items = [["day-" + day.session, "市场总览", ""], ...day.movers.boards.map((b) => [boardAnchor(day.session, b.id), b.title.replace(/^美股 · /, ""), b.id === "jack" ? " in-jack" : ""])];
+  return '<nav class="in-chips in-jumps" aria-label="跳到"><span class="in-days-label">跳到</span>' +
+    items.map(([id, t, cls]) => '<button type="button" class="in-jump' + cls + '" data-jump="' + esc(id) + '">' + esc(t) + "</button>").join("") + "</nav>";
+}
+// 点跳转按钮：展开那一天，滚到对应的位置。
+export function bindJumps(root) {
+  root.addEventListener("click", (e) => {
+    const btn = e.target.closest?.("[data-jump]");
+    if (!btn) return;
+    const el = root.querySelector("#" + CSS.escape(btn.dataset.jump));
+    if (!el) return;
+    const d = el.closest("details");
+    if (d) d.open = true;
+    el.scrollIntoView({ block: "start", behavior: "smooth" });
+  });
 }
 export async function renderInsights(root, ctx, page, sub = "") {
   const lessonTitles = {};
@@ -167,10 +188,13 @@ export async function renderInsights(root, ctx, page, sub = "") {
   let days = (await import("./market-history.js")).days;
   if (!days.length) days = [{ session: overview.asOf, overview, movers }];
   root.innerHTML = '<div class="insights in-paper"><header class="page-head"><div><h1>市场</h1><p class="muted">每个美股交易日收盘后更新：先看市场总览，下面是涨跌榜。以前的日子留在下面，点开就能看。</p></div></header>' +
-    dayChips(days.map((d) => d.session), esc) + marketDaysHtml(days, lessonTitles, esc) +
+    dayChips(days.map((d) => d.session), esc) + jumpNav(days[0], esc) + marketDaysHtml(days, lessonTitles, esc) +
     '<p class="pale in-foot">只整理公开资料，不构成投资建议。</p></div>';
   bindDays(root);
-  const target = isDay(sub) ? root.querySelector("#day-" + CSS.escape(sub)) : page === "movers" ? root.querySelector("#movers-" + CSS.escape(days[0].session)) : null;
+  bindJumps(root);
+  // #movers/jack 之类：直接跳到最新一天的那个榜。
+  const board = page === "movers" && sub && !isDay(sub) ? root.querySelector("#" + CSS.escape(boardAnchor(days[0].session, sub))) : null;
+  const target = isDay(sub) ? root.querySelector("#day-" + CSS.escape(sub)) : board || (page === "movers" ? root.querySelector("#movers-" + CSS.escape(days[0].session)) : null);
   if (target) {
     const d = target.closest("details");
     if (d) d.open = true;

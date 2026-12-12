@@ -331,3 +331,10 @@
 .in-day-sp { margin-left: auto; font-size: .9rem; color: var(--muted, #666); white-space: nowrap; }
 .in-latest { display: inline-block; margin-right: .5rem; padding: .05rem .45rem; font-size: .75rem; border-radius: 4px; background: var(--ink); color: #fff; vertical-align: middle; }
 .in-sub { margin: 1rem 0 .5rem; font-size: 1rem; letter-spacing: .05em; color: var(--muted, #666); scroll-margin-top: 3.5rem; }
+
+/* 市场页最上面的「跳到」按钮，和榜里的切换按钮 */
+.in-jumps { align-items: center; margin: .6rem 0 1rem; }
+.in-chips .in-jump { white-space: nowrap; font: inherit; font-size: .9rem; padding: .35rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; }
+.in-chips .in-jump[aria-current] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.in-jumps .in-jack { border-color: #b8862f; color: #7a5410; font-weight: 700; }
+.mv-board, .in-day { scroll-margin-top: 3.4rem; }
