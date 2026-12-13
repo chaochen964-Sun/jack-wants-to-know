@@ -2,6 +2,716 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "hormuz-mine-claims-2026-12-14",
+    "time": "2026-12-14T03:43:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX",
+      "DAL",
+      "UAL"
+    ],
+    "title": "伊朗称周末 5 艘油轮在霍尔木兹海峡触雷起火，美军中央司令部否认：「没有船触雷」",
+    "summary": "伊朗革命卫队海军周日先后发表声明，称自周六夜间起共有 5 艘油轮在霍尔木兹海峡触发水雷并起火，从最初说的 3 艘上调到 5 艘，但没有公布船名。美国中央司令部在 X 上回应称没有船只被击中，国际认可航道上从未有船触雷，美军今年早些时候已清除所有主航道水雷。英国海事贸易行动办公室（UKMTO）的列表没有对应的新警报，但它确认到 12 月 11 日的一周内海湾一带共有 8 起事件，海峡通行量比战前低约八成。油价上周五刚暴跌约 6%、布伦特收 84.77 美元，原油期货美东周日晚 6 点重新开盘，是市场第一次对这条消息定价，航空和能源股周一可能受影响。",
+    "sources": [
+      [
+        "Reuters / Investing.com",
+        "https://investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+      ],
+      [
+        "The Company Chronicle",
+        "https://thecompanychronicle.com/story/iran-says-5-tankers-hit-mines-hormuz-december-13-2026"
+      ]
+    ],
+    "body": [
+      [
+        "伊朗怎么说",
+        "革命卫队称一艘油轮在海峡东部、两艘在阿曼穆桑代姆半岛加纳姆岛以北（伊朗认为「未经授权」的航线上）触雷；第二份声明又说格什姆岛北部和海峡东部各有一艘「被火焰和爆炸吞没」，并称即使有美军飞机护航也发生了事故。革命卫队还说美军一架 MQ-9 无人机夜间坠毁、另一架 MQM-170 被伊朗俘获，五角大楼没有立即回应。",
+        [
+          [
+            "Reuters / Investing.com",
+            "https://investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013"
+          ]
+        ]
+      ],
+      [
+        "美方和第三方",
+        "美国中央司令部称没有船只被击中，主航道仍然没有水雷；上周四中央司令部司令库珀上将刚说过主航道「保持畅通」。UKMTO 的周报显示到 12 月 9 日的一周通行量比战前低 80%，最近两个月对船只的袭击比 8–9 月几乎翻倍。",
+        [
+          [
+            "The Company Chronicle",
+            "https://thecompanychronicle.com/story/iran-says-5-tankers-hit-mines-hormuz-december-13-2026"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "上周油价因供应过剩担忧大跌，带动航空股大涨、能源股大跌。如果周日晚开盘后市场相信触雷说法，油价可能反弹，上周的板块轮动会部分逆转；如果更信美方说法，影响有限。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "kashkari-inflation-too-high-2026-12-14",
+    "time": "2026-12-14T03:43:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "明尼阿波利斯联储主席卡什卡利：通胀「还是太高」，核心 CPI 三个月年化达 3.6%；AI「不像完全的泡沫」",
+    "summary": "卡什卡利周日接受 CBS《面对国家》采访时说「通胀仍然太高」，部分指标显示过去六个月核心通胀在爬升，因为油价上涨传导到其他商品和服务。他投票支持了 12 月 9 日把利率加到 4.00%–4.25% 的决定，并认同芝加哥联储古尔斯比的看法：加息可能需要更激进，但相信委员会会采取行动。报道引用的数据是 11 月核心 CPI 同比 2.9%、三个月年化 3.6%（8 月只有 2.0%），美联储点阵图中值显示 2027 年底利率 4.6%，意味着还要再加两次。他同时说目前「没看到 AI 像一个完全泡沫的迹象」。",
+    "sources": [
+      [
+        "The Company Chronicle",
+        "https://thecompanychronicle.com/story/kashkari-ai-not-complete-bubble-not-crypto-december-13-2026"
+      ],
+      [
+        "Bloomberg",
+        "https://www.bloomberg.com/news/articles/2026-12-13/fed-s-kashkari-says-officials-will-work-to-bring-down-inflation"
+      ]
+    ]
+  },
+  {
+    "id": "asia-week-boj-taiwan-2026-12-14",
+    "time": "2026-12-13",
+    "sector": "world",
+    "tickers": [
+      "TSM",
+      "SKHY"
+    ],
+    "title": "亚洲本周：日本央行料周五加息到 1.5%，台股上周暴跌 10.13%、台湾央行料加息 12.5 个基点",
+    "summary": "路透 12 月 1–9 日调查的 70 位经济学家全部预计日本央行 12 月 18 日把利率从 1.25% 加到 1.50%，货币市场定价的概率约 93%，ING 预计 3 月再加到 1.75%；美元兑日元 12 月 9 日约 161。台湾加权指数上周累计跌 10.13%，ING 预计台湾央行 12 月 17 日加息 12.5 个基点；香港金管局已跟随美联储把基准利率上调到 4.50%。韩国综指上周五跌 5.36%、全周跌 3.38%，日经 225 上周五收 57,564.61 点、跌 3.76%。中国 11 月零售、工业和投资数据周二公布，10 月零售只增 0.4%。",
+    "sources": [
+      [
+        "Kopi Notes Asia Wire",
+        "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-13"
+      ],
+      [
+        "Nikkei Asia",
+        "https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-its-policy-rate-to-1.5-next-week"
+      ]
+    ]
+  },
+  {
+    "id": "anthropic-ratings-lockup-week-2026-12-14",
+    "time": "2026-12-13T17:47:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "GS",
+      "MS"
+    ],
+    "title": "Anthropic 上市后最关键一周：周一承销行首发评级，周二最多 3.03 亿股解禁，约占流通股 25%",
+    "summary": "Anthropic 的 IPO 静默期周一结束，牵头承销的高盛和摩根士丹利预计开始覆盖并给出评级和目标价。周二（12 月 15 日）最多 3.03 亿股（1.74 亿 A 类、1.29 亿 N 类）可以卖出，约占约 12.2 亿流通股的 25%；之后一年里还有 20 多个解禁节点。股价上周五收 121.64 美元、当天涨 4.68%，比 83 美元的发行价高约 47%；彭博数据显示目前 22 个买入、4 个持有，平均目标价约 136 美元。它还将在 12 月 21 日起纳入纳斯达克 100 指数。",
+    "sources": [
+      [
+        "FinanceFeeds",
+        "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+      ],
+      [
+        "华尔街见闻 / Longbridge",
+        "https://longbridge.com/en/news/308490323"
+      ]
+    ],
+    "body": [
+      [
+        "时间表",
+        "周一（12 月 14 日）：承销行静默期结束，高盛、摩根士丹利等预计发布首份研报。周二（12 月 15 日）：最多 3.03 亿股解禁。12 月 21 日：纳入纳斯达克 100。",
+        [
+          [
+            "FinanceFeeds",
+            "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+          ]
+        ]
+      ],
+      [
+        "市场预期",
+        "据华尔街见闻引彭博数据，现有分析师 22 个买入、4 个持有、0 个卖出，平均目标价约 136 美元；Evercore ISI 给出最高的 160 美元，Rosenblatt 145 美元。分析师预计首份季报（明年初）第四季度营收约 216 亿美元。高盛此前预计公司到 2030 年前不会有正的自由现金流。",
+        [
+          [
+            "华尔街见闻 / Longbridge",
+            "https://longbridge.com/en/news/308490323"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "新股首次大规模解禁前后股价常有波动，承销行评级和解禁抛压在同一周出现，是检验市场对 AI 龙头估值信心的一周。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "amodei-60-minutes-2026-12-14",
+    "time": "2026-12-13",
+    "sector": "ai",
+    "tickers": [
+      "ANT"
+    ],
+    "title": "Anthropic CEO 阿莫代上 CBS《60 分钟》：AI「比其他技术更复杂、更难预测」，业界领袖应该深感担忧",
+    "summary": "CBS《60 分钟》美东周日晚播出对 Anthropic CEO 达里奥·阿莫代的专访。他说一直想让「传统科技圈的人」明白这项技术「在性质上不同」，批评者「不理解这些系统没有某一个具体的 bug」。节目谈到科技公司在模型变得太危险前是否应放慢或停下、AI 公司与美国情报和国防的合作、他和特朗普在白宫的会面，以及中美 AI 竞赛；CBS 另发片段中他说「不认为应该让独裁国家领导」AI 竞赛。专访播出正值 Anthropic 迎来承销行评级和首次解禁的一周。",
+    "sources": [
+      [
+        "CBS News",
+        "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"
+      ],
+      [
+        "CNBC",
+        "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+      ],
+      [
+        "CBS News 视频",
+        "https://www.cbsnews.com/video/anthropics-amodei-on-china-i-dont-think-we-should-allow-dictatorships-to-lead-in-ai-race-1/"
+      ]
+    ]
+  },
+  {
+    "id": "seagate-2027-sold-out-2026-12-14",
+    "time": "2026-12-13T09:18:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "STX",
+      "MU",
+      "SNDK"
+    ],
+    "title": "希捷 CFO：2027 年硬盘产能已全部卖光，还在试探涨价「没找到价格天花板」，毛利率从约 20% 升到约 60%",
+    "summary": "希捷 CFO Gianluca Romano 在巴克莱全球科技大会上说，公司预计的 2027 年全部硬盘产量都已有客户承诺，并说「我们稍微提一点价，看看哪里有顶」。供应连续 14 个季度跟不上需求，毛利率从约 20% 升到约 60%；HAMR 硬盘预计本季末占数据中心出货容量约一半，未来两三年数据中心出货容量年增约 25%。在 NAND 现货价大跌、市场担心存储周期见顶的时候，这是 AI 存储需求仍然紧俏的一个信号。",
+    "sources": [
+      [
+        "MLQ.ai（引 Tom's Hardware）",
+        "https://mlq.ai/news/seagate-sells-out-2027-hard-drive-supply-as-margins-triple-to-60/"
+      ],
+      [
+        "VLSI Korea",
+        "https://www.vlsi.kr/en/seagate-2027-hdd-sold-out-price-ceiling-en/"
+      ]
+    ]
+  },
+  {
+    "id": "nand-spot-sandisk-2026-12-14",
+    "time": "2026-12-13T23:23:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "SNDK",
+      "MU",
+      "SKHY"
+    ],
+    "title": "NAND 现货价一周暴跌 20.46%，闪迪上周跌 16.5%、较 11 月高点跌 30%；美光周四财报成存储价格试金石",
+    "summary": "TrendForce 数据显示 12 月初 512Gb TLC NAND 晶圆现货价一周跌 20.46%，原因是分销商抛售库存；TrendForce 还预计到 2027 年第四季度合约价同比低 20%–25%。闪迪上周五收 85.59 美元，全周跌 16.5%，比 11 月 11 日的 122.21 美元低 30%。美光周四盘后发财报，公司指引营收 615 亿美元上下 15 亿，期权市场预计财报后波动约 13.5%；伯恩斯坦 12 月 7 日曾警告 NAND 和 DRAM 价格可能在 6–12 个月内见顶。",
+    "sources": [
+      [
+        "Chip Dispatch",
+        "https://chipdispatch.com/articles/sandisk-at-85-59-as-micron-s-thursday-report-tests-memory-prices"
+      ],
+      [
+        "Notebookcheck",
+        "https://www.notebookcheck.net/SSDs-too-expensive-for-consumers-NAND-wafer-prices-plunge-20-in-one-week.1473007.0.html"
+      ]
+    ]
+  },
+  {
+    "id": "computer-prices-record-2026-12-14",
+    "time": "2026-12-14T05:16:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AAPL",
+      "DELL",
+      "MU",
+      "SKHY"
+    ],
+    "title": "金融时报：AI 抢走存储产能，美国电脑价格一年涨 10.5% 创纪录，IDC 预计今年 PC 出货跌 13.9%",
+    "summary": "据《金融时报》报道，美国 CPI 中电脑价格到 11 月同比涨 10.5%，是该数据有记录以来最大涨幅，同期整体通胀 3.7%；欧元区电脑价格涨超 13%，加拿大 10.8%，英国近 8%。原因是芯片厂把晶圆产能转去做 AI 服务器用的高带宽内存，韩国央行数据显示 DRAM 出口价格一年涨了三倍多。IDC 预计第四季度 PC 平均售价同比高 34.8%、2027 年再涨 15.7%，2026 年 PC 出货量跌 13.9% 到 2.55 亿台、2027 年再跌 11.2%，2028 年下半年前难以缓解。苹果 6 月已把多条产品线提价约 20%。",
+    "sources": [
+      [
+        "Financial Times",
+        "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06"
+      ],
+      [
+        "The Primary",
+        "https://theprimary.com/ai-tech/2026-12-13/computer-prices-jump-ai-memory-supply"
+      ]
+    ]
+  },
+  {
+    "id": "us-china-ai-talks-stall-2026-12-14",
+    "time": "2026-12-14T03:37:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "BABA",
+      "BIDU"
+    ],
+    "title": "中美 AI 安全对话在迈阿密峰会前陷入停滞，美国新规限制中国远程使用先进芯片算力",
+    "summary": "《金融时报》和日经亚洲报道，中美 AI 安全对话在特朗普和习近平迈阿密会面前停滞。美国商务部工业与安全局（BIS）11 月出台新规，要求东南亚、中东等海外数据中心向中国实体提供大规模算力前必须申请许可，据报北京事先没有得到通知。新规出台前，外界正在调查受限的英伟达芯片经新加坡流入中国，黄仁勋本月在国会闭门作证时也承认有芯片流入中国。这关系到阿里、百度等中国云厂商借海外算力训练模型的路径。",
+    "sources": [
+      [
+        "Chip Dispatch",
+        "https://chipdispatch.com/articles/us-china-ai-talks-stall-before-miami-g20-as-bis-chip-curbs-bite"
+      ],
+      [
+        "Nikkei Asia",
+        "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs"
+      ],
+      [
+        "Financial Times",
+        "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+      ]
+    ]
+  },
+  {
+    "id": "ercot-data-center-survey-2026-12-14",
+    "time": "2026-12-14T00:00:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "VST",
+      "NRG",
+      "CEG"
+    ],
+    "title": "德州电网调查：申请接入的数据中心 2027 年用电或达 25.8 吉瓦、比历史峰值高 28%，2032 年超 180 吉瓦",
+    "summary": "德州电网运营商 ERCOT 在州长艾伯特要求下调查了 433 个潜在数据中心（回复率 93%），结果显示它们 2027 年用电可能达 25.8 吉瓦，比德州今夏 91.2 吉瓦的历史峰值高 28%；到 2032 年超过 180 吉瓦，约为峰值的三倍。只有约十分之一计划自建发电。开发商计划投资约 4 万亿美元，35% 指望总计 2140 亿美元的公共补贴（主要是约 1670 亿美元的销售税减免）。不到四分之一做过噪音或交通评估。",
+    "sources": [
+      [
+        "Planetizen（转载 Texas Tribune）",
+        "https://www.planetizen.com/news/2026/12/139051-data-centers-could-boost-texas-energy-consumption-28-2027-and-triple-it-2032"
+      ],
+      [
+        "Bloomberg",
+        "https://bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit"
+      ]
+    ],
+    "body": [
+      [
+        "调查结果",
+        "首批 362 个项目中 18 个没通过核实，其余 344 个（申请负荷 180 吉瓦）进入下一步。项目预计带来约 7.4 万个长期岗位和 60 万个建设岗位，每年用水约 44 亿加仑，不到德州 2024 年总用水量的 1%，达拉斯–沃思堡地区取水最多。",
+        [
+          [
+            "Planetizen（转载 Texas Tribune）",
+            "https://www.planetizen.com/news/2026/12/139051-data-centers-could-boost-texas-energy-consumption-28-2027-and-triple-it-2032"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "德州是 Vistra、NRG 等发电商的核心市场。需求预测巨大但很多项目没有客户、九成不自建电源，意味着电网和发电商要承担大部分供电压力，也意味着预测可能被高估。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "general-atomics-nuclear-ai-2026-12-14",
+    "time": "2026-12-14T04:26:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "AMD",
+      "CEG",
+      "TLN",
+      "GOOGL",
+      "AMZN"
+    ],
+    "title": "迈阿密投资峰会：通用原子 CEO 称没有核电跟不上 AI 用电；AMD 高管警告限制建数据中心会把投资赶到海外",
+    "summary": "在主权财富基金研究所主办的首届 I20 投资峰会上，通用原子全球公司 CEO Vivek Lall 说核电对满足 AI 和数据中心用电「必不可少」，支持小型模块堆和核聚变。AMD 全球 AI 市场高级副总裁 Keith Strier 警告，如果美国限制数据中心建设，超大规模云厂商和前沿实验室会把投资转到海外。国际能源署估计全球数据中心用电将从 2025 年的 485 太瓦时增到 2030 年的 950 太瓦时；报道提到谷歌与 Constellation 10 月签下的 20 年协议，通过升级 11 座机组新增 890 兆瓦。",
+    "sources": [
+      [
+        "WiseVoter（来源 NewKerala）",
+        "https://wisevoter.com/world/us/2026/12/13/nuclear-power-ai-data-centre-demand"
+      ]
+    ]
+  },
+  {
+    "id": "btc-weekly-close-test-2026-12-14",
+    "time": "2026-12-14T01:39:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "MSTR",
+      "BITX",
+      "BITU"
+    ],
+    "title": "比特币周日站上约 4.8 万美元，比周开盘价高约 3.9%，有望结束九连跌；现货 ETF 上周净流入 5.71 亿美元",
+    "summary": "比特币周日早盘约 48,200 美元、当天涨约 1.3%，比本周开盘价 46,409 美元高约 3.9%；只要美东周日晚 7 点周线收在开盘价之上，就会结束创纪录的九周连跌。美东下午 5 点左右比特币约 47,933 美元，以太坊约 1,478 美元，Solana 约 58 美元。美国现货比特币 ETF 上周合计净流入约 5.71 亿美元，结束连续六周流出，但上周五单日流出约 1.97 亿美元。比特币 12 月以来仍跌约 20%，Strategy 持有的 85.3 万枚比特币成本约 643 亿美元、现值约 411 亿美元。",
+    "sources": [
+      [
+        "FinancialMarkets.com",
+        "https://www.financialmarkets.com/article/bitcoin-heads-into-sundays-close-above-its-weekly-open-with-a-nine-week-losing-s"
+      ],
+      [
+        "The Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
+      ]
+    ],
+    "body": [
+      [
+        "关键价位",
+        "周开盘价 46,409 美元；50 日均线约 65,660 美元；52 周低点约 40,860 美元、高点约 116,410 美元。Deribit 12 月 25 日到期的期权未平仓约 100.6 亿美元，看跌期权集中在 45,000 和 50,000 美元。",
+        [
+          [
+            "FinancialMarkets.com",
+            "https://www.financialmarkets.com/article/bitcoin-heads-into-sundays-close-above-its-weekly-open-with-a-nine-week-losing-s"
+          ]
+        ]
+      ],
+      [
+        "以太坊",
+        "币安单日以太坊充值 27,148 枚，为两年来最多，币安以太坊储备一个月增 34%，通常被视为潜在卖压。",
+        [
+          [
+            "FinancialMarkets.com",
+            "https://www.financialmarkets.com/article/bitcoin-heads-into-sundays-close-above-its-weekly-open-with-a-nine-week-losing-s"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "连跌周数是加密市场情绪的重要指标；如果周线收红，比特币相关 ETF 和 Strategy 等加密储备公司股价周一可能受益。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "a7-tether-laundering-2026-12-14",
+    "time": "2026-12-13T21:14:00+10:00",
+    "sector": "crypto",
+    "tickers": [],
+    "title": "金融时报：克里姆林宫支持的金融科技公司 A7 半年内经泰达币转移超 100 亿美元，绕过西方制裁",
+    "summary": "《金融时报》看到的泄露文件显示，莫斯科金融科技公司 A7 在截至 2025 年 8 月的六个月里通过钱包转移了超过 100 亿美元的 USDT（泰达币），其中约 22 亿美元流向九个未具名客户，一个钱包两个月收到 5.75 亿美元。A7 由俄罗斯国防银行 Promsvyazbank 和潜逃的摩尔多瓦寡头 Ilan Shor 支持，通过 100 多家空壳公司和伪造贸易发票运作，枢纽在阿联酋、香港、印尼和吉尔吉斯斯坦。美国已把 A7 列为跨国犯罪组织，泰达已冻结部分相关钱包。稳定币被用于规避制裁，是美国稳定币监管讨论的焦点之一。",
+    "sources": [
+      [
+        "MLQ.ai（引 FT）",
+        "https://mlq.ai/news/leaked-files-show-kremlin-backed-fintech-a7-moved-over-10b-in-usdt-to-bypass-sanctions/"
+      ],
+      [
+        "Financial Times",
+        "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+      ]
+    ]
+  },
+  {
+    "id": "cyber-stocks-ytd-burry-2026-12-14",
+    "time": "2026-12-13T11:14:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "PANW",
+      "CRWD",
+      "FTNT"
+    ],
+    "title": "网安股今年翻倍：Palo Alto 涨 137%、Fortinet 涨 116%、CrowdStrike 涨 95%；Burry 称在做空 PANW 和 CRWD",
+    "summary": "在网络安全事件增多的背景下，Palo Alto Networks 今年涨约 137%，Fortinet 涨约 116%，CrowdStrike 涨约 95%，都是标普 500 今年涨幅居前、接近历史高点的股票。报道列举了三星电子数千份内部文件遭窃，以及微软、雀巢、Allstate、DoorDash、波士顿科学等公司近期的网络事件。著名空头 Michael Burry 说正在做空 PANW 和 CRWD，认为估值过高：PANW 非 GAAP 远期市盈率约 102.7 倍，CRWD 远期市盈率约 180 倍，FTNT 约 48 倍。",
+    "sources": [
+      [
+        "WiseVoter",
+        "https://wisevoter.com/world/2026/12/13/cybersecurity-stocks-surge-2026"
+      ],
+      [
+        "Benzinga",
+        "https://www.benzinga.com/markets/equities/26/12/64104190/palo-alto-crowdstrike-stocks-are-soaring-on-ai-cyber-fears-heres-why-cramer-burry-arent-buying"
+      ]
+    ]
+  },
+  {
+    "id": "bank-stocks-bear-market-2026-12-14",
+    "time": "2026-12-13",
+    "sector": "finance",
+    "tickers": [
+      "GS",
+      "BAC",
+      "MS",
+      "WFC",
+      "JPM"
+    ],
+    "title": "八大银行股跌入熊市：高盛较年内高点跌约 31%，美银和大摩约 30%，富国约 21%，摩根大通超 17%",
+    "summary": "KBW 银行指数和地区银行指数都已比夏季高点跌超 20%，进入熊市。较 2026 年高点，Capital One 跌约 35%，高盛约 31%，美国银行和摩根士丹利各约 30%，花旗约 27%，富国约 21%，摩根大通超 17%；Invesco KBW 银行 ETF 今年跌 7.6%，而标普 500 今年仍涨 3.2%。原因包括美联储今年第二次加息、预计明年继续加息，2 年和 10 年期美债利差收窄到两年来最窄，挤压净息差；并购和投行业务疲软、房地产降温，市场也在关注银行对 AI 和数据中心融资的敞口。",
+    "sources": [
+      [
+        "FX Leaders",
+        "https://www.fxleaders.com/news/2026/12/13/goldman-sachs-morgan-stanley-citi-jpmorgan-crash-a-dangerous-sign-for-us-stock-market/"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html"
+      ]
+    ],
+    "body": [
+      [
+        "数字",
+        "KBW 银行指数、KBW 地区银行指数较夏季高点跌超 20%。Invesco KBW 银行 ETF（KBWB）今年跌 7.6%，有望录得 2022 年以来最差一年。",
+        [
+          [
+            "FX Leaders",
+            "https://www.fxleaders.com/news/2026/12/13/goldman-sachs-morgan-stanley-citi-jpmorgan-crash-a-dangerous-sign-for-us-stock-market/"
+          ]
+        ]
+      ],
+      [
+        "原因",
+        "美联储主席沃什说 9 月以来金融条件收紧、公司债利差扩大；收益率曲线变平压缩净息差；并购和交易清淡；美国银行的未实现债券亏损受到关注。",
+        [
+          [
+            "FX Leaders",
+            "https://www.fxleaders.com/news/2026/12/13/goldman-sachs-morgan-stanley-citi-jpmorgan-crash-a-dangerous-sign-for-us-stock-market/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "金融是美股第二大板块，大行股集体进入熊市通常被视为经济放缓的信号。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "berkshire-activist-risk-2026-12-14",
+    "time": "2026-12-13T05:32:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "BRK.B"
+    ],
+    "title": "华尔街日报：巴菲特去世后伯克希尔董事会担心激进投资者，3570 亿美元现金和逐步稀释的 30% 投票权成焦点",
+    "summary": "据《华尔街日报》报道，伯克希尔董事会在巴菲特 12 月初以 96 岁高龄去世前，就和他以及 CEO 阿贝尔讨论过被激进投资者盯上的风险。公司手握约 3570 亿美元现金；巴菲特家族持有约 30% 的投票权，但子女计划在 2034 年前逐步捐给慈善机构，家族控制力会被稀释。公司今年已聘请内部危机公关专家，董事会也愿意精简旗下业务。",
+    "sources": [
+      [
+        "MLQ.ai（引 WSJ）",
+        "https://mlq.ai/news/berkshire-board-weighed-activist-threat-over-357b-cash-pile-before-buffetts-death-wsj-reports/"
+      ],
+      [
+        "CNBC",
+        "https://cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html"
+      ]
+    ]
+  },
+  {
+    "id": "xi-lands-miami-truce-2026-12-14",
+    "time": "2026-12-14T05:30:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD",
+      "BIDU"
+    ],
+    "title": "习近平周日抵达迈阿密，特朗普称「会延长」1 月 10 日到期的贸易休战；谈不拢中方 24% 加征关税将恢复",
+    "summary": "习近平美东周日抵达迈阿密，中国外交部说他将停留到 12 月 16 日；G20 峰会 14–15 日在特朗普的多拉尔度假村举行，特朗普计划周二峰会结束后与习近平小范围晚宴。中美关税和出口管制暂停 2027 年 1 月 10 日到期，特朗普说「我们会延长，会做得更好」，但没说多长，北京也没公开确认；如果谈判失败，中方对美国商品额外 24% 的关税将恢复，另有 10% 继续保留，中方 2025 年 10 月的稀土出口管制也在暂停之列。这是两人今年第四次见面，分析师普遍不预期重大突破，2026 年前九个月中美货物贸易约 4737 亿美元。",
+    "sources": [
+      [
+        "Latin Times",
+        "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672"
+      ],
+      [
+        "The National",
+        "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/"
+      ]
+    ],
+    "body": [
+      [
+        "日程",
+        "G20 迈阿密峰会 12 月 14–15 日；特朗普与习近平周二晚宴，白宫称「不预期有任何宣布」。俄罗斯派外长拉夫罗夫出席，普京视频参加；约 14–15 个非成员国领导人受邀。",
+        [
+          [
+            "The National",
+            "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/"
+          ],
+          [
+            "Latin Times",
+            "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672"
+          ]
+        ]
+      ],
+      [
+        "争议点",
+        "美国芯片出口管制（包括 AI 芯片被转运到中国的指控）、稀土供应、大豆采购。特朗普预计中国会买更多大豆，但没给数字；中方警告会对新的美国关税采取「必要措施」。",
+        [
+          [
+            "The National",
+            "https://www.thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "休战能否延长直接影响中概股的关税和出口风险，也影响英伟达等美国芯片公司的中国业务。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "china-market-stabilization-policy-2026-12-14",
+    "time": "2026-12-13T21:54:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "JD",
+      "PDD",
+      "BIDU"
+    ],
+    "title": "中国周末密集释放稳市信号：央行支持汇金发挥「类平准基金」作用，何立峰要求健全资本市场稳市机制",
+    "summary": "新浪财经周末汇总的政策包括：中国央行支持中央汇金发挥类平准基金功能；副总理何立峰提出健全资本市场稳市机制；中央经济工作会议提到综合运用降准降息等工具，财政部称实施更积极有效的财政政策。沪深北交易所允许住宅地产开发企业发行公司债偿还存量债，国资委推进新一轮国企改革。上周五中概股指数涨约 3%，这些政策有助于周一港股和 A 股情绪，中国 11 月经济数据周二公布。",
+    "sources": [
+      [
+        "新浪财经 / 搜狐",
+        "https://www.sohu.com/a/1114266150_122014422"
+      ]
+    ]
+  },
+  {
+    "id": "lyell-ronde-cel-ash-2026-12-14",
+    "time": "2026-12-13T09:30:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "LYEL"
+    ],
+    "title": "Lyell 在 ASH 公布二线 CAR-T 新数据：完全缓解率 73%、总缓解率 93%，计划 2027 下半年申请上市",
+    "summary": "小盘细胞疗法公司 Lyell Immunopharma 在美国血液学会（ASH）年会上公布 ronde-cel 治疗二线大 B 细胞淋巴瘤的中期数据：40 名可评估患者总缓解率 93%、完全缓解率 73%，完全缓解者 12 个月仍维持的比例估计 79%，12 个月无进展生存率估计 63%；86% 患者为原发难治。3 级以上神经毒性 9%，没有 3 级以上细胞因子释放综合征。公司计划 2027 年中拿到三线以上关键试验完整数据后，2027 下半年提交上市申请；公司市值约 5 亿美元。",
+    "sources": [
+      [
+        "Stock Titan（公司公告）",
+        "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-6vb2hncndzcs.html"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/healthcare/articles/lyell-immunopharma-presents-updated-second-233000625.html"
+      ]
+    ],
+    "body": [
+      [
+        "数据",
+        "截至 2026 年 11 月 10 日，共治疗 43 人、40 人可评估。总缓解率 93%（37/40），完全缓解率 73%（29/40）；完全缓解持续时间中位随访 8 个月，6 个月维持率 96%、12 个月估计 79%。无进展生存中位数未达到。",
+        [
+          [
+            "Stock Titan（公司公告）",
+            "https://www.stocktitan.net/news/LYEL/lyell-immunopharma-presents-updated-second-line-ronde-cel-clinical-6vb2hncndzcs.html"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "二线淋巴瘤已有多款 CAR-T 获批，Lyell 的数据在缓解深度上有竞争力，但上市申请要到 2027 下半年，小盘生物股波动很大。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "cogent-bezuclastinib-ash-2026-12-14",
+    "time": "2026-12-14T04:50:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "COGT"
+    ],
+    "title": "Cogent 在 ASH 公布 bezuclastinib 数据：非进展期肥大细胞增多症患者症状 24 周后接近健康人，股价贴近 52 周低点",
+    "summary": "Cogent Biosciences 在 ASH 年会公布 bezuclastinib 的 SUMMIT 和 APEX 试验更新：非进展期系统性肥大细胞增多症患者 24 周时平均总症状评分与 1,100 名匹配健康成人在统计上没有差别，肥大细胞 CD25 表达中位下降 100% 并维持到 72 周；进展期患者 52 周时 80% 没有或只有轻微症状。股价 24.90 美元，接近 52 周低点 24.58 美元，市值约 43.3 亿美元；过去 12 个月内部人卖出约 3.84 亿美元、没有买入。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9254211/cogent-biosciences-cogt-reports-bezuclastinib-symptom-and-cd25-data-at-ash-2026"
+      ],
+      [
+        "GlobeNewswire（公司公告）",
+        "https://www.globenewswire.com/news-release/2026/12/12/3420302/0/en/cogent-biosciences-announces-updated-clinical-results-for-bezuclastinib-from-summit-and-apex-clinical-trials-at-2026-ash-annual-meeting.html"
+      ]
+    ]
+  },
+  {
+    "id": "asts-starmind-risk-2026-12-14",
+    "time": "2026-12-13T22:23:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "ASTS",
+      "RKLB",
+      "SPCX"
+    ],
+    "title": "SpaceX 获批 100 万颗「Starmind」AI 卫星，AST SpaceMobile 被指发射依赖 SpaceX 有风险，上周五跌 4.09%",
+    "summary": "FCC 已有条件批准 SpaceX 部署最多 100 万颗太阳能 AI 数据中心卫星「Starmind」，要求 2033 年前首颗入轨、2040 年前全部部署。Motley Fool 周日文章指出，AST SpaceMobile 的直连手机服务需要 45–60 颗 BlueBird 卫星，此前依赖 SpaceX 发射，如果 SpaceX 把猎鹰 9 号运力转向自家项目对 AST 不利，而 Rocket Lab 可能填补发射缺口。AST 上周五收 23.91 美元、跌 4.09%，市值约 71.9 亿美元；Rocket Lab 收 55.84 美元、跌 1.47%；SpaceX 收 144.76 美元、涨 3.98%。",
+    "sources": [
+      [
+        "The Motley Fool",
+        "https://www.fool.com/investing/2026/12/13/the-fcc-just-approved-1-million-spacex-ai-satellites-heres-what-it-means-for-rocket-lab-and-ast-spacemobile/"
+      ],
+      [
+        "Spaceflight Now",
+        "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+      ]
+    ]
+  },
+  {
+    "id": "exxon-45b-lng-2026-12-14",
+    "time": "2026-12-14T00:55:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "XOM"
+    ],
+    "title": "金融时报：埃克森美孚将批准约 450 亿美元的莫桑比克和巴布亚新几内亚 LNG 项目，要做全球天然气「巨头」",
+    "summary": "据《金融时报》报道，埃克森美孚即将和合作伙伴批准两个液化天然气项目，合计投资约 450 亿美元：莫桑比克 Rovuma LNG 约 300 亿美元，巴布亚 LNG 约 145 亿美元、最快下周就可能拍板。今年 3 月伊朗袭击卡塔尔拉斯拉凡据报让埃克森约 20% 的全球液化产能停摆，公司已把 2030 年 LNG 销售目标提高到 5000 万吨。埃克森股价约 152.54 美元，市值约 6220 亿美元，今年涨约 27%。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9254192/exxon-mobil-xom-nears-approval-of-45b-mozambique-and-papua-new-guinea-lng-projects"
+      ],
+      [
+        "Financial Times",
+        "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf"
+      ]
+    ],
+    "body": [
+      [
+        "项目",
+        "Rovuma LNG（莫桑比克）约 300 亿美元；Papua LNG（巴布亚新几内亚）约 145 亿美元，最终投资决定最快下周。",
+        [
+          [
+            "GuruFocus",
+            "https://www.gurufocus.com/news/9254192/exxon-mobil-xom-nears-approval-of-45b-mozambique-and-papua-new-guinea-lng-projects"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "在油价跌到 8 月以来低位时仍加码长期天然气项目，显示埃克森押注亚洲 LNG 需求和中东供应风险。不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "value-beats-growth-2026-12-14",
+    "time": "2026-12-13T10:30:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "JNJ",
+      "XOM",
+      "WMT",
+      "BRK.B"
+    ],
+    "title": "华尔街日报：美国价值股跑赢成长股的幅度创 2000 年以来最大，罗素 1000 价值指数今年涨 18%、成长指数跌 9.8%",
+    "summary": "截至 12 月 12 日，罗素 1000 价值指数今年涨约 18%，罗素 1000 成长指数跌约 9.8%，差距为 2000 年以来最大。强生今年涨约 25%，埃克森美孚涨约 27%，沃尔玛涨超 11%，伯克希尔涨约 11%。分析师认为原因包括 AI 基础设施项目融资压力、项目进度放慢和数据中心建设延误；目前价值指数远期市盈率约 17.2 倍、成长指数约 17.9 倍，估值差距已大幅缩小。",
+    "sources": [
+      [
+        "WiseVoter",
+        "https://wisevoter.com/world/us/2026/12/13/value-stocks-outpace-growth-russell-2026"
+      ],
+      [
+        "Seeking Alpha（引 WSJ）",
+        "https://seekingalpha.com/news/4681919-value-stocks-outperform-growth-by-widest-margin-since-2000---wsj"
+      ]
+    ]
+  },
+  {
+    "id": "earnings-calendar-week-2026-12-14",
+    "time": "2026-12-14T00:03:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "ORCL",
+      "MU",
+      "NKE"
+    ],
+    "title": "本周财报日程：周三莱纳、捷普，周四埃森哲、通用磨坊、信达思、CarMax，周五达登、嘉年华",
+    "summary": "除了周一甲骨文、周四美光和耐克，本周还有：周二盘后 HEICO、Nordson；周三盘前 Toro，盘后莱纳（Lennar）、捷普（Jabil）、MillerKnoll；周四盘前埃森哲、通用磨坊、信达思（Cintas）、CarMax、FactSet，盘后 BlackBerry；周五盘前达登餐饮、嘉年华邮轮，以及康尼格拉。周一美东早 8 点白宫针对美联储理事丽莎·库克的调查委员会开会。美光一家占本周市值 20 亿美元以上财报公司总市值的约 49.6%。",
+    "sources": [
+      [
+        "Premarket Daily",
+        "https://premarketdaily.com/2026/12/13/micron-carries-49-of-this-weeks-earnings-weight-ahead-of-thursday-report/"
+      ],
+      [
+        "Investing.com",
+        "https://investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
+      ]
+    ]
+  },
+  {
     "id": "oracle-q2-preview-2026-12-13",
     "time": "2026-12-13T02:03:00+10:00",
     "sector": "ai",
