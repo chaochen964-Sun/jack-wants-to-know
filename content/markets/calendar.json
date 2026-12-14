@@ -107,9 +107,9 @@
       "brisbane": "早上（美东周一收盘后）",
       "title": "甲骨文发布季度财报",
       "kind": "财报",
-      "why": "甲骨文的云合同很大一部分来自 OpenAI，财报会被拿来判断 AI 数据中心投资是否放缓。",
-      "source": "Earnings Whispers 财报日程",
-      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "why": "已公布：第二财季营收 221 亿美元、调整后每股收益 2.04 美元，都高于预期；云收入增 80% 到 143 亿美元，本季指引也高于预期，盘后股价涨约 3%–4%。",
+      "source": "Unusual Whales 收盘报道",
+      "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
       "confirmed": true,
       "tickers": [
         "ORCL"
@@ -136,6 +136,16 @@
       "confirmed": true
     },
     {
+      "date": "2026-12-16",
+      "brisbane": "凌晨 0:00（美东 12 月 15 日上午 10 点）",
+      "title": "美联储副主席鲍曼到参议院银行委员会作证",
+      "kind": "利率",
+      "why": "负责金融监管的副主席，市场会听她对银行监管和利率路径的说法；当天银行股刚因网络安全担忧下跌。",
+      "source": "ZeroHedge 本周要事",
+      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
+      "confirmed": true
+    },
+    {
       "date": "2026-12-17",
       "brisbane": "晚上 11:15",
       "title": "欧洲央行议息",
@@ -143,6 +153,36 @@
       "why": "欧洲央行首席经济学家已为加息 25 个基点铺路，市场定价约 98%。欧美同时加息会推高全球债券收益率，压估值高的科技股。",
       "source": "MT Newswires 外汇早报（经 Bigdata.com）",
       "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-17",
+      "brisbane": "凌晨 0:45（美东 12 月 16 日上午 9:45）",
+      "title": "美国 12 月 S&P Global 制造业和服务业 PMI 初值",
+      "kind": "数据",
+      "why": "最新的景气度数据，同一天还有 11 月工业产出，看经济在加息后是否放慢。",
+      "source": "ZeroHedge 本周要事",
+      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-17",
+      "brisbane": "晚上 11:30（美东 12 月 17 日上午 8:30）",
+      "title": "美国每周初请失业金人数、费城联储制造业指数",
+      "kind": "数据",
+      "why": "就业市场和制造业的最新读数，影响对美联储明年加息次数的判断。",
+      "source": "ZeroHedge 本周要事",
+      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-17",
+      "brisbane": "晚上（时间未公布）",
+      "title": "英国央行议息",
+      "kind": "利率",
+      "why": "和欧洲央行同一天议息，全球主要央行同时偏紧会推高债券收益率。",
+      "source": "Yardeni 本周经济日程",
+      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-14-18/",
       "confirmed": true
     },
     {
@@ -182,6 +222,19 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "brisbane": "时间未公布（美东 12 月 17 日）",
+      "title": "商务部长卢特尼克出席参议院银行委员会听证",
+      "kind": "政策",
+      "why": "两党参议员要求他撤销或暂停英伟达芯片卖给中国和东南亚中间商的出口许可，听证可能谈到芯片出口管制，影响英伟达和整个半导体板块。",
+      "source": "首尔经济日报",
+      "url": "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips",
+      "confirmed": true,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 PCE 物价指数与个人收支",
@@ -190,6 +243,19 @@
       "source": "Deutsche Börse（dpa-AFX）两周日程",
       "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
       "confirmed": false
+    },
+    {
+      "date": "2026-12-23",
+      "brisbane": "晚上 10:30 前后（美东 12 月 22 日开盘前）",
+      "title": "Paychex 发布季度财报",
+      "kind": "财报",
+      "why": "美国中小企业薪资服务商，财报可以看出小企业招聘和用工情况。",
+      "source": "Earnings Whispers 财报日程",
+      "url": "https://www.earningswhispers.com/calweek/20261221",
+      "confirmed": true,
+      "tickers": [
+        "PAYX"
+      ]
     },
     {
       "date": "2026-12-25",

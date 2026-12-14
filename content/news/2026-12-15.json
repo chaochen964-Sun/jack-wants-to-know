@@ -1,0 +1,37 @@
+{
+  "items": [
+    {
+      "id": "us-close-chips-slide-oracle-beats-2026-12-14",
+      "time": "2026-12-15T07:00:00+10:00",
+      "sector": "ai",
+      "lead": true,
+      "tickers": [
+        "NVDA",
+        "ORCL",
+        "TSLA",
+        "DDOG",
+        "WDC",
+        "TTWO",
+        "BMY",
+        "BA",
+        "JPM"
+      ],
+      "title": "美股收盘：英伟达跌 3% 到 19 个月低点，费城半导体指数跌约 3.1%；标普跌 1.15%，甲骨文盘后财报超预期",
+      "summary": "两党参议员要求撤销英伟达对华和东南亚中间商的芯片出口许可，英伟达跌约 3%、市值跌破 3 万亿美元，费城半导体指数跌约 3.1%，模拟芯片股跌 4%–5%。标普 500 跌 1.15% 到 6,984.58，纳指跌 1.18%，道指跌 1.01%（494 点），银行股和波音（777X 发动机修复未过测试）拖累。存储股逆势上涨，西部数据涨约 4.8%；特斯拉涨约 3.8%。甲骨文盘后公布第二财季营收 221 亿美元、云收入增 80%，都高于预期，盘后涨约 3%–4%。",
+      "sources": [
+        [
+          "Vista Partners 每日收盘总结",
+          "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+        ],
+        [
+          "首尔经济日报",
+          "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
+        ],
+        [
+          "Unusual Whales 收盘报道",
+          "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14"
+        ]
+      ]
+    }
+  ]
+}
