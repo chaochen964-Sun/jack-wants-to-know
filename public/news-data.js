@@ -32,6 +32,992 @@ export const news = [
     ]
   },
   {
+    "id": "nvidia-halts-china-compliant-chips-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "BABA"
+    ],
+    "title": "路透：英伟达暂停对华发运 L20、RTX Pro 5000/6000D 等四款合规芯片，并取消 12 月 RTX Pro 5500 出货",
+    "summary": "路透引述知情人士称，英伟达暂停向中国销售四款符合美国出口规定的芯片，包括 L20、RTX Pro 5000 和 RTX Pro 6000D，并取消原定 12 月发运的新款 RTX Pro 5500。报道称字节跳动、阿里巴巴和腾讯合计为 RTX Pro 5500 准备了超过 350 亿美元。暂停发生在美国就芯片转运中国问题调查加码之际，英伟达没有回应置评。英伟达周二跌约 3.6%，收在约 119 美元、创 52 周新低。",
+    "sources": [
+      [
+        "雅虎财经转载路透独家",
+        "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+      ],
+      [
+        "TechCrunch",
+        "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      ],
+      [
+        "CNBC",
+        "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "据路透，英伟达暂停对华销售四款合规芯片（L20、RTX Pro 5000、RTX Pro 6000D 等），并取消 RTX Pro 5500 在 12 月的计划出货。RTX Pro 5500 是新开发的产品，部分原因是它的算力会超过美国出口限制。",
+        [
+          [
+            "雅虎财经转载路透独家",
+            "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+          ],
+          [
+            "TechCrunch",
+            "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+          ]
+        ]
+      ],
+      [
+        "影响有多大",
+        "报道称字节跳动、阿里巴巴和腾讯合计为 RTX Pro 5500 准备了超过 350 亿美元。这批订单如果落空，英伟达在中国的剩余收入会进一步缩小；中国云厂商也要更多转向国产芯片。",
+        [
+          [
+            "TechCrunch",
+            "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+          ]
+        ]
+      ],
+      [
+        "股价",
+        "英伟达周二收在 52 周新低，较 10 月历史高点跌约一半。同日还有报道称它给亚马逊最长 364 天账期，叠加多家券商下调增长预测，AI 芯片龙头承压。",
+        [
+          [
+            "Unusual Whales 收盘报道",
+            "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "nvidia-amazon-364-day-terms-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "AMZN",
+      "META"
+    ],
+    "title": "金融时报：英伟达给亚马逊最长 364 天付款期、Meta 90 天，应收账款一年内翻倍多",
+    "summary": "金融时报报道，英伟达为亚马逊价值数百亿美元的最先进 AI 芯片订单提供 364 天付款期，Meta 在另一笔交易中拿到 90 天账期，英伟达仍可把这些销售记为 2026 年收入。英伟达应收账款从 1 月底到 10 月底增加一倍多，平均回款天数从 51 天拉长到 64 天。美银和 Evercore ISI 也下调了增长预测，理由包括 AI 融资压力、定制芯片竞争和新兴 AI 云需求放缓。消息让市场担心 AI 需求靠卖方融资撑着，英伟达周二再创 52 周新低。",
+    "sources": [
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows"
+      ],
+      [
+        "路透（Investing.com 转载）",
+        "https://investing.com/news/stock-market-news/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports-5086412"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "oracle-jumps-10pct-rpo-rule-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "ORCL",
+      "GOOGL",
+      "META"
+    ],
+    "title": "甲骨文财报后大涨 9.9% 到 108.32 美元；季度新签 420 亿美元云合同，RPO 因远程用芯片新规减少 260 亿美元",
+    "summary": "甲骨文周二收涨约 9.9% 到 108.32 美元，是标普 500 涨幅最大的股票之一，分析师普遍称赞 OCI 云基础设施收入增 146%。公司本季新签约 420 亿美元云基础设施合同，客户包括谷歌和 Meta。但剩余履约义务（RPO）从上季的 6640 亿美元降到 6380 亿美元，部分合同因美国商务部限制远程使用先进芯片的新规被剔除。单季资本开支 308 亿美元，高于约 215 亿美元的预期，全年资本开支指引 900–950 亿美元。",
+    "sources": [
+      [
+        "CNBC",
+        "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+      ],
+      [
+        "456X Research",
+        "https://456xresearch.substack.com/p/oracle-capex-jumps-to-308b-as-oci"
+      ],
+      [
+        "Invezz",
+        "https://invezz.com/news/2026/12/15/why-coreweave-nebius-and-iren-shares-are-up-on-tuesday/"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "anthropic-lockup-day-nasdaq100-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "CRWV"
+    ],
+    "title": "Anthropic 解禁首日不跌反涨，早盘涨约 5% 到 130 美元附近；12 月 21 日起进入纳指 100、CoreWeave 被剔除",
+    "summary": "周二是 Anthropic 首批约 3.03 亿股解禁可卖的日子，市值约 350–370 亿美元，但股价早盘反而涨约 5% 到 130 美元附近。后续还有 1 月 5 日、1 月 19 日、2 月 2 日几批解禁，全年业绩公布后约 17 亿股、2027 年一季报后约 30 亿股可卖。纳斯达克上周五公布年度调整，Anthropic 通过快速纳入规则和通用汽车、希尔顿、金佰利、Medline 一起在 12 月 21 日开盘前进入纳指 100，CoreWeave 等五家被移出。指数基金的被动买盘可能部分抵消解禁抛压。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+      ],
+      [
+        "Quartz",
+        "https://qz.com/anthropic-nasdaq-100-coreweave-index-reconstitution-121426"
+      ],
+      [
+        "Investing.com",
+        "https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250"
+      ]
+    ]
+  },
+  {
+    "id": "new-street-neoclouds-buy-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "CRWV",
+      "NBIS"
+    ],
+    "title": "New Street 首次覆盖新云股全给买入：CoreWeave 目标 75 美元、Nebius 115 美元、IREN 18 美元，三股反弹",
+    "summary": "研究机构 New Street Research 周二首次覆盖 CoreWeave、Nebius 和 IREN，都给买入评级，目标价分别为 75、115 和 18 美元。上午 11 点左右 CoreWeave 涨超 4.7%、IREN 涨超 4.2%、Nebius 涨近 2%，甲骨文强劲的云业绩也带动 AI 基建股。CoreWeave 周一刚完成一笔 43 亿美元的投资级融资，以长期合同担保，隐含收益率 7.4%。不过这些股票近一个月跌幅很大，Nebius 一个月跌约 24%，还面临律所就客户承诺披露发起的股东调查。",
+    "sources": [
+      [
+        "Invezz",
+        "https://invezz.com/news/2026/12/15/why-coreweave-nebius-and-iren-shares-are-up-on-tuesday/"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9257706/coreweave-stocks-rise-48-after-new-street-starts-coverage-with-buy-75-target"
+      ],
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/nebius-is-down-24-in-a-month-even-after-todays-4-bounce-what-will-it-take-to-get-nbis-stock-back-to-115/"
+      ]
+    ]
+  },
+  {
+    "id": "tesla-eu-fsd-vote-china-removed-2026-12-16",
+    "time": "2026-12-16T03:53:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "TSLA"
+    ],
+    "title": "欧盟成员国投票把荷兰批准的特斯拉 FSD 扩展到全部 27 国；中国又从 FSD 订阅列表消失",
+    "summary": "欧盟成员国代表周二投票，同意把荷兰 4 月对特斯拉 FSD（监督版）的批准扩展到全部 27 个成员国，包括德国和法国；欧盟委员会预计 1 月正式发布，特斯拉欧洲说发布后就开始推送。另一方面，特斯拉在中国被列入 FSD 订阅地区一天后，又悄悄把中国从月订阅列表删掉，中国车主仍只能花约 9540 美元一次性买断。周一特斯拉因中国消息涨约 3.8%，周二小幅波动。",
+    "sources": [
+      [
+        "Benzinga（雅虎财经转载）",
+        "https://finance.yahoo.com/markets/stocks/articles/tesla-quietly-removes-china-fsd-175307219.html"
+      ],
+      [
+        "Tesla News Wire",
+        "https://teslanewswire.com/articles/tesla-china-fsd-supervised-subscription-regions-list-64000-yuan-buyout-only-dec-14-2026"
+      ]
+    ]
+  },
+  {
+    "id": "microsoft-azure-two-outages-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "MSFT"
+    ],
+    "title": "微软 Azure 两天两次故障，股价周一跌 2.66% 到 428.19 美元，创 7 月以来最低收盘",
+    "summary": "微软 Azure 周日（12 月 13 日）出现约 11 小时的存储故障，影响多个区域的存储集群和依赖它的虚拟机、数据库，微软称是主机代理软件出现内存损坏迹象、不是网络攻击；周一又因部分 DNS 解析节点异常，Azure Front Door、Entra ID、Teams、OneDrive 等服务出问题，主要在欧洲。微软周一收 428.19 美元、跌 2.66%，是 7 月 29 日以来最低收盘，比 11 月 4 日 555.80 美元的历史高点低 23%。两次故障的原因和是否有关仍在调查。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9255137/microsoft-stocks-move-lower-after-an-11hour-azure-storage-outage"
+      ]
+    ]
+  },
+  {
+    "id": "datadog-software-rebound-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "ai",
+    "tickers": [
+      "DDOG",
+      "OKTA",
+      "NET"
+    ],
+    "title": "软件股连续第二天反弹：Datadog 收涨约 6.3%，盘中一度涨 8% 到 190 美元",
+    "summary": "大盘全线下跌的周二，软件股逆势走强，Datadog 盘中一度涨 8% 到 190.06 美元，收涨约 6.3%，Cloudflare、Okta、Rubrik 也领涨。报道把它归因于软件股反弹延续到第二天，以及甲骨文云业绩提振了对企业 AI 支出的信心。软件股今年明显落后，软件 ETF IGV 今年仍跌约 9%。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/datadog-stock-rises-midday-trading-2026-12-15"
+      ],
+      [
+        "雅虎财经",
+        "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "us-ppi-november-core-hot-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "world",
+    "tickers": [],
+    "title": "美国 11 月 PPI 环比 -0.1%，但核心 PPI 涨 0.4% 高于预期，同比 4.9%；1 月加息概率约 83%",
+    "summary": "美国 11 月生产者价格指数环比下降 0.1%、符合预期，同比从 6.3% 降到 5.7%，主要因为汽油价格下跌 15.6%，贡献了八成以上的跌幅。但剔除食品和能源的核心 PPI 环比上涨 0.4%、高于预期，同比从 4.8% 升到 4.9%；服务价格涨 0.5%。数据公布后市场押 1 月 26–27 日会议再加息的概率约 83%，美元走强，标普 500 当天跌 1.3%。",
+    "sources": [
+      [
+        "Invezz",
+        "https://invezz.com/news/2026/12/15/us-ppi-falls-0-1-in-november-on-cheaper-gasoline-but-core-ppi-accelerates/"
+      ],
+      [
+        "美国劳工统计局",
+        "https://www.bls.gov/news.release/ppi.nr0.htm"
+      ],
+      [
+        "The Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/"
+      ]
+    ],
+    "body": [
+      [
+        "数字",
+        "11 月 PPI 环比 -0.1%（预期一致），同比 5.7%（10 月 6.3%）；汽油 -15.6%，商品价格 -1.4%，服务 +0.5%。核心 PPI 环比 +0.4%，同比 4.9%（10 月 4.8%）。",
+        [
+          [
+            "Invezz",
+            "https://invezz.com/news/2026/12/15/us-ppi-falls-0-1-in-november-on-cheaper-gasoline-but-core-ppi-accelerates/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "美联储上周刚加息 25 个基点（今年第二次），并暗示 2027 年至少再加两次。核心价格继续偏热，让市场更相信 1 月会再加息，压制科技股估值和比特币。",
+        [
+          [
+            "The Motley Fool",
+            "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "fed-williams-more-tightening-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "world",
+    "tickers": [],
+    "title": "纽约联储主席威廉姆斯：明年「很可能需要进一步收紧」，AI 热潮已成持续推高通胀的因素",
+    "summary": "纽约联储主席威廉姆斯周二在纽约演讲说，他的基本预期是明年「某种程度的进一步收紧」很可能是合适的，并直言「通胀实在太高」，PCE 通胀已升到 3.75%。他说 AI 热潮带来的价格压力「已明显成为持续的通胀推手」，关税和中东冲突也是供给冲击。他预计通胀 2027 年降到约 2.5%、2029 年回到 2%，明年经济增长 2.5%，失业率从 4% 降到 3.75%。威廉姆斯是联储核心人物，他转鹰让市场更押 1 月加息。",
+    "sources": [
+      [
+        "Bitcoin Magazine",
+        "https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening"
+      ],
+      [
+        "CNBC",
+        "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+      ],
+      [
+        "彭博",
+        "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
+      ]
+    ]
+  },
+  {
+    "id": "china-november-data-miss-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "world",
+    "tickers": [
+      "BABA",
+      "JD",
+      "PDD"
+    ],
+    "title": "中国 11 月数据全面低于预期：工业增加值增 4.6%、社零只增 0.5%，1–11 月固定资产投资降 8.9%",
+    "summary": "中国国家统计局周二公布，11 月规模以上工业增加值同比增 4.6%，低于 10 月的 4.8% 和路透调查预期的 5%。社会消费品零售总额同比增 0.5%，略高于 10 月的 0.4%，但低于预期的 0.7%。1–11 月固定资产投资同比下降 8.9%，比 1–10 月的 -8.1% 更差，预期为 -8.3%。内需疲弱拖累港股，恒生指数周二跌约 1%、逼近三周低点，对阿里、京东、拼多多等依赖国内消费的中概股不利。",
+    "sources": [
+      [
+        "路透（MarketScreener 转载）",
+        "https://www.marketscreener.com/news/china-s-factory-output-slows-in-november-retail-sales-pick-up-slightly-ce7850dedc80f426"
+      ],
+      [
+        "南华早报",
+        "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
+      ]
+    ]
+  },
+  {
+    "id": "asia-stocks-kospi-plunge-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "world",
+    "tickers": [
+      "SKHY",
+      "TSM"
+    ],
+    "title": "亚洲股市周二重挫：韩股跌 4.3%、台股跌 2.5%，三星跌 4.5%、SK 海力士跌 2.4%",
+    "summary": "受美股周一 AI 股抛售和美联储加息预期拖累，亚洲股市周二普遍下跌：韩国综合指数跌 4.3% 到 4,911.69，日经 225 跌 1.1% 到 58,061.26，恒生指数跌 1.2%，上证综指跌 0.2%，台湾加权指数跌 2.5%。三星电子跌 4.5%、SK 海力士跌 2.4%，日本软银集团跌 2%、芯片测试设备商爱德万跌 3.9%。前一天亚洲刚大幅反弹，市场波动仍很大，周五日本央行议息。",
+    "sources": [
+      [
+        "美联社（WSB-TV 转载）",
+        "https://www.wsbtv.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/"
+      ],
+      [
+        "FXStreet",
+        "https://www.fxstreet.com/news/asian-stocks-slide-on-ai-concerns-and-fed-rate-hike-bets-kospi-leads-losses-202612150421"
+      ]
+    ]
+  },
+  {
+    "id": "europe-stocks-fall-central-banks-week-2026-12-16",
+    "time": "2026-12-16T02:44:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "欧股周二下跌，斯托克 600 盘中跌约 1.2%、五天跌 2.8%；欧洲央行和英国央行周四议息",
+    "summary": "欧洲股市周二收低，斯托克 600 指数盘中报 634.71 点、跌约 1.16%，五个交易日累计跌约 2.84%，科技和银行股拖累。建材股领跌，海德堡材料跌约 7.1%、豪瑞跌约 4.6%；法国生物药企 Abivax 涨约 11%。本周还有欧洲央行和英国央行周四议息、日本央行周五议息，全球加息周期让风险资产承压。",
+    "sources": [
+      [
+        "MarketScreener",
+        "https://www.marketscreener.com/news/european-stocks-close-lower-in-tuesday-trading-investors-monitor-tech-stocks-await-ecb-rate-decisi-ce7850dfdb8ef526"
+      ],
+      [
+        "路透（MarketScreener 转载）",
+        "https://www.marketscreener.com/news/european-shares-retreat-as-ai-doubts-linger-dollar-firms-ce7850ded18af320"
+      ]
+    ]
+  },
+  {
+    "id": "oil-brent-four-month-low-2026-12-16",
+    "time": "2026-12-15T21:29:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "布伦特原油跌到约 83.8 美元、创 8 月初以来新低；能源板块周二跌 2.3% 领跌美股",
+    "summary": "布伦特原油 2 月合约周二一度跌到 83.26 美元，报 83.80 美元左右、跌约 1.2%，是 8 月初以来最低，比 10 月 30 日的 117.64 美元低约 29%；WTI 约 77 美元。国际能源署预计 2027 年供应比需求多约每天 250 万桶，趋势基金自 7 月以来首次转为净空头。阿曼附近周一有油轮被不明物体击中起火，但没有推高油价。美股能源板块（XLE）周二跌约 2.3%，是表现最差的板块。",
+    "sources": [
+      [
+        "Invezz",
+        "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "nrg-rises-gas-plant-deal-deadline-2026-12-16",
+    "time": "2026-12-16T01:46:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "NRG"
+    ],
+    "title": "NRG 逆市涨约 4% 到 103.88 美元，市场等它年底前宣布 32 亿美元、1.2 吉瓦的数据中心燃气电厂协议",
+    "summary": "NRG 能源周二上午涨约 4% 到 103.88 美元，大盘同期疲弱。公司在 11 月三季报电话会上说，正为一家大型云和 AI 企业在德州建一座约 32 亿美元、1.2 吉瓦的联合循环燃气电厂，其中约 1 吉瓦专供数据中心，目标 2029 年底投运，CEO 说「年底前」会有获批协议和正式公告。买方身份尚未公开。这类「自带电源」项目是德州和 PJM 电网对数据中心接入设限后的新模式。",
+    "sources": [
+      [
+        "Finexus",
+        "https://api.finexus.net/api/news/earnings/138284/html"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "NRG 周二上午涨约 4.03% 到 103.88 美元，成交约 54 万股。市场在押注公司兑现「年底前宣布」的承诺：一座约 32 亿美元、1.2 吉瓦的德州联合循环燃气电厂，约 1 吉瓦负荷专供一家未具名的大型云/AI 企业，目标 2029 年底商业运行。",
+        [
+          [
+            "Finexus",
+            "https://api.finexus.net/api/news/earnings/138284/html"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "AI 数据中心越来越多要求「自带电源」才能并网，独立发电商可以借此锁定长期合同。同一周德州监管机构刚批准亚马逊直接向维斯特拉核电站买电，说明德州是这类交易的主战场。如果到年底没有公告，股价可能回吐。",
+        [
+          [
+            "达拉斯晨报",
+            "https://www.dallasnews.com/business/energy/article/amazon-vistra-nuclear-power-deal-22581829.php"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "oklo-redburn-sell-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "power",
+    "tickers": [
+      "OKLO"
+    ],
+    "title": "Rothschild & Co Redburn 首次覆盖 Oklo 给卖出、目标价 12 美元，股价跌约 5% 到 17.43 美元，今年已跌 76%",
+    "summary": "小型核反应堆开发商 Oklo 周二早盘跌约 5% 到 17.43 美元，因为 Rothschild & Co Redburn 首次覆盖就给卖出评级，目标价 12 美元，比现价还低约三成。完整报告未公开；市场对这类公司的担忧包括还没有商业发电收入、Aurora 电站要走漫长的核管会审批，以及资金需求大可能继续增发稀释。Oklo 今年已跌约 76%，是 AI 电力题材里跌得最惨的之一。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/oklo-slides-5-as-rothschild-co-redburn-starts-coverage-with-a-sell-rating-and-a-12-target-the-stock-is-now-down-76-this-year/"
+      ]
+    ]
+  },
+  {
+    "id": "gev-director-buys-stock-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "power",
+    "tickers": [
+      "GEV"
+    ],
+    "title": "GE Vernova 董事 Stephen Angel 以每股 695.40 美元买入约 104 万美元股票",
+    "summary": "GE Vernova 周二披露，董事 Stephen Angel 在 12 月 11 日以每股 695.40 美元买入约 104 万美元公司股票。GE Vernova 11 月 20 日曾单日跌 7.5%，花旗周一刚把它上调为买入、目标价 988 美元。董事自掏腰包买入通常被市场看作对公司前景有信心的信号，燃气轮机和电网设备仍是 AI 用电扩张的核心受益方向。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/ge-vernova-director-stephen-angel-buys-stock-after-selloff-2026-12-15"
+      ],
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/ge-vernova-stock-has-40-upside-citi-says/"
+      ]
+    ]
+  },
+  {
+    "id": "bloom-energy-week-slide-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "power",
+    "tickers": [
+      "BE"
+    ],
+    "title": "Bloom Energy 周二反弹约 2% 到 180 美元，但一周仍跌约 8%，今年累计涨 107%",
+    "summary": "燃料电池公司 Bloom Energy 周二下午涨约 2% 到 180.12 美元，但过去一周跌约 8%、一个月跌约 6%，11 月 13 日曾收在 191.99 美元。报道认为主要是大涨后的获利了结和 AI 电力题材降温。看空理由包括约 533 亿美元的市值、三季度经营现金流为负、关税和审批风险，以及和燃气轮机的竞争；公司三季度营收 12.4 亿美元、增 138%，全年收入指引上调到 44–46 亿美元。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/bloom-energy-is-up-107-this-year-but-has-tumbled-8-in-the-past-week-what-will-it-take-to-get-be-stock-back-to-190/"
+      ]
+    ]
+  },
+  {
+    "id": "cloudflare-86b-ai-compute-deal-2026-12-16",
+    "time": "2026-12-16T02:25:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "NET"
+    ],
+    "title": "Cloudflare 和一家美国 AI 公司签下 86 亿美元、为期 7 年的算力和云服务合同，股价收涨约 10% 到 343.54 美元",
+    "summary": "Cloudflare 周二宣布和一家未具名的美国领先 AI 公司签约，总额超过 86 亿美元，包括 79 亿美元的 CPU 算力基础设施合同和 7.5 亿美元以上的云服务，期限 7 年、平均每年约 12 亿美元，是公司史上最大合同。公司维持本财年四季度营收 8.75–8.76 亿美元、全年约 29.9 亿美元的指引，说新合同今年贡献很小。股价收涨约 10.3% 到 343.54 美元，是标普 500 涨幅最大的股票之一。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/cloudflare-stock-rises-ai-computing-deal-2026-12-15"
+      ],
+      [
+        "Schaeffer's",
+        "https://www.schaeffersresearch.com/content/news/2026/12/15/cloudflare-stock-surges-on-$8.6-billion-ai-deal"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ],
+    "body": [
+      [
+        "合同内容",
+        "合同总额超过 86 亿美元：79 亿美元用于 CPU 算力基础设施，另有超过 7.5 亿美元的云服务，期限 7 年，平均年合同额约 12 亿美元。客户只被描述为「一家美国领先的 AI 公司」。",
+        [
+          [
+            "Unusual Whales",
+            "https://unusualwhales.com/news/cloudflare-stock-rises-ai-computing-deal-2026-12-15"
+          ]
+        ]
+      ],
+      [
+        "市场反应",
+        "股价从周一的 311.54 美元涨到收盘约 343.54 美元。按年合同额算，这笔单子相当于 Cloudflare 今年全年收入的四成左右，也意味着公司要投入大量资本开支建设算力，估值已达约 43 倍市销率。",
+        [
+          [
+            "Trefis",
+            "https://www.trefis.com/stock/net/articles/634875/net-stock-jumps-on-cloudflares-8-6b-ai-deal-can-growth-justify-43x-sales/2026-12-15"
+          ],
+          [
+            "Unusual Whales 收盘报道",
+            "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-below-45k-ppi-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "BITX",
+      "BITU",
+      "COIN"
+    ],
+    "title": "比特币一度跌破 4.5 万美元，现货 ETF 跌约 2.4%；Coinbase 跌约 4%",
+    "summary": "核心 PPI 偏热、美元走强、1 月加息概率升到约 83%，比特币周二跌向 4.5 万美元，一度跌破这一关口，报价约 4.52–4.53 万美元。贝莱德 IBIT 和富达 FBTC 两只比特币现货 ETF 各跌约 2.4%，以太坊 ETF ETHA 跌约 2%，以太坊约 1400 美元。Coinbase 股价跌约 4%。周日比特币才刚反弹到约 4.8 万美元，涨幅很快被抹去。",
+    "sources": [
+      [
+        "The Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9257615/coinbase-stocks-fall-396-as-bitcoin-slides-below-45000"
+      ],
+      [
+        "CryptoTicker",
+        "https://cryptoticker.io/en/crypto-market-december-15-2026/"
+      ]
+    ]
+  },
+  {
+    "id": "cyber-stocks-rally-metlife-breach-2026-12-16",
+    "time": "2026-12-16T02:36:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "OKTA",
+      "RBRK",
+      "PANW",
+      "CRWD"
+    ],
+    "title": "保险业接连遭黑客入侵，网安股逆市上涨：Rubrik 收涨约 7.3%、Okta 涨约 5%",
+    "summary": "大都会人寿周二披露客户数据泄露，此前几天 Athene 和信安金融也相继报告入侵，带动网络安全股在大盘下跌时走强。Rubrik 盘中涨 9% 到 108.42 美元、收涨约 7.3%，结束四连跌，Jefferies 把它列为 2027 年网安首选之一；身份安全公司 Okta 盘中涨约 4% 到 204.25 美元、收涨约 5.2%。Palo Alto 盘中涨约 1.8%、CrowdStrike 涨约 0.8%。",
+    "sources": [
+      [
+        "Finexus",
+        "https://api.finexus.net/api/news/earnings/138296/html"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9257791/rubrik-rbrk-jumps-9-as-cybersecurity-stocks-rally"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "metlife-data-breach-8k-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "finance",
+    "tickers": [
+      "MET"
+    ],
+    "title": "大都会人寿披露团体福利门户数据泄露，是一周内第三家报告入侵的美国寿险公司",
+    "summary": "大都会人寿（MetLife）周二提交 8-K 文件，称 11 月 18 日发现安全事件，部分系统下线不到一天，调查发现美国团体福利门户里的部分数据被泄露，目前没有发现数据被冒用，会按法律通知受影响客户和监管机构。此前 Athene 12 月 14 日、信安金融 12 月 11 日也报告了入侵。接连的网络事件加上加息和 AI 担忧，正把金融股推向年内低点。",
+    "sources": [
+      [
+        "PYMNTS",
+        "https://www.pymnts.com/cybersecurity/2026/metlife-reports-data-breach-days-after-athene-and-principal-disclosures/"
+      ],
+      [
+        "StockTitan（8-K）",
+        "https://www.stocktitan.net/sec-filings/MET/8-k-metlife-inc-reports-material-event-1f4d40a9ff9b.html"
+      ],
+      [
+        "InvestmentNews",
+        "https://www.investmentnews.com/retirement-planning/metlife-breach-rattles-retirement-and-benefits-platforms/269491"
+      ]
+    ],
+    "body": [
+      [
+        "事件经过",
+        "大都会人寿 11 月 18 日发现安全事件，部分系统下线不到一天。持续调查发现美国团体福利门户的部分数据外泄。门户已恢复运行并加强了安全措施，公司称暂未发现欺诈使用。",
+        [
+          [
+            "PYMNTS",
+            "https://www.pymnts.com/cybersecurity/2026/metlife-reports-data-breach-days-after-athene-and-principal-disclosures/"
+          ]
+        ]
+      ],
+      [
+        "行业连锁",
+        "阿波罗旗下 Athene 12 月 14 日披露 12 月 9 日发现的未授权活动，信安金融 12 月 11 日披露 12 月 2 日发现的可疑活动。大都会在文件中形容当前是「前所未有的网络威胁环境」。同日 Barclays 也以小银行网安风险为由下调了 Jack Henry。",
+        [
+          [
+            "PYMNTS",
+            "https://www.pymnts.com/cybersecurity/2026/metlife-reports-data-breach-days-after-athene-and-principal-disclosures/"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "financials-52-week-lows-2026-12-16",
+    "time": "2026-12-16T07:00:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "WFC",
+      "AXP",
+      "GS",
+      "BAC"
+    ],
+    "title": "13 只金融股收在 52 周新低：美国运通跌 3.5%、富国收 73.23 美元、高盛收 773.76 美元",
+    "summary": "周二标普 500 里有 25 只股票收在 52 周低点，金融股占 13 只。美国运通跌 3.5% 到 289.59 美元，第一资本跌 2.5%，花旗跌 1.9% 到 104.29 美元，富国跌 1% 到 73.23 美元，高盛跌 0.6% 到 773.76 美元，美银小跌 0.1% 到 44.21 美元，美国合众银行和 PNC 也在新低。标普银行指数上周五已进入熊市，周一又跌 2.3%，银行 ETF 连跌 11 天。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "jack-henry-barclays-downgrade-2026-12-16",
+    "time": "2026-12-16T01:39:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "JKHY"
+    ],
+    "title": "巴克莱以小银行网安风险为由把 Jack Henry 降到持平、目标价 190 降到 155 美元，股价收跌约 5.4%",
+    "summary": "巴克莱周二把银行核心系统供应商 Jack Henry 从增持下调到持平，目标价从 190 美元降到 155 美元，理由是它的客户社区银行和信用社面对的网络安全风险上升，风险回报变差。股价上午跌约 4% 到 147.04 美元，收跌约 5.4%。公司基本面并未转差，第一财季营收增 8.8%、每股收益增 15.6%，分析师认为这次更像估值调整。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9257608/jack-henry-stocks-fall-404-after-barclays-downgrade-on-community-bank-cyber-risks"
+      ],
+      [
+        "Investing.com",
+        "https://www.investing.com/news/analyst-ratings/jack-henry-shares-downgraded-by-barclays-on-cybersecurity-concerns-price-target-cut-to-155-93CH-5086582"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "ibkr-peterffy-ad-spend-growth-2026-12-16",
+    "time": "2026-12-15T20:12:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "IBKR"
+    ],
+    "title": "盈透创始人彼得菲：每月广告费约 1500–1600 万美元可再加码，但不承诺开户数增速维持 30%",
+    "summary": "盈透证券创始人彼得菲表示，公司每月广告支出约 1500–1600 万美元、主要投社交媒体，如果回报合适可加到每月 2000 万、3000 万美元甚至更多，标准是 200 天内收回获客成本。新客户约三分之一来自广告、三分之一来自销售团队、三分之一靠口碑。自 2024 年 12 月以来开户数每月同比增超过 30%，但他只预期 20%–30%。他还说利率每升 1 个百分点，年收入约增加 1.3 亿美元，加息环境对盈透有利。",
+    "sources": [
+      [
+        "MarketBeat（雅虎财经转载）",
+        "https://finance.yahoo.com/media-advertising/articles/interactive-brokers-founder-sees-room-101219413.html"
+      ]
+    ]
+  },
+  {
+    "id": "trump-xi-miami-greer-short-extension-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD",
+      "BIDU"
+    ],
+    "title": "特朗普和习近平迈阿密 G20 会面晚宴；美贸易代表格里尔倾向「短期」延长 1 月 10 日到期的休战",
+    "summary": "特朗普周二在迈阿密 G20 峰会闭幕时和习近平会谈并共进晚宴，这是两人今年第四次见面。美国贸易代表格里尔会前对路透说，美中关系在「正确的轨道上」，这次会面主要是「盘点」；他倾向较短的延期，「越短越能让双方保持专注」。特朗普会提稀土和关键矿产供应，格里尔说出口有改善但「价值和速度都没达到预期」。休战 1 月 10 日到期，延期多久还没定，关系到中概股的关税风险。",
+    "sources": [
+      [
+        "路透（WTAQ 转载）",
+        "https://wtaq.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
+      ],
+      [
+        "US News（路透）",
+        "https://www.usnews.com/news/world/articles/2026-12-15/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry"
+      ],
+      [
+        "雅虎财经",
+        "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html"
+      ]
+    ],
+    "body": [
+      [
+        "会面看点",
+        "两人周二在 G20 闭幕时会谈并晚宴。格里尔称会面「主要是盘点」，美方会提稀土和关键矿产出口的速度问题。去年 11 月达成的休战把双方曾升到三位数的关税封顶，11 月又延长两个月，到 1 月 10 日到期。",
+        [
+          [
+            "路透（WTAQ 转载）",
+            "https://wtaq.com/2026/12/15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner/"
+          ]
+        ]
+      ],
+      [
+        "对中概股的意义",
+        "格里尔倾向短期延长，意味着关税不确定性会持续到明年。同日路透报道英伟达暂停多款合规芯片对华发运，芯片和远程算力限制仍是两国分歧焦点，阿里、百度等 AI 业务受影响最大。会面结果预计在布里斯班周三白天陆续公布。",
+        [
+          [
+            "雅虎财经转载路透独家",
+            "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "alibaba-exec-firm-rented-nvidia-chips-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "NVDA"
+    ],
+    "title": "彭博：一家阿里高管参股的公司租用了受限的英伟达 Hopper 芯片，阿里股价跌约 2.9% 到 82.9 美元",
+    "summary": "彭博周二报道，一家由阿里巴巴高管部分持股的上海公司（上海诚信网络科技）通过江苏一家电子公司租用了受出口管制的英伟达 Hopper AI 芯片，设备放在与涉嫌芯片走私案有关的 Megaspeed 相关数据中心，还向联想和超微租过英伟达服务器。彭博没有找到该公司把算力转给阿里集团的证据，阿里也未被指控违规。阿里美股周二跌约 2.9% 到 82.9 美元，同时还面临 1 月 19 日截止的集体诉讼登记。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/a-firm-tied-to-an-alibaba-executive-rented-restricted-nvidia-chips-what-that-means-for-investors"
+      ],
+      [
+        "GlobeNewswire",
+        "https://globenewswire.com/news-release/2026/12/15/3421861/0/en/suewallst-reminds-alibaba-group-holding-limited-investors-of-the-pending-class-action-lawsuit-with-a-lead-plaintiff-deadline-of-january-19-2027-baba.html"
+      ]
+    ]
+  },
+  {
+    "id": "nio-l3-permits-battery-unit-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "uschina",
+    "tickers": [
+      "NIO",
+      "LI",
+      "XPEV"
+    ],
+    "title": "蔚来 ES9 拿到上海和合肥 L3 自动驾驶路测牌照、新设电池公司，股价仍跌约 5% 到 2.63 美元",
+    "summary": "蔚来周二宣布旗舰 SUV ES9 获得上海和合肥 L3 有条件自动驾驶道路测试牌照；工商资料显示它 12 月 10 日在合肥成立一家注册资本 1 亿元的电池制造公司，由联合创始人秦力洪任法人。CEO 李斌此前说大圆柱电池明年四季度量产，可让三元电池包便宜约 10%、整车毛利率提高 2–4 个百分点。但蔚来美股周二午盘仍跌约 5% 到 2.63 美元、今年跌约 48%，小鹏跌约 2%、理想跌约 0.9%。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/nio-slides-5-despite-winning-level-3-automated-driving-test-permits-and-setting-up-a-new-battery-maker-led-by-its-co-founder/"
+      ]
+    ]
+  },
+  {
+    "id": "rocket-lab-viasat-591m-order-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "growth",
+    "tickers": [
+      "RKLB",
+      "ASTS"
+    ],
+    "title": "火箭实验室拿下 Viasat 5.91 亿美元订单、造 160 颗卫星平台，股价涨约 6% 到 60 美元上方",
+    "summary": "Viasat 选择火箭实验室为直连手机卫星合资公司 Equatys 设计制造 160 颗卫星平台，合同 5.91 亿美元，另有约 10 亿美元期权（只能由 Viasat 行使），Equatys 预计 2029 年底开始商业服务。火箭实验室周一收 56.92 美元，周二早盘涨约 6% 到 60.22 美元，今年仍跌约 14%。方舟的太空与国防 ETF 本月增持了约 4.2 万股。直连手机卫星是 AST SpaceMobile 的同一赛道，竞争在加剧。",
+    "sources": [
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/15/cathie-woods-ark-added-42000-rocket-lab-shares-this-month-today-the-stock-is-climbing-6-a-day-after-a-591-million-viasat-order/"
+      ],
+      [
+        "雅虎财经",
+        "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-stocks-rise-3-183535947.html"
+      ]
+    ],
+    "body": [
+      [
+        "订单内容",
+        "Viasat 选择火箭实验室为 Equatys（火箭实验室参与创立的直连设备卫星公司）设计制造 160 颗卫星平台，合同 5.91 亿美元；期权最多再加约 10 亿美元，但只有 Viasat 能决定是否行使。",
+        [
+          [
+            "24/7 Wall St.",
+            "https://247wallst.com/investing/2026/12/15/cathie-woods-ark-added-42000-rocket-lab-shares-this-month-today-the-stock-is-climbing-6-a-day-after-a-591-million-viasat-order/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "火箭实验室正从发射服务转向卫星制造这类更大的收入来源。直连手机卫星赛道有 SpaceX 星链和 AST SpaceMobile，大订单说明它在这条赛道拿到位置。股价今年仍跌约 14%，市场在等新中子号火箭的进展。",
+        [
+          [
+            "24/7 Wall St.",
+            "https://247wallst.com/investing/2026/12/15/cathie-woods-ark-added-42000-rocket-lab-shares-this-month-today-the-stock-is-climbing-6-a-day-after-a-591-million-viasat-order/"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "cerebras-rebounds-ai-infra-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "growth",
+    "tickers": [
+      "CBRS",
+      "NVDA"
+    ],
+    "title": "AI 芯片新股 Cerebras 反弹约 7%–9% 到 111 美元附近，今年仍跌四成以上",
+    "summary": "AI 推理芯片公司 Cerebras 周二盘中涨约 9% 到 111.36 美元，收涨约 6.8%，前一天刚跌超 3%。报道称资金重新回到 AI 基础设施股，甲骨文云业绩也有提振。Cerebras 12 月 1 日和英伟达宣布多年合作、做分离式推理，当天大涨 17%，但股价 52 周区间在 77.84–386.34 美元之间，今年仍跌四成以上，波动极大。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9257817/cerebras-systems-cbrs-jumps-9-as-ai-infrastructure-stocks-rebound"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ],
+      [
+        "Business News Today",
+        "https://business-news-today.com/cerebras-stock-jumps-17-as-nvidia-partnership-redraws-battle-lines-in-ai-inference/"
+      ]
+    ]
+  },
+  {
+    "id": "blaize-army-uas-marketplace-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "growth",
+    "tickers": [
+      "BZAI"
+    ],
+    "title": "微型股 Blaize 的 AI 加速卡获美军无人机采购平台临时准入，股价暴涨约 277% 到 0.31 美元",
+    "summary": "边缘 AI 芯片公司 Blaize 周二宣布，X600M M.2 AI 加速卡获临时批准进入美国陆军无人机系统采购市场，部队可在受限条件下采购。股价一度暴涨约 277% 到 0.3132 美元，成交约 6.85 亿股、是 100 日均量的 260 多倍；周一收盘市值只有约 1200 万美元。公司仍需通过国防授权法合规核查和生产就绪评估，并且刚裁员六成以上、把 2026 年收入预测下调到 3200–3600 万美元，风险极高。",
+    "sources": [
+      [
+        "Benzinga",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64168616/why-is-blaize-stock-surging-tuesday"
+      ]
+    ]
+  },
+  {
+    "id": "pfizer-2027-guidance-below-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "general",
+    "tickers": [
+      "PFE"
+    ],
+    "title": "辉瑞 2027 年收入指引 580–610 亿美元、低于今年，股价跌 4.9% 到 26.59 美元、领跌标普",
+    "summary": "辉瑞周二给出 2027 年指引：营收 580–610 亿美元，低于今年预计的 620–640 亿美元；调整后每股收益 2.70–2.90 美元，低于今年的 2.95–3.05 美元，都不及华尔街预期。管理层说约 50 亿美元的收入下滑来自部分药品失去专利独占期。股价收跌 4.9% 到 26.59 美元，成交约 9950 万股、接近平均的三倍，是标普 500 跌幅最大的股票之一。",
+    "sources": [
+      [
+        "The Motley Fool",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/"
+      ],
+      [
+        "The Motley Fool",
+        "https://www.fool.com/investing/2026/12/15/why-pfizer-stock-dropped-today/"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ],
+    "body": [
+      [
+        "指引数字",
+        "2027 年营收 580–610 亿美元（2026 年预计 620–640 亿），调整后每股收益 2.70–2.90 美元（2026 年 2.95–3.05 美元）。公司把约 50 亿美元的下滑归因于专利到期。",
+        [
+          [
+            "The Motley Fool",
+            "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/"
+          ]
+        ]
+      ],
+      [
+        "为什么重要",
+        "辉瑞正面临一波大药专利悬崖，新药和收购能否补上缺口是关键。同一天百时美的抗凝药试验失败余波未消，大型制药股整体承压，而美国价值股今年总体跑赢成长股。",
+        [
+          [
+            "The Motley Fool",
+            "https://www.fool.com/investing/2026/12/15/why-pfizer-stock-dropped-today/"
+          ]
+        ]
+      ],
+      [
+        "提示",
+        "不构成投资建议，仅整理公开报道。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "expedia-jefferies-downgrade-2026-12-16",
+    "time": "2026-12-16T05:37:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "EXPE",
+      "BKNG",
+      "ABNB"
+    ],
+    "title": "Jefferies 把 Expedia 降到持有、目标价 325 降到 280 美元，担心 AI 冲击旅游搜索，股价两天跌约一成",
+    "summary": "Jefferies 分析师 Colantuoni 把 Expedia 从买入下调到持有，目标价从 325 美元降到 280 美元，理由是四季度展望偏软，以及 AI 正在改变旅游搜索入口。Expedia 周一跌约 5.1%，周二下午再跌约 4.7% 到 229.32 美元、收跌约 4.9%，比 52 周高点 341.69 美元低约三成。公司 11 月曾预计营收增速从三季度的 12% 放慢到四季度的 4%–5.7%。",
+    "sources": [
+      [
+        "Finexus",
+        "https://api.finexus.net/api/news/earnings/138359/html"
+      ],
+      [
+        "雅虎财经",
+        "https://finance.yahoo.com/markets/stocks/articles/expedia-stocks-fall-4-51-194942896.html"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+      ]
+    ]
+  },
+  {
+    "id": "lennar-jabil-earnings-wednesday-2026-12-16",
+    "time": "2026-12-15",
+    "sector": "general",
+    "tickers": [
+      "LEN",
+      "JBL"
+    ],
+    "title": "周三财报看点：房企莱纳预期每股收益约 1.44 美元，电子代工商捷普预期约 4.00 美元",
+    "summary": "美股周三盘后有房屋建筑商莱纳（Lennar）和电子代工商捷普（Jabil）发布财报，市场预期每股收益分别约 1.44 美元和 4.00 美元。莱纳的订单能反映加息环境下的购房需求，捷普的 AI 数据中心相关业务增长是看点。周四还有美光、埃森哲、耐克等公司财报。",
+    "sources": [
+      [
+        "Kalkine",
+        "https://kalkine.com/news/earnings/top-5-earnings-to-watch-tuesday-and-wednesday-heico-eps-usd-165-nordson-eps-usd-346-worthington-eps-usd-071-lennar-eps-usd-144-jabil-eps-usd-400"
+      ],
+      [
+        "Investing.com",
+        "https://ca.investing.com/news/stock-market-news/jabil-lennar-toro-and-more-set-to-report-earnings-wednesday-93CH-5014846"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chips-slide-oracle-beats-2026-12-14",
     "time": "2026-12-15T07:00:00+10:00",
     "sector": "ai",
