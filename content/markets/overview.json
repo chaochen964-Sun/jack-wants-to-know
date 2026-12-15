@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,30 +8,30 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "6,984.58",
-          "change": "−1.15%",
-          "asOf": "2026-12-14",
-          "why": "跌 81.59 点，周一早盘一度上涨后转跌，收在 7,000 点下方。科技（跌约 1.8%）、通信服务和银行股领跌，银行股因市场担心网络攻击波及金融体系而走弱；公用事业逆势涨约 0.8%。",
-          "source": "Vista Partners 每日收盘总结",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "6,893.46",
+          "change": "−1.30%",
+          "asOf": "2026-12-15",
+          "why": "跌 91.12 点，11 个板块全线下跌：能源（约 −2.3%）、原材料、工业和金融领跌，科技只跌约 0.8%。11 月 PPI 总体环比 −0.1% 符合预期，但核心 PPI 环比 +0.4%、是预期的两倍，加上纽约联储主席威廉姆斯说明年可能还要加息，压住了股市；甲骨文财报大涨约 9.9% 是少数亮点。",
+          "source": "Unusual Whales 收盘报道；investingLive 收盘外汇汇总",
+          "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "23,308.75",
-          "change": "−1.18%",
-          "asOf": "2026-12-14",
-          "why": "跌 279.21 点。英伟达跌约 3.1% 到 19 个月来最低，Meta 跌约 4%、微软跌约 2.7%；特斯拉涨约 3.8%、Datadog 涨约 6.4% 是少数亮点。纳指 100 约跌 1.4%（QQQ 收跌 1.4%）。",
-          "source": "Vista Partners 每日收盘总结",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "23,106.43",
+          "change": "−0.87%",
+          "asOf": "2026-12-15",
+          "why": "跌 202.32 点，今年以来转为下跌（约 −0.6%）。英伟达再跌约 3.6% 到 52 周新低（路透社报道它暂停向中国客户发运几款合规 AI 芯片）；甲骨文、Cloudflare、Datadog 和网络安全股大涨，抵消了一部分。纳指 100 跟踪基金 QQQ 跌 0.83%。",
+          "source": "Vista Partners 每日收盘总结；Unusual Whales 收盘报道",
+          "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "48,499.55",
-          "change": "−1.01%",
-          "asOf": "2026-12-14",
-          "why": "跌 494.33 点。摩根大通跌近 3%、美国银行和富国银行各跌约 2%，波音因 777X 发动机修复方案未通过测试跌约 5.4%，一起拖累道指。",
-          "source": "Vista Partners 每日收盘总结",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "47,713.51",
+          "change": "−1.62%",
+          "asOf": "2026-12-15",
+          "why": "跌 786.04 点，连跌五天，今年以来也转为下跌（约 −0.7%）。能源、工业和金融股拖累最大，银行股继续创 52 周新低，美国运通跌约 3.5%。",
+          "source": "The Company Chronicle 收盘报道",
+          "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
         },
         {
           "name": "费城半导体指数 SOX",
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 4.86%–4.88%",
-          "change": "约 −2 至 −5 个基点",
-          "asOf": "2026-12-14",
-          "why": "股市下跌带来避险买盘，长端收益率小幅回落；但市场预期美联储明年还会加息，2 年和 10 年期利差收窄到约 10 个基点，是两年来最平。",
-          "source": "Vista Partners 每日收盘总结；路透社 Trading Day",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "约 4.84%",
+          "change": "约 −2 个基点",
+          "asOf": "2026-12-15",
+          "why": "股市下跌带来避险买盘，收益率小幅回落；但核心 PPI 偏热、威廉姆斯说 2027 年可能需要进一步加息，市场押注 1 月再加息的概率仍约 85%。",
+          "source": "investingLive 收盘外汇汇总；Vista Partners",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
         }
       ]
     },
@@ -65,12 +65,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.645",
-          "change": "约 −1%",
-          "asOf": "2026-12-14",
-          "why": "美元升到约 21 个月高点，澳元跌破 0.65 到 13 个月低点，是当天跌得最多的 G10 货币之一：美联储刚加息、澳洲联储按兵不动，市场还押注澳洲明年降息。",
-          "source": "FXStreet 外汇报道",
-          "url": "https://www.fxstreet.com/news/australian-dollar-goes-through-065-to-a-13-month-low-202612142218"
+          "value": "约 0.6435",
+          "change": "约 −0.3%",
+          "asOf": "2026-12-15",
+          "why": "澳洲 12 月综合 PMI 初值从 46.3 掉到 42.4，加上美元仍在 21 个月高点附近、美联储偏鹰，澳元继续在 13 个月低点附近徘徊。",
+          "source": "investingLive 收盘外汇汇总",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 85.4 美元/桶",
-          "change": "约 +0.7%",
-          "asOf": "2026-12-14",
-          "why": "上周暴跌 7% 多后小幅反弹，周末伊朗称霍尔木兹海峡有油轮触雷（美军否认）带来一点风险溢价。美国 WTI 原油约 77.4–77.8 美元，涨约 0.3%–0.8%。",
-          "source": "WiseVoter（引用路透社）",
-          "url": "https://wisevoter.com/world/2026/12/14/brent-crude-rises-85-39-barrel"
+          "value": "约 83.2 美元/桶",
+          "change": "约 −1.9%",
+          "asOf": "2026-12-15",
+          "why": "跌 1.61 美元收在 83.17 美元，市场对和平谈判的期待和需求担忧压过了航运风险。美国 WTI 原油收 76.08 美元，跌约 1.9%；能源股是当天跌得最多的板块。",
+          "source": "GlobalEye24 油价收盘报道",
+          "url": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
         },
         {
           "name": "黄金",
-          "value": "约 3,683 美元/盎司",
-          "change": "约 −1.6%",
-          "asOf": "2026-12-14",
-          "why": "美元升到 21 个月高点，加上市场预期美联储继续加息，金价跌约 61 美元。",
-          "source": "Vista Partners 每日收盘总结",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "约 3,706–3,726 美元/盎司",
+          "change": "约 +1%",
+          "asOf": "2026-12-15",
+          "why": "股市下跌、避险需求回升，长端美债收益率回落，金价反弹约 1%；白银涨约 2%。",
+          "source": "investingLive 收盘外汇汇总；Vista Partners",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 46,400 美元",
-          "change": "约 −3%",
-          "asOf": "2026-12-14",
-          "why": "跟着科技股一起走弱，继续在 4.8 万美元下方；Strategy 又买入 500 枚比特币，总持有量 853,500 枚。",
-          "source": "Vista Partners 每日收盘总结",
-          "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+          "value": "约 45,300 美元",
+          "change": "约 −1% 至 −2%",
+          "asOf": "2026-12-15",
+          "why": "一度跌到约 4.4 万美元、九天来最低，之后小幅回升。美联储偏鹰、年底税务亏损卖出，以及美国现货比特币 ETF 连续三天净流出（周一约 2.89 亿美元）是主要原因。",
+          "source": "The Block 加密市场报道；investingLive",
+          "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
         }
       ]
     }

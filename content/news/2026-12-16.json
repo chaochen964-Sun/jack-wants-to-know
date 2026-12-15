@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "us-close-oracle-surges-nvidia-low-2026-12-15",
+      "time": "2026-12-16T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "NET",
+        "SNDK",
+        "SKHY",
+        "ANT"
+      ],
+      "lead": true,
+      "title": "美股收盘：核心 PPI 偏热，标普跌 1.3%、道指跌 786 点；甲骨文涨近 10%，英伟达再创 52 周新低",
+      "summary": "美东 12 月 15 日周二，标普 500 跌 1.30% 到 6,893.46，道指跌 786 点（−1.62%），纳指跌 0.87%，道指和纳指今年以来都转为下跌。11 月核心 PPI 环比 +0.4%、是预期的两倍，纽约联储主席威廉姆斯说明年可能还要加息，11 个板块全线下跌。AI 板块分化：甲骨文云基础设施收入增 146%、股价涨 9.86%，Cloudflare 签下 86 亿美元 AI 大单涨 10%；英伟达因暂停对华发运几款合规芯片跌 3.56% 到 52 周新低，SK 海力士、闪迪等存储股在美光周四财报前回落。",
+      "sources": [
+        [
+          "Unusual Whales 收盘报道",
+          "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+        ],
+        [
+          "Vista Partners 每日收盘总结",
+          "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+        ],
+        [
+          "investingLive 收盘外汇汇总",
+          "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+        ]
+      ]
+    }
+  ]
+}

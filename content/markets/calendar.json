@@ -120,9 +120,9 @@
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 PPI 生产者物价",
       "kind": "数据",
-      "why": "批发环节的通胀，和 CPI 一起影响市场对美联储继续加息的判断。",
-      "source": "PYE Markets 日程（引用劳工统计局）",
-      "url": "https://proveyouredge.com/earnings",
+      "why": "已公布：11 月 PPI 环比 −0.1%（汽油大跌 15.6%），符合预期，同比 5.7%；但核心 PPI 环比 +0.4%，是预期的两倍，加深明年继续加息的担心，当天标普 500 跌 1.30%。",
+      "source": "investingLive 收盘外汇汇总",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
       "confirmed": true
     },
     {
@@ -226,7 +226,7 @@
       "brisbane": "时间未公布（美东 12 月 17 日）",
       "title": "商务部长卢特尼克出席参议院银行委员会听证",
       "kind": "政策",
-      "why": "两党参议员要求他撤销或暂停英伟达芯片卖给中国和东南亚中间商的出口许可，听证可能谈到芯片出口管制，影响英伟达和整个半导体板块。",
+      "why": "两党参议员要求撤销或暂停英伟达芯片卖给中国和东南亚中间商的出口许可；路透社 12 月 15 日又报道英伟达暂停对华发运几款合规芯片，听证可能谈到芯片出口管制，影响英伟达和整个半导体板块。",
       "source": "首尔经济日报",
       "url": "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips",
       "confirmed": true,
@@ -237,12 +237,12 @@
     {
       "date": "2026-12-23",
       "brisbane": "晚上 11:30",
-      "title": "美国 11 月 PCE 物价指数与个人收支",
+      "title": "美国 11 月 PCE 物价、个人收支、第三季度 GDP 终值和耐用品订单",
       "kind": "数据",
-      "why": "美联储最看重的通胀指标。10 月 PCE 同比 3.8%、核心 3.3%；如果继续偏高，市场会更相信明年要加息两到三次。",
-      "source": "Deutsche Börse（dpa-AFX）两周日程",
-      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
-      "confirmed": false
+      "why": "同一天早上 8:30（美东）集中公布。PCE 是美联储最看重的通胀指标，10 月 PCE 同比 3.8%、核心 3.3%；如果继续偏高，市场会更相信明年要加息两到三次。",
+      "source": "纽约联储经济数据日程",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "confirmed": true
     },
     {
       "date": "2026-12-23",
@@ -256,6 +256,16 @@
       "tickers": [
         "PAYX"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "brisbane": "凌晨 1:00（美东 12 月 22 日上午 10 点）",
+      "title": "美国 12 月世界大型企业联合会消费者信心指数",
+      "kind": "数据",
+      "why": "看加息和股市下跌后消费者信心有没有转弱，影响假日季和明年消费预期。",
+      "source": "纽约联储经济数据日程",
+      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "confirmed": true
     },
     {
       "date": "2026-12-25",

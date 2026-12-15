@@ -2,35 +2,460 @@
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
-      "id": "us",
-      "title": "美股 · 标普 500",
-      "universe": "标普 500 成分股",
-      "session": "2026-12-14",
-      "sessionLabel": "美东周一收盘，即布里斯班周二早上",
-      "index": "标普 500 当天 −1.15%",
-      "summary": "AI 分析：标普 500 跌 1.15%，早盘上涨后一路转跌，科技、通信服务和银行股领跌，公用事业逆势上涨。半导体是重灾区：参议员要求撤销英伟达对华和东南亚中间商的出口许可，英伟达跌约 3% 到 19 个月低点，费城半导体指数跌约 3.1%；但存储股（西部数据、希捷）因美国银行上调内存市场预测逆势上涨，甲骨文盘后公布财报超预期、云收入增 80%，盘后涨约 3%–4%。个股方面以公司消息为主：百时美施贵宝药物试验失败、Take-Two 遭质疑 GTA VI 后劲。（涨跌幅以收盘行情为准，Slickcharts 快照与收盘可能差零点几个百分点。）",
-      "source": "Slickcharts 涨跌榜；Alpha Vantage 收盘行情核对；Unusual Whales 收盘报道",
-      "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-15",
+      "sessionLabel": "美东周二收盘，即布里斯班周三早上（澳股是周二澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "AI 分析：自选名单里这天有 11 只涨超 3.5%、16 只跌超 3.5%，主要是四条线。一是甲骨文财报带动 AI 云和软件：甲骨文大涨近 10%，Cloudflare 签下 86 亿美元 AI 大单涨 10%，CoreWeave、Equinix 也走强。二是网络安全股反弹（Okta、SentinelOne）。三是半导体和存储走弱：英伟达暂停对华发运部分芯片再创新低，SK 海力士、闪迪在美光财报前回落。四是比特币跌到约 4.5 万美元，两倍做多比特币 ETF 大跌、做空 ETF 大涨。另外 Anthropic 获华尔街密集首次覆盖「买入」创新高，而多只小盘成长股（Serve、小马智行、SoundHound 等）在加息预期下继续下跌。",
+      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15",
       "gainers": [
         {
-          "symbol": "SKYD",
-          "name": "Skydance（派拉蒙 Skydance）",
+          "symbol": "NET",
+          "name": "Cloudflare",
           "kind": "公司",
-          "change": "+9.63%",
-          "about": "好莱坞影视和媒体公司，由 Skydance 与派拉蒙合并而成，旗下有派拉蒙影业、CBS 等，正在推进收购华纳兄弟探索的交易。",
-          "why": "董事 Gerald Cardinale 12 月 10 日在公开市场买入公司股票，过去三个月内部人士多次买入、没有卖出，股价五天涨约两成；也有报道提到新片预售火爆。",
+          "change": "+10.27%",
+          "about": "网络安全和内容分发（CDN）公司，也在做边缘计算和 AI 推理服务。",
+          "why": "宣布和一家没有透露名字的美国 AI 公司签下七年、超过 86 亿美元的合同，是公司史上最大单，平均每年合同额超过 12 亿美元，并上调第四季度和全年指引；多家券商上调目标价，但也有人提醒客户集中和前期资本开支约 23 亿美元。",
+          "sources": [
+            [
+              "Invezz",
+              "https://invezz.com/news/2026/12/15/cloudflare-stock-jumps-6-as-8-6b-ai-deal-wins-wall-street-support/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+            ]
+          ]
+        },
+        {
+          "symbol": "ORCL",
+          "name": "甲骨文",
+          "kind": "公司",
+          "change": "+9.86%",
+          "about": "美国企业软件和数据库巨头，近年大举建设 AI 云数据中心（OCI）。",
+          "why": "第二财季营收增 38% 到 220.9 亿美元、调整后每股收益 2.04 美元，都高于预期，云基础设施收入大增 146%；但自由现金流约 −244 亿美元、负债约 1,350 亿美元，AI 融资压力仍在。",
+          "sources": [
+            [
+              "Vista Partners 每日收盘总结",
+              "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+            ]
+          ]
+        },
+        {
+          "symbol": "OKTA",
+          "name": "Okta",
+          "kind": "公司",
+          "change": "+5.20%",
+          "about": "身份认证和访问管理软件公司，帮企业管理登录和权限。",
+          "why": "没有查到公司自身的消息。网络安全股整体走强，Zscaler、Rubrik、Tenable 一起上涨。",
+          "sources": [
+            [
+              "Seeking Alpha",
+              "https://seekingalpha.com/news/4682870-okta-climbs-6-percent-as-cybersecurity-peers-trade-higher"
+            ]
+          ]
+        },
+        {
+          "symbol": "S",
+          "name": "SentinelOne",
+          "kind": "公司",
+          "change": "+4.95%",
+          "about": "用 AI 做终端安全防护的网络安全公司，和 CrowdStrike 竞争。",
+          "why": "没有查到公司自身的消息，跟着当天网络安全板块一起上涨。",
+          "sources": [
+            [
+              "Seeking Alpha（网络安全股走强）",
+              "https://seekingalpha.com/news/4682870-okta-climbs-6-percent-as-cybersecurity-peers-trade-higher"
+            ],
+            [
+              "Yahoo Finance 收盘价",
+              "https://finance.yahoo.com/quote/S/"
+            ]
+          ]
+        },
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "kind": "公司",
+          "change": "+4.88%",
+          "about": "开发 Claude 大模型的 AI 公司，今年在美股上市。",
+          "why": "上市后静默期结束，约 20 家投行首次覆盖，多数给「买入」，摩根士丹利列为首选、目标价 175 美元，股价创新高；同一天约 3.03 亿股解禁可以卖出，但买盘压过了抛压。报道提醒 20 家里 17 家是承销商。",
+          "sources": [
+            [
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+            ]
+          ]
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "kind": "公司",
+          "change": "+4.79%",
+          "about": "离子阱量子计算机公司，也做量子网络。",
+          "why": "没有查到公司自身的消息。量子计算股整体反弹，Rigetti、D-Wave 一起上涨。",
+          "sources": [
+            [
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/15/ionq-gains-6-alongside-rigetti-but-is-still-down-33-this-year-what-will-it-take-to-get-ionq-stock-back-to-45/"
+            ]
+          ]
+        },
+        {
+          "symbol": "GMG",
+          "name": "古德曼",
+          "kind": "公司",
+          "change": "+4.73%",
+          "about": "澳洲最大的工业地产集团，开发和管理物流仓库，正在大举转型建设数据中心。",
+          "why": "没有查到公司自身的消息。可能跟随数据中心题材和澳股地产板块回升（这是 AI 推断）。",
+          "sources": [
+            [
+              "澳交所 GMG 页面",
+              "https://www.asx.com.au/markets/company/GMG"
+            ]
+          ]
+        },
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币 ETF",
+          "kind": "基金",
+          "change": "+4.61%",
+          "about": "ProShares 的两倍做空比特币 ETF，比特币每天跌 1%，它大约涨 2%。",
+          "why": "比特币一度跌到约 4.4 万美元、九天来最低，做空 ETF 上涨。",
+          "sources": [
+            [
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+            ]
+          ]
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave",
+          "kind": "公司",
+          "change": "+4.27%",
+          "about": "出租英伟达 GPU 算力的「新云」公司。",
+          "why": "New Street 首次覆盖给「买入」、目标价 75 美元，公司新签 43 亿美元延迟提款贷款缓解融资担心；甲骨文财报也提振了 AI 云板块。",
           "sources": [
             [
               "GuruFocus",
-              "https://www.gurufocus.com/news/9255087/skydance-skyd-stock-jumps-10-as-director-cardinale-buys-shares"
+              "https://www.gurufocus.com/news/9257706/coreweave-stocks-rise-48-after-new-street-starts-coverage-with-buy-75-target"
             ],
             [
-              "Media Play News",
-              "https://www.mediaplaynews.com/skydance-stock-surges-on-record-dunesday-box-office-presales/"
+              "GuruFocus（贷款）",
+              "https://www.gurufocus.com/news/9257856/coreweave-crwv-rebounds-6-on-43b-delayed-draw-term-loan-facility"
+            ]
+          ]
+        },
+        {
+          "symbol": "EQIX",
+          "name": "Equinix",
+          "kind": "公司",
+          "change": "+4.27%",
+          "about": "全球最大的数据中心房地产信托之一，出租机房、电力和网络互联。",
+          "why": "巴克莱上调评级到「增持」、目标价 1,164 美元，加上甲骨文财报提振数据中心需求预期。",
+          "sources": [
+            [
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257851/why-equinix-eqix-stock-is-up-today-barclays-upgrade-to-overweight"
+            ]
+          ]
+        },
+        {
+          "symbol": "ETHD",
+          "name": "两倍做空以太坊 ETF",
+          "kind": "基金",
+          "change": "+3.89%",
+          "about": "ProShares 的两倍做空以太坊 ETF，以太坊每天跌 1%，它大约涨 2%。",
+          "why": "以太坊跟着比特币下跌，一度跌到约 1,370 美元，做空 ETF 上涨。",
+          "sources": [
+            [
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+            ]
+          ]
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "SERV",
+          "name": "Serve 机器人",
+          "kind": "公司",
+          "change": "−9.62%",
+          "about": "做人行道送餐机器人的公司，和 Uber Eats 合作。",
+          "why": "没有查到公司自身的消息。小盘成长股在加息预期下继续承压，罗素 2000 小盘股指数跌约 1.3%。",
+          "sources": [
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
             ],
             [
-              "Alpha Vantage 收盘行情",
-              "https://www.alphavantage.co/"
+              "Yahoo Finance 收盘价",
+              "https://finance.yahoo.com/quote/SERV/"
+            ]
+          ]
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行",
+          "kind": "公司",
+          "change": "−7.67%",
+          "about": "中国自动驾驶公司，在中国一线城市运营无人驾驶出租车，在美股上市。",
+          "why": "没有查到公司自身的消息。股价跌到约 2.8 美元、52 周新低，此前巴克莱把目标价从 10 美元降到 4 美元。",
+          "sources": [
+            [
+              "MarketBeat",
+              "https://www.marketbeat.com/instant-alerts/price-pony-ai-nasdaq-pony-shares-down-58-time-to-sell-2026-12-15/"
+            ]
+          ]
+        },
+        {
+          "symbol": "SKHY",
+          "name": "SK 海力士",
+          "kind": "公司",
+          "change": "−5.38%",
+          "about": "韩国第二大存储芯片公司，英伟达 AI 芯片用的高带宽内存（HBM）主要供应商。",
+          "why": "在韩国股市跌超 5%：市场担心 AI 融资放缓，甲骨文财报没能打消；公司 20 万亿韩元的回购结束，少了主要买盘，外资连续七天卖出韩股。美光周四公布财报。",
+          "sources": [
+            [
+              "Invezz",
+              "https://invezz.com/en-ae/news/2026/12/15/samsung-falls-3percent-sk-hynix-sinks-6percent-is-the-ai-stock-rout-getting-worse/"
+            ]
+          ]
+        },
+        {
+          "symbol": "BITX",
+          "name": "两倍做多比特币 ETF",
+          "kind": "基金",
+          "change": "−5.05%",
+          "about": "Volatility Shares 的两倍做多比特币 ETF，比特币每天涨跌 1%，它大约涨跌 2%。",
+          "why": "比特币一度跌到约 4.4 万美元，美联储偏鹰、年底税务卖出、现货比特币 ETF 连续三天净流出。",
+          "sources": [
+            [
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+            ]
+          ]
+        },
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels",
+          "kind": "公司",
+          "change": "−4.95%",
+          "about": "美国铀矿和稀土生产商。",
+          "why": "没有查到公司自身的消息。小盘资源股和成长股在大盘下跌、能源和原材料领跌的一天一起走弱。",
+          "sources": [
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+            ],
+            [
+              "Yahoo Finance 收盘价",
+              "https://finance.yahoo.com/quote/UUUU/"
+            ]
+          ]
+        },
+        {
+          "symbol": "SNDK",
+          "name": "闪迪",
+          "kind": "公司",
+          "change": "−4.58%",
+          "about": "美国闪存和固态硬盘公司。",
+          "why": "没有查到公司自身的消息。存储板块在美光周四财报前回落，SK 海力士跌约 5%。",
+          "sources": [
+            [
+              "Invezz（存储股）",
+              "https://invezz.com/en-ae/news/2026/12/15/samsung-falls-3percent-sk-hynix-sinks-6percent-is-the-ai-stock-rout-getting-worse/"
+            ]
+          ]
+        },
+        {
+          "symbol": "BITU",
+          "name": "两倍做多比特币 ETF（ProShares）",
+          "kind": "基金",
+          "change": "−4.46%",
+          "about": "ProShares 的两倍做多比特币 ETF。",
+          "why": "比特币下跌，原因同上：美联储偏鹰、年底税务卖出、现货 ETF 资金流出。",
+          "sources": [
+            [
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+            ]
+          ]
+        },
+        {
+          "symbol": "UBER",
+          "name": "优步",
+          "kind": "公司",
+          "change": "−4.35%",
+          "about": "全球最大的网约车和外卖平台。",
+          "why": "跌到 52 周新低：有报道称特斯拉 Cybercab 无人出租车在奥斯汀高峰时段比优步便宜近七成，市场担心无人驾驶冲击它的生意。",
+          "sources": [
+            [
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257737/why-uber-uber-stock-is-down-today-tesla-cybercab-pricing-concerns"
+            ]
+          ]
+        },
+        {
+          "symbol": "TOST",
+          "name": "Toast",
+          "kind": "公司",
+          "change": "−4.28%",
+          "about": "给餐厅提供收银、支付和管理系统的软件公司。",
+          "why": "美联储加息、明年可能再加两次，对成长股压力大；董事 Mark Hawkins 申报卖出约 140 万美元股票，过去一年内部人只卖不买。",
+          "sources": [
+            [
+              "Investing.com",
+              "https://www.investing.com/news/stock-market-news/why-is-toast-stock-sliding-today-93CH-5087860"
+            ]
+          ]
+        },
+        {
+          "symbol": "INDI",
+          "name": "indie 半导体",
+          "kind": "公司",
+          "change": "−4.11%",
+          "about": "做汽车芯片（雷达、摄像头和驾驶辅助）的半导体公司。",
+          "why": "没有查到公司自身的消息。小盘芯片股跟着当天半导体板块和小盘股走弱。",
+          "sources": [
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+            ],
+            [
+              "Yahoo Finance 收盘价",
+              "https://finance.yahoo.com/quote/INDI/"
+            ]
+          ]
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "−4.07%",
+          "about": "语音 AI 公司，给汽车、餐厅点餐和客服提供语音助手。",
+          "why": "没有查到公司自身的消息，盘中跌到 52 周新低，此前多家分析师下调目标价。",
+          "sources": [
+            [
+              "MarketBeat",
+              "https://www.marketbeat.com/instant-alerts/price-soundhound-ai-nasdaq-soun-reaches-new-12-month-low-whats-next-2026-12-15/"
+            ]
+          ]
+        },
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines",
+          "kind": "公司",
+          "change": "−3.97%",
+          "about": "美国商业航天公司，做月球着陆器和太空数据服务。",
+          "why": "没有查到公司自身的消息。小盘成长股和航天股在大盘下跌时一起走弱。",
+          "sources": [
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+            ],
+            [
+              "Yahoo Finance 收盘价",
+              "https://finance.yahoo.com/quote/LUNR/"
+            ]
+          ]
+        },
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体",
+          "kind": "公司",
+          "change": "−3.93%",
+          "about": "特朗普媒体科技集团，运营 Truth Social，也持有大量比特币。",
+          "why": "没有查到公司自身的消息。它和加密股走势接近，比特币下跌时一起走弱（周一也跟着加密股跌约 4%）。",
+          "sources": [
+            [
+              "TechFlow 美股收盘回顾",
+              "https://www.techflowpost.com/en-US/article/36181/us-stocks-dec-15-indexes-fall-over-1pct-nvidia-18-month-low-oracle-beats"
+            ],
+            [
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+            ]
+          ]
+        },
+        {
+          "symbol": "IBKR",
+          "name": "盈透证券",
+          "kind": "公司",
+          "change": "−3.63%",
+          "about": "美国大型网上券商，服务全球主动交易的个人和机构客户。",
+          "why": "没有查到公司自身的消息。金融股继续下跌，银行和信用卡股创 52 周新低，2 年和 10 年期美债利差收窄。",
+          "sources": [
+            [
+              "Unusual Whales（金融股）",
+              "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15"
+            ]
+          ]
+        },
+        {
+          "symbol": "NVDA",
+          "name": "英伟达",
+          "kind": "公司",
+          "change": "−3.56%",
+          "about": "全球最大的 AI 芯片公司，GPU 是 AI 数据中心的核心。",
+          "why": "路透社报道它暂停向中国客户发运几款合规 AI 芯片（L20、RTX Pro 6000D 等）；另有报道说它给亚马逊最长一年、Meta 90 天的付款期，加深市场对 AI 融资的担心，股价跌到 119 美元左右、52 周新低。",
+          "sources": [
+            [
+              "TradingView（GuruFocus）",
+              "https://www.tradingview.com/news/gurufocus:e6037e508094b:0-nvidia-stocks-fall-2-69-after-reuters-reports-halt-to-china-compliant-ai-chip-shipments/"
+            ],
+            [
+              "FinancialMarkets.com",
+              "https://www.financialmarkets.com/article/nvidia-hit-a-52-week-low-on-a-day-chip-stocks-rose"
+            ]
+          ]
+        },
+        {
+          "symbol": "AXP",
+          "name": "美国运通",
+          "kind": "公司",
+          "change": "−3.51%",
+          "about": "美国信用卡和支付公司，以高端信用卡和商户网络为主。",
+          "why": "没有查到公司自身的消息。金融股继续下跌，美国运通、花旗、第一资本等创 52 周新低；市场担心收益率曲线变平和加息影响消费信贷。",
+          "sources": [
+            [
+              "Unusual Whales（金融股）",
+              "https://unusualwhales.com/news/financials-lead-52-week-closing-lows-wells-fargo-citigroup-american-express-2026-12-15"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "title": "美股 · 标普 500",
+      "universe": "标普 500 成分股",
+      "session": "2026-12-15",
+      "sessionLabel": "美东周二收盘，即布里斯班周三早上",
+      "index": "标普 500 当天 −1.30%",
+      "summary": "AI 分析：标普 500 跌 1.30%，11 个板块全线下跌，能源、原材料、工业和金融领跌，核心 PPI 偏热和美联储明年继续加息的说法压住了大盘。半导体与 AI 板块明显分化：英伟达因暂停对华发运几款合规芯片、给大客户放长账期等消息再创 52 周新低，存储股（闪迪、SK 海力士）在美光周四财报前继续回落；但甲骨文云基础设施收入增 146%、大涨约 9.9%，带动数据中心（Equinix、Digital Realty）、软件（Datadog）和网络安全股走强，说明资金在 AI 链条里从芯片转向云和软件。跌幅榜多是公司或行业消息：汽配股受美印贸易协定和需求数据拖累，辉瑞 2027 年指引低于预期。（涨跌幅为收盘数据，用 Alpha Vantage 逐只核对；当天没有拿到完整的成分股收盘排名，名次可能与其他数据源略有不同。）",
+      "source": "Unusual Whales 收盘报道；Alpha Vantage 收盘行情核对",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15",
+      "gainers": [
+        {
+          "symbol": "ORCL",
+          "name": "甲骨文",
+          "kind": "公司",
+          "change": "+9.86%",
+          "about": "美国企业软件和数据库巨头，近年大举建设 AI 云数据中心（OCI），给 OpenAI 等客户出租算力。",
+          "why": "周一盘后公布第二财季：营收增 38% 到 220.9 亿美元，调整后每股收益 2.04 美元（预期 1.89），云基础设施收入大增 146%，股价大涨领涨标普 500。但资本开支 308 亿美元、自由现金流约 −244 亿美元、负债约 1,350 亿美元，AI 融资压力仍是市场担心的地方。",
+          "sources": [
+            [
+              "Vista Partners 每日收盘总结",
+              "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
             ]
           ]
         },
@@ -38,61 +463,13 @@
           "symbol": "DDOG",
           "name": "Datadog",
           "kind": "公司",
-          "change": "+6.44%",
-          "about": "做云端监控和可观测性软件，帮企业监控服务器、应用和 AI 服务的运行。",
-          "why": "没有查到公司自身的消息；软件股反弹，Snowflake 同日涨约 5%，资金回流部分高增长软件股。",
-          "sources": [
-            [
-              "Yahoo Finance",
-              "https://finance.yahoo.com/markets/stocks/articles/datadog-soars-8-snowflake-5-182423230.html"
-            ],
-            [
-              "The Motley Fool 收盘报道",
-              "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
-            ],
-            [
-              "Alpha Vantage 收盘行情",
-              "https://www.alphavantage.co/"
-            ]
-          ]
-        },
-        {
-          "symbol": "PCG",
-          "name": "PG&E",
-          "kind": "公司",
-          "change": "+6.18%",
-          "about": "美国加州最大的电力和天然气公用事业公司。",
-          "why": "没有查到公司自身的消息；当天资金转向防御板块，公用事业是标普 500 少数上涨的板块（约 +0.8%）。",
-          "sources": [
-            [
-              "Unusual Whales 收盘报道",
-              "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14"
-            ],
-            [
-              "路透社 Trading Day",
-              "https://d2233.cms.socastsrm.com/2026/12/14/trading-day-ai-gloom-thickens/"
-            ],
-            [
-              "Alpha Vantage 收盘行情",
-              "https://www.alphavantage.co/"
-            ]
-          ]
-        },
-        {
-          "symbol": "INCY",
-          "name": "Incyte",
-          "kind": "公司",
-          "change": "+5.90%",
-          "about": "生物制药公司，主力药物是治疗骨髓纤维化的 Jakafi 和治疗皮肤病的 Opzelura。",
-          "why": "皮肤病新药 povorcitinib 治疗结节性痒疹的三期试验结果积极，同时在血液学年会（ASH）公布骨髓纤维化新药 INCA033989 的早期数据。",
+          "change": "+6.27%",
+          "about": "云端监控和可观测性软件公司，帮企业监控服务器、应用和 AI 模型的运行情况。",
+          "why": "没有查到公司自身的消息（当天只有两位高管提交了计划卖股的通知）。软件和云基础设施股连续第二天反弹，加上网络安全股走强，Datadog 跟着大涨。",
           "sources": [
             [
               "GuruFocus",
-              "https://www.gurufocus.com/news/9255234/incyte-incy-rises-7-on-positive-povorcitinib-phase-3-prurigo-nodularis-data"
-            ],
-            [
-              "GuruFocus（ASH 数据）",
-              "https://www.gurufocus.com/news/9255309/incyte-incy-rises-on-early-inca033989-myelofibrosis-data"
+              "https://www.gurufocus.com/news/9257701/datadog-stocks-jump-595-as-software-rebound-extends-into-a-second-day"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -101,20 +478,52 @@
           ]
         },
         {
-          "symbol": "PFG",
-          "name": "信安金融 Principal Financial",
+          "symbol": "OKTA",
+          "name": "Okta",
           "kind": "公司",
-          "change": "+5.00%",
-          "about": "美国大型退休金（401(k)）、资产管理和保险公司。",
-          "why": "上周遭网络攻击导致系统中断多日，公司周一表示客户已经可以重新登录、查看账户，股价反弹。",
+          "change": "+5.20%",
+          "about": "身份认证和访问管理软件公司，帮企业管理员工和客户的登录与权限。",
+          "why": "没有查到公司自身的消息。网络安全股整体走强，Zscaler、Rubrik、Tenable 等同行一起上涨；近期多起企业被黑事件让市场看好安全支出。",
           "sources": [
             [
-              "Unusual Whales",
-              "https://unusualwhales.com/news/principal-financial-stock-rises-account-access-restored-2026-12-14"
+              "Seeking Alpha",
+              "https://seekingalpha.com/news/4682870-okta-climbs-6-percent-as-cybersecurity-peers-trade-higher"
             ],
             [
-              "Yahoo Finance",
-              "https://finance.yahoo.com/markets/stocks/articles/principal-financial-restores-customer-account-200936857.html"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
+            ]
+          ]
+        },
+        {
+          "symbol": "FLEX",
+          "name": "伟创力",
+          "kind": "公司",
+          "change": "+4.39%",
+          "about": "大型电子代工和供应链制造公司，也为 AI 数据中心生产电源、液冷和机架设备。",
+          "why": "没有查到公司自身的消息。当天甲骨文云收入大增，市场重新看好 AI 数据中心硬件供应链，伟创力这类数据中心设备供应商跟着走强（这是 AI 根据板块走势的推断）。",
+          "sources": [
+            [
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+            ]
+          ]
+        },
+        {
+          "symbol": "EQIX",
+          "name": "Equinix",
+          "kind": "公司",
+          "change": "+4.27%",
+          "about": "全球最大的数据中心房地产信托（REIT）之一，向云厂商和企业出租机房、电力和网络互联。",
+          "why": "巴克莱把评级从「持平」上调到「增持」、目标价调到 1,164 美元，同时上调同行 Digital Realty；加上甲骨文财报提振 AI 数据中心需求预期。",
+          "sources": [
+            [
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257851/why-equinix-eqix-stock-is-up-today-barclays-upgrade-to-overweight"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -125,20 +534,20 @@
       ],
       "losers": [
         {
-          "symbol": "TTWO",
-          "name": "Take-Two Interactive",
+          "symbol": "AZO",
+          "name": "AutoZone",
           "kind": "公司",
-          "change": "−9.40%",
-          "about": "游戏公司，旗下有《侠盗猎车手》（GTA）、NBA 2K 等，GTA VI 刚刚发售。",
-          "why": "有报道谈到 GTA VI 线上模式的推出时间，投资者开始质疑 GTA VI 首发热潮过后收入能否持续；股票估值（约 6 倍市销率）高于历史中位数，跌幅居标普 500 和纳指 100 之首。",
+          "change": "−5.70%",
+          "about": "美国最大的汽车零配件零售连锁店，卖给自己修车的车主和修车厂。",
+          "why": "汽配零售股集体下跌：美国和印度的临时贸易协定给印度汽配零件优惠关税配额，可能加剧竞争；加拿大 10 月汽配批发销售跌 4.7%。AutoZone 本月初财报对专业修车厂业务利润率的担忧也还在。",
           "sources": [
             [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9255640/taketwo-ttwo-shares-fall-9-as-investors-question-gta-vi-revenue-durability"
+              "Finexus",
+              "https://api.finexus.net/api/news/earnings/138291/html"
             ],
             [
-              "Unusual Whales",
-              "https://unusualwhales.com/news/take-two-stock-falls-gta-vi-online-timing-report-2026-12-14"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257837/standard-motor-products-smp-stock-falls-44-today-along-with-auto-parts-peers"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -147,20 +556,34 @@
           ]
         },
         {
-          "symbol": "BMY",
-          "name": "百时美施贵宝 Bristol Myers Squibb",
+          "symbol": "JKHY",
+          "name": "Jack Henry",
           "kind": "公司",
-          "change": "−8.40%",
-          "about": "美国大型制药公司，主要药物有抗凝血药 Eliquis、癌症免疫药 Opdivo 等。",
-          "why": "和强生合作的新一代抗凝血药 milvexian 在预防复发性中风的三期试验（LIBREXIA Stroke）中没有达到主要目标，这是公司寄望接替 Eliquis 的重磅药物。",
+          "change": "−5.36%",
+          "about": "给美国社区银行和信用合作社提供核心银行系统和支付软件的公司。",
+          "why": "巴克莱把评级从「增持」下调到「持平」，目标价从 190 美元降到 155 美元，理由是小型金融机构面临的网络安全风险上升、风险回报不再吸引；公司基本面没有变差。",
           "sources": [
             [
-              "Yahoo Finance",
-              "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257608/jack-henry-stocks-fall-404-after-barclays-downgrade-on-community-bank-cyber-risks"
             ],
             [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9255085/bristolmyers-squibb-bmy-stock-falls-8-as-milvexian-trial-fails"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
+            ]
+          ]
+        },
+        {
+          "symbol": "ULTA",
+          "name": "Ulta Beauty",
+          "kind": "公司",
+          "change": "−5.12%",
+          "about": "美国最大的美妆零售连锁店，卖化妆品、护肤品和提供美发服务。",
+          "why": "没有查到明确的公司坏消息。报道提到前期涨幅后的获利了结、内部人卖股申报和偏弱的大盘；专业零售股连续第二天走弱。",
+          "sources": [
+            [
+              "Quiver Quant",
+              "https://www.quiverquant.com/news/Ulta+Beauty+slips+as+investors+digest+recent+gains,+insider+sale+filing,+and+a+weaker+market+backdrop"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -172,13 +595,13 @@
           "symbol": "EXPE",
           "name": "Expedia",
           "kind": "公司",
-          "change": "−6.02%",
-          "about": "在线旅游平台，旗下有 Expedia、Hotels.com、Vrbo 等。",
-          "why": "杰富瑞（Jefferies）把评级从「买入」下调到「持有」，目标价从 325 美元降到 280 美元。",
+          "change": "−4.93%",
+          "about": "美国大型在线旅游平台，旗下有 Expedia、Hotels.com、Vrbo 等。",
+          "why": "杰富瑞（Jefferies）把评级下调到「持有」，报道还提到假日季预订增长放慢，卖压延续到第二天。",
           "sources": [
             [
-              "MarketBeat",
-              "https://www.marketbeat.com/instant-alerts/price-expedia-group-nasdaq-expe-shares-down-51-after-analyst-downgrade-2026-12-14/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257713/expedia-stocks-fall-451-as-selling-extends-after-jefferies-downgrade-to-hold"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -187,42 +610,16 @@
           ]
         },
         {
-          "symbol": "CMG",
-          "name": "Chipotle Mexican Grill",
+          "symbol": "PFE",
+          "name": "辉瑞",
           "kind": "公司",
-          "change": "−5.80%",
-          "about": "美国连锁快餐店，主打墨西哥卷饼和沙拉碗。",
-          "why": "顾客对新上的双面铁板烤炉（使用不粘涂层垫片）可能影响食品安全和品质有疑虑，公司随后表示会撤掉不粘烤板；股价此前一个多月已涨约五成，也有估值担忧。",
+          "change": "−4.90%",
+          "about": "美国大型制药公司，产品包括抗癌药、疫苗和心血管药物。",
+          "why": "公布的 2027 年营收和利润指引低于华尔街预期，主要因为多款重磅药专利到期，预计带来约 50 亿美元的收入损失。",
           "sources": [
             [
-              "Unusual Whales",
-              "https://unusualwhales.com/news/chipotle-stock-down-plancha-grill-concerns-2026-12-14"
-            ],
-            [
-              "Yahoo Finance",
-              "https://finance.yahoo.com/markets/article/chipotle-removing-non-stick-grills-after-backlash-says-our-guests-trust-matters-most-213645811.html"
-            ],
-            [
-              "Alpha Vantage 收盘行情",
-              "https://www.alphavantage.co/"
-            ]
-          ]
-        },
-        {
-          "symbol": "BA",
-          "name": "波音 Boeing",
-          "kind": "公司",
-          "change": "−5.44%",
-          "about": "美国最大的飞机制造商，也做国防和航天业务。",
-          "why": "通用电气（GE）为 777X 的 GE9X 发动机设计的修复方案没有通过验证测试，市场担心 777X 交付再次推迟、拖累现金流，股价跌到 20 个月低点附近。",
-          "sources": [
-            [
-              "CNBC",
-              "https://www.cnbc.com/2026/12/14/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-delay-fears.html"
-            ],
-            [
-              "Quartz",
-              "https://qz.com/boeing-shares-fall-ge-changes-777x-engine-seal-design-121426"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257358/why-is-pfizer-pfe-stock-down-today-2027-outlook-below-estimates"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -236,28 +633,24 @@
       "id": "ndx",
       "title": "美股 · 纳斯达克 100",
       "universe": "纳斯达克 100 成分股",
-      "session": "2026-12-14",
-      "sessionLabel": "美东周一收盘，即布里斯班周二早上",
-      "index": "纳斯达克 100 当天约 −1.4%（按 QQQ 收盘）",
-      "summary": "AI 分析：纳指 100 约跌 1.4%，比标普 500 更弱，芯片股是主要拖累：英伟达因对华出口许可受国会追查跌约 3%，德州仪器、Monolithic Power、微芯、英特尔、高通、KLA 跌 4%–5%。存储和芯片设计软件逆势上涨：美国银行把 2030 年内存市场预测上调到 2 万亿美元，西部数据、希捷上涨；新思科技获摩根士丹利重申「增持」。特斯拉因 FSD 可能进入中国上涨约 4%。（涨跌幅取 Slickcharts 收盘后快照，部分用 Alpha Vantage 核对。）",
-      "source": "Slickcharts 纳斯达克 100 涨跌榜（美东收盘后快照）；Alpha Vantage 核对；Unusual Whales 收盘报道",
-      "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
+      "session": "2026-12-15",
+      "sessionLabel": "美东周二收盘，即布里斯班周三早上",
+      "index": "纳斯达克 100 当天约 −0.8%（QQQ 收跌 0.83%）",
+      "summary": "AI 分析：纳指 100 约跌 0.8%，比标普和道指抗跌，因为甲骨文财报把资金带回 AI 云和软件：Datadog、CoreWeave、Arm 和 Shopify 上涨，核电股 Constellation 也因 AI 用电需求获上调目标价。半导体内部分化：英伟达再跌约 3.6% 到 52 周新低（暂停对华发运部分芯片、给大客户放长账期），闪迪等存储股在美光周四财报前回落，而 AMD、Arm 小涨。跌幅榜还有汽配（O'Reilly）、受 AI 冲击担忧的软件和资讯股（汤森路透、Autodesk），以及跟着比特币下跌的 Strategy。（涨跌幅为收盘数据，用 Yahoo Finance 和 Alpha Vantage 收盘行情逐只核对；Slickcharts 名单只作候选参考。）",
+      "source": "Slickcharts 纳指 100 涨跌榜（候选）；Alpha Vantage 与 Yahoo Finance 收盘行情核对",
+      "url": "https://www.slickcharts.com/nasdaq100/gainers",
       "gainers": [
         {
           "symbol": "DDOG",
           "name": "Datadog",
           "kind": "公司",
-          "change": "+6.44%",
-          "about": "做云端监控和可观测性软件，帮企业监控服务器、应用和 AI 服务的运行。",
-          "why": "没有查到公司自身的消息；软件股反弹，Snowflake 同日涨约 5%，资金回流部分高增长软件股。",
+          "change": "+6.27%",
+          "about": "云端监控和可观测性软件公司，帮企业监控服务器、应用和 AI 模型的运行情况。",
+          "why": "没有查到公司自身的消息。软件和云基础设施股连续第二天反弹，网络安全股也走强，Datadog 是纳指 100 涨得最多的。",
           "sources": [
             [
-              "Yahoo Finance",
-              "https://finance.yahoo.com/markets/stocks/articles/datadog-soars-8-snowflake-5-182423230.html"
-            ],
-            [
-              "The Motley Fool 收盘报道",
-              "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257701/datadog-stocks-jump-595-as-software-rebound-extends-into-a-second-day"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -266,38 +659,38 @@
           ]
         },
         {
-          "symbol": "WDC",
-          "name": "西部数据 Western Digital",
+          "symbol": "CRWV",
+          "name": "CoreWeave",
           "kind": "公司",
-          "change": "+4.78%",
-          "about": "做大容量机械硬盘，用于数据中心存放 AI 训练数据和云端数据。",
-          "why": "美国银行的研究报告把 2030 年内存/存储市场预测上调到 2 万亿美元，认为下一代 AI 加速器会大幅增加每颗芯片的内存用量，存储股集体上涨。",
+          "change": "+4.27%",
+          "about": "专门出租英伟达 GPU 算力的「新云」公司，客户包括微软、OpenAI 等。",
+          "why": "研究机构 New Street 首次覆盖给「买入」、目标价 75 美元；公司还新签了 43 亿美元的延迟提款定期贷款，缓解市场对它融资的担心；甲骨文财报也提振了 AI 云板块。",
           "sources": [
             [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9255113/western-digital-stocks-jump-699-as-a-2-trillion-memory-forecast-lifts-storage"
+              "GuruFocus（New Street 首次覆盖）",
+              "https://www.gurufocus.com/news/9257706/coreweave-stocks-rise-48-after-new-street-starts-coverage-with-buy-75-target"
             ],
             [
-              "Slickcharts 纳斯达克 100 涨幅榜",
-              "https://www.slickcharts.com/nasdaq100/gainers"
+              "GuruFocus（贷款）",
+              "https://www.gurufocus.com/news/9257856/coreweave-crwv-rebounds-6-on-43b-delayed-draw-term-loan-facility"
             ]
           ]
         },
         {
-          "symbol": "SNPS",
-          "name": "新思科技 Synopsys",
+          "symbol": "ARM",
+          "name": "Arm",
           "kind": "公司",
-          "change": "+4.67%",
-          "about": "做芯片设计软件（EDA）和芯片设计 IP，几乎所有芯片公司都用它的工具。",
-          "why": "摩根士丹利重申「增持」评级，目标价 574 美元。",
+          "change": "+2.99%",
+          "about": "英国芯片架构设计公司，手机和越来越多数据中心 CPU 都用它的架构，按授权和版税收费。",
+          "why": "甲骨文云基础设施收入大增 146%，甲骨文是 Arm 架构服务器芯片的客户，市场把它看成 Arm 数据中心业务的利好；William Blair 也重申「跑赢大盘」评级。盘中一度涨约 7%，收盘涨幅收窄。",
           "sources": [
             [
-              "Unusual Whales",
-              "https://unusualwhales.com/news/synopsys-stock-up-morgan-stanley-overweight-2026-12-14"
+              "MyAllies News",
+              "https://news.apps.myallies.com/article/656053/arm-holdings-shares-rise-following-oracle-cloud-growth-and-william-blair"
             ],
             [
-              "Slickcharts 纳斯达克 100 涨幅榜",
-              "https://www.slickcharts.com/nasdaq100/gainers"
+              "Yahoo Finance 收盘价（每日看盘）",
+              "https://finance.yahoo.com/quote/ARM/"
             ]
           ]
         },
@@ -305,59 +698,51 @@
           "symbol": "CEG",
           "name": "Constellation Energy",
           "kind": "公司",
-          "change": "+4.32%",
-          "about": "美国最大的核电运营商，向科技公司的 AI 数据中心长期供电。",
-          "why": "没有查到公司自身的重大消息；报道称前几周因 AI 数据中心监管的政治担忧跌近 52 周低点，当天低位买盘进场，公用事业板块也整体上涨。",
+          "change": "+2.79%",
+          "about": "美国最大的核电运营商，向科技公司长期供电给 AI 数据中心。",
+          "why": "摩根士丹利维持「增持」，把目标价从 393 美元上调到 400 美元，其他发电股也上涨；盘中一度涨约 5%。",
           "sources": [
             [
-              "Finexus",
-              "https://api.finexus.net/api/news/earnings/137023/html"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9257771/why-is-constellation-energy-ceg-stock-up-today-morgan-stanley-raises-target-to-400"
             ],
             [
-              "Alpha Vantage 收盘行情",
-              "https://www.alphavantage.co/"
+              "Yahoo Finance 收盘价（每日看盘）",
+              "https://finance.yahoo.com/quote/CEG/"
             ]
           ]
         },
         {
-          "symbol": "TSLA",
-          "name": "特斯拉 Tesla",
+          "symbol": "SHOP",
+          "name": "Shopify",
           "kind": "公司",
-          "change": "+3.94%",
-          "about": "电动车、储能和自动驾驶公司。",
-          "why": "特斯拉官网把中国列入 FSD（监督版）订阅地区，市场期待完全自动驾驶进入中国；同日报道称特斯拉与 SpaceX 已结束合并讨论。",
+          "change": "+2.61%",
+          "about": "加拿大电商平台公司，帮商家开网店、收款和管理库存。",
+          "why": "没有查到公司自身的消息，跟着当天软件股的反弹上涨。",
           "sources": [
             [
-              "HK MoneyClub",
-              "https://www.hkmoneyclub.com/en/2026/12/15/dow-falls-about-500-points-led-by-bank-and-tech-stocks-tesla-bucks-trend-to-rise-over-4/"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
             ],
             [
-              "The Motley Fool 收盘报道",
-              "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
-            ],
-            [
-              "Slickcharts 纳斯达克 100 涨幅榜",
-              "https://www.slickcharts.com/nasdaq100/gainers"
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
             ]
           ]
         }
       ],
       "losers": [
         {
-          "symbol": "TTWO",
-          "name": "Take-Two Interactive",
+          "symbol": "ORLY",
+          "name": "O'Reilly 汽配",
           "kind": "公司",
-          "change": "−9.40%",
-          "about": "游戏公司，旗下有《侠盗猎车手》（GTA）、NBA 2K 等，GTA VI 刚刚发售。",
-          "why": "有报道谈到 GTA VI 线上模式的推出时间，投资者开始质疑 GTA VI 首发热潮过后收入能否持续；股票估值（约 6 倍市销率）高于历史中位数，跌幅居标普 500 和纳指 100 之首。",
+          "change": "−4.60%",
+          "about": "美国第二大汽车零配件零售连锁店，顾客是车主和修车厂。",
+          "why": "美国和印度的临时贸易协定给印度汽配零件优惠关税配额，可能加剧竞争、压缩利润；加拿大 10 月汽配批发销售跌 4.7%、Stellantis 宣布减产，汽配股集体下跌。",
           "sources": [
             [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9255640/taketwo-ttwo-shares-fall-9-as-investors-question-gta-vi-revenue-durability"
-            ],
-            [
-              "Unusual Whales",
-              "https://unusualwhales.com/news/take-two-stock-falls-gta-vi-online-timing-report-2026-12-14"
+              "Finexus",
+              "https://api.finexus.net/api/news/earnings/138291/html"
             ],
             [
               "Alpha Vantage 收盘行情",
@@ -366,74 +751,74 @@
           ]
         },
         {
-          "symbol": "PDD",
-          "name": "拼多多 PDD Holdings",
+          "symbol": "SNDK",
+          "name": "闪迪",
           "kind": "公司",
-          "change": "−5.81%",
-          "about": "中国电商公司，经营拼多多和海外平台 Temu。",
-          "why": "一家与创始人有关的实体申报计划出售约 95 万股 ADS（约 5.8 亿元人民币），引发抛售担忧。",
+          "change": "−4.58%",
+          "about": "美国闪存和固态硬盘（NAND）公司，从西部数据分拆上市。",
+          "why": "没有查到公司自身的消息。存储板块在美光周四公布财报前回落，SK 海力士跌约 5%，市场担心 AI 融资放缓会影响内存需求。",
           "sources": [
             [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9254293/pinduoduo-pdd-founderlinked-entity-plans-to-sell-about-rmb-581-million-in-shares"
+              "Invezz（存储股）",
+              "https://invezz.com/en-ae/news/2026/12/15/samsung-falls-3percent-sk-hynix-sinks-6percent-is-the-ai-stock-rout-getting-worse/"
             ],
             [
-              "Slickcharts 纳斯达克 100 跌幅榜",
-              "https://www.slickcharts.com/nasdaq100/losers"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
             ]
           ]
         },
         {
-          "symbol": "MPWR",
-          "name": "Monolithic Power Systems",
+          "symbol": "TRI",
+          "name": "汤森路透",
           "kind": "公司",
-          "change": "−4.94%",
-          "about": "做电源管理芯片，包括给 AI 服务器和 GPU 供电的模块。",
-          "why": "没有查到公司自身的消息；当天芯片股普遍下跌，国会追查英伟达对华出口、AI 过度投资担忧和高利率预期一起压着半导体板块，费城半导体指数跌约 3.1%。",
+          "change": "−4.28%",
+          "about": "加拿大资讯公司，提供法律、税务、会计专业数据库和路透社新闻。",
+          "why": "没有查到公司自身的消息。近期市场担心 AI 工具冲击专业资讯和软件公司的生意，这类股票当天走弱。",
           "sources": [
             [
-              "Slickcharts 纳斯达克 100 跌幅榜",
-              "https://www.slickcharts.com/nasdaq100/losers"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
             ],
             [
-              "首尔经济日报",
-              "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
             ]
           ]
         },
         {
-          "symbol": "TXN",
-          "name": "德州仪器 Texas Instruments",
+          "symbol": "ADSK",
+          "name": "Autodesk",
           "kind": "公司",
-          "change": "−4.91%",
-          "about": "全球最大的模拟芯片公司，芯片用在工业、汽车和各种电子设备。",
-          "why": "没有查到公司自身的消息；当天芯片股普遍下跌，国会追查英伟达对华出口、AI 过度投资担忧和高利率预期一起压着半导体板块，费城半导体指数跌约 3.1%。",
+          "change": "−3.95%",
+          "about": "设计软件公司，产品有 AutoCAD、Revit 等，用于建筑、工程和制造设计。",
+          "why": "没有查到公司自身的消息。和汤森路透一样属于担心被 AI 冲击的软件股，当天回落。",
           "sources": [
             [
-              "Slickcharts 纳斯达克 100 跌幅榜",
-              "https://www.slickcharts.com/nasdaq100/losers"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
             ],
             [
-              "首尔经济日报",
-              "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
             ]
           ]
         },
         {
-          "symbol": "MCHP",
-          "name": "微芯科技 Microchip Technology",
+          "symbol": "MSTR",
+          "name": "Strategy",
           "kind": "公司",
-          "change": "−4.37%",
-          "about": "做微控制器和模拟芯片，主要用于工业、汽车和数据中心设备。",
-          "why": "没有查到公司自身的消息；当天芯片股普遍下跌，国会追查英伟达对华出口、AI 过度投资担忧和高利率预期一起压着半导体板块，费城半导体指数跌约 3.1%。",
+          "change": "−3.88%",
+          "about": "原名 MicroStrategy，用发债和发股买比特币的公司，持有约 85 万枚比特币，股价跟比特币高度相关。",
+          "why": "比特币一度跌到约 4.4 万美元、九天来最低，美国现货比特币 ETF 连续三天净流出，Strategy 跟着下跌。",
           "sources": [
             [
-              "Slickcharts 纳斯达克 100 跌幅榜",
-              "https://www.slickcharts.com/nasdaq100/losers"
+              "The Block",
+              "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
             ],
             [
-              "首尔经济日报",
-              "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
+              "Alpha Vantage 收盘行情",
+              "https://www.alphavantage.co/"
             ]
           ]
         }
