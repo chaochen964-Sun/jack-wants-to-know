@@ -3,6 +3,7 @@
 //   content/editorial/_order.json { checked, order: [ids] } — display order
 //   content/markets/*.json        overview, calendar, themes, glossary, movers (daily top 5 gainers/losers)
 //   content/news/<date>.json      { items: [...] } short hourly news, one file per Brisbane day
+//   content/x/<date>.json         { date, title, intro, groups, full } X逼逼叨：每天早上的大人物言论汇总，一天一个文件
 //   content/markets/history/<美东交易日>.json { session, overview, movers } 往日市场总览和涨跌榜，
 //                                 `npm run content` 会把当前的总览和涨跌榜存成当天这一份，旧的不会被覆盖
 // Run `npm run content` after editing content/, then commit both.
@@ -57,7 +58,13 @@ export function loadContent() {
     .sort()
     .reverse()
     .map((f) => ({ ...read("content/markets/history/" + f), file: f.slice(0, 10) }));
-  return { checked, editorial, news, ...markets, history, watch: loadWatch(root) };
+  const xDir = path.join(root, "content/x");
+  const x = (fs.existsSync(xDir) ? fs.readdirSync(xDir) : [])
+    .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+    .sort()
+    .reverse()
+    .map((f) => ({ ...read("content/x/" + f), file: f.slice(0, 10) }));
+  return { checked, editorial, news, x, ...markets, history, watch: loadWatch(root) };
 }
 
 // 当前总览和涨跌榜属于哪个美股交易日：取涨跌榜最新的交易日，没有涨跌榜就用总览日期。
@@ -102,6 +109,22 @@ export function validate(c) {
       for (const [label, url] of links) check(text(label) && https(url), where + " 正文引用链接无效 " + url);
     }
     for (const t of n.tickers || []) check(text(t), where + " 股票代码为空");
+  }
+  for (const d of c.x || []) {
+    const where = "X逼逼叨 " + (d.file || d.date);
+    check(day(d.date) && (!d.file || d.file === d.date), where + " 的 date 需与文件名的日期一致");
+    check(text(d.title), where + " 缺少标题");
+    check(Array.isArray(d.groups) && d.groups.length > 0, where + " 至少需要一个分组");
+    for (const g of d.groups) {
+      check(text(g.title) && Array.isArray(g.items) && g.items.length > 0, where + " 的分组缺少标题或内容");
+      for (const i of g.items) {
+        check(text(i.who) && text(i.text), where + " 有一条缺少人物或内容");
+        check(i.time === undefined || when(i.time), where + " " + i.who + " 的 time 需为日期或带时区的时间");
+        for (const t of i.tickers || []) check(text(t), where + " " + i.who + " 股票代码为空");
+        for (const [label, url] of i.links || []) check(text(label) && https(url), where + " " + i.who + " 链接无效 " + url);
+      }
+    }
+    for (const [title, body] of d.full || []) check(text(title) && text(body), where + " 的原文缺少标题或内容");
   }
   for (const g of c.overview.groups) {
     check(text(g.id) && text(g.title), "总览分组缺少编号或标题");
@@ -196,6 +219,10 @@ export function render(c) {
       banner +
       "export const sectors = " + JSON.stringify(sectors) + ";\n" +
       "export const news = " + JSON.stringify((c.news || []).map(({ file, ...n }) => n), null, 2) + ";\n",
+    "public/x-data.js":
+      banner +
+      "// X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。\n" +
+      "export const days = " + JSON.stringify((c.x || []).map(({ file, ...d }) => d), null, 2) + ";\n",
     ...renderWatch(c.watch, [...(c.news || [])].sort((a, b) => String(b.time).localeCompare(String(a.time)))),
   };
 }

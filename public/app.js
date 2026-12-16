@@ -5,7 +5,7 @@ import { editorial } from "./editorial.js";
 const $ = (s) => document.querySelector(s);
 // The public read-only build (scripts/build-public.mjs) marks its page; it has no server, login or editing.
 export const PUBLIC = document.querySelector('meta[name="jack-mode"]')?.content === "public";
-const publicRoutes = new Set(["home", "watch", "stock", "article", "brief", "sector", "search", "markets", "movers", "calendar"]);
+const publicRoutes = new Set(["home", "watch", "stock", "article", "brief", "sector", "x", "search", "markets", "movers", "calendar"]);
 export const esc = (s) =>
   String(s ?? "").replace(
     /[&<>"']/g,
@@ -53,6 +53,7 @@ const groups = [
       ["home", "stocks", "每日看盘"],
       ["markets", "layers", "市场"],
       ["sector", "news", "新闻"],
+      ["x", "x", "X逼逼叨"],
       ["calendar", "calendar", "事件日历"],
     ],
   ],
@@ -170,6 +171,7 @@ $("#mobile-nav").innerHTML =
     ["home", "stocks", "看盘"],
     ["markets", "layers", "市场"],
     ["sector", "news", "新闻"],
+    ["x", "x", "X逼逼叨"],
     ["calendar", "calendar", "日历"],
   ]
     .map(
@@ -511,7 +513,12 @@ async function route() {
     else if (routeName === "article") await articles(root, sub);
     else if (routeName === "brief") root.innerHTML = (await import("./front.js")).newsHtml(sub, esc);
     else if (routeName === "sector") await home(root, sub || "ai");
-    else if (routeName === "search") await search(root, sub);
+    else if (routeName === "x") {
+      const { xHtml } = await import("./xtalk.js");
+      const { bindDays } = await import("./front.js");
+      root.innerHTML = xHtml(esc, sub);
+      bindDays(root);
+    } else if (routeName === "search") await search(root, sub);
     else if (["markets", "movers", "calendar"].includes(routeName))
       await (await import("./insights.js")).renderInsights(root, ctx, routeName, sub);
     else if (!session) locked(root);
