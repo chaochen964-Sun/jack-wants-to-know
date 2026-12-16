@@ -2,6 +2,85 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-17",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：今天截至布里斯班时间 8:40 没有收到 Grok 的 X 原帖报告，以下是 Claude 检索官网、公告和新闻的结果，过去 24 小时新的官方表态不多。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "Howard Lutnick",
+            "role": "商务部长",
+            "time": "2026-12-18T00:00:00+10:00",
+            "kind": "日程（听证会）",
+            "text": "参议院银行委员会「美国出口管制监督」听证会定在美国东部时间 12 月 17 日（周四）上午 9:00，Hart 216 室，Lutnick 是唯一证人。议题涉及 NVIDIA 芯片对华出口和 Megaspeed 转运案。",
+            "impact": "NVDA、AMD 等对华销售敏感的芯片股。",
+            "status": "听证会（官方日程已公布），不是新规则。",
+            "note": "布里斯班时间 12 月 18 日凌晨 0:00 开始。来源：参议院银行委员会官网。",
+            "tickers": [
+              "NVDA",
+              "AMD"
+            ],
+            "links": [
+              [
+                "参议院银行委员会听证会页面",
+                "https://banking.senate.gov/hearings/oversight-of-us-export-controls"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "接下来的重要日程",
+        "items": [
+          {
+            "who": "美光（Micron）",
+            "role": "Sanjay Mehrotra、Mark Murphy 电话会",
+            "time": "2026-12-18",
+            "kind": "日程（财报）",
+            "text": "美光已宣布 2027 财年第一季度财报在美国时间 12 月 17 日发布（通常为收盘后），届时 Sanjay Mehrotra、Mark Murphy 会在电话会上更新 HBM/DRAM 价格、产能和指引。目前还没有新数字。",
+            "impact": "MU；MUU 是 MU 的杠杆 ETF，消息直接影响 MU，MUU 日内涨跌幅不一定正好是 2 倍。",
+            "status": "已公布日程，尚无新数字。",
+            "note": "布里斯班时间约 12 月 18 日早上。来源：美光公告（finviz 转载「Micron Technology to Report Fiscal First Quarter Results on December 17, 2026」）。",
+            "tickers": [
+              "MU",
+              "MUU"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "背景（非过去 24 小时，供参考）",
+        "items": [
+          {
+            "who": "美联储（Kevin Warsh）",
+            "role": "FOMC",
+            "time": "2026-12-09",
+            "kind": "背景",
+            "text": "12 月 9 日 FOMC 加息 25 个基点，Kevin Warsh 在记者会上表示加息撤回了「第二剂宽松」。过去 24 小时未找到新的 FOMC 成员讲话。",
+            "impact": "利率敏感板块、科技股估值。",
+            "note": "来源：federalreserve.gov FOMC 记者会文字稿（2026-12-09）。"
+          },
+          {
+            "who": "美国劳工统计局（BLS）",
+            "role": "宏观数据",
+            "time": "2026-12-10",
+            "kind": "背景",
+            "text": "11 月 CPI 已于 12 月 10 日发布，过去 24 小时无新的 BLS 数据。",
+            "note": "来源：bls.gov。"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "今天没有收到 Grok 报告（截至布里斯班时间 12-17 8:40，邮箱中最新一份为 12-16 完整版）。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 负责 X 原帖，Claude 负责官网、公告和新闻。时间为布里斯班时间。不含第三方分析师观点，不构成买卖建议。",
