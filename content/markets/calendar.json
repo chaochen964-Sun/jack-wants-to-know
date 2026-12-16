@@ -235,6 +235,20 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "brisbane": "凌晨 0:30（美东 12 月 21 日开盘前生效）",
+      "title": "纳指 100 年度调整生效：Anthropic 等加入，CoreWeave 等移出",
+      "kind": "个股",
+      "why": "加入 Anthropic、通用汽车、希尔顿、金佰利和 Medline，移出 CoreWeave、微芯科技、DexCom、Alnylam 和 Old Dominion。QQQ 等指数基金通常在生效前最后一个交易日（美东 12 月 18 日周五）收盘时调仓，相关股票成交可能放大。",
+      "source": "StockTitan 纳指 100 调整整理",
+      "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+      "confirmed": true,
+      "tickers": [
+        "ANT",
+        "CRWV"
+      ]
+    },
+    {
       "date": "2026-12-23",
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 PCE 物价、个人收支、第三季度 GDP 终值和耐用品订单",

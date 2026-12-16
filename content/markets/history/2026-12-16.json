@@ -1,0 +1,503 @@
+{
+  "session": "2026-12-16",
+  "overview": {
+    "asOf": "2026-12-16",
+    "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+    "groups": [
+      {
+        "id": "equities",
+        "title": "股市",
+        "items": [
+          {
+            "name": "标普 500",
+            "value": "6,974.08",
+            "change": "+1.17%",
+            "asOf": "2026-12-16",
+            "why": "涨 80.62 点，结束连续下跌。芯片股领涨：中国官方新华社说特朗普在和习近平会面时表示美国愿意向中国出口更多芯片（白宫没有确认具体内容），加上苹果和美光签下约 85 亿美元的内存合作；科技板块涨约 3%，原材料、必需消费和可选消费小跌。",
+            "source": "The Company Chronicle 收盘报道；aktiencheck 标普 500 当日分析",
+            "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+          },
+          {
+            "name": "纳斯达克综合指数",
+            "value": "23,448.50",
+            "change": "+1.48%",
+            "asOf": "2026-12-16",
+            "why": "涨 342.07 点。AMD 涨约 9.3%、美光涨约 7.9%、英伟达反弹约 3.4% 到 123.28 美元，存储和 AI 网络股大涨；纳指 100 涨 2.04% 到 26,252.68，比综指更强。",
+            "source": "The Motley Fool 收盘报道；finanzen.net 纳指 100 收盘",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+          },
+          {
+            "name": "道琼斯工业指数",
+            "value": "47,916.42",
+            "change": "+0.43%",
+            "asOf": "2026-12-16",
+            "why": "涨 202.91 点，结束五连跌，但涨幅远小于科技股：10 年期美债收益率回升到约 4.9%，压住了银行以外的传统行业和小盘股（罗素 2000 只涨 0.82%）。",
+            "source": "The Company Chronicle 收盘报道",
+            "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+          },
+          {
+            "name": "费城半导体指数 SOX",
+            "value": "9,369.93",
+            "change": "+5.99%",
+            "asOf": "2026-12-16",
+            "why": "涨 529.74 点，几个月来最大单日涨幅之一，但仍比 6 月 22 日高点低约 36%。对华芯片出口可能放宽的消息、苹果与美光的内存合作，以及存储股在美光周四财报前大涨是主因。",
+            "source": "The Company Chronicle 收盘报道",
+            "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+          }
+        ]
+      },
+      {
+        "id": "rates",
+        "title": "利率",
+        "items": [
+          {
+            "name": "美国 10 年期国债收益率",
+            "value": "约 4.90%",
+            "change": "约 +6 个基点",
+            "asOf": "2026-12-16",
+            "why": "伊拉克巴士拉港附近油轮遇无人机袭击、油价大涨，加上美联储上周加息后官员继续偏鹰，收益率回升；2 年期升到 4.71%，30 年期 5.30%。11 月零售销售总体持平，S&P Global PMI 初值降到九个月低点。",
+            "source": "The Company Chronicle 收盘报道；Investrade 每日市场回顾",
+            "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+          }
+        ]
+      },
+      {
+        "id": "fx",
+        "title": "汇率",
+        "items": [
+          {
+            "name": "澳元兑美元 AUD/USD",
+            "value": "约 0.638",
+            "change": "约 −0.8%",
+            "asOf": "2026-12-16",
+            "why": "美元指数升到约 106.5、21 个月新高（市场押注美联储 1 月再加息的概率约 80%），澳联储上周维持利率并提到就业放缓，澳元跌到一年多来的低位；周四公布的澳洲 11 月就业数据是下一个看点。（美东下午盘中数据）",
+            "source": "FinScans 外汇报道",
+            "url": "https://finscans.com/news/2026/12/16/audusd-slides-080-to-06382-as-us-dollar-hits-21-month-high"
+          }
+        ]
+      },
+      {
+        "id": "commodities",
+        "title": "大宗商品",
+        "items": [
+          {
+            "name": "布伦特原油",
+            "value": "约 86.2 美元/桶",
+            "change": "约 +3.6%",
+            "asOf": "2026-12-16",
+            "why": "涨 3.01 美元，伊拉克巴士拉港附近油轮遭无人机袭击，加上美国 EIA 原油库存减少 210 万桶；美国 WTI 原油收约 78.3 美元，涨约 3%。",
+            "source": "Investrade 每日市场回顾；The Company Chronicle",
+            "url": "https://investrade.com/market-review-december-16-2026/"
+          },
+          {
+            "name": "黄金",
+            "value": "约 3,639–3,676 美元/盎司",
+            "change": "约 −1.7% 至 −2.7%",
+            "asOf": "2026-12-16",
+            "why": "美元升到 21 个月高点、美债收益率回升，美联储官员继续暗示 1 月可能再加息，金价大跌（期货跌约 2.7%，现货跌约 1.7%）。",
+            "source": "Investrade 每日市场回顾；The Motley Fool 收盘报道",
+            "url": "https://investrade.com/market-review-december-16-2026/"
+          }
+        ]
+      },
+      {
+        "id": "crypto",
+        "title": "加密货币",
+        "items": [
+          {
+            "name": "比特币 BTC",
+            "value": "约 43,000–44,000 美元",
+            "change": "约 −3% 至 −4%",
+            "asOf": "2026-12-16",
+            "why": "一度跌破 4.3 万美元。美国现货比特币 ETF 周二又净流出约 2.5 亿美元（贝莱德 IBIT 和富达 FBTC 为主），24 小时爆仓约 2 亿美元，美联储偏鹰也压着风险资产；本月已跌约 28%。",
+            "source": "The Crypto Times；CoinGecko",
+            "url": "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+          }
+        ]
+      }
+    ]
+  },
+  "movers": {
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "boards": [
+      {
+        "id": "us",
+        "title": "美股 · 标普 500",
+        "universe": "标普 500 成分股",
+        "session": "2026-12-16",
+        "sessionLabel": "美东周三收盘，即布里斯班周四早上",
+        "index": "标普 500 当天 +1.17%",
+        "summary": "AI 分析：标普 500 涨 1.17%，几乎全靠科技股：新华社报道特朗普对习近平表示愿意向中国出口更多芯片，加上苹果与美光约 85 亿美元的内存合作，费城半导体指数大涨约 6%。涨幅榜全是 AI 数据中心链：捷普财报大超预期，Ciena 的光网络、Everpure、闪迪、希捷的存储都在美光周四财报前大涨。跌幅榜是消费和防御股：澳门博彩、餐饮、食品、医药被卖出换成科技股，比特币下跌又拖累了 Coinbase。（涨跌幅用 Alpha Vantage 收盘行情和收盘报道核对。）",
+        "source": "aktiencheck 标普 500 当日分析；Alpha Vantage 收盘行情核对",
+        "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16",
+        "gainers": [
+          {
+            "symbol": "JBL",
+            "name": "捷普 Jabil",
+            "kind": "公司",
+            "change": "+20.99%",
+            "about": "电子制造服务大厂，替苹果、AI 数据中心客户代工服务器机柜、电源和网络设备。",
+            "why": "当天早上公布的季度业绩大超预期：调整后每股收益 4.96 美元（预期约 4.05），收入约 125 亿美元（预期约 110 亿），并因 AI 数据中心需求上调 2027 财年目标，创标普 500 当天最大涨幅。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Vista Partners 收盘总结",
+                "https://vistapglobal.com/stocks-rebound-as-chips-roar-back-sp-500-gains-1-17-on-december-16-2026-aapl-4ag-amd-amzn-ant-dis-eprx-googl-hl-jbl-modd-mu-nvda-panw-pltr-ser-spcx-tsla/"
+              ]
+            ]
+          },
+          {
+            "symbol": "CIEN",
+            "name": "Ciena",
+            "kind": "公司",
+            "change": "+13.68%",
+            "about": "光网络设备公司，做数据中心之间和电信网络的高速光传输设备。",
+            "why": "AI 数据中心之间的流量需求强劲，Susquehanna 首次覆盖给「正面」评级、目标价 350 美元；芯片股大涨也带动光通信板块。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "P",
+            "name": "Everpure（原 Pure Storage）",
+            "kind": "公司",
+            "change": "+11.88%",
+            "about": "企业全闪存存储公司，为数据中心和 AI 训练提供存储系统。",
+            "why": "没有查到公司自身的消息。存储板块整体大涨：AI 数据中心对存储需求强，市场在美光周四财报前押注内存和存储继续紧缺。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "SNDK",
+            "name": "闪迪 Sandisk",
+            "kind": "公司",
+            "change": "+11.87%",
+            "about": "NAND 闪存和固态硬盘公司，从西部数据分拆出来。",
+            "why": "没有查到公司自身的消息。和美光、西部数据、希捷一起大涨：苹果与美光的内存合作、对华芯片出口可能放宽，以及美光财报前的存储行情。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "STX",
+            "name": "希捷 Seagate",
+            "kind": "公司",
+            "change": "+11.14%",
+            "about": "机械硬盘大厂，大容量硬盘主要卖给云端和 AI 数据中心。",
+            "why": "没有查到公司自身的消息。跟随存储板块大涨，市场看好 AI 数据中心的大容量存储需求。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "LVS",
+            "name": "金沙集团 Las Vegas Sands",
+            "kind": "公司",
+            "change": "−6.09%",
+            "about": "赌场度假村公司，主要业务在澳门和新加坡。",
+            "why": "澳门博彩收入已连续六个月下降，摩根士丹利把目标价从 49 美元下调到 37 美元，博彩股一起下跌。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "CMG",
+            "name": "Chipotle",
+            "kind": "公司",
+            "change": "−4.42%",
+            "about": "美国快餐连锁，主打墨西哥卷饼和碗饭。",
+            "why": "KeyBanc 根据手机定位数据的研究说，12 月初午餐时段的到店人数比去年同期少约 4.2%，市场担心同店销售继续变差。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ]
+            ]
+          },
+          {
+            "symbol": "COIN",
+            "name": "Coinbase",
+            "kind": "公司",
+            "change": "−4.13%",
+            "about": "美国最大的加密货币交易平台。",
+            "why": "没有查到公司自身的消息。比特币跌破 4.3 万美元、现货比特币 ETF 继续净流出，加密相关股票一起下跌。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "The Crypto Times 比特币报道",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ]
+            ]
+          },
+          {
+            "symbol": "PFE",
+            "name": "辉瑞 Pfizer",
+            "kind": "公司",
+            "change": "−4.10%",
+            "about": "大型制药公司，产品包括疫苗、肿瘤药和心血管药。",
+            "why": "前一天公布的 2027 年业绩展望让人失望，当天继续被卖出；资金也从医药等防御股转向科技股。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ]
+            ]
+          },
+          {
+            "symbol": "HSY",
+            "name": "好时 Hershey",
+            "kind": "公司",
+            "change": "−3.54%",
+            "about": "美国最大的巧克力和糖果公司之一。",
+            "why": "没有查到公司自身的消息。资金从必需消费品等防御股转到科技和芯片股，食品股普遍走弱。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ndx",
+        "title": "美股 · 纳斯达克 100",
+        "universe": "纳斯达克 100 成分股",
+        "session": "2026-12-16",
+        "sessionLabel": "美东周三收盘，即布里斯班周四早上",
+        "index": "纳斯达克 100 当天 +2.04%（收 26,252.68）",
+        "summary": "AI 分析：纳指 100 涨 2.04%，明显强于道指。半导体是绝对主线：对华芯片出口可能放宽、苹果与美光签内存大单，AMD 涨约 9%、Arm 和美光涨 8%–10%，英伟达从 52 周低点反弹约 3.4%；存储股（闪迪、希捷、西部数据）在美光周四财报前涨超 11%，AI 云 CoreWeave 和 AI 网络芯片 Astera Labs 也大涨。跌幅榜是火箭实验室（收购融资担忧）、跟着比特币下跌的 Strategy，以及被资金卖出的游戏和消费股。",
+        "source": "finanzen.net 纳指 100 收盘涨跌榜；Alpha Vantage 收盘行情核对",
+        "url": "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554",
+        "gainers": [
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "kind": "公司",
+            "change": "+14.36%",
+            "about": "AI 云服务商，把英伟达 GPU 算力出租给 OpenAI、微软等。",
+            "why": "Baird 发表看好的评价，前几天又刚完成 43 亿美元贷款；科技股反弹中它是纳指涨得最多的。注意它将在 12 月 21 日开盘前被移出纳指 100，指数基金届时要卖出。",
+            "sources": [
+              [
+                "Around Prague 个股报道",
+                "https://aroundprague.cz/en/news/us/why-is-coreweave-stock-up-today-shares-jump-14-to-47-05-as-baird-praise-and-a"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ]
+            ]
+          },
+          {
+            "symbol": "SNDK",
+            "name": "闪迪 Sandisk",
+            "kind": "公司",
+            "change": "+11.87%",
+            "about": "NAND 闪存和固态硬盘公司，从西部数据分拆出来。",
+            "why": "没有查到公司自身的消息。存储股集体大涨：苹果与美光的内存合作、对华芯片出口可能放宽，以及美光周四财报前的行情。",
+            "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "STX",
+            "name": "希捷 Seagate",
+            "kind": "公司",
+            "change": "+11.14%",
+            "about": "机械硬盘大厂，大容量硬盘主要卖给云端和 AI 数据中心。",
+            "why": "没有查到公司自身的消息。跟随存储板块大涨。",
+            "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "WDC",
+            "name": "西部数据 Western Digital",
+            "kind": "公司",
+            "change": "+11.06%",
+            "about": "机械硬盘公司，分拆闪迪后专做数据中心大容量硬盘。",
+            "why": "没有查到公司自身的消息。和闪迪、希捷一起，在 AI 存储需求和美光财报预期带动下大涨。",
+            "sources": [
+              [
+                "Unusual Whales 盘中报道",
+                "https://unusualwhales.com/news/western-digital-stock-rises-afternoon-trading-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs",
+            "kind": "公司",
+            "change": "+10.44%",
+            "about": "AI 服务器里的连接芯片公司，做 GPU 之间、GPU 和内存之间的高速互连芯片。",
+            "why": "Piper Sandler 首次覆盖给「增持」评级、目标价 220 美元，认为 AI 互连需求持续扩大；芯片股大涨也帮了忙。",
+            "sources": [
+              [
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9260187/astera-labs-alab-jumps-12-as-piper-sandler-initiates-at-overweight"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "RKLB",
+            "name": "火箭实验室 Rocket Lab",
+            "kind": "公司",
+            "change": "−5.66%",
+            "about": "小型火箭发射和卫星零部件公司，正在研发中型火箭 Neutron。",
+            "why": "美国 FCC 前一天批准了它约 80 亿美元收购 Iridium，但市场担心收购资金，可能还要增发股票再融资；Neutron 首飞要到 2027 年以后，也压着股价。",
+            "sources": [
+              [
+                "Unusual Whales",
+                "https://unusualwhales.com/news/rocket-lab-stock-falls-fcc-clears-iridium-deal-2026-12-16"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "MSTR",
+            "name": "Strategy（原 MicroStrategy）",
+            "kind": "公司",
+            "change": "−5.51%",
+            "about": "大量持有比特币的公司，股价基本跟着比特币走。",
+            "why": "没有查到公司自身的消息。比特币当天跌约 3%–4%、一度跌破 4.3 万美元，Strategy 跟着下跌。",
+            "sources": [
+              [
+                "The Crypto Times 比特币报道",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "TTWO",
+            "name": "Take-Two",
+            "kind": "公司",
+            "change": "−2.94%",
+            "about": "游戏公司，旗下有《GTA》《NBA 2K》等。",
+            "why": "没有查到公司自身的消息。资金从游戏和消费股转向芯片股，Take-Two 在大盘上涨时连续第二天走弱。",
+            "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "SBUX",
+            "name": "星巴克 Starbucks",
+            "kind": "公司",
+            "change": "−2.23%",
+            "about": "全球最大的咖啡连锁。",
+            "why": "Redburn Atlantic 把评级从中性降到卖出、目标价降到 77 美元，认为复苏成本没有反映在预测里；市场也担心预期市盈率 34–38 倍太贵。",
+            "sources": [
+              [
+                "Finexus 个股报道",
+                "https://api.finexus.net/api/news/earnings/138832/html"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "KHC",
+            "name": "卡夫亨氏 Kraft Heinz",
+            "kind": "公司",
+            "change": "−1.40%",
+            "about": "包装食品公司，品牌有亨氏番茄酱、卡夫芝士等。",
+            "why": "BMO 首次覆盖只给「与大市同步」、目标价 25 美元，认为 7 亿美元的营销和降价投入要很久才见效；资金也从食品股流向科技股。",
+            "sources": [
+              [
+                "Investing.com",
+                "https://www.investing.com/news/analyst-ratings/kraft-heinz-stock-gets-market-perform-rating-from-bmo-capital-on-recovery-outlook-93CH-5090480"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

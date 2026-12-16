@@ -2,6 +2,36 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-chips-rebound-2026-12-16",
+    "time": "2026-12-17T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AMD",
+      "MU",
+      "NVDA",
+      "SNDK",
+      "CRWV",
+      "JBL"
+    ],
+    "lead": true,
+    "title": "美股收盘：对华芯片出口传放宽，费城半导体指数大涨 6%，标普涨 1.17%、纳指 100 涨 2%",
+    "summary": "美东 12 月 16 日周三，标普 500 涨 1.17% 到 6,974.08，纳指涨 1.48%，道指涨 0.43% 结束五连跌，纳指 100 涨 2.04%。新华社说特朗普在与习近平会面时表示愿意向中国出口更多芯片（白宫未确认细节），苹果又与美光签约约 85 亿美元的美国产内存，费城半导体指数大涨 5.99%：AMD 涨约 9.3%，美光涨约 7.9%（周四收盘后发财报），英伟达从 52 周低点反弹约 3.4%。存储股闪迪、希捷、西部数据涨超 11%，捷普财报大超预期涨 21%。油价因伊拉克油轮遇袭涨约 3.6%，10 年期美债收益率回到约 4.90%，比特币跌破 4.3 万美元。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      ],
+      [
+        "The Motley Fool 收盘报道",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
+      ],
+      [
+        "aktiencheck 标普 500 当日分析",
+        "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+      ]
+    ]
+  },
+  {
     "id": "us-close-oracle-surges-nvidia-low-2026-12-15",
     "time": "2026-12-16T07:00:00+10:00",
     "sector": "ai",
