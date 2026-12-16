@@ -58,11 +58,11 @@ test("导航不再有主题地图、术语词典和股票学院，子页面有�
   assert.match(app, /history\.back\(\)/);
 });
 
-test("手机底栏是看盘、市场、新闻、日历；侧边菜单没有板块列表", () => {
+test("手机底栏是看盘、市场、新闻、X逼逼叨、日历；侧边菜单没有板块列表", () => {
   const app = fs.readFileSync(new URL("../public/app.js", import.meta.url), "utf8");
   const bar = app.slice(app.indexOf('$("#mobile-nav").innerHTML'), app.indexOf('$("#menu").innerHTML'));
   const order = [...bar.matchAll(/\["([\w/]+)", "\w+", "[^"]+"\]/g)].map((m) => m[1]);
-  assert.deepEqual(order, ["home", "markets", "sector", "calendar"]);
+  assert.deepEqual(order, ["home", "markets", "sector", "x", "calendar"]);
   assert.doesNotMatch(bar, /更多/);
   assert.doesNotMatch(app, /"板块新闻",\s*\n\s*sectors/);
   assert.doesNotMatch(app, /\["movers", "signal"/);

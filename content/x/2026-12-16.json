@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-16",
+  "title": "大人物言论汇总",
+  "intro": "合并汇总（Claude + Grok）：Grok 负责 X 原帖，Claude 负责官网、公告和新闻。时间为布里斯班时间。不含第三方分析师观点，不构成买卖建议。",
+  "groups": [
+    {
+      "title": "美国政策",
+      "items": [
+        {
+          "who": "Howard Lutnick",
+          "role": "商务部长",
+          "time": "2026-12-16T13:30:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说 2025 年出口管制罚款是 2024 年的 20 倍，起诉从 112 起增至 162 起，BIS 终端用户检查创纪录；已停止无许可的 NVIDIA H20 销售。Megaspeed 转运案：NVIDIA 6 月已切断供货，案件移交司法部并有多项起诉。他称相关媒体指控是假新闻，周四会进一步说明。",
+          "impact": "NVDA（中国相关出口与合规风险）、先进芯片出口管制执法。",
+          "status": "执法进展（已执行），非新规则。",
+          "note": "周四（美国时间 12 月 17 日）是参议院银行委员会的闭门宣誓问询（transcribed interview），不是公开听证；他此前退出了原定 12 月 10 日的公开听证。商务部已于 11 月把新加坡公司 Megaspeed 列入黑名单。（The Next Web，12-16）",
+          "tickers": [
+            "NVDA"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/howardlutnick/status/2133042053911130466"
+            ]
+          ]
+        },
+        {
+          "who": "Howard Lutnick",
+          "role": "商务部长",
+          "time": "2026-12-16T09:33:00+10:00",
+          "kind": "X 原帖",
+          "text": "他否认 Politico 报道中“把矛头指向财政部”的律师是他的律师，称会让真正的律师发停止侵权函。",
+          "impact": "NVIDIA 芯片出口争议的责任归属讨论。",
+          "tickers": [
+            "NVDA"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/howardlutnick/status/2132982316565950543"
+            ]
+          ]
+        },
+        {
+          "who": "Scott Bessent",
+          "role": "财政部长",
+          "time": "2026-12-16T10:10:00+10:00",
+          "kind": "X 原帖",
+          "text": "他与阿根廷经济部长 Caputo 会谈，确认 10 月续签的美阿货币互换额度，讨论债务管理，计划 2027 年初访问阿根廷。",
+          "impact": "阿根廷相关资产（如 YPF、GGAL 等 ADR）、新兴市场情绪。",
+          "tickers": [
+            "YPF",
+            "GGAL"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/SecScottBessent/status/2132991648334250024"
+            ]
+          ]
+        },
+        {
+          "who": "JD Vance",
+          "role": "副总统",
+          "kind": "X 原帖/转发",
+          "text": "多条关于联邦反欺诈、成瘾康复友好职场的帖子。与美股直接关联较弱。"
+        },
+        {
+          "who": "David Sacks",
+          "role": "AI 政策",
+          "time": "2026-12-16T01:30:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说开放模型可能不是被直接禁止，而是被开发者无法承担的法律责任挤出市场（指 SAFE AI Act 相关开放权重模型责任规则）。",
+          "impact": "开源 AI 生态、META 等 AI 公司。",
+          "status": "立法提案层面的评论。",
+          "tickers": [
+            "META"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/DavidSacks/status/2132860840206639163"
+            ]
+          ]
+        },
+        {
+          "who": "Donald Trump",
+          "role": "总统",
+          "kind": "未发帖",
+          "text": "Grok 在 X 上未搜到相关原帖；Claude 也未发现过去 24 小时新的关税或芯片政策正式公告。"
+        }
+      ]
+    },
+    {
+      "title": "科技 / AI / 芯片",
+      "items": [
+        {
+          "who": "Sam Altman",
+          "role": "OpenAI",
+          "time": "2026-12-16T11:22:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说有信心会找到用 AI 生产大量廉价 RAM 的方法。",
+          "impact": "存储（DRAM/HBM）长期供需与价格预期，MU、SK hynix、三星。属愿景表态，非订单或产能变化。",
+          "tickers": [
+            "MU"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/sama/status/2133009933968740546"
+            ]
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI",
+          "time": "2026-12-16",
+          "kind": "X 转发/简短评论",
+          "text": "他认同“发电量是工业实力的代表”，并认同 AI 数据中心电力短缺是关键瓶颈。另有 Grok Bot、Neuralink、Cybertruck 相关转发。",
+          "impact": "电力/能源基础设施、数据中心相关板块，TSLA 能源业务间接相关。",
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "who": "Mark Zuckerberg",
+          "role": "Meta",
+          "time": "2026-12-16T02:00:00+10:00",
+          "kind": "X 原帖",
+          "text": "Meta 的 Muse 上线 Windows。",
+          "impact": "直接市场影响有限。",
+          "tickers": [
+            "META"
+          ],
+          "links": [
+            [
+              "X 原帖",
+              "https://x.com/finkd/status/2132868314942824880"
+            ]
+          ]
+        },
+        {
+          "who": "Lisa Su",
+          "role": "AMD",
+          "time": "2026-12-15T16:54:00+10:00",
+          "kind": "X 原帖",
+          "text": "出席 Mar-a-Lago 的 G20 晚宴，无业务指引。",
+          "tickers": [
+            "AMD"
+          ]
+        },
+        {
+          "who": "Cathie Wood",
+          "role": "ARK",
+          "time": "2026-12-16T14:14:00+10:00",
+          "kind": "X 原帖",
+          "text": "对 OpenAI 新模型演示表示惊叹，无具体持仓表态。"
+        }
+      ]
+    },
+    {
+      "title": "华尔街",
+      "items": [
+        {
+          "who": "Bill Ackman、Ray Dalio",
+          "kind": "X 原帖",
+          "text": "X 上多为非市场话题，与美股直接关联较弱。"
+        }
+      ]
+    },
+    {
+      "title": "接下来的重要日程",
+      "items": [
+        {
+          "who": "Micron（美光）FY2027 第一财季财报",
+          "time": "2026-12-18T07:30:00+10:00",
+          "kind": "日程",
+          "text": "美国时间 12 月 17 日（周四）盘后，电话会 4:30 PM ET，即布里斯班 12 月 18 日（周五）早上 7:30。",
+          "impact": "MU 及存储板块；MUU 为 MU 的杠杆 ETF，财报消息直接作用于 MU，MUU 的日内表现不应按固定 2 倍理解。",
+          "note": "来源：Micron 公告（finviz 转载，12-15）。",
+          "tickers": [
+            "MU",
+            "MUU"
+          ]
+        },
+        {
+          "who": "Lutnick 参议院闭门宣誓问询",
+          "time": "2026-12-18",
+          "kind": "日程",
+          "text": "美国时间 12 月 17 日，约为布里斯班 12 月 18 日（见上面第一条补充）。",
+          "tickers": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "背景（非过去 24 小时，供参考）",
+      "items": [
+        {
+          "who": "美联储 12 月 9 日决议",
+          "time": "2026-12-10",
+          "kind": "背景",
+          "text": "加息 25 个基点至 4.00%–4.25%，投票 12-0 无异议。（federalreserve.gov 新闻稿）"
+        }
+      ]
+    }
+  ],
+  "full": [
+    [
+      "完整原文（Grok 整理的 X 原帖）",
+      "每日美股相关大人物言论追踪｜完整版｜2026年12月16日｜布里斯班时间\n\n说明：本版尽量收录过去约24-36小时内核心人物在X上的相关原帖，不再严格限制条数。时间已换算为布里斯班时间（UTC+10）。仅汇总原帖/转述，不含第三方分析师观点，不给买卖建议。\n\n==================================================\n一、美国政治与政策\n==================================================\n\n【Howard Lutnick（商务部长）@howardlutnick】\n\n1. 原帖（2026-12-16 13:30 布里斯班）\n内容摘要：在2025年领导商务部下，出口管制罚款是2024年的20倍；起诉数量从112增至162；BIS终用户检查创纪录（比历史任何年份多40%）；已停止无需许可证的NVIDIA H20芯片无限销售。BIS于2024年底对Megaspeed启动调查，2025年加强并现场检查，5月向NVIDIA索取财务信息，6月NVIDIA将Megaspeed列入禁售名单并切断供货，案件移交司法部后已有多项起诉。非法向中国转运先进芯片是BIS重点打击的犯罪，执法人员已增加50%。相关媒体指控“完全虚假且缺乏可信来源”，是假新闻。周四将有进一步说明。\n可能影响：NVIDIA（NVDA）中国相关芯片出口与合规风险、整体先进芯片出口管制执法力度。\n事实状态：原帖\n链接：https://x.com/howardlutnick/status/2133042053911130466\n\n2. 原帖（2026-12-16 09:33 布里斯班）\n内容：针对Politico报道称“Lutnick律师把矛头指向财政部”，Lutnick明确表示“这不是我的律师。Scharf先生将收到我真正律师的停止侵权函。大家应该更好地核实消息来源。”\n可能影响：涉及NVIDIA芯片相关争议的责任归属讨论。\n事实状态：原帖\n链接：https://x.com/howardlutnick/status/2132982316565950543\n\n【Scott Bessent（财政部长）@SecScottBessent】\n\n1. 原帖（2026-12-16 10:10 布里斯班）\n内容：在Doral与阿根廷经济部长Luis Caputo会谈，讨论阿根廷经济前景、改革议程、加强储备、扩大市场准入、提振信心以支持增长与就业。还讨论了收益率曲线扭曲下的债务管理机会，并确认了10月续签的美阿互换额度。特朗普政府继续全力支持稳定阿根廷经济。期待2027年初访问阿根廷。\n可能影响：阿根廷相关资产、新兴市场情绪、美阿金融合作。\n事实状态：原帖\n链接：https://x.com/SecScottBessent/status/2132991648334250024\n\n【JD Vance（副总统）@JDVance / @VP】\n\n多条相关帖：\n- 支持“Recovery Friendly Workplaces”认证，强调帮助成瘾康复员工有利于经济和家庭。\n- 转发/评论HUD利用Super Intelligence（SI）流程检测联邦资金欺诈、浪费和滥用。\n- 多条关于联邦欺诈案件进展（Feeding Our Future等），称白宫反欺诈工作已揭露全国约2650亿美元欺诈。\n- 转发共和党州长支持特朗普打击暴力犯罪议程。\n可能影响：反欺诈政策、就业/劳动力市场、政府支出效率相关预期。多数与美股直接关联较弱。\n事实状态：原帖/转发\n主要时间区间：2026-12-15 晚至2026-12-16 上午\n\n==================================================\n二、科技 / AI / 芯片相关\n==================================================\n\n【Sam Altman（OpenAI）@sama】\n\n1. 原帖（2026-12-16 11:22 布里斯班）\n内容：on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!\n中文：我非常同意这正是技术应有的样子，我也有信心我们会找到用AI生产大量廉价RAM的方法。\n可能影响：内存（DRAM/HBM）长期成本与供给预期，相关标的MU、SK海力士、三星等。\n事实状态：原帖\n链接：https://x.com/sama/status/2133009933968740546\n\n2. 其他：转发OpenAI内部关于6.3 Astra模型更新及数学repo更新相关帖。\n\n【David Sacks @DavidSacks】\n\n1. 原帖（2026-12-16 01:30 布里斯班）\n内容：This is how open models will be shut out of the market — not through a direct ban but through liability that no developer can accept.\n中文：这就是开放模型会被市场排除的方式——不是通过直接禁止，而是通过任何开发者都无法接受的责任。\n可能影响：美国AI监管（SAFE AI Act相关开放权重模型责任规则）对开源AI生态、OpenAI、Anthropic、xAI、Meta等的潜在影响。\n事实状态：原帖（引用他人分析）\n链接：https://x.com/DavidSacks/status/2132860840206639163\n\n【Elon Musk @elonmusk】（精选与市场相关）\n\n1. 关于电力与工业实力（2026-12-16 09:08 布里斯班附近）\n内容：Electricity generation is a good proxy for industrial might.（转发中国发电量占全球约1/3的数据）\n可能影响：能源、数据中心电力需求、中美工业对比叙事。\n\n2. 关于AI数据中心电力短缺（2026-12-16 09:05 附近）\n内容：Definitely（认同AI数据中心电力需求远超全球平均增速、电力成为超级智能竞赛关键瓶颈的观点）\n可能影响：电力/能源基础设施、数据中心相关、特斯拉能源业务间接关联。\n\n3. Grok Bot升级相关转发与评论。\n\n4. Neuralink用户使用Grok Bot控制病床的案例转发。\n\n5. Tesla Cybertruck在玻利维亚武装袭击中防弹、保护车主及女儿的案例多次转发。\n\n6. 其他：对AI发展“It will be wild ride!”等简短评论。\n\n多数为转发+简短表态，时间集中在2026-12-15晚至2026-12-16白天。\n\n【Mark Zuckerberg @finkd】\n\n1. 原帖（2026-12-16 02:00 布里斯班）\n内容：Restart not required. Muse is now available on Windows.\n可能影响：Meta产品更新（Muse），有限直接市场影响。\n事实状态：原帖\n链接：https://x.com/finkd/status/2132868314942824880\n\n【Lisa Su（AMD）@LisaSu】\n\n1. 原帖（2026-12-15 16:54 布里斯班）\n内容：An amazing evening at the G20 dinner at Mar-a-Lago.（配多张照片）\n可能影响：无直接业务指引，属社交/场合露面。\n事实状态：原帖\n\n【Cathie Wood @CathieDWood】\n\n1. 原帖（2026-12-16 14:14 布里斯班）\n内容：Wow.（对OpenAI 6.3 Astra能从碎纸机碎屑完美重建文档的演示视频表示惊叹）\n可能影响：对AI能力进步的正面情绪表达。\n事实状态：原帖\n\n==================================================\n三、华尔街 / 其他\n==================================================\n\n【Bill Ackman @BillAckman】\n- 多条关于纽约公共项目浪费、付费抗议者披露、以及MIT相关争议的评论。与美股直接关联较弱。\n\n【Ray Dalio @RayDalio】\n- 原则日帖：关于“深思熟虑的分歧”（thoughtful disagreement）。\n\n【特朗普相关】\n过去约24小时在@realDonaldTrump / @POTUS 未搜到相关原帖。\n\n【其他核心人物】\n黄仁勋、苏姿丰（除G20晚宴）、美光高管、Satya Nadella、Sundar Pichai等在过去24小时内未搜到实质性市场相关原帖。\n\n==================================================\n四、接下来24小时已核实事项\n==================================================\n\nHoward Lutnick将于周四出席参议院银行委员会听证会，预计继续就出口管制、NVIDIA芯片相关事项作证（其原帖已预告）。\n\n==================================================\n备注\n==================================================\n- 本简报仅汇总X原帖，官方网站、公司IR、财报电话会、监管文件和新闻由其他分工负责。\n- 周末原则：仅报重要发言；本简报为工作日完整版。\n- 如需调整人物优先级或增加特定账号，请直接告知。"
+    ]
+  ]
+}
