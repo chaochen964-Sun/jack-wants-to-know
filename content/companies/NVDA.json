@@ -1,22 +1,32 @@
 {
   "symbol": "NVDA",
-  "updated": "2026-12-09",
-  "about": "英伟达是全球最大的 AI 芯片公司，总部在加州圣克拉拉，1993 年由黄仁勋等人创立。主要业务分两块：数据中心（AI 训练和推理用的 GPU、整机柜系统和 Mellanox 网络设备，是收入的绝大部分）和图形（GeForce 游戏显卡、专业可视化 RTX 显卡）。另外还有汽车自动驾驶平台、Jetson 机器人平台和 AI Enterprise 软件。客户主要是云服务商、大型科技公司、服务器厂商和电脑厂商。",
+  "updated": "2026-12-17",
+  "about": "英伟达是全球最大的 AI 芯片公司，总部在加州圣克拉拉，1993 年由黄仁勋等人创立。主要业务分两块：数据中心（AI 训练和推理用的 GPU、Vera Rubin 等整机柜系统和网络设备，是收入的绝大部分）和图形（GeForce 游戏显卡、专业可视化 RTX 显卡）。另外还有汽车自动驾驶平台、机器人平台、Nemotron 开源模型和 AI Enterprise 软件。客户主要是云服务商、大型科技公司、服务器厂商和电脑厂商。",
   "facts": [
-    ["市值", "约 3.13 万亿美元（12月8日）"],
-    ["CEO", "黄仁勋"],
+    ["市值", "约 2.87 万亿美元（12月15日收盘）"],
+    ["CEO", "黄仁勋（11月12日辞职、11月23日被董事会复职）"],
     ["员工", "约 4.2 万人"],
     ["上市", "1999 年 1 月，纳斯达克"],
     ["行业", "半导体"],
-    ["Beta", "2.32（波动约是大盘的 2.3 倍）"]
+    ["市盈率", "约 12.8 倍（过去 12 个月，12月15日）"],
+    ["Beta", "2.32（波动约是大盘的 2.3 倍）"],
+    ["股息率", "约 0.84%（12月15日）"]
   ],
   "earnings": {
-    "last": { "date": "2026-11-17", "text": "2027 财年第三季度：每股收益 2.68 美元，高于预期的 2.49 美元（超 7.6%）；营收 1158 亿美元，高于预期的 1093 亿美元（超 6.0%）。" },
-    "next": { "date": "2027-02-24", "confirmed": false, "text": "2027 财年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
+    "last": { "date": "2026-11-17", "text": "2027 财年第三季度：每股收益 2.68 美元，高于预期的 2.49 美元（超 7.6%）；营收 1158 亿美元，高于预期的 1093 亿美元（超 6.0%）。对应的 10-Q 季报延迟到 12 月 9 日才提交。" },
+    "next": { "date": "2027-02-24", "confirmed": false, "text": "2027 财年第四季度财报（日期未经公司确认，以公司公告为准）。" }
   },
-  "events": [],
+  "events": [
+    { "date": "2026-11-12", "title": "董事会就黄仁勋个人问题展开独立调查后接受其辞职，CFO 克雷斯暂任 CEO", "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline" },
+    { "date": "2026-11-23", "title": "董事会一致决定让黄仁勋复任 CEO 兼总裁", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" },
+    { "date": "2026-12-04", "title": "公司推迟提交季报 10-Q，并披露财务报告内部控制存在重大缺陷", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/" },
+    { "date": "2026-12-09", "title": "延迟的 10-Q 季报正式提交", "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" },
+    { "date": "2026-12-15", "title": "Semafor 报道英伟达为甲骨文提供了 157 亿美元设备融资", "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/" },
+    { "date": "2026-12-16", "title": "据《华尔街日报》，纽约州总检察长调查董事会对黄仁勋事件和相关客户往来的知情情况", "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/" }
+  ],
   "sources": [
-    ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
+    ["Stock Analysis 英伟达概览（12月15日收盘数据）", "https://stockanalysis.com/stocks/nvda/"],
+    ["TechCrunch 事件时间线", "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"],
     ["Quartr 公司日历", "https://quartr.com/companies/nvidia-corporation_3624"]
   ]
 }
