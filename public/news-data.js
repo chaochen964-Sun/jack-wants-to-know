@@ -2,6 +2,42 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-chips-surge-2026-12-17",
+    "time": "2026-12-18T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "AMD",
+      "ARM",
+      "ALAB",
+      "MU",
+      "HOOD",
+      "NKE",
+      "LEN"
+    ],
+    "lead": true,
+    "title": "美股收盘：卢特尼克听证给英伟达解压，费城半导体指数暴涨 8.65%，标普涨 3.19%、纳指 100 涨 4.39%",
+    "summary": "美东 12 月 17 日周四，标普 500 涨 3.19% 到 7,196.60，纳指涨 4.14%，道指涨 2.21%（约 1,058 点），纳指 100 涨 4.39%，都是今年第二大单日涨幅。商务部长卢特尼克在参议院作证时说英伟达芯片「不太可能」直接流入中国，彭博又报道 Anthropic 在谈约 170 亿美元贷款买英伟达芯片：英伟达涨 11.75%，AMD、Arm、Astera Labs、希捷都涨超 11%，费城半导体指数涨 8.65%。美光收盘后公布营收 636 亿美元、指引 680 亿美元，均超预期，但盘后跌约 4%–6%；耐克营收和利润都不及预期，盘后跌约 2%。欧洲央行加息到 2.75%，10 年期美债收益率升到约 4.97%，油价和金价上涨，比特币回到约 4.56 万美元。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html"
+      ],
+      [
+        "StockAnalysis 美光财报",
+        "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+      ],
+      [
+        "Investrade 每日市场回顾",
+        "https://investrade.com/market-review-december-17-2026/"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chips-rebound-2026-12-16",
     "time": "2026-12-17T07:00:00+10:00",
     "sector": "ai",

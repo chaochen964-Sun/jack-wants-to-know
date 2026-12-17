@@ -17,56 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-10",
-      "title": "英伟达补交第三季度 10-Q 的截止时间",
-      "kind": "个股",
-      "why": "已在截止前提交（SEC 文件 12 月 9 日）。美东周三下午 5:30 截止。看能否按期交、董事会调查有无新发现；逾期可能引来交易所和 SEC 的进一步要求。",
-      "source": "Yahoo Finance（Proactive）本周看点",
-      "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
-      "confirmed": true,
-      "articles": [
-        "nvidia-10q-2026-12-05"
-      ],
-      "tickers": [
-        "NVDA"
-      ],
-      "brisbane": "早上 8:30"
-    },
-    {
-      "date": "2026-12-10",
-      "brisbane": "清晨 5:00",
-      "title": "美联储议息结果与经济预测",
-      "kind": "利率",
-      "why": "已公布：加息 25 个基点到 4.00%–4.25%，点阵图显示 2027 年再加两次。纽约时间 12 月 9 日下午 2 点公布，附带官员对利率路径的预测（点阵图）。影响美元、美债收益率和全球股市。",
-      "source": "美联储 FOMC 日程",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-10",
-      "brisbane": "晚上 11:30",
-      "title": "美国 11 月 CPI 通胀数据",
-      "kind": "数据",
-      "why": "已公布：11 月 CPI 同比 3.7%，符合预期，环比 −0.1%；核心 CPI 同比 2.9%，五个月来最高。数据加深了继续加息的担心，当天标普 500 跌 2.91%。",
-      "source": "美国劳工统计局发布日程",
-      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-10",
-      "brisbane": "早上（美东周三收盘后）",
-      "title": "博通、Adobe 发布季度财报",
-      "kind": "财报",
-      "why": "博通是 AI 定制芯片和网络芯片的代表，财报会被拿来检验 AI 数据中心订单有没有放慢；Adobe 看 AI 软件变现。",
-      "source": "Yahoo Finance（Proactive）本周看点",
-      "url": "https://finance.yahoo.com/economy/policy/articles/week-ahead-fed-decision-inflation-154100255.html",
-      "confirmed": true,
-      "tickers": [
-        "AVGO",
-        "ADBE"
-      ]
-    },
-    {
       "date": "2026-12-11",
       "brisbane": "时间未公布（美东 12 月 10 日）",
       "title": "黄仁勋出席众议院情报委员会闭门听证",
@@ -150,9 +100,9 @@
       "brisbane": "晚上 11:15",
       "title": "欧洲央行议息",
       "kind": "利率",
-      "why": "欧洲央行首席经济学家已为加息 25 个基点铺路，市场定价约 98%。欧美同时加息会推高全球债券收益率，压估值高的科技股。",
-      "source": "MT Newswires 外汇早报（经 Bigdata.com）",
-      "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
+      "why": "已公布：加息 25 个基点，存款利率升到 2.75%，并表示可能继续收紧。欧美同时加息推高全球债券收益率，美国 10 年期收益率当天升到约 4.97%。",
+      "source": "Investrade 每日市场回顾",
+      "url": "https://investrade.com/market-review-december-17-2026/",
       "confirmed": true
     },
     {
@@ -170,9 +120,9 @@
       "brisbane": "晚上 11:30（美东 12 月 17 日上午 8:30）",
       "title": "美国每周初请失业金人数、费城联储制造业指数",
       "kind": "数据",
-      "why": "就业市场和制造业的最新读数，影响对美联储明年加息次数的判断。",
-      "source": "ZeroHedge 本周要事",
-      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
+      "why": "已公布：初请失业金 18.1 万人（前值 19.5 万，符合预期），续请升到 168.3 万；费城联储制造业指数只有 2.3，远低于预期的 12。新屋开工和建筑许可也下滑。",
+      "source": "Investrade 每日市场回顾",
+      "url": "https://investrade.com/market-review-december-17-2026/",
       "confirmed": true
     },
     {
@@ -180,9 +130,9 @@
       "brisbane": "晚上（时间未公布）",
       "title": "英国央行议息",
       "kind": "利率",
-      "why": "和欧洲央行同一天议息，全球主要央行同时偏紧会推高债券收益率。",
-      "source": "Yardeni 本周经济日程",
-      "url": "https://www.yardeniquicktakes.com/economic-week-ahead-december-14-18/",
+      "why": "已公布：以 5 比 4 的投票维持利率 4% 不变。",
+      "source": "Investrade 每日市场回顾",
+      "url": "https://investrade.com/market-review-december-17-2026/",
       "confirmed": true
     },
     {
@@ -190,9 +140,9 @@
       "brisbane": "早上（美东周四收盘后）",
       "title": "美光发布季度财报",
       "kind": "财报",
-      "why": "伯恩斯坦刚说内存价格接近见顶，美光的指引会直接检验这个说法，影响闪迪、SK 海力士等整个存储板块。",
-      "source": "Earnings Whispers 财报日程",
-      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "why": "已公布：第一财季营收 636.1 亿美元，同比增 366%，调整后每股收益 39.93 美元，都高于预期；本季营收指引约 680 亿美元，也略高于预期。但股价正常交易时段已涨约 7%，盘后反而跌约 4%–6%。",
+      "source": "StockAnalysis 财报新闻",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
       "confirmed": true,
       "tickers": [
         "MU"
@@ -213,9 +163,9 @@
       "brisbane": "早上（美东周四收盘后）",
       "title": "耐克发布季度财报",
       "kind": "财报",
-      "why": "看中国市场和关税对利润的影响；在自选名单里。",
-      "source": "Earnings Whispers 财报日程",
-      "url": "https://www.earningswhispers.com/calweek/20261214",
+      "why": "已公布：第二财季营收 110.2 亿美元，同比降 11%，每股收益 0.37 美元，都低于预期；大中华区营收降 29%。维持全年指引，盘后跌约 2%。",
+      "source": "StockAnalysis 财报新闻",
+      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
       "confirmed": true,
       "tickers": [
         "NKE"
@@ -226,12 +176,25 @@
       "brisbane": "时间未公布（美东 12 月 17 日）",
       "title": "商务部长卢特尼克出席参议院银行委员会听证",
       "kind": "政策",
-      "why": "两党参议员要求撤销或暂停英伟达芯片卖给中国和东南亚中间商的出口许可；路透社 12 月 15 日又报道英伟达暂停对华发运几款合规芯片，听证可能谈到芯片出口管制，影响英伟达和整个半导体板块。",
-      "source": "首尔经济日报",
-      "url": "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips",
+      "why": "已出席（美东 12 月 17 日）：卢特尼克说商务部认为英伟达芯片「不太可能」直接流入中国，没有拿出新的违规证据。市场视为解压，英伟达当天涨 11.75%，费城半导体指数涨 8.65%。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html",
       "confirmed": true,
       "tickers": [
         "NVDA"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "brisbane": "早上（美东周五全天）",
+      "title": "美股季度「四巫日」：股票期权、指数期权和期货同日到期",
+      "kind": "市场",
+      "why": "12 月 18 日（美东）是季度衍生品集中到期日，也是标普 500（加入 Cheniere、Roivant）和纳指 100（加入 Anthropic 等）调整生效前的最后一个交易日，指数基金收盘调仓，成交量通常大增、波动放大。",
+      "source": "Winus 四巫日整理（引用 Cboe、CME）",
+      "url": "https://winus.ai/blog/quadruple-witching",
+      "confirmed": true,
+      "tickers": [
+        "ANT"
       ]
     },
     {
@@ -299,6 +262,16 @@
       "why": "纽约时间 12 月 30 日下午 2 点发布，看官员内部对加息或降息的分歧。",
       "source": "美联储 FOMC 日程",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-02",
+      "brisbane": "全天（美东 1 月 1 日周五）",
+      "title": "美股元旦休市",
+      "kind": "休市",
+      "why": "纽约证交所和纳斯达克 2027 年 1 月 1 日休市一天，12 月 31 日正常收盘。",
+      "source": "ICE（纽约证交所母公司）2025–2027 休市日程",
+      "url": "https://ir.theice.com/press/news-details/2024/NYSE-Group-Announces-2025-2026-and-2027-Holiday-and-Early-Closings-Calendar/default.aspx",
       "confirmed": true
     }
   ]
