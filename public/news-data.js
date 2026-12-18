@@ -43,6 +43,1028 @@ export const news = [
     ]
   },
   {
+    "id": "anthropic-record-close-2t-2026-12-19",
+    "time": "2026-12-19T07:43:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "META",
+      "AVGO",
+      "TSM",
+      "QQQ"
+    ],
+    "title": "Anthropic 周五暴涨 12.8% 到 155.07 美元创新高，市值 2.07 万亿美元，超过 Meta、台积电、博通成全球第七",
+    "summary": "Anthropic 周五收在 155.07 美元，一天涨 12.8%、市值增加约 2,350 亿美元，到 2.07 万亿美元，一天内超过博通、台积电和 Meta，成为全球市值第七大公司。当天涨幅约一半出现在最后 10 分钟。它在 12 月 21 日周一开盘前进入纳指 100，权重约 2.8%，指数基金需要被动买入。本周累计涨 27%，同期 QQQ 只涨 5.8%。",
+    "sources": [
+      [
+        "Benzinga：Anthropic 超越 Meta 等",
+        "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+      ],
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "Anthropic 周五收涨 12.8% 到 155.07 美元，比 83 美元的发行价高出一大截，市值从发行时约 1.11 万亿美元涨到 2.07 万亿美元。尾盘最后 10 分钟拉升约 6%，正好是纳指 100 调整前最后一个交易日，也是四巫日。",
+        [
+          [
+            "Benzinga：Anthropic 超越 Meta 等",
+            "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+          ]
+        ]
+      ],
+      [
+        "为什么涨",
+        "一是周一开盘前正式进入纳指 100（权重约 2.8%），跟踪指数的基金要买入；二是公司正和高盛、阿波罗、黑石谈约 170 亿美元债务融资买英伟达芯片；三是本周 21 家券商首次覆盖全部给买入。33 位分析师平均目标价 148.81 美元，股价已高出约 4%。",
+        [
+          [
+            "Benzinga：Anthropic 超越 Meta 等",
+            "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+          ],
+          [
+            "Benzinga 本周华尔街回顾",
+            "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+          ]
+        ]
+      ],
+      [
+        "要留意",
+        "周二最多 3.03 亿股上市前股份解禁，当天股价反而涨 4.9%。BMO 预测营收从 2026 年约 520 亿美元增长到 2031 年约 1.02 万亿美元，这类长期预测分歧很大。",
+        [
+          [
+            "Benzinga：Anthropic 超越 Meta 等",
+            "https://www.benzinga.com/markets/equities/26/12/64322265/anthropic-overtakes-meta-tsmc-broadcom-nasdaq-100-inclusion"
+          ]
+        ]
+      ],
+      [
+        "说明",
+        "只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "micron-falls-after-record-quarter-2026-12-19",
+    "time": "2026-12-19T03:59:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SNDK",
+      "WDC",
+      "SKHY"
+    ],
+    "title": "美光财报后次日收跌约 6.2% 到 806 美元：新厂启动成本、NAND 出口管制和远期供过于求担忧压过创纪录业绩",
+    "summary": "美光周五收跌约 6.2% 到约 806.37 美元，盘中一度跌近 8%。公司上季营收 636.1 亿美元、增 366%，下季指引约 680 亿美元，但只比预期高不到 1%。市场担心新工厂启动成本压毛利、出口管制拖累 NAND 业务、手机电脑需求偏弱，以及几年后新产能可能供过于求。西部数据跌约 3.9%，本周美光涨幅收窄到约 7%。",
+    "sources": [
+      [
+        "Motley Fool：美光为何下跌",
+        "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+      ],
+      [
+        "Finexus 收盘综述",
+        "https://api.finexus.net/api/news/earnings/139699/html"
+      ],
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ]
+    ],
+    "body": [
+      [
+        "下跌原因",
+        "Motley Fool 列出几点：新工厂的启动成本未来几个季度会压低利润率；出口管制伤到 NAND 业务；全行业电脑和手机销售疲软；以及新产能几年后可能导致供过于求。CEO 说下季会是「又一个创纪录的季度」。",
+        [
+          [
+            "Motley Fool：美光为何下跌",
+            "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+          ]
+        ]
+      ],
+      [
+        "分析师",
+        "富国银行周四把美光从买入降到持有，目标价从 1,400 美元降到 860 美元，认为短期缺少催化剂、2027 下半年到 2028 年新的 HBM 产能上线会让毛利见顶。不过据 FactSet，55 位分析师中仍有 43 位建议买入。",
+        [
+          [
+            "OnInvest：富国 2027 芯片展望",
+            "https://en.oninvest.com/article/wells-fargo-named-amd-and-broadcom-as-top-picks-for-2027-and-downgraded-micron"
+          ]
+        ]
+      ],
+      [
+        "股价",
+        "收盘约 806.37 美元，跌 6.22%；52 周区间 251.75–1,255 美元，市值约 1.1 万亿美元。",
+        [
+          [
+            "Finexus 收盘综述",
+            "https://api.finexus.net/api/news/earnings/139699/html"
+          ],
+          [
+            "Motley Fool：美光为何下跌",
+            "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+          ]
+        ]
+      ],
+      [
+        "说明",
+        "只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "wells-fargo-2027-chip-outlook-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "ai",
+    "tickers": [
+      "AMD",
+      "AVGO",
+      "NVDA",
+      "MU"
+    ],
+    "title": "富国银行：2027 年全球芯片销售增 42%、2028 年放缓到 15%；首选 AMD，英伟达目标价从 250 降到 200 美元",
+    "summary": "富国银行 12 月 17 日发布 2027 年半导体展望，预计 2027 年全球芯片销售增长 42%，2028 年放缓到 15%。AMD 是它的 AI 芯片首选，并认为博通会追上板块。它下调了 14 家芯片公司的目标价，其中英伟达从 250 美元降到 200 美元（仍隐含约 45% 上涨空间），美光被降级到持有。报告说 2028 年的能见度有限。",
+    "sources": [
+      [
+        "OnInvest：富国 2027 芯片展望",
+        "https://en.oninvest.com/article/wells-fargo-named-amd-and-broadcom-as-top-picks-for-2027-and-downgraded-micron"
+      ],
+      [
+        "Unusual Whales 本周评级变动",
+        "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-micron-ge-vernova-salesforce-2026-12-18"
+      ]
+    ]
+  },
+  {
+    "id": "nvidia-neocloud-export-compliance-2026-12-19",
+    "time": "2026-12-18T23:31:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "CRWV",
+      "NBIS"
+    ],
+    "title": "CNBC 看到的文件：英伟达要求 AI 云厂商上报可疑出口违规，并审查「客户的客户」；英伟达周五收涨 2.5%",
+    "summary": "据 CNBC 看到的文件，英伟达要求 CoreWeave 这类 AI 云厂商（neocloud）直接向英伟达报告已知或可疑的美国出口管制违规，还要审查算力的下游用户、按要求交出记录，有些芯片在核查完前要暂缓发货。这是英伟达 11 月 30 日宣布扩大出口合规计划的一部分，背景是芯片走私案和 11 月 19 日生效的远程使用芯片新规。英伟达周五收涨约 2.5% 到 141.22 美元。",
+    "sources": [
+      [
+        "ROIC AI（引 CNBC 看到的文件）",
+        "https://www.roic.ai/news/nvidia-taps-ai-cloud-providers-to-police-customers-customers-in-export-crackdown-12-18-2026"
+      ],
+      [
+        "GuruFocus",
+        "https://www.gurufocus.com/news/9264265/nvda-nvidia-tightens-chip-export-compliance-for-ai-clouds"
+      ],
+      [
+        "Motley Fool：博通收盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
+      ]
+    ]
+  },
+  {
+    "id": "oracle-refund-13-3b-prepayments-2026-12-19",
+    "time": "2026-12-19T00:57:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ORCL",
+      "NVDA"
+    ],
+    "title": "甲骨文 10-Q：因美国远程用芯片新规取消合同，要退还约 133 亿美元客户预付款；股价本周仍大涨 24%",
+    "summary": "甲骨文季度 10-Q 文件披露，要退还约 133 亿美元客户预付款，其中 65 亿美元一年内到期、68 亿美元之后到期，原因是 11 月 19 日生效的美国商务部「远程使用先进芯片」新规，让印尼、马来西亚、新加坡、泰国和巴西的项目需要许可证，相关 AI 算力合同被取消。公司说被取消的合同金额大部分已在当季用新合同补上，剩余履约义务 6,380 亿美元。股价本周涨 24%，是 4 月以来最好的一周，但今年仍跌约 37%。",
+    "sources": [
+      [
+        "24/7 Wall St.：甲骨文退还预付款",
+        "https://247wallst.com/investing/2026/12/18/oracle-will-refund-13-3-billion-in-customer-prepayments-after-canceling-contracts-over-new-u-s-ai-chip-export-rules/"
+      ],
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ]
+    ],
+    "body": [
+      [
+        "文件内容",
+        "10-Q 对应截至 2026 年 11 月 30 日的季度，没有点名客户或国家。退款分为 65 亿美元流动负债和 68 亿美元非流动负债。公司处在 90 天宽限期内，会继续审查其余合同。",
+        [
+          [
+            "24/7 Wall St.：甲骨文退还预付款",
+            "https://247wallst.com/investing/2026/12/18/oracle-will-refund-13-3-billion-in-customer-prepayments-after-canceling-contracts-over-new-u-s-ai-chip-export-rules/"
+          ]
+        ]
+      ],
+      [
+        "公司说法",
+        "CFO Hilary Maxson 在 12 月 14 日财报会上说，当季新签 420 亿美元云基础设施合同，被移除的合同金额大部分当季补回，剩余部分 12 月初已签。剩余履约义务 6,380 亿美元，一年前是 5,230 亿美元。",
+        [
+          [
+            "24/7 Wall St.：甲骨文退还预付款",
+            "https://247wallst.com/investing/2026/12/18/oracle-will-refund-13-3-billion-in-customer-prepayments-after-canceling-contracts-over-new-u-s-ai-chip-export-rules/"
+          ]
+        ]
+      ],
+      [
+        "股价",
+        "周五早盘约 120.95 美元。本周累计涨 24%，财报显示云收入增 80%、营收超预期。",
+        [
+          [
+            "24/7 Wall St.：甲骨文退还预付款",
+            "https://247wallst.com/investing/2026/12/18/oracle-will-refund-13-3-billion-in-customer-prepayments-after-canceling-contracts-over-new-u-s-ai-chip-export-rules/"
+          ],
+          [
+            "Benzinga 本周华尔街回顾",
+            "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+          ]
+        ]
+      ],
+      [
+        "说明",
+        "只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "broadcom-volume-musk-denial-2026-12-19",
+    "time": "2026-12-19T08:03:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AVGO",
+      "SPCX",
+      "MRVL"
+    ],
+    "title": "博通四巫日成交约 9,800 万股、是平时 3 倍多，收涨 0.5% 到 391 美元；马斯克否认 SpaceX 与博通合作造芯片",
+    "summary": "博通周五收在 391.05 美元，涨 0.51%，早盘一度跌到 381.96 美元后收复。成交量约 9,800 万股，远高于三个月日均约 2,800 万股，当天是四巫日和纳指 100 调整日。马斯克此前否认路透关于 SpaceX 与博通合作开发定制 AI 芯片的报道，SpaceX 周五涨约 1%。博通本月刚把 2027 财年 AI 芯片收入预期从 1,150 亿美元上调到 1,250 亿美元。",
+    "sources": [
+      [
+        "Motley Fool：博通收盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
+      ]
+    ]
+  },
+  {
+    "id": "apple-microsoft-friday-2026-12-19",
+    "time": "2026-12-19T07:55:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "MU"
+    ],
+    "title": "苹果收涨 2.75% 到 337.76 美元、成交量比平时高近两倍；微软涨 2.95%，谷歌涨 0.92%",
+    "summary": "苹果周五收在 337.76 美元，涨 2.75%，成交约 1.3 亿股，比三个月日均高约 192%，市值约 4.78 万亿美元。市场在消化它和美光签下的约 85 亿美元内存供应协议对成本和毛利的影响，美光为此在弗吉尼亚工厂投资 10 亿美元。同日微软涨 2.95%，谷歌涨 0.92%，大型科技股是周五指数上涨的主力之一。",
+    "sources": [
+      [
+        "Motley Fool：苹果收盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/"
+      ]
+    ]
+  },
+  {
+    "id": "amazon-microsoft-join-ai-accord-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "ai",
+    "tickers": [
+      "AMZN",
+      "MSFT",
+      "GOOGL",
+      "META",
+      "NVDA",
+      "ANT",
+      "SPCX"
+    ],
+    "title": "亚马逊和微软加入白宫《超级智能协议》，特朗普称是他「同意」让两家加入；协议自愿、无罚则",
+    "summary": "亚马逊和微软加入白宫自愿性的《超级智能协议》（White House Accord on Super Intelligence），特朗普发帖说是他「同意」让两家签署。协议要求前沿 AI 公司建立四层内部安全控制、审计和董事会监督，但不设联邦监管机构、没有罚款。谷歌、Anthropic、Meta、OpenAI、英伟达和 SpaceX 9 月已签署，亚马逊和微软没解释当时为何没签。",
+    "sources": [
+      [
+        "The Chronicle：亚马逊微软加入 AI 协议",
+        "https://www.chronline.com/stories/amazon-microsoft-join-ai-pact-after-trump-says-he-agreed-to-let-them,413652"
+      ]
+    ]
+  },
+  {
+    "id": "week-recap-chips-oracle-amd-2026-12-19",
+    "time": "2026-12-19T07:40:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AMD",
+      "ORCL",
+      "GEV",
+      "NVDA",
+      "MU",
+      "LEN",
+      "NKE",
+      "STLA"
+    ],
+    "title": "本周回顾：AMD 周涨 22%、甲骨文涨 24%、GE Vernova 涨 19%；莱纳跌近 16%，Stellantis 跌 14%",
+    "summary": "Benzinga 本周回顾：AMD 涨 22%，是 5 月以来最好的一周；甲骨文涨 24%；GE Vernova 涨 19%，是 2024 年 4 月分拆以来最佳；英伟达周四一天涨近 12%，16 家最大的美股芯片公司周四合计增加约 9,000 亿美元市值。跌幅方面，莱纳盈利比预期少 45%、新订单降 20%，本周跌近 16%；Stellantis 因供应商付款延迟报道跌 14%、今年跌 74%；耐克今年已跌掉一半。",
+    "sources": [
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ]
+    ]
+  },
+  {
+    "id": "boj-hike-1-5-2026-12-19",
+    "time": "2026-12-18T17:15:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "日本央行以 7 比 2 加息到 1.5%，创 31 年新高；植田不给下次时间表，日元在 161 附近",
+    "summary": "日本央行周五以 7 比 2 把政策利率从 1.25% 上调到 1.5%，12 月 21 日生效，两名委员主张不动。行长植田和男没有给出下次加息时间，说会逐次会议决定，明年春季加薪谈判是关键，汇率对通胀的影响变大。日元一度升到 160.92，随后在发布会期间回到 161.40 附近。加息符合预期，市场关注日元套息交易平仓风险。",
+    "sources": [
+      [
+        "Babypips：日本央行加息",
+        "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+      ],
+      [
+        "investingLive 亚太收盘",
+        "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+      ]
+    ]
+  },
+  {
+    "id": "fed-williams-higher-rates-2027-2026-12-19",
+    "time": "2026-12-18T23:30:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "纽约联储主席威廉姆斯：AI 带来的需求在推高物价，2027 年很可能还要加息；预计通胀 2029 年才回到 2%",
+    "summary": "纽约联储主席威廉姆斯周五接受 CNBC 采访说，需求、尤其是 AI 热潮带来的需求正在制造更多价格压力，AI 供应链要「相当长时间」才能恢复平衡，2027 年再加息很可能是合适的。他预计明年美国增长约 2.5%，通胀要到 2029 年才回到 2%，但能源和关税影响减弱会带来一些缓解，并说市场没有发出衰退信号。美联储 12 月 9 日已加息到 4.00%–4.25%。",
+    "sources": [
+      [
+        "ROIC AI：威廉姆斯 CNBC 采访",
+        "https://www.roic.ai/news/feds-williams-says-demand-is-stoking-inflation-but-sees-relief-ahead-12-18-2026"
+      ],
+      [
+        "Newsquawk 日程",
+        "https://www.newsquawk.com/headlines/calendar-addition-feds-williams-voter-to-speak-on-cnbc-at--0830et1330gmt"
+      ]
+    ]
+  },
+  {
+    "id": "umich-sentiment-dec-final-2026-12-19",
+    "time": "2026-12-19T01:00:00+10:00",
+    "sector": "world",
+    "tickers": [],
+    "title": "密歇根大学 12 月消费者信心终值升到 56.4、为 2 月以来最高；一年期通胀预期降到 3.5%",
+    "summary": "密歇根大学 12 月消费者信心终值 56.4，高于初值 55.7 和 11 月的 51.5，是 2 月以来最高。预期指数 58.7，现况指数 52.9。一年期通胀预期从 3.7% 降到 3.5%，五年期从 3.3% 降到 3.2%。信心回升和通胀预期回落，对担心美联储继续加息的市场算是好消息。",
+    "sources": [
+      [
+        "The Company Chronicle：密歇根消费者信心",
+        "https://thecompanychronicle.com/story/michigan-sentiment-final-december-56-4-inflation-expectations-3-5-december-18-2026"
+      ],
+      [
+        "Advisor Perspectives",
+        "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report"
+      ]
+    ]
+  },
+  {
+    "id": "asia-europe-friday-2026-12-19",
+    "time": "2026-12-19T01:21:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "TSM",
+      "SKHY"
+    ],
+    "title": "亚洲欧洲周五：日经涨 1.2%、本周涨约 5%；恒指涨 0.6% 到 22,006 点但周跌 1%；欧股高开，英国零售超预期",
+    "summary": "日经 225 周五涨约 1.2%，本周累计涨约 5.1%；恒指涨 133 点（0.61%）到 22,006 点，但本周跌约 1%，恒生科技指数基本持平；上证涨 0.1% 到 3,619 点。欧洲斯托克 600 开盘涨约 0.9%，能源、电信和银行领涨；英国 11 月零售销售环比增 0.3%，好于预期的降 0.3%；德国 GfK 消费者信心降到 -31.2，差于预期。",
+    "sources": [
+      [
+        "SquawkNews 亚洲收盘",
+        "https://squawknews.com/news/1101673-asian-markets-close-nikkei-1-2-hang-seng-0-6-shanghai-0-1-kospi-0-1"
+      ],
+      [
+        "香港电台：恒指收市",
+        "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
+      ],
+      [
+        "长桥：港股收市",
+        "https://longbridge.com/en/news/309164071"
+      ],
+      [
+        "Newsquawk 欧洲盘中综述",
+        "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
+      ]
+    ]
+  },
+  {
+    "id": "hormuz-tanker-attacks-oil-2026-12-19",
+    "time": "2026-12-18T19:03:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "伊朗一天袭击至少 8 艘油轮、为 2 月开战以来最多，布伦特原油在 90 美元附近，航运股走高",
+    "summary": "据报道，伊朗 12 月 17 日袭击了至少 8 艘油轮，是 2 月战争开始以来单日最多，引发对霍尔木兹海峡供应的担忧。布伦特原油周五在约 89.5–90 美元之间波动。高盛说中东冲突解决前航运成本可能一直偏高，港股东方海外、中远海控周五分别涨约 2.5% 和 3.1%；美股能源板块 ETF（XLE）周五涨约 2.35%。",
+    "sources": [
+      [
+        "长桥：港股收市",
+        "https://longbridge.com/en/news/309164071"
+      ],
+      [
+        "PiQ：布伦特与油轮袭击",
+        "https://piqmarkets.com/story/brent-crude-slips-to-89-54-after-iran-hits-eight-tankers-in-a-day"
+      ],
+      [
+        "Finexus 收盘综述",
+        "https://api.finexus.net/api/news/earnings/139699/html"
+      ]
+    ]
+  },
+  {
+    "id": "x-energy-tract-1-92gw-nuclear-2026-12-19",
+    "time": "2026-12-18T18:35:00+10:00",
+    "sector": "power",
+    "tickers": [],
+    "title": "数据中心开发商 Tract 与 X-energy 合作，研究在美国西部园区建两座 960 兆瓦小型核电站、合计 1.92 吉瓦",
+    "summary": "数据中心土地开发商 Tract 与小型核反应堆公司 X-energy 签署战略合作，研究在美国西部的数据中心园区建两座核电站，每座 960 兆瓦、用 12 台 Xe-100 反应堆，合计 1.92 吉瓦。Xe-100 是氦气冷却的高温气冷堆，可用空冷大幅减少用水。项目还在早期研究阶段，需要地方、州和联邦审批，选址、成本和时间表都没公布。这类「核电直供数据中心」的项目越来越多。",
+    "sources": [
+      [
+        "W.Media：Tract 与 X-energy",
+        "https://w.media/tract-and-x-energy-partner-to-explore-nuclear-power-for-data-centers/"
+      ]
+    ]
+  },
+  {
+    "id": "nuscale-surge-smr-2026-12-19",
+    "time": "2026-12-19T07:20:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "SMR",
+      "OKLO"
+    ],
+    "title": "小型核电公司 NuScale 周五大涨 15.3%，空头回补加上小型堆给 AI 数据中心供电的押注",
+    "summary": "NuScale Power 周五收涨 15.30%，收盘综述把原因归为空头回补，以及市场押注小型模块化反应堆未来给 AI 数据中心供电。前一天小型核电公司 Oklo 刚扩大和 Lightbridge 的燃料合作。小型核电股波动很大，目前还没有商业运营的机组。",
+    "sources": [
+      [
+        "Finexus 收盘综述",
+        "https://api.finexus.net/api/news/earnings/139699/html"
+      ]
+    ]
+  },
+  {
+    "id": "power-week-gev-equinix-eaton-2026-12-19",
+    "time": "2026-12-19T08:43:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "GEV",
+      "EQIX",
+      "ETN"
+    ],
+    "title": "电力本周：GE Vernova 周涨 19%（花旗升买入、股息翻倍）；巴克莱把 Equinix 升到买入，富国把伊顿降到持有",
+    "summary": "GE Vernova 本周涨 19%，是 2024 年 4 月分拆以来最好的一周：花旗 12 月 14 日把它升到买入（目标价 988 美元），公司又把季度股息翻倍到每股 1 美元。数据中心房东 Equinix 12 月 15 日被巴克莱升到买入、目标价 1,164 美元。电气设备商伊顿同日被富国从买入降到持有，目标价从 485 美元大降到 365 美元。",
+    "sources": [
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ],
+      [
+        "Unusual Whales 本周评级变动",
+        "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-micron-ge-vernova-salesforce-2026-12-18"
+      ]
+    ]
+  },
+  {
+    "id": "constellation-four-day-rally-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "power",
+    "tickers": [
+      "CEG",
+      "VST",
+      "NEE",
+      "SO"
+    ],
+    "title": "Constellation 周四涨 6.4% 到 268 美元、连涨四天，从 12 月 11 日年内低点反弹约 19%；Vistra 涨 4%",
+    "summary": "核电公司 Constellation Energy 周四涨 6.4% 到 268.03 美元，是连续第四天上涨，比 12 月 11 日的一年低点 225.93 美元高出约 19%。同日 Vistra 涨 4%，NextEra、Southern 等传统电力公司涨幅不到 1.5%。不过 Constellation 今年仍跌约 23.7%。公司 2026 年已签下 8,500 多兆瓦长期供电合同，客户包括谷歌和亚马逊，下次财报在 2027 年 2 月。",
+    "sources": [
+      [
+        "Trefis：Constellation",
+        "https://trefis.com/stock/ceg/articles/636804/what-moved-constellation-energy-stock/2026-12-18"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-back-below-45k-2026-12-19",
+    "time": "2026-12-19T00:03:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "BITX",
+      "BITU"
+    ],
+    "title": "比特币周五一度跌到 43,774 美元，回吐周四一半涨幅后又回到约 4.5 万；以太坊升到约 1,520 美元、市值超过 USDT",
+    "summary": "比特币周五美东早上 8 点半左右跌到 43,773.67 美元，比周四高点 46,444 美元低约 6%，周四晚到周五早上多头爆仓约 1,380 万美元。之后价格回升，CoinGecko 显示目前约 45,760 美元，较历史高点仍低约六成多。以太坊表现更强，24 小时涨约 3% 到约 1,520 美元，市值超过稳定币 USDT 回到第二位。",
+    "sources": [
+      [
+        "Bitcoin Magazine",
+        "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron"
+      ],
+      [
+        "FinScans：以太坊升至第二",
+        "https://finscans.com/news/2026/12/18/ether-overtakes-usdt-as-bitcoin-slips-below-45k-amid-etf"
+      ],
+      [
+        "CoinGecko 行情",
+        "https://www.coingecko.com/en/coins/bitcoin"
+      ]
+    ]
+  },
+  {
+    "id": "crypto-etf-flows-six-days-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "BITX",
+      "BITU",
+      "BITI"
+    ],
+    "title": "比特币现货 ETF 连续六天净流出、累计约 11.5 亿美元；以太坊 ETF 周四净流入 4,920 万美元，为 11 月 4 日以来最多",
+    "summary": "据 Farside 数据，美国比特币现货 ETF 12 月 17 日净流出 8,940 万美元，是连续第六天流出，12 月 10 日以来累计约 11.5 亿美元，超过 12 月 7–9 日的 8.09 亿美元流入。当天灰度 GBTC 流出最多，约 6,210 万美元。以太坊现货 ETF 则净流入 4,920 万美元，几乎全部来自贝莱德 ETHA（4,850 万美元）。",
+    "sources": [
+      [
+        "The Crypto Basic：ETF 资金流",
+        "https://thecryptobasic.com/2026/12/18/bitcoin-etfs-lose-1-15-billion-in-six-trading-days-as-ethereum-etfs-attract-49-million/"
+      ],
+      [
+        "FinScans：以太坊升至第二",
+        "https://finscans.com/news/2026/12/18/ether-overtakes-usdt-as-bitcoin-slips-below-45k-amid-etf"
+      ]
+    ]
+  },
+  {
+    "id": "crypto-stocks-strategy-coinbase-2026-12-19",
+    "time": "2026-12-19T00:59:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "MSTR",
+      "COIN",
+      "HOOD",
+      "CRCL",
+      "BTC"
+    ],
+    "title": "加密股周五回落：Strategy 早盘跌约 4%，Coinbase、Robinhood 跌约 1%；Strategy 上周只买 2,400 万美元比特币",
+    "summary": "比特币跌回 4.5 万美元下方，加密股周五早盘回吐部分周四涨幅：Strategy 跌约 4%，Coinbase 和 Robinhood 各跌约 1%，Circle 跌不到 1%。Strategy 上周只买了 2,400 万美元比特币，却花了 3.07 亿美元回购收益率最高 13% 的优先股。Monness 给 Strategy 中性评级、公允价值 59 美元，认为它会继续相对净资产折价交易。",
+    "sources": [
+      [
+        "Yahoo Finance：加密股下跌",
+        "https://finance.yahoo.com/markets/crypto/article/crypto-stocks-slide-as-bitcoin-falls-back-below-45000-145958420.html"
+      ]
+    ]
+  },
+  {
+    "id": "cybersecurity-rally-panw-record-2026-12-19",
+    "time": "2026-12-19T03:58:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "PANW",
+      "CRWD",
+      "FTNT",
+      "ZS",
+      "NET",
+      "S"
+    ],
+    "title": "网安股大涨：美银重新给 10 家网安股买入，Palo Alto 涨约 7% 创新高，Fortinet、CrowdStrike、Zscaler 涨 8% 以上",
+    "summary": "美国银行周五重新给 10 家网络安全公司买入评级（CrowdStrike 目标价 295 美元、Palo Alto 560 美元），富国银行 2027 年软件展望也把网安列为最有增长潜力的子行业，并上调多家目标价。Palo Alto 盘中涨约 7.4% 到约 500 美元创历史新高，富国把它的目标价从 510 提到 540 美元；Fortinet 涨约 8.4%，CrowdStrike 涨约 8.3%，Zscaler 涨约 8.8%，Cloudflare 涨约 5%。资金把网安当作参与 AI 增长、风险较低的方向。",
+    "sources": [
+      [
+        "GuruFocus：美银重启网安买入",
+        "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings"
+      ],
+      [
+        "Yahoo Finance：Palo Alto 创新高",
+        "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html"
+      ],
+      [
+        "Unusual Whales：Zscaler",
+        "https://unusualwhales.com/news/why-is-zscaler-stock-up-cybersecurity-rally-crowdstrike-deal-2026-12-18"
+      ]
+    ],
+    "body": [
+      [
+        "评级",
+        "美银重启覆盖 10 家网安股，全部买入。富国银行维持 Palo Alto 增持、目标价 540 美元。",
+        [
+          [
+            "GuruFocus：美银重启网安买入",
+            "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings"
+          ],
+          [
+            "Yahoo Finance：Palo Alto 创新高",
+            "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html"
+          ]
+        ]
+      ],
+      [
+        "个股",
+        "盘中数据：Fortinet 涨 8.4% 到 194.74 美元（没有公司自身消息）；Zscaler 涨 8.8% 到 292.64 美元，它被 CrowdStrike 以约 439 亿美元全股票收购，每股换 1.135 股 CrowdStrike，所以跟着 CrowdStrike 走；Palo Alto 约 500.52 美元。",
+        [
+          [
+            "GuruFocus：美银重启网安买入",
+            "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings"
+          ],
+          [
+            "Unusual Whales：Zscaler",
+            "https://unusualwhales.com/news/why-is-zscaler-stock-up-cybersecurity-rally-crowdstrike-deal-2026-12-18"
+          ],
+          [
+            "Yahoo Finance：Palo Alto 创新高",
+            "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-stocks-jump-175803766.html"
+          ]
+        ]
+      ],
+      [
+        "背景",
+        "美国国家安全局 12 月 2 日建议立即转向后量子加密，摩根大通等大银行也在提前换加密，企业安全支出预期升温。",
+        [
+          [
+            "24/7 Wall St.：量子股",
+            "https://247wallst.com/investing/2026/12/18/d-wave-quantum-jumps-8-as-quantum-stocks-rally-for-another-session-but-qbts-stock-is-still-down-61-in-2026/"
+          ],
+          [
+            "Reuters 独家（Investing.com 转载）",
+            "https://www.investing.com/news/economy-news/exclusivedimon-told-bank-ceos-jpmorgan-is-targeting-july-for-postquantum-encryption-5094228"
+          ]
+        ]
+      ],
+      [
+        "说明",
+        "只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "jpmorgan-post-quantum-july-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "crypto",
+    "tickers": [
+      "JPM",
+      "BAC"
+    ],
+    "title": "路透独家：戴蒙告诉其他银行 CEO，摩根大通要在明年 7 月 1 日前开始采用后量子加密",
+    "summary": "据路透援引两位知情人，摩根大通 CEO 戴蒙本月在一次私下会议上告诉其他大银行 CEO，摩根大通正争取在 7 月 1 日前采用后量子加密，部分业务届时先切换，也在帮供应商做准备，其他银行随后也考虑类似期限。背景是美国国家安全局和多家科技公司 12 月发出紧急警告，担心 AI 会加快量子破解密码的进度。美银证券说，银行原本拖到 2030 年以后的时间表正被大幅提前。",
+    "sources": [
+      [
+        "Reuters 独家（Investing.com 转载）",
+        "https://www.investing.com/news/economy-news/exclusivedimon-told-bank-ceos-jpmorgan-is-targeting-july-for-postquantum-encryption-5094228"
+      ]
+    ]
+  },
+  {
+    "id": "oppenheimer-upgrades-wfc-citi-2026-12-19",
+    "time": "2026-12-19T08:43:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "WFC",
+      "C",
+      "BAC",
+      "JPM"
+    ],
+    "title": "奥本海默把富国银行和花旗都升到买入，目标价 105 和 156 美元，两股周五各涨约 2%",
+    "summary": "奥本海默分析师 Chris Kotowski 周五把富国银行升到买入、目标价 105 美元，把花旗升到买入、目标价 156 美元，富国涨约 1.9%、花旗涨约 2.0%。这是本周第二次有大行在银行股暴跌后上调评级：此前银行股 ETF 创纪录连跌 11 天，KBW 银行指数比 8 月高点跌约 24.6%、进入熊市。",
+    "sources": [
+      [
+        "Unusual Whales 本周评级变动",
+        "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-micron-ge-vernova-salesforce-2026-12-18"
+      ],
+      [
+        "CoinCodex：银行股 11 连跌",
+        "https://coincodex.com/article/97066/us-bank-stocks-enter-bear-market-after-11-day-losing-streak/"
+      ]
+    ]
+  },
+  {
+    "id": "goldman-tops-2026-ma-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "finance",
+    "tickers": [
+      "GS",
+      "JPM",
+      "MS"
+    ],
+    "title": "今年全球并购额约 5.61 万亿美元、增 9%，高盛并购和股票承销两项都将排第一",
+    "summary": "据 Mergermarket，今年到目前全球并购额约 5.61 万亿美元，比去年同期增 9%，其中 77 笔 100 亿美元以上的大交易占总额 34%。高盛在并购顾问排名第一，6 月创下最快达到 1 万亿美元交易额的纪录，摩根大通和摩根士丹利紧随其后；股票承销方面高盛也升两位、超过摩根士丹利和摩根大通。并购和 IPO 热潮是大投行明年 1 月财报的看点。",
+    "sources": [
+      [
+        "The Daily Upside：高盛并购",
+        "https://www.thedailyupside.com/finance/banking/goldman-sachs-poised-to-close-out-2026s-ma-boom-on-top/"
+      ]
+    ]
+  },
+  {
+    "id": "progressive-buys-fetch-pet-2026-12-19",
+    "time": "2026-12-19T00:17:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "PGR"
+    ],
+    "title": "美国车险巨头 Progressive 以约 12 亿美元现金收购宠物保险公司 Fetch",
+    "summary": "Progressive 周五宣布签署最终协议，以约 12 亿美元现金收购科技型宠物保险公司 Fetch Pet Insurance。Fetch 以管理总代理（MGA）方式经营，帮保险公司卖保单和管理业务。交易条款之外的细节还没公布。",
+    "sources": [
+      [
+        "TokenPost：Progressive 收购 Fetch",
+        "https://www.tokenpost.com/news/business/78282"
+      ]
+    ]
+  },
+  {
+    "id": "xpeng-turing-chip-spinoff-2026-12-19",
+    "time": "2026-12-18T16:05:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "XPEV",
+      "NIO",
+      "LI"
+    ],
+    "title": "36氪：小鹏把图灵 AI 芯片部门拆分成独立公司「极睿智芯」，跟随蔚来、理想对外融资",
+    "summary": "据 36氪报道、CnEVPost 转述，小鹏汽车正把图灵芯片部门拆分为独立公司「极睿智芯」，但还没大范围接触投资人。图灵芯片单颗有效算力 750 TOPS，已用在小鹏在售车型、Iron 人形机器人和部分大众中国车型上。蔚来的芯片公司神玑已融资 22.57 亿元（投后约 82.7 亿元），理想的芯片公司也签了 16.25 亿元首轮。小鹏 12 月 9 日说 T100、T200 芯片已获美国商务部 CCATS 分类，供应正常。",
+    "sources": [
+      [
+        "CnEVPost：小鹏拆分图灵芯片",
+        "https://cnevpost.com/2026/12/18/xpeng-spinning-off-turing-chip-unit-external-funding/"
+      ]
+    ]
+  },
+  {
+    "id": "hk-tech-flat-friday-2026-12-19",
+    "time": "2026-12-18T18:10:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "BIDU",
+      "TME"
+    ],
+    "title": "港股周五：恒指涨 0.6% 靠银行和航运撑，互联网股拖累，阿里跌 0.67%、百度跌约 1%、美团跌约 1%",
+    "summary": "恒指周五收涨 133 点到 22,006 点，主要靠汇丰、建行等银行股和东方海外、中远海控等航运股，四大银行合计贡献约 66 点。恒生科技指数小跌 0.03%：阿里巴巴跌 0.67% 到 81.45 港元，腾讯跌 0.29%，百度跌 0.99%，美团跌 1.03%；AI 股智谱逆势涨 7.19%。恒指午间一度涨 1.47%，尾盘回落。",
+    "sources": [
+      [
+        "长桥：港股收市",
+        "https://longbridge.com/en/news/309164071"
+      ],
+      [
+        "香港电台：恒指收市",
+        "https://news.rthk.hk/rthk/en/component/k2/1882050-20261218.htm"
+      ]
+    ]
+  },
+  {
+    "id": "us-china-truce-extension-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "PDD",
+      "JD",
+      "BIDU"
+    ],
+    "title": "中国商务部：中美经贸团队将进一步延长吉隆坡安排，没给新的到期日；中方暂停的 6 项出口管制措施到 1 月 10 日",
+    "summary": "中国商务部发言人 12 月 17 日说，中美经贸团队将进一步延长「吉隆坡安排」，但没有公布新的到期日；中方暂停的 6 项出口管制措施目前有效期到 1 月 10 日。特朗普同日对路透说，两国元首迈阿密晚宴上很少谈台湾。贸易休战能否延长，直接影响阿里、拼多多等美中股的估值和关税风险。",
+    "sources": [
+      [
+        "China Weekly（12 月 18 日）",
+        "https://www.xinanigans.com/p/china-weekly-2026-12-18"
+      ]
+    ]
+  },
+  {
+    "id": "quantum-stocks-surge-friday-2026-12-19",
+    "time": "2026-12-19T07:20:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "IONQ",
+      "RGTI",
+      "QBTS"
+    ],
+    "title": "量子股周五大涨：Rigetti 涨 17.4%、D-Wave 涨 11.8%、IonQ 涨 11.3%，但 D-Wave 今年仍跌约六成",
+    "summary": "量子计算股周五集体大涨：Rigetti 收涨 17.42% 到 13.21 美元，D-Wave 涨 11.80%，IonQ 涨 11.32%。推动因素包括 D-Wave 12 月 16 日宣布康涅狄格州公私合作机构 QuantumCT 将购买它第一台门模型量子计算机，以及美国国家安全局 12 月初建议立刻转向后量子加密，让量子话题持续升温。不过 D-Wave 今年仍跌约 61%、Rigetti 跌约 42%，D-Wave 市值约 33 亿美元、过去 12 个月营收只有 1,320 万美元。",
+    "sources": [
+      [
+        "Finexus 收盘综述",
+        "https://api.finexus.net/api/news/earnings/139699/html"
+      ],
+      [
+        "24/7 Wall St.：量子股",
+        "https://247wallst.com/investing/2026/12/18/d-wave-quantum-jumps-8-as-quantum-stocks-rally-for-another-session-but-qbts-stock-is-still-down-61-in-2026/"
+      ]
+    ]
+  },
+  {
+    "id": "blackberry-qnx-record-2026-12-19",
+    "time": "2026-12-19T02:31:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "BB"
+    ],
+    "title": "黑莓第三财季营收 1.637 亿美元、增 15% 超预期，QNX 汽车软件收入创纪录增 35%，股价大涨约 14%",
+    "summary": "黑莓公布 2027 财年第三季度：营收 1.637 亿美元，增 15%，高于预期约 1.507 亿美元；车载操作系统 QNX 收入创纪录 9,270 万美元、增 35%。调整后每股收益 0.09 美元，好于预期 0.04 美元，但因 2,040 万美元诉讼和解，GAAP 每股收益 0.03 美元略低于预期。公司上调全年指引，股价周五盘中涨约 14%。",
+    "sources": [
+      [
+        "GuruFocus：黑莓财报",
+        "https://www.gurufocus.com/news/9262683/blackberry-bb-q3-fy27-revenue-1637m-beats-eps-misses"
+      ],
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
+      ]
+    ]
+  },
+  {
+    "id": "asts-firstnet-handoff-2026-12-19",
+    "time": "2026-12-18T14:00:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "ASTS"
+    ],
+    "title": "AST SpaceMobile 周四涨 12.8% 到 25.96 美元：和 AT&T 完成 FirstNet 应急网络与卫星间的通话和数据切换",
+    "summary": "AST SpaceMobile 和 AT&T 12 月 16 日宣布，在 AT&T 的 FirstNet 应急通信网络和 AST 的 BlueBird 卫星之间完成了通话和数据实时切换，用的是没改装的普通手机，是 11 月以来第三个切换里程碑。股价周四收涨 12.77% 到 25.96 美元。不过它仍比 52 周高点低约 81%，商业服务还没开始，公司目标 2027 年中有约 45 颗卫星在轨。",
+    "sources": [
+      [
+        "Gotrade：AST SpaceMobile",
+        "https://www.heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-18-2026/"
+      ]
+    ]
+  },
+  {
+    "id": "carnival-q4-record-guidance-2026-12-19",
+    "time": "2026-12-19T00:15:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "CCL",
+      "RCL",
+      "NCLH"
+    ],
+    "title": "嘉年华第四季度每股赚 0.24 美元超预期、全年营收 277 亿美元创纪录，股息提高 33%，股价涨约 6.5%",
+    "summary": "嘉年华第四季度营收 64.6 亿美元、调整后每股收益 0.24 美元，都高于预期（0.22 美元）；2026 全年营收 277 亿美元、调整后净利润 31 亿美元，均创纪录。2027 年指引调整后每股收益约 2.50 美元，略低于市场预期约 2.58 美元，一季度也偏弱，但季度股息从 0.15 提到 0.20 美元，债务减少 36 亿美元到 230 亿美元。股价周五涨约 6.5%，皇家加勒比和挪威邮轮也涨约 6%。",
+    "sources": [
+      [
+        "嘉年华公告（PR Newswire）",
+        "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
+      ],
+      [
+        "Benzinga：嘉年华",
+        "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally"
+      ],
+      [
+        "Motley Fool 午盘",
+        "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
+      ]
+    ],
+    "body": [
+      [
+        "业绩",
+        "第四季度营收 65 亿美元（四季度纪录），调整后净利润 3.2 亿美元、每股 0.24 美元，净收益率按固定汇率增 2.4%。全年营收 277 亿美元，调整后每股收益 2.28 美元。",
+        [
+          [
+            "嘉年华公告（PR Newswire）",
+            "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
+          ]
+        ]
+      ],
+      [
+        "指引",
+        "2027 年净收益率约增 2.8%，调整后每股收益约 2.50 美元；一季度每股收益约 0.07 美元，低于预期约 0.10 美元。",
+        [
+          [
+            "嘉年华公告（PR Newswire）",
+            "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html"
+          ],
+          [
+            "Benzinga：嘉年华",
+            "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally"
+          ]
+        ]
+      ],
+      [
+        "股价",
+        "指引偏弱没挡住上涨：股价周五涨约 6.5% 到约 31 美元，邮轮股集体走高。",
+        [
+          [
+            "Benzinga：嘉年华",
+            "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally"
+          ],
+          [
+            "Motley Fool 午盘",
+            "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
+          ]
+        ]
+      ],
+      [
+        "说明",
+        "只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "darden-olive-garden-uber-eats-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "general",
+    "tickers": [
+      "DRI",
+      "UBER"
+    ],
+    "title": "橄榄园母公司达登第二财季销售增 6% 到 32.9 亿美元，同店增 3.7%，上调全年盈利下限，并宣布和 Uber Eats 合作",
+    "summary": "达登餐饮第二财季销售增 6.0% 到 32.9 亿美元，持续经营每股收益 2.21 美元；橄榄园同店销售增 3.7%（可比日历增 5.2%）。全年每股收益指引改为 11.20–11.35 美元，下限上调 10 美分。公司同时宣布与 Uber Eats 合作外送，股价周五创 52 周新高。",
+    "sources": [
+      [
+        "The Company Chronicle：达登",
+        "https://thecompanychronicle.com/story/darden-q2-fiscal-2027-sales-6-percent-olive-garden-3-7-percent-guidance-december-18-2026"
+      ],
+      [
+        "CNBC：达登与 Uber Eats",
+        "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+      ],
+      [
+        "Benzinga：达登创 52 周新高",
+        "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal"
+      ]
+    ]
+  },
+  {
+    "id": "novo-glemway-approval-lilly-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "general",
+    "tickers": [
+      "LLY"
+    ],
+    "title": "FDA 批准诺和诺德新一代减肥针 Glemway（GLP-1 加胰淀素），礼来周五跌约 2.3%",
+    "summary": "诺和诺德周四盘后宣布，FDA 批准每周一针的减肥药 Glemway（原名 CagriSema），是第一款把 GLP-1（司美格鲁肽）和胰淀素类似物合用的减肥药。主要试验 68 周平均减重 22.7%，但在和礼来 Zepbound 的 84 周对比中减重 23% 对 25.5%，没达到非劣效目标。年底先在部分远程医疗平台上市，2027 年 1 月初全面供货。礼来周五跌约 2.26%，分析师认为 Zepbound 仍占上风。",
+    "sources": [
+      [
+        "StockAnalysis：FDA 批准 Glemway",
+        "https://stockanalysis.com/news/fda-approves-novo-glemway-obesity-shot/"
+      ],
+      [
+        "GuruFocus：礼来下跌",
+        "https://www.gurufocus.com/news/9264402/eli-lilly-stocks-fall-226-as-novos-glemway-approval-opens-a-new-obesity-front"
+      ]
+    ]
+  },
+  {
+    "id": "tesla-seaport-target-robotaxi-crash-2026-12-19",
+    "time": "2026-12-18",
+    "sector": "general",
+    "tickers": [
+      "TSLA"
+    ],
+    "title": "Seaport 把特斯拉目标价从 475 提到 483 美元；得州一辆空载 Cybercab 撞护栏，两个城市暂停 Robotaxi",
+    "summary": "Seaport Global 周五把特斯拉目标价从 475 美元上调到 483 美元、维持买入，预计到 2027 年底 Robotaxi 年收入 30 亿–40 亿美元。另一边，一辆空载 Cybercab 周二在得州 Round Rock 一条限速 45 英里的路上为躲避可能的碰撞撞上护栏，没人受伤，特斯拉暂停了 Round Rock 和 Pflugerville 两地的服务，车辆也似乎避开限速 45 英里以上的道路。特斯拉 Robotaxi 目前只在得州和佛州运营。",
+    "sources": [
+      [
+        "ROIC AI：Seaport 上调特斯拉目标价",
+        "https://www.roic.ai/news/seaport-global-lifts-tesla-price-target-to-483-sticks-with-buy-12-18-2026"
+      ],
+      [
+        "Benzinga：Robotaxi 撞车",
+        "https://www.benzinga.com/markets/prediction-markets/26/12/64289648/tesla-robotaxi-expansion-texas-crash"
+      ]
+    ]
+  },
+  {
+    "id": "nike-worst-sp500-hiring-freeze-2026-12-19",
+    "time": "2026-12-19T07:20:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "NKE"
+    ],
+    "title": "耐克周五跌 6.5% 到 31.79 美元、标普 500 跌幅第一，管理层冻结招聘和限制差旅",
+    "summary": "耐克周五收跌 6.53% 到 31.79 美元，是标普 500 当天跌得最多的股票，今年已跌掉约一半市值。第二财季营收降 11%、大中华区跌 29%，收入和利润都不及预期，管理层宣布冻结招聘并限制差旅。",
+    "sources": [
+      [
+        "Finexus 收盘综述",
+        "https://api.finexus.net/api/news/earnings/139699/html"
+      ],
+      [
+        "Benzinga 本周华尔街回顾",
+        "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-street"
+      ]
+    ]
+  },
+  {
+    "id": "accenture-jefferies-upgrade-2026-12-19",
+    "time": "2026-12-19T08:43:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "ACN"
+    ],
+    "title": "Jefferies 在财报后把埃森哲升到买入、目标价 260 美元，股价周五涨约 3.8%",
+    "summary": "埃森哲周四公布第一财季营收 194.4 亿美元、因汇率下调全年每股收益指引后，Jefferies 分析师 Surinder Thind 周五把它从持有升到买入，目标价 260 美元，股价涨约 3.8%。同日奥本海默也上调了富国银行和花旗。",
+    "sources": [
+      [
+        "Unusual Whales 本周评级变动",
+        "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-micron-ge-vernova-salesforce-2026-12-18"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chips-surge-2026-12-17",
     "time": "2026-12-18T07:00:00+10:00",
     "sector": "ai",
