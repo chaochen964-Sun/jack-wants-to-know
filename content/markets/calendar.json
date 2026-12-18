@@ -17,32 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-11",
-      "brisbane": "时间未公布（美东 12 月 10 日）",
-      "title": "黄仁勋出席众议院情报委员会闭门听证",
-      "kind": "个股",
-      "why": "已出席（美东 12 月 10 日），闭门听证，这是他一周内第三次到国会。英伟达当天跌约 5.5%。",
-      "source": "NewsMax（路透社）收盘报道",
-      "url": "https://app.bigdata.com/documents/E076463C0137BFCCABE4F12000F08737",
-      "confirmed": true,
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "brisbane": "早上（美东周四收盘后）",
-      "title": "好市多（Costco）发布季度财报",
-      "kind": "财报",
-      "why": "已公布：第一财季每股收益 5.66 美元（含关税退款带来的 0.26 美元），营收高于预期，可比销售增长 11%；盘后股价小涨约 1%。",
-      "source": "Barchart 收盘报道里的财报日程（经 Bigdata.com）",
-      "url": "https://app.bigdata.com/documents/6D4DD275B4845A19B5CB7CE427C04F37",
-      "confirmed": true,
-      "tickers": [
-        "COST"
-      ]
-    },
-    {
       "date": "2026-12-12",
       "brisbane": "下午 3:01（美东周六 0:01）",
       "title": "美国政府临时拨款到期（已避免停摆）",
@@ -140,7 +114,7 @@
       "brisbane": "早上（美东周四收盘后）",
       "title": "美光发布季度财报",
       "kind": "财报",
-      "why": "已公布：第一财季营收 636.1 亿美元，同比增 366%，调整后每股收益 39.93 美元，都高于预期；本季营收指引约 680 亿美元，也略高于预期。但股价正常交易时段已涨约 7%，盘后反而跌约 4%–6%。",
+      "why": "已公布（美东 12 月 17 日收盘后）：营收 636 亿美元创纪录、下季指引 680 亿美元，都超预期，但增速放缓、提到 NAND 需求逆风，12 月 18 日股价跌 6.22%，存储股跟跌。",
       "source": "StockAnalysis 财报新闻",
       "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
       "confirmed": true,
@@ -163,7 +137,7 @@
       "brisbane": "早上（美东周四收盘后）",
       "title": "耐克发布季度财报",
       "kind": "财报",
-      "why": "已公布：第二财季营收 110.2 亿美元，同比降 11%，每股收益 0.37 美元，都低于预期；大中华区营收降 29%。维持全年指引，盘后跌约 2%。",
+      "why": "已公布（美东 12 月 17 日收盘后）：营收降 11%，大中华区降 29%，12 月 18 日股价跌 6.65%。",
       "source": "StockAnalysis 财报新闻",
       "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
       "confirmed": true,
@@ -243,6 +217,17 @@
       "source": "纽约联储经济数据日程",
       "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-24",
+      "brisbane": "晚上 23:30（美东周四 8:30）",
+      "title": "美国每周初请失业金人数；美股平安夜下午 1 点提前收盘",
+      "kind": "数据",
+      "why": "假期前最后一份就业周数据，近期初请在 18 万人左右，劳动力市场仍稳；平安夜美股提前收盘，成交清淡容易放大波动。",
+      "source": "eOption 每周事件日历",
+      "url": "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/",
+      "confirmed": true,
+      "tickers": []
     },
     {
       "date": "2026-12-25",

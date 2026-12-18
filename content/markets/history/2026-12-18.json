@@ -1,0 +1,527 @@
+{
+  "session": "2026-12-18",
+  "overview": {
+    "asOf": "2026-12-18",
+    "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+    "groups": [
+      {
+        "id": "equities",
+        "title": "股市",
+        "items": [
+          {
+            "name": "标普 500",
+            "value": "7,301.33",
+            "change": "+1.46%",
+            "asOf": "2026-12-18",
+            "why": "涨约 105 点，连续第三天上涨，本周累计涨 3.33%（周二曾跌到 6,893.46）。资金从存储芯片转向软件、网络安全和大型科技股：微软、苹果涨约 3%，特斯拉涨约 4.6%；嘉年华邮轮财报好、达登饭店上调指引。当天是季度「四巫日」，指数调仓让尾盘波动放大。",
+            "source": "The Company Chronicle 收盘报道；Investrade 每日市场回顾",
+            "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          },
+          {
+            "name": "纳斯达克综合指数",
+            "value": "24,888.18",
+            "change": "+1.92%",
+            "asOf": "2026-12-18",
+            "why": "涨约 468 点。纳指 100 涨 1.53% 到 27,826.76：AppLovin 涨 9.25%，CoreWeave、CrowdStrike、Fortinet、Palo Alto 等网络安全和软件股涨 5%–8%；美光财报后跌 6.22%，拖累存储股。",
+            "source": "The Company Chronicle 收盘报道；finanzen.at 纳指 100 收盘",
+            "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          },
+          {
+            "name": "道琼斯工业指数",
+            "value": "49,574.63",
+            "change": "+1.23%",
+            "asOf": "2026-12-18",
+            "why": "涨约 602 点。思科涨超 4% 创历史新高，领涨道指；耐克财报后跌约 6.7%，是道指里最弱的。密歇根大学 12 月消费者信心终值 56.4，好于预期的 55.7。",
+            "source": "Investrade 每日市场回顾；The Company Chronicle",
+            "url": "https://investrade.com/market-review-december-18-2026/"
+          },
+          {
+            "name": "费城半导体指数 SOX",
+            "value": "10,194.41",
+            "change": "+0.14%",
+            "asOf": "2026-12-18",
+            "why": "前两天累计大涨约 15% 后基本持平：美光财报创纪录但下季指引增长放缓、提到 NAND 需求逆风，跌 6.22%，闪迪、西部数据、希捷、泰瑞达跟跌；英伟达等大型芯片股小涨抵消。",
+            "source": "The Company Chronicle 收盘报道；aktiencheck 纳指 100 收盘",
+            "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          }
+        ]
+      },
+      {
+        "id": "rates",
+        "title": "利率",
+        "items": [
+          {
+            "name": "美国 10 年期国债收益率",
+            "value": "约 4.98%",
+            "change": "约持平（±1 个基点）",
+            "asOf": "2026-12-18",
+            "why": "欧洲央行前一天加息后全球利率维持高位；2 年期收益率从 4.74% 升到约 4.81%，短端更受加息预期影响。密歇根大学 1 年期通胀预期 3.5%。不同来源对前一天收盘略有出入（4.97%–4.99%）。",
+            "source": "Investrade 每日市场回顾；The Company Chronicle",
+            "url": "https://investrade.com/market-review-december-18-2026/"
+          }
+        ]
+      },
+      {
+        "id": "fx",
+        "title": "汇率",
+        "items": [
+          {
+            "name": "澳元兑美元 AUD/USD",
+            "value": "约 0.645",
+            "change": "约 +1%",
+            "asOf": "2026-12-17",
+            "why": "美元指数从 21 个月高点回落约 0.5% 到约 106.1，风险偏好回升；澳洲 11 月失业率意外降到 4.8%（预期 4.9%），但全职岗位减少约 4.2 万个。（Alpha Vantage 美东收盘后报价，前一天约 0.638）",
+            "source": "Alpha Vantage 汇率；FinScans 外汇报道",
+            "url": "https://finscans.com/news/2026/12/17/audusd-rebounds-above-06400-as-bbh-calls-recent-losses"
+          }
+        ]
+      },
+      {
+        "id": "commodities",
+        "title": "大宗商品",
+        "items": [
+          {
+            "name": "布伦特原油",
+            "value": "约 90.0 美元/桶",
+            "change": "约 +0.4%",
+            "asOf": "2026-12-18",
+            "why": "中东油轮遇袭让供应担心持续，布油本周涨约 6.2%；美国原油库存减少约 210 万桶，但市场预期 2027 年供应过剩，周五涨幅很小。WTI 收 81.25 美元，跌 0.3%。",
+            "source": "EnergyNow（引用路透结算价）",
+            "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          },
+          {
+            "name": "黄金",
+            "value": "约 3,670–3,680 美元/盎司",
+            "change": "约 -1.5% 至 -1.7%",
+            "asOf": "2026-12-18",
+            "why": "前一天大涨后回吐；美元偏强、短端美债收益率上升，股市回暖也减少了避险需求。",
+            "source": "Investrade 每日市场回顾；The Company Chronicle",
+            "url": "https://investrade.com/market-review-december-18-2026/"
+          }
+        ]
+      },
+      {
+        "id": "crypto",
+        "title": "加密货币",
+        "items": [
+          {
+            "name": "比特币 BTC",
+            "value": "约 45,800 美元",
+            "change": "约 +0.4%（24 小时）",
+            "asOf": "2026-12-18",
+            "why": "在 4.4 万–4.8 万美元区间横盘，本周整体偏弱；股市风险偏好回升没有明显带动加密货币。",
+            "source": "CoinGecko",
+            "url": "https://www.coingecko.com/en/coins/bitcoin"
+          }
+        ]
+      }
+    ]
+  },
+  "movers": {
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "boards": [
+      {
+        "id": "us",
+        "title": "美股 · 标普 500",
+        "universe": "标普 500 成分股",
+        "session": "2026-12-18",
+        "sessionLabel": "美东周五收盘，即布里斯班周六早上",
+        "index": "标普 500 当天 +1.46%（收 7,301.33）",
+        "summary": "AI 分析：标普 500 涨 1.46%，连续第三天上涨，本周涨 3.33%。半导体与 AI 板块当天分化：美光财报后增速放缓、NAND 需求逆风，存储股（美光、闪迪、西部数据）领跌，费城半导体指数只涨 0.14%；资金转向软件、网络安全和大型科技股（微软、苹果、特斯拉）。涨幅榜还有财报超预期的嘉年华邮轮（带动挪威邮轮），跌幅榜有中国销售暴跌 29% 的耐克。当天是季度「四巫日」，尾盘波动放大。（涨跌幅用 aktiencheck 收盘分析，部分用 Alpha Vantage 收盘行情核对。）",
+        "source": "aktiencheck 标普 500 当日分析；Alpha Vantage 收盘行情核对",
+        "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18",
+        "gainers": [
+          {
+            "symbol": "APP",
+            "name": "AppLovin",
+            "kind": "公司",
+            "change": "+9.25%",
+            "about": "做手机应用和游戏广告投放平台（AXON 广告引擎）的软件公司。",
+            "why": "没有查到公司自身的消息。当天资金从存储芯片转向软件和互联网股，AppLovin 涨幅最大；摩根大通 12 月 11 日刚上调过它的评级。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "RDDT",
+            "name": "Reddit",
+            "kind": "公司",
+            "change": "+7.27%",
+            "about": "美国大型论坛社区网站，靠广告和数据授权（卖给 AI 公司训练）赚钱。",
+            "why": "没有查到公司自身的消息。资金买入互联网和软件股，Reddit 跟着大涨（Alpha Vantage 收盘行情核对为 +7.27%，收 107.84 美元）。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "Alpha Vantage 收盘行情",
+                "https://www.alphavantage.co/"
+              ]
+            ]
+          },
+          {
+            "symbol": "NCLH",
+            "name": "挪威邮轮",
+            "kind": "公司",
+            "change": "+6.96%",
+            "about": "美国邮轮公司，旗下有 Norwegian、Oceania、Regent 三个品牌。",
+            "why": "没有查到公司自身的消息。同行嘉年华公布季度财报超预期、加息派 33%，并说 2027–2028 年预订创纪录，整个邮轮板块被带动（收 19.51 美元）。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "Zacks 嘉年华财报",
+                "https://www.zacks.com/stock/news/3047947/carnival-q4-earnings-beat-estimates-on-demand-and-cost-control"
+              ]
+            ]
+          },
+          {
+            "symbol": "CCL",
+            "name": "嘉年华邮轮",
+            "kind": "公司",
+            "change": "+6.50%",
+            "about": "全球最大的邮轮公司，旗下有嘉年华、公主、歌诗达等品牌。",
+            "why": "第四季调整后每股收益 0.24 美元，高于预期的 0.22 美元，营收 64.6 亿美元创同期新高，季度股息提高 33%，并说 2027–2028 年预订创纪录；虽然 2027 年展望偏保守，股价仍大涨。",
+            "sources": [
+              [
+                "Zacks",
+                "https://www.zacks.com/stock/news/3047947/carnival-q4-earnings-beat-estimates-on-demand-and-cost-control"
+              ],
+              [
+                "Benzinga",
+                "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ]
+            ]
+          },
+          {
+            "symbol": "AXON",
+            "name": "Axon Enterprise",
+            "kind": "公司",
+            "change": "+6.32%",
+            "about": "做泰瑟电击枪、警用执法记录仪和配套云软件的公司。",
+            "why": "没有查到公司当天的新消息。前几天连跌后反弹，和软件股一起被买；近期有联邦合同和 AI 软件扩张的报道。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "NKE",
+            "name": "耐克",
+            "kind": "公司",
+            "change": "-6.65%",
+            "about": "全球最大的运动鞋服品牌。",
+            "why": "前一天收盘后公布财季营收下滑 11%，大中华区销售暴跌 29%，利润也下降；管理层说压力会持续到 2028 财年，扭亏比市场预期慢。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-nike-falls-as-revenue-and-eps-continue-to-slide/"
+              ],
+              [
+                "TradingView / GuruFocus",
+                "https://www.tradingview.com/news/gurufocus:61c0a675f094b:0-nike-stocks-fall-4-73-as-greater-china-sales-sink-29/"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ]
+            ]
+          },
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "kind": "公司",
+            "change": "-6.22%",
+            "about": "美国最大的存储芯片厂，做 DRAM 内存（含 AI 用的 HBM）和 NAND 闪存。",
+            "why": "前一天收盘后公布创纪录季度营收 636 亿美元、下季指引 680 亿美元，都超预期，还宣布 190 亿美元回购；但下季增速放慢到约 7%（上季约 17%），管理层提到 NAND 近期需求逆风和出口管制、中国需求转弱，市场担心存储周期见顶，盘中一度跌约 11%。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+              ],
+              [
+                "Benzinga",
+                "https://www.benzinga.com/markets/earnings/26/12/64287359/micron-stock-falls-earnings-beat-19-billion-buyback-nand"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ]
+            ]
+          },
+          {
+            "symbol": "TWLO",
+            "name": "Twilio",
+            "kind": "公司",
+            "change": "-4.67%",
+            "about": "做短信、语音、邮件等客户沟通 API 的云软件公司。",
+            "why": "没有查到公司自身的消息。当天软件股普遍上涨，Twilio 逆势下跌，可能是前期涨多后获利了结。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ]
+            ]
+          },
+          {
+            "symbol": "SNDK",
+            "name": "闪迪",
+            "kind": "公司",
+            "change": "-4.38%",
+            "about": "从西部数据分拆出来的 NAND 闪存和固态硬盘公司。",
+            "why": "没有查到公司自身的消息。美光提到 NAND 需求逆风，闪存同行跟着被卖。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "WDC",
+            "name": "西部数据",
+            "kind": "公司",
+            "change": "-3.93%",
+            "about": "做机械硬盘（数据中心大容量硬盘为主）的存储公司。",
+            "why": "没有查到公司自身的消息。美光财报后整个存储板块回调，前两天刚大涨过。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ndx",
+        "title": "美股 · 纳斯达克 100",
+        "universe": "纳斯达克 100 成分股",
+        "session": "2026-12-18",
+        "sessionLabel": "美东周五收盘，即布里斯班周六早上",
+        "index": "纳斯达克 100 当天 +1.53%（收 27,826.76）",
+        "summary": "AI 分析：纳指 100 涨 1.53%，开盘一度跌约 100 点后翻红。当天是「换仓日」：资金卖出前两天暴涨的存储芯片（美光、闪迪、西部数据、希捷）和测试设备股泰瑞达，买入软件和网络安全股（AppLovin、CrowdStrike、Fortinet），以及微软、苹果、特斯拉等大型科技股。AI 算力租赁商 CoreWeave 在下周被移出纳指 100 前仍大涨。这也是纳指 100 年度调整生效前最后一个交易日，指数基金收盘调仓。",
+        "source": "finanzen.at 纳指 100 收盘；aktiencheck 纳指 100 当日",
+        "url": "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000",
+        "gainers": [
+          {
+            "symbol": "APP",
+            "name": "AppLovin",
+            "kind": "公司",
+            "change": "+9.25%",
+            "about": "做手机应用和游戏广告投放平台（AXON 广告引擎）的软件公司。",
+            "why": "没有查到公司自身的消息。当天资金从存储芯片转向软件和互联网股，AppLovin 涨幅最大；摩根大通 12 月 11 日刚上调过它的评级。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "CRWV",
+            "name": "CoreWeave",
+            "kind": "公司",
+            "change": "+7.56%",
+            "about": "给 AI 公司出租英伟达 GPU 算力的云服务商。",
+            "why": "没有查到当天的新消息。几天前刚完成 43 亿美元投资级贷款（由长期客户合同支持），近一个月反弹约 16%；它 12 月 21 日起将被移出纳指 100，当天是指数调仓前最后一个交易日。",
+            "sources": [
+              [
+                "Unusual Whales",
+                "https://unusualwhales.com/news/coreweave-stock-rises-financing-rebound-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "AXON",
+            "name": "Axon Enterprise",
+            "kind": "公司",
+            "change": "+6.32%",
+            "about": "做泰瑟电击枪、警用执法记录仪和配套云软件的公司。",
+            "why": "没有查到公司当天的新消息。前几天连跌后反弹，和软件股一起被买；近期有联邦合同和 AI 软件扩张的报道。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "CRWD",
+            "name": "CrowdStrike",
+            "kind": "公司",
+            "change": "+5.82%",
+            "about": "做终端安全和云安全的网络安全公司（Falcon 平台）。",
+            "why": "没有查到公司自身的消息。网络安全股集体大涨：Palo Alto 创历史新高，Zscaler、SentinelOne、Cloudflare 都涨约 6%–7%；背景是 AI 带来的网络攻击增加、行业并购预期（CrowdStrike 11 月宣布全股票收购 Zscaler），以及资金从芯片转向软件。",
+            "sources": [
+              [
+                "ROIC.ai 网络安全股报道",
+                "https://www.roic.ai/news/cybersecurity-stocks-surge-as-investors-bet-on-ai-driven-security-spending-12-18-2026"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "FTNT",
+            "name": "Fortinet",
+            "kind": "公司",
+            "change": "+5.76%",
+            "about": "做防火墙和网络安全设备、软件的公司。",
+            "why": "没有查到公司自身的消息。跟随网络安全板块大涨，接近 52 周高点。",
+            "sources": [
+              [
+                "ROIC.ai 网络安全股报道",
+                "https://www.roic.ai/news/cybersecurity-stocks-surge-as-investors-bet-on-ai-driven-security-spending-12-18-2026"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "MU",
+            "name": "美光科技",
+            "kind": "公司",
+            "change": "-6.22%",
+            "about": "美国最大的存储芯片厂，做 DRAM 内存（含 AI 用的 HBM）和 NAND 闪存。",
+            "why": "前一天收盘后公布创纪录季度营收 636 亿美元、下季指引 680 亿美元，都超预期，还宣布 190 亿美元回购；但下季增速放慢到约 7%（上季约 17%），管理层提到 NAND 近期需求逆风和出口管制、中国需求转弱，市场担心存储周期见顶，盘中一度跌约 11%。",
+            "sources": [
+              [
+                "Motley Fool",
+                "https://www.fool.com/investing/2026/12/18/why-micron-stock-is-down-today/"
+              ],
+              [
+                "Benzinga",
+                "https://www.benzinga.com/markets/earnings/26/12/64287359/micron-stock-falls-earnings-beat-19-billion-buyback-nand"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ]
+            ]
+          },
+          {
+            "symbol": "SNDK",
+            "name": "闪迪",
+            "kind": "公司",
+            "change": "-4.38%",
+            "about": "从西部数据分拆出来的 NAND 闪存和固态硬盘公司。",
+            "why": "没有查到公司自身的消息。美光提到 NAND 需求逆风，闪存同行跟着被卖。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "WDC",
+            "name": "西部数据",
+            "kind": "公司",
+            "change": "-3.93%",
+            "about": "做机械硬盘（数据中心大容量硬盘为主）的存储公司。",
+            "why": "没有查到公司自身的消息。美光财报后整个存储板块回调，前两天刚大涨过。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+              ],
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ]
+            ]
+          },
+          {
+            "symbol": "TER",
+            "name": "泰瑞达",
+            "kind": "公司",
+            "change": "-3.81%",
+            "about": "做半导体测试设备和工业机器人的公司，AI 芯片和存储芯片测试是重点业务。",
+            "why": "没有查到公司自身的消息。美光对存储需求的谨慎说法让半导体设备和测试股跟着回调。",
+            "sources": [
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ],
+              [
+                "aktiencheck 纳指 100 当日",
+                "https://aktiencheck.de/artikel/nasdaq-100-aktuell-18-12-2026-abend"
+              ]
+            ]
+          },
+          {
+            "symbol": "STX",
+            "name": "希捷科技",
+            "kind": "公司",
+            "change": "-2.73%",
+            "about": "做机械硬盘的存储公司，数据中心大容量硬盘是主力。",
+            "why": "没有查到公司自身的消息。前一天大涨超 11% 后，随美光财报后的存储股回调下跌。",
+            "sources": [
+              [
+                "finanzen.at 纳指 100 收盘",
+                "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+              ],
+              [
+                "aktiencheck 纳指 100 当日",
+                "https://aktiencheck.de/artikel/nasdaq-100-aktuell-18-12-2026-abend"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

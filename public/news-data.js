@@ -2,6 +2,47 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-rotation-2026-12-18",
+    "time": "2026-12-19T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SNDK",
+      "WDC",
+      "APP",
+      "CRWD",
+      "FTNT",
+      "PANW",
+      "CRWV",
+      "NKE",
+      "CCL",
+      "MSFT",
+      "AAPL",
+      "TSLA"
+    ],
+    "lead": true,
+    "title": "美股收盘：连涨三天，标普本周涨 3.3%；美光财报后跌 6%，资金从存储芯片转向软件和网络安全",
+    "summary": "美东 12 月 18 日周五，标普 500 涨 1.46% 到 7,301.33，纳指涨 1.92%，道指涨 1.23%（约 602 点），纳指 100 涨 1.53%，三大指数连续第三天上涨，标普本周累计涨 3.33%。美光营收和指引都创纪录，但增速放缓、提到 NAND 需求逆风，股价跌 6.22%，闪迪、西部数据、希捷跟跌，费城半导体指数只涨 0.14%。资金转向软件和网络安全：AppLovin 涨 9.25%，CrowdStrike、Fortinet 涨近 6%，Palo Alto 创历史新高；微软、苹果、特斯拉也上涨。嘉年华财报超预期涨 6.5%，耐克中国销售暴跌 29% 跌 6.65%。当天是四巫日和纳指 100 调整前最后一个交易日。10 年期美债收益率约 4.98%，布油约 90 美元，金价跌约 1.5%。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+      ],
+      [
+        "Investrade 每日市场回顾",
+        "https://investrade.com/market-review-december-18-2026/"
+      ],
+      [
+        "aktiencheck 标普 500 当日分析",
+        "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-18"
+      ],
+      [
+        "finanzen.at 纳指 100 收盘",
+        "https://www.finanzen.at/nachrichten/aktien/nasdaq-100-aktuell-nasdaq-100-letztendlich-im-plus-1036848000"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chips-surge-2026-12-17",
     "time": "2026-12-18T07:00:00+10:00",
     "sector": "ai",
