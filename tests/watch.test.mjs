@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { loadContent, validate } from "../scripts/build-content.mjs";
-import { parseChart, yahooSymbol, format } from "../scripts/fetch-watch.mjs";
+import { parseChart, yahooSymbol, format, mergeBars } from "../scripts/fetch-watch.mjs";
 import { tradingViewSymbol, periodChange } from "../scripts/watch-content.mjs";
 import { parseIntraday } from "../scripts/fetch-watch.mjs";
 import { jackMovers } from "../scripts/jack-movers.mjs";
@@ -47,6 +47,16 @@ test("Yahoo 日线解析：未收盘的当天不算，代码换算正确", () =>
   assert.deepEqual(parseChart(bad, { symbol: "X", name: "X" }, (day("2026-12-09") + 30000) * 1000).bars[0].slice(1, 5), [1, 1.5, 1, 1.5]);
   assert.equal(tradingViewSymbol({ symbol: "NVDA" }, { exchangeCode: "NMS" }), "NASDAQ:NVDA");
   assert.equal(tradingViewSymbol({ symbol: "BHP", market: "ASX" }), "ASX:BHP");
+});
+
+test("Yahoo 返回旧缓存时不盖掉已经抓到的较新收盘", () => {
+  const old = [["2026-12-15", 1, 2, 1, 2, 5], ["2026-12-16", 2, 3, 2, 3, 6], ["2026-12-17", 3, 4, 3, 4, 7]];
+  const stale = [["2026-12-15", 1, 2, 1, 2, 5], ["2026-12-16", 2, 3, 2, 3.1, 6]];
+  assert.deepEqual(mergeBars(stale, old).map((b) => b[0]), ["2026-12-15", "2026-12-16", "2026-12-17"]);
+  assert.equal(mergeBars(stale, old)[1][4], 3.1);
+  const fresh = old.concat([["2026-12-18", 4, 5, 4, 5, 8]]);
+  assert.deepEqual(mergeBars(fresh, old), fresh);
+  assert.deepEqual(mergeBars(stale, null), stale);
 });
 
 test("看盘页：板块标签、往日日期、OCHL 和点进详情", async () => {

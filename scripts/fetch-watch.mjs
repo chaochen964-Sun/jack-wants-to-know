@@ -120,15 +120,25 @@ async function chart(item, query) {
   throw err;
 }
 
+// Yahoo 有时会返回旧缓存：2026-12-18 布里斯班上午一次补跑，61 只股票拿到的日线只到 12-16，
+// 把前一次已经抓到的 12-17 收盘盖掉了，看盘页这些股票显示「当天休市或没有交易」。
+// 所以合并新旧日线：同一天以新抓的为准，旧文件里比新数据更晚的日子保留，绝不倒退。
+export function mergeBars(fresh, old) {
+  const last = fresh.at(-1)?.[0] || "";
+  const later = (old || []).filter((b) => b[0] > last);
+  return later.length ? fresh.concat(later) : fresh;
+}
+
 export async function fetchOne(item, old = null) {
   const data = parseChart(await chart(item, "range=2y&interval=1d&includePrePost=false&events=div%2Csplit"), item);
+  data.bars = mergeBars(data.bars, old?.bars);
   const last = data.bars.at(-1), prev = data.bars.at(-2);
   let intraday = null;
   try {
     intraday = parseIntraday(await chart(item, "range=5d&interval=5m&includePrePost=false"), last[0], prev?.[4]);
   } catch {}
-  // 当日走势抓不到就留着上一次的（页面会标出是哪一天）。
-  intraday ||= old?.intraday || null;
+  // 当日走势抓不到（或抓到的比上一次旧）就留着上一次的（页面会标出是哪一天）。
+  if (old?.intraday && (!intraday || old.intraday.date > intraday.date)) intraday = old.intraday;
   return intraday ? { ...data, intraday } : data;
 }
 
