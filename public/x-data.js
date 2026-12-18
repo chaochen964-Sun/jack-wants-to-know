@@ -2,6 +2,161 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-19",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：Grok 收集过去 24 小时 X 原帖，Claude 补充听证会等新闻（周末只报重要发言）。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "Howard Lutnick",
+            "role": "商务部长",
+            "time": "2026-12-18T23:34:00+10:00",
+            "kind": "X 原帖",
+            "text": "特朗普上任前美国几乎不生产先进芯片、完全依赖台湾；现在美国正朝着在本土制造所需 40–50% 先进芯片的方向前进，这就是特朗普定义的芯片安全。",
+            "impact": "INTC、美国本土晶圆制造与设备；TSMC 及台湾供应链。",
+            "status": "表态",
+            "note": "来源：Grok。",
+            "tickers": [
+              "INTC",
+              "TSM"
+            ]
+          },
+          {
+            "who": "Howard Lutnick",
+            "role": "商务部长",
+            "time": "2026-12-18",
+            "kind": "听证会",
+            "text": "参议院银行委员会出口管制听证（美国 12-17）：商务部批准了 12.7 万颗 NVIDIA H200 对华出口许可，用于非军事用途，政府分成 25%；国务院反对，总统支持。他说 Megaspeed 在 NVIDIA 内部“禁售名单”上，与实体清单“实际效果相同”，两党参议员不同意。他预计 Megaspeed 相关人员 Alice Huang、Kang Wei “很快”会被起诉，司法部长 Todd Blanche 随后说不了解支持这个时间的信息。他说不认为黄仁勋应被起诉；黄仁勋曾发短信给他说因许可问题“400 亿美元销售没了”，他同意把这些通讯交给委员会。",
+            "impact": "NVDA（对华 H200 销售、合规与调查风险）、AMD 及 AI 芯片出口相关股票。",
+            "status": "H200 对华许可已生效；Megaspeed 首次列入实体清单申请是 2026-09-09，尚未列入（待定）。",
+            "note": "来源：Claude（CBS News 听证直播汇总）。主席 Tim Scott 计划提出法案，把 BIS“附属公司规则”（被列名企业持股 50% 以上的公司）写入法律并加强了解客户要求（提案）；Scott 和 Warren 要求 NVIDIA 董事会、BIS 副部长 Kessler 和 NVIDIA 法务 Tim Teter 在 2027-01-29 前作证。",
+            "tickers": [
+              "NVDA",
+              "AMD"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "科技巨头",
+        "items": [
+          {
+            "who": "Satya Nadella",
+            "role": "微软 CEO",
+            "time": "2026-12-19T03:03:00+10:00",
+            "kind": "X 原帖",
+            "text": "推进 AI 前沿的同时要同等紧迫地推进安全：微软会在 2027 年底前加速把关键产品和服务迁移到后量子密码学，并帮客户做同样的事。",
+            "impact": "MSFT、网络安全板块。",
+            "status": "计划（2027 年底前）",
+            "note": "来源：Grok。",
+            "tickers": [
+              "MSFT"
+            ]
+          },
+          {
+            "who": "Sundar Pichai",
+            "role": "谷歌 CEO",
+            "time": "2026-12-19T02:33:00+10:00",
+            "kind": "X 原帖",
+            "text": "新模型 Gemini Helium 兼顾智能和速度，在 Artificial Analysis 智能指数 v5.1 上得 55 分、同类领先，今天在 Gemini API 等上线。",
+            "impact": "GOOGL，AI 模型竞争格局。",
+            "status": "已发布",
+            "note": "来源：Grok。",
+            "tickers": [
+              "GOOGL"
+            ]
+          },
+          {
+            "who": "Demis Hassabis",
+            "role": "Google DeepMind CEO",
+            "time": "2026-12-19T04:49:00+10:00",
+            "kind": "X 转发（引用）",
+            "text": "转发 Gemini Helium 的分析，说“这是个好模型”。",
+            "impact": "GOOGL（Alphabet AI 进展）。",
+            "status": "表态",
+            "note": "来源：Grok。",
+            "tickers": [
+              "GOOGL"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "芯片",
+        "items": [
+          {
+            "who": "Lisa Su",
+            "role": "AMD CEO",
+            "time": "2026-12-19T04:43:00+10:00",
+            "kind": "X 原帖",
+            "text": "在橡树岭国家实验室庆祝 Lux 启动，这是首个服务于 Genesis Mission 的“超级智能”系统，AMD 参与这一公私合作。",
+            "impact": "AMD（高性能计算、AI 芯片）。",
+            "status": "已启动",
+            "note": "来源：Grok。",
+            "tickers": [
+              "AMD"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "AI / 特斯拉",
+        "items": [
+          {
+            "who": "Elon Musk",
+            "role": "特斯拉 CEO",
+            "time": "2026-12-19T07:45:00+10:00",
+            "kind": "X 原帖",
+            "text": "二手特斯拉价格上涨很快，猜测已停产、带 AI4 的 Model S/X 最终会超过新车原价；状况良好的原版 Roadster 已比新车时贵。",
+            "impact": "TSLA。",
+            "status": "表态（个人猜测）",
+            "note": "来源：Grok。",
+            "tickers": [
+              "TSLA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "华尔街",
+        "items": [
+          {
+            "who": "Bill Ackman",
+            "role": "Pershing Square",
+            "time": "2026-12-18T22:54:00+10:00",
+            "kind": "X 转发",
+            "text": "转发 WSJ 评论：纽约市民主党通过法案，惩罚亚马逊配送但放过 UPS。",
+            "impact": "AMZN（纽约配送），UPS。",
+            "status": "转发",
+            "note": "来源：Grok。",
+            "tickers": [
+              "AMZN",
+              "UPS"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "无新动态",
+        "items": [
+          {
+            "who": "其他",
+            "text": "过去 24 小时没有查到美光 HBM/DRAM 价格、产能或指引的新变化；没有新的正式发布的出口管制规则。特朗普 X 原帖、JD Vance、Bessent、黄仁勋、Altman、Dimon、美联储等也没有查到相关重要原帖。",
+            "kind": "背景"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪 | 完整版 | 2026-12-19（布里斯班时间）\n时区：Australia/Brisbane (UTC+10)\n检查范围：过去24小时（约2026-12-18 08:34至2026-12-19 08:34 AEST）X上原帖。\n周末仅报重要发言。\n\n一、美国政治与政策\n1. Howard Lutnick (@howardlutnick) - 2026-12-18 13:34 GMT（布里斯班时间 2026-12-18 23:34）\n原帖：Before President Trump took office, virtually no advanced chips were made in America and we were entirely dependent on Taiwan, which is only 80 miles away from mainland China and 8,000 miles away from us! NOW, we are on track to manufacture 40-50% of the advanced chips we need right here in America. THAT is how President Trump defines chip security.\n中文翻译/关键句：特朗普上任前，美国几乎不生产先进芯片，完全依赖台湾。现在，我们正朝着在美国本土制造所需40-50%先进芯片的方向前进。这就是特朗普定义的芯片安全。\n简要说明：强调美国半导体本土制造进展，可能利好美国半导体制造相关股票（如INTC、本土晶圆厂），减少对台湾依赖，影响TSMC及相关供应链。\n\n二、科技巨头\n1. Satya Nadella (@satyanadella) - 2026-12-18 17:03 GMT（布里斯班 2026-12-19 03:03）\n原帖：As we advance the AI frontier, we must advance safety and security with equal urgency. That’s why we’re accelerating our transition to post-quantum cryptography for our critical products and services by the end of 2027 and helping our customers do the same.\n中文：在推进AI前沿的同时，我们必须同等紧迫地推进安全和保障。这就是为什么我们正加速在2027年底前将关键产品和服务过渡到后量子密码学，并帮助客户做同样的事。\n可能影响：强化微软在AI安全与网络安全领域的布局，可能利好MSFT及相关网络安全板块。\n\n2. Sundar Pichai (@sundarpichai) - 2026-12-18 16:33 GMT（布里斯班 2026-12-19 02:33）\n原帖：Gemini Helium combines best-in-class intelligence with speed and efficiency for high-volume workloads... It scores 55 at xhigh on the updated @ArtificialAnlys Intelligence Index (v5.1), leading its class. ... Rolling out today in the Gemini API...\n中文关键：Gemini Helium结合顶级智能与速度效率，在Artificial Analysis智能指数上领先其类别。今天在Gemini API等推出。\n可能影响：谷歌AI模型更新，提升竞争力，可能利好GOOGL，影响AI模型竞争格局（对OpenAI、Anthropic等）。\n\n三、芯片、存储与设备\n1. Lisa Su (@LisaSu) - 2026-12-18 18:43 GMT（布里斯班 2026-12-19 04:43）\n原帖：Wonderful to be back at @ORNL today... to celebrate the launch of Lux, the first superintelligence system dedicated to the Genesis Mission... A true public-private partnership that @AMD is proud to be part of!\n中文：很高兴回到橡树岭国家实验室，庆祝Lux启动，这是首个致力于Genesis Mission的超级智能系统。AMD很自豪参与这一公私合作。\n可能影响：AMD参与国家级超级计算/AI系统，强化其在高性能计算和AI芯片地位，利好AMD。\n\n四、AI 模型与平台\n1. Elon Musk (@elonmusk) - 2026-12-18 21:45 GMT（布里斯班 2026-12-19 07:45）\n原帖：Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. An original Tesla Roadster in good condition costs more than it did new.\n中文：二手特斯拉价格快速上涨。我猜带AI4的Model S或X（已停产）最终会超过新车时的原价。状况良好的原版Roadster价格已高于新车时。\n可能影响：直接利好TSLA二手市场及品牌价值，反映AI4硬件稀缺性，可能支撑股价。\n\n2. Demis Hassabis (@demishassabis) - 2026-12-18 18:49 GMT（布里斯班 2026-12-19 04:49）\n原帖：It's a good model...（引用Gemini Helium分析）\n中文：这是一个好模型...\n可能影响：肯定Gemini Helium表现，利好谷歌DeepMind/Alphabet AI进展。\n\n五、其他（华尔街等）\n1. Bill Ackman (@BillAckman) - 2026-12-18 12:54 GMT（布里斯班 2026-12-18 22:54）\n原帖：RT @WSJopinion: New York City Democrats passed a bill that punishes Amazon’s deliveries but spares UPS...\n中文：纽约市民主党通过法案惩罚亚马逊配送但放过UPS...\n可能影响：关注纽约本地政策对AMZN配送影响，可能轻微负面。\n\n注：过去24小时未查到其他核心人物（如特朗普X原帖、JD Vance、Bessent、黄仁勋、Altman、Dimon、美联储等）相关重要原帖。特朗普主要在Truth Social活动（如Farm Bill相关），按分工由其他负责。\n无美光HBM/DRAM新变化原帖。无出口管制正式新动态。\n\n简报完成。周末无更多重要市场相关发言。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 收集 X 原帖，Claude 补充官网、财报和新闻，覆盖过去约 24–36 小时（主要是美国 12 月 17 日）。时间为布里斯班时间，不构成买卖建议。",
