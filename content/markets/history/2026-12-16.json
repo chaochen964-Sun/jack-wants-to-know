@@ -127,249 +127,297 @@
         "session": "2026-12-16",
         "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
         "threshold": 3.5,
-        "summary": "自选名单里这天有 33 只涨超 3.5%、7 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-        "source": "每日看盘收盘价（Yahoo Finance）",
-        "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+        "summary": "AI 分析：这天自选名单有 33 只涨超 3.5%、7 只跌超 3.5%。主线是芯片反弹：新华社报道特朗普对习近平表示愿意向中国出口更多芯片，苹果又和美光签约约 85 亿美元美国产内存，费城半导体指数大涨约 6%，存储股在美光周四财报前抢跑，AI 云、AI 服务器、光通信和数据中心电力设备股跟着大涨，GE Vernova 还宣布股息翻倍。比特币跌破 4.3 万美元，做多比特币的 ETF 下跌、做空的上涨。澳股这天跌 1.32%，银行股领跌，澳联邦银行和遭网络攻击的威斯法默都跌约 4%；港股中资车企走弱拖累理想汽车。",
+        "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026",
         "gainers": [
           {
             "symbol": "SOXL",
             "name": "三倍做多半导体 ETF",
             "kind": "基金",
             "change": "+19.31%",
-            "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数当日涨跌幅的三倍。",
+            "why": "三倍做多半导体 ETF：新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，三倍杠杆后涨约 19%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SOXL/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CRWV",
             "name": "CoreWeave",
             "kind": "公司",
             "change": "+14.35%",
-            "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "CoreWeave 是美国最大的「新云」AI 算力公司，用英伟达 GPU 建数据中心，把 AI 算力按合同租给 OpenAI、微软等大客户。",
+            "why": "Baird 发表看好的评价，前几天又刚完成 43 亿美元贷款；科技股反弹中它是纳指 100 涨得最多的。它将在 12 月 21 日开盘前被移出纳指 100。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CRWV/"
+                "Around Prague",
+                "https://aroundprague.cz/en/news/us/why-is-coreweave-stock-up-today-shares-jump-14-to-47-05-as-baird-praise-and-a"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SNDK",
             "name": "闪迪",
             "kind": "公司",
             "change": "+11.87%",
-            "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "闪迪（Sandisk）是 NAND 闪存公司，生产固态硬盘、存储卡和闪存芯片，2025 年 2 月从西部数据分拆上市。",
+            "why": "没有查到公司自身的消息。和美光、西部数据、希捷一起大涨：苹果与美光的内存协议、对华芯片出口可能放宽，以及美光周四财报前的存储行情。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SNDK/"
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
+              ],
+              [
+                "Investing.com 美光与苹果协议",
+                "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ALAB",
             "name": "Astera Labs",
             "kind": "公司",
             "change": "+10.44%",
-            "about": "Astera Labs 是美国芯片设计公司，总部在加州圣何塞。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Astera Labs 是美国芯片设计公司，做 AI 服务器里连接 GPU、CPU 和内存的互连芯片（PCIe/CXL 重定时器和交换芯片）。",
+            "why": "Piper Sandler 首次覆盖给「增持」评级、目标价 220 美元，认为 AI 互连需求持续扩大；芯片股大涨也帮了忙。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ALAB/"
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9260187/astera-labs-alab-jumps-12-as-piper-sandler-initiates-at-overweight"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CRDO",
             "name": "Credo",
             "kind": "公司",
             "change": "+9.87%",
-            "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Credo 是高速连接芯片和线缆公司，主要产品是数据中心里连接服务器和交换机的有源电缆（AEC）和高速信号芯片。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，AI 互连芯片股跟着大涨（Astera Labs 获 Piper Sandler 首次覆盖看好）。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CRDO/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "AMD",
             "name": "AMD 超威",
             "kind": "公司",
             "change": "+9.30%",
-            "about": "AMD（超威半导体）是美国芯片设计公司，总部在加州圣克拉拉，芯片主要由台积电代工。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "AMD（超威半导体）是美国芯片设计公司，卖电脑和服务器 CPU、显卡和 AI 加速芯片（MI 系列），芯片由台积电代工。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，AMD 涨约 9.3%，是大型芯片股里涨得最多的之一。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/AMD/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SKHY",
             "name": "SK 海力士",
             "kind": "公司",
             "change": "+9.27%",
-            "about": "SK 海力士是韩国存储芯片公司，属于 SK 集团，总部在韩国利川，主要在韩国证券交易所交易，2026 年 7 月在美国纳斯达克发行 ADR（代码 SKHY。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "SK 海力士是韩国存储芯片公司，全球最大的 HBM 高带宽内存供应商之一，2026 年 7 月在纳斯达克发行 ADR（代码 SKHY）。",
+            "why": "苹果和美光签约约 85 亿美元美国产内存，加上美光周四财报前存储股抢跑、对华芯片出口可能放宽，内存股集体大涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SKHY/"
+                "Investing.com 美光与苹果协议",
+                "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SMCI",
             "name": "超微电脑",
             "kind": "公司",
             "change": "+9.25%",
-            "about": "超微电脑是美国服务器公司，总部在加州圣何塞，由梁见后创立。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "超微电脑是美国服务器公司，组装和销售 AI 服务器和液冷机柜，大量采用英伟达 GPU。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，AI 服务器股跟着大涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SMCI/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ARM",
             "name": "Arm",
             "kind": "公司",
             "change": "+9.17%",
-            "about": "Arm 是英国剑桥的芯片架构公司，软银集团持有绝大多数股份。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Arm 是英国芯片架构公司，把 CPU 设计授权给苹果、高通、英伟达等芯片公司并收版税，软银持有大多数股份。",
+            "why": "Arm 宣布亚马逊 AWS、甲骨文、英飞凌等支持它的「模型硬件标准」（让 AI 智能体用同一方式操作设备）；芯片板块大涨也带动。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ARM/"
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64217314/arm-holdings-stock-soars-whats-going-on"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "NBIS",
             "name": "Nebius",
             "kind": "公司",
             "change": "+9.15%",
-            "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Nebius 是总部在荷兰的 AI 云计算公司，建数据中心出租英伟达 GPU 算力，前身是 Yandex N.V.。",
+            "why": "没有查到公司自身的消息。芯片股大涨带动 AI 云股，同行 CoreWeave 涨约 14%。",
             "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/NBIS/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "GEV",
             "name": "GE Vernova",
             "kind": "公司",
             "change": "+8.63%",
-            "about": "GE Vernova 是美国能源设备公司，2024 年 4 月从通用电气（GE）分拆上市，总部在马萨诸塞州剑桥。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "GE Vernova 是美国能源设备公司，卖燃气轮机、风机和电网设备，2024 年 4 月从通用电气分拆上市。",
+            "why": "前一晚宣布季度股息从 0.50 美元翻倍到 1.00 美元（12 个月内第二次翻倍），CEO 兼任董事长；电子代工商捷普因 AI 数据中心需求大幅上调指引，也带动 AI 电力设备股。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/GEV/"
+                "GE Vernova 公告",
+                "https://www.gevernova.com/news/press-releases/ge-vernova-doubles-dividend-appoints-ceo-scott-strazik-chair-board"
+              ],
+              [
+                "Motley Fool 捷普",
+                "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "DELL",
             "name": "戴尔",
             "kind": "公司",
             "change": "+8.18%",
-            "about": "戴尔科技是美国电脑和服务器公司，总部在得州朗德罗克。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "戴尔科技是美国电脑和服务器公司，卖个人电脑、存储和 AI 服务器。",
+            "why": "没有查到公司自身的消息。电子代工商捷普因 AI 数据中心需求大幅上调指引、股价涨约 21%，AI 服务器股跟着大涨；芯片板块也全面反弹。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/DELL/"
+                "Motley Fool 捷普",
+                "https://www.fool.com/investing/2026/12/16/why-jabil-rocketed-over-20-today/"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "MU",
             "name": "美光",
             "kind": "公司",
             "change": "+7.87%",
-            "about": "美光是美国最大的存储芯片公司，总部在爱达荷州博伊西。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美光是美国最大的存储芯片公司，生产 DRAM 内存、HBM 高带宽内存和 NAND 闪存。",
+            "why": "和苹果宣布约 85 亿美元合作：苹果从美光弗吉尼亚工厂采购自研 5G 调制解调器用的先进内存，美光再投入 10 亿多美元扩产；加上对华芯片出口可能放宽，收涨约 7.9% 到 801.79 美元。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/MU/"
+                "Investing.com 美光与苹果协议",
+                "https://ca.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5017031"
+              ],
+              [
+                "Motley Fool 12/16 收盘",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BE",
             "name": "Bloom 能源",
             "kind": "公司",
             "change": "+7.78%",
-            "about": "Bloom 能源是美国燃料电池公司，总部在加州圣何塞。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Bloom 能源是美国燃料电池公司，卖可以现场发电的固体氧化物燃料电池，数据中心是主要新客户。",
+            "why": "对华芯片出口放宽的消息带动 AI 和数据中心股，Bloom 为数据中心提供现场燃料电池供电；市场也在等一笔约 4.3 吉瓦、与 SpaceX 有关但还没敲定的供电交易。它上周跌约 8%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/BE/"
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64225093/bloom-energy-stock-surges-as-ai-power-trade-heats-up-again-whats-going-on"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "LITE",
             "name": "Lumentum",
             "kind": "公司",
             "change": "+7.72%",
-            "about": "Lumentum 是美国光通信和激光公司，总部在加州，2015 年从 JDSU 分拆。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Lumentum 是美国光通信和激光公司，卖数据中心和电信网络用的光模块、光芯片和激光器。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%；光网络公司 Ciena 获 Susquehanna 首次覆盖看好、涨约 13.7%，光通信股一起大涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/LITE/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "VRT",
             "name": "维谛技术",
             "kind": "公司",
             "change": "+7.67%",
-            "about": "维谛技术是美国的数据中心基础设施公司，总部在俄亥俄州韦斯特维尔，2016 年从艾默生电气分拆独立。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "维谛技术是美国数据中心基础设施公司，卖不间断电源、配电和液冷散热设备。",
+            "why": "没有查到公司自身的消息。报道归因于科技股全面反弹（科技板块 ETF 涨近 3%），Vertiv 涨约 7% 到约 180 美元，结束两连跌；捷普上调 AI 指引也带动数据中心设备股。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/VRT/"
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9260124/vertiv-vrt-stock-jumps-7-as-tech-rally-snaps-twoday-slide"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ANET",
@@ -377,59 +425,71 @@
             "kind": "公司",
             "change": "+7.16%",
             "about": "Arista 网络是美国数据中心网络设备公司，总部在加州圣克拉拉，主要卖高速以太网交换机和路由器，以及配套的 EOS 网络操作系统和管理软件。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，AI 数据中心网络设备股跟着大涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ANET/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SBIT",
             "name": "两倍做空比特币 ETF",
             "kind": "基金",
             "change": "+7.08%",
-            "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF，目标是每天提供比特币指数当日涨跌幅的负两倍。",
+            "why": "两倍做空比特币 ETF：比特币当天跌约 3%–4%、一度跌破 4.3 万美元，现货比特币 ETF 继续净流出（周二约 2.5 亿美元），24 小时爆仓约 2 亿美元，美联储偏鹰也压着风险资产。",
             "sources": [
+              [
+                "The Crypto Times 比特币跌破 4.3 万",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/SBIT/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ETHD",
             "name": "两倍做空以太坊 ETF",
             "kind": "基金",
             "change": "+6.85%",
-            "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF，目标是每天提供以太坊指数当日涨跌幅的负两倍。",
+            "why": "两倍做空以太坊 ETF：比特币跌破 4.3 万美元、加密货币普遍下跌，以太坊跟跌，做空 ETF 上涨。",
             "sources": [
+              [
+                "The Block 比特币与 ETF 流出",
+                "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/ETHD/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "MRVL",
             "name": "迈威尔",
             "kind": "公司",
             "change": "+6.70%",
-            "about": "迈威尔科技是美国芯片设计公司（无晶圆厂，生产外包给台积电等），总部注册在特拉华州。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "迈威尔科技是美国芯片设计公司，做数据中心定制 AI 芯片、光通信和网络芯片，生产外包给台积电。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，定制 AI 芯片和光通信芯片股跟着大涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/MRVL/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "APLD",
@@ -437,14 +497,17 @@
             "kind": "公司",
             "change": "+6.08%",
             "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "没有查到公司自身的消息。芯片股大涨带动 AI 数据中心股。",
             "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/APLD/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "TQQQ",
@@ -452,14 +515,17 @@
             "kind": "基金",
             "change": "+5.85%",
             "about": "TQQQ 是 ProShares 发行的三倍做多纳斯达克 100 ETF，目标是每天提供纳斯达克 100 指数当日涨幅的三倍，通过持有成分股加掉期和期货实现。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "纳指 100 当天涨 2.04%，三倍杠杆后约 6%：新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/TQQQ/"
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SMH",
@@ -467,59 +533,71 @@
             "kind": "基金",
             "change": "+5.54%",
             "about": "SMH 是 VanEck 发行的半导体 ETF，跟踪 MVIS 美国上市半导体 25 指数。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "半导体 ETF：新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SMH/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "TSM",
             "name": "台积电",
             "kind": "公司",
             "change": "+5.04%",
-            "about": "台积电是全球最大的晶圆代工厂，总部在台湾新竹，美股 TSM 是在纽交所交易的美国存托股（1 股 ADR 代表 5 股台股 2330）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "台积电是全球最大的晶圆代工厂，为苹果、英伟达、AMD 等代工芯片，美股 TSM 是 ADR（1 股代表 5 股台股）。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，台积电跟着芯片板块走高。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/TSM/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "APH",
             "name": "安费诺",
             "kind": "公司",
             "change": "+4.57%",
-            "about": "安费诺（Amphenol）是全球最大的连接器和传感器制造商之一，总部在美国康涅狄格州。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "安费诺（Amphenol）是全球最大的连接器和传感器制造商之一，AI 数据中心的高速连接器和线缆是增长最快的业务。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，AI 数据中心连接器股跟着走高；捷普上调 AI 指引也有帮助。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/APH/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "INTC",
             "name": "英特尔",
             "kind": "公司",
             "change": "+4.54%",
-            "about": "英特尔是美国老牌芯片公司，总部在加州圣克拉拉，主要设计和制造电脑和服务器用的 CPU 处理器。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "英特尔是美国老牌芯片公司，设计和制造电脑和服务器 CPU，也在发展晶圆代工业务。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/INTC/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ASML",
@@ -527,59 +605,71 @@
             "kind": "公司",
             "change": "+4.52%",
             "about": "阿斯麦是荷兰的芯片制造设备公司，总部在费尔德霍芬，是全球唯一能造 EUV 极紫外光刻机的厂商，光刻机是生产先进芯片最关键的设备。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，芯片设备股跟着走高。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ASML/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CEG",
             "name": "星座能源",
             "kind": "公司",
             "change": "+4.01%",
-            "about": "星座能源是美国最大的核电运营商，也是最大的无碳电力生产商，总部在马里兰州巴尔的摩，2022 年从 Exelon 分拆上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "星座能源是美国最大的核电运营商，也是最大的无碳电力生产商，和微软等科技公司签长期供电合同。",
+            "why": "没有查到公司自身的消息。芯片和 AI 股反弹带动「AI 电力需求」题材，核电股走高（它从 12 月 11 日年内低点开始连涨）。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CEG/"
+                "Trefis",
+                "https://trefis.com/stock/ceg/articles/636804/what-moved-constellation-energy-stock/2026-12-18"
+              ],
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ORCL",
             "name": "甲骨文",
             "kind": "公司",
             "change": "+3.79%",
-            "about": "甲骨文是美国老牌企业软件公司，总部在得州奥斯汀，以 Oracle 数据库起家。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "甲骨文是美国企业软件和云计算公司，以 Oracle 数据库起家，近年大举建设 AI 云数据中心。",
+            "why": "没有查到公司自身的消息。芯片和 AI 股反弹带动 AI 云股；同日 Arm 公布的「模型硬件标准」支持者里也有甲骨文。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ORCL/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "Benzinga Arm 标准",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64217314/arm-holdings-stock-soars-whats-going-on"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "DJT",
             "name": "特朗普媒体",
             "kind": "公司",
             "change": "+3.75%",
-            "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "特朗普媒体科技集团运营社交平台 Truth Social，2026 年 12 月与核聚变公司 TAE Technologies 合并，主业转向核聚变和电力技术。",
+            "why": "当天完成和核聚变公司 TAE Technologies 的全股票合并，合并后主攻核聚变、电力管理和癌症治疗技术，董事会将评估分拆或出售 Truth Social 等媒体业务；股价前几天刚跌到上市以来新低。",
             "sources": [
+              [
+                "Investing.com",
+                "https://www.investing.com/news/company-news/trump-media-completes-allstock-merger-with-tae-technologies-93CH-5090944"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/DJT/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "INDI",
@@ -587,29 +677,35 @@
             "kind": "公司",
             "change": "+3.57%",
             "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "没有查到公司自身的消息。新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，小盘芯片股跟着反弹。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/INDI/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/zuversicht-in-new-york-letztendlich-gewinne-im-nasdaq-100-16121554"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "PANW",
             "name": "派拓网络",
             "kind": "公司",
             "change": "+3.56%",
-            "about": "派拓网络（Palo Alto Networks）是全球市值最大的网络安全公司之一，总部在加州圣克拉拉。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "派拓网络（Palo Alto Networks）是全球市值最大的网络安全公司之一，卖防火墙、云安全和安全运营平台。",
+            "why": "没有查到公司自身的消息。科技股全面反弹，网络安全股跟着走高。",
             "sources": [
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/PANW/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BITI",
@@ -617,14 +713,17 @@
             "kind": "基金",
             "change": "+3.54%",
             "about": "BITI 是 ProShares 发行的做空比特币 ETF（ProShares Short Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负一倍。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "做空比特币 ETF：比特币当天跌约 3%–4%、一度跌破 4.3 万美元，现货比特币 ETF 继续净流出（周二约 2.5 亿美元），24 小时爆仓约 2 亿美元，美联储偏鹰也压着风险资产。",
             "sources": [
+              [
+                "The Crypto Times 比特币跌破 4.3 万",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/BITI/"
               ]
-            ],
-            "pending": true
+            ]
           }
         ],
         "losers": [
@@ -633,30 +732,36 @@
             "name": "三倍做空半导体 ETF",
             "kind": "基金",
             "change": "−19.30%",
-            "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数当日涨跌幅的负三倍。",
+            "why": "三倍做空半导体 ETF：新华社报道特朗普在和习近平会面时表示愿意向中国出口更多芯片（白宫没有确认细节），苹果又和美光签下约 85 亿美元的美国产内存协议，费城半导体指数大涨 5.99%，三倍反向后跌约 19%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SOXS/"
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-2026-12-16"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BITX",
             "name": "两倍做多比特币 ETF",
             "kind": "基金",
             "change": "−7.02%",
-            "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF，目标是每天提供比特币期货当日涨跌幅的两倍。",
+            "why": "两倍做多比特币 ETF：比特币当天跌约 3%–4%、一度跌破 4.3 万美元，现货比特币 ETF 继续净流出（周二约 2.5 亿美元），24 小时爆仓约 2 亿美元，美联储偏鹰也压着风险资产。",
             "sources": [
+              [
+                "The Crypto Times 比特币跌破 4.3 万",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/BITX/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BITU",
@@ -664,44 +769,53 @@
             "kind": "基金",
             "change": "−6.88%",
             "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "两倍做多比特币 ETF：比特币当天跌约 3%–4%、一度跌破 4.3 万美元，现货比特币 ETF 继续净流出（周二约 2.5 亿美元），24 小时爆仓约 2 亿美元，美联储偏鹰也压着风险资产。",
             "sources": [
+              [
+                "The Crypto Times 比特币跌破 4.3 万",
+                "https://www.cryptotimes.io/2026/12/16/bitcoin-price-falls-below-43k-as-etfs-shed-251m-and-liquidations-top-202m/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/BITU/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SERV",
             "name": "Serve 机器人",
             "kind": "公司",
             "change": "−5.85%",
-            "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Serve Robotics 是美国人行道配送机器人公司，机器人为 Uber Eats、DoorDash 等送外卖，从 Uber 的 Postmates 分拆而来。",
+            "why": "没有查到公司自身的消息。资金集中买大型芯片股，高波动的机器人小盘股在大盘上涨时反而走弱。",
             "sources": [
+              [
+                "The Company Chronicle 12/16 收盘",
+                "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/SERV/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CBA",
             "name": "澳联邦银行",
             "kind": "公司",
             "change": "−4.50%",
-            "about": "澳洲联邦银行（Commonwealth Bank，CBA）是澳洲最大的银行和市值最高的上市公司之一。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "澳洲联邦银行（CBA）是澳洲最大的银行和市值最高的上市公司之一，主要做房贷、存款和商业贷款。",
+            "why": "澳股这天跌 1.32% 到 8,721.8 点，金融板块跌 2.96% 领跌：澳洲 12 月 PMI 显示企业活动收缩、房地产消息偏弱，AMP 说 2027 年衰退概率不小；西太平洋银行开年会后跌约 5%。澳联邦银行跌 4.5% 到 157.35 澳元，没有查到它自身的消息。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CBA.AX/"
+                "Market Index 澳股收盘",
+                "https://www.marketindex.com.au/news/evening-wrap-asx-200-slumps-as-bank-shares-tumble-westpac-dives-5-on-ballooning"
+              ],
+              [
+                "Swingfolio",
+                "https://swingfolio.com/daily/2026-12-16/afternoon"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "LI",
@@ -709,32 +823,37 @@
             "kind": "公司",
             "change": "−3.91%",
             "about": "理想汽车（Li Auto）是中国新能源汽车公司，设计、生产和销售高端智能电动车，主打家庭用户的大型 SUV 和 MPV。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "why": "没有查到公司自身的消息。港股中资车企这天走弱，比亚迪跌 4.5%、吉利跌 4%，前一天蔚来拿到 L3 路测牌照仍下跌，中概电动车情绪偏弱。",
             "sources": [
+              [
+                "Dimsum Daily 港股收盘",
+                "https://www.dimsumdaily.hk/hang-seng-index-closes-169-points-lower-at-21956-as-standard-chartered-sets-12-month-target-at-24600/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/LI/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "WES",
             "name": "威斯法默",
             "kind": "公司",
             "change": "−3.82%",
-            "about": "威斯法默（Wesfarmers）是澳洲最大的综合企业集团之一，总部在珀斯。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "威斯法默（Wesfarmers）是澳洲最大的综合企业集团之一，旗下有 Bunnings 五金、Kmart 和 Officeworks 等零售连锁。",
+            "why": "澳股这天跌 1.32%，威斯法默跌 3.8% 到 71.98 澳元，领跌可选消费板块；报道说它还在处理自身网络攻击事件的影响，澳洲经济数据偏弱也压着零售股。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/WES.AX/"
+                "Market Index 澳股收盘",
+                "https://www.marketindex.com.au/news/evening-wrap-asx-200-slumps-as-bank-shares-tumble-westpac-dives-5-on-ballooning"
+              ],
+              [
+                "Kalkine 澳股收盘",
+                "https://kalkinemedia.com/au/news/evening-wrap/asx-evening-wrap-16-dec-2026-westpac-leads-banking-decline-as-asx-200-falls"
               ]
-            ],
-            "pending": true
+            ]
           }
-        ],
-        "pending": true
+        ]
       },
       {
         "id": "us",
