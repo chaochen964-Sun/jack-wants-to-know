@@ -167,7 +167,7 @@ export function validate(c) {
       check(Array.isArray(list) && (b.threshold || list.length <= 5), "涨跌榜 " + b.id + " 的 " + side + " 最多 5 只");
       for (const m of list) {
         const where = "涨跌榜 " + b.id + " " + (m.symbol || "?");
-        check(text(m.symbol) && text(m.name) && ["公司", "基金"].includes(m.kind) && text(m.about) && text(m.why), where + " 缺少代码、名称、类型（公司/基金）、介绍或分析");
+        check(text(m.symbol) && text(m.name) && ["公司", "基金", "加密货币"].includes(m.kind) && text(m.about) && text(m.why), where + " 缺少代码、名称、类型（公司/基金/加密货币）、介绍或分析");
         check(typeof m.change === "string" && sign.test(m.change) && /%$/.test(m.change), where + " 涨跌幅格式应为 +8.3% 或 −8.3%");
         check(Array.isArray(m.sources) && m.sources.length > 0, where + " 至少需要一个来源");
         for (const [label, url] of m.sources) check(text(label) && https(url), where + " 来源链接无效 " + url);

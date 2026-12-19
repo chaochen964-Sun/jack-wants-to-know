@@ -87,7 +87,7 @@ function moverHtml(m, rank, esc) {
   return '<li class="mv-item"><div class="mv-head"><span class="mv-rank">' + rank + "</span><h4><b>" + out(quoteUrl(m.symbol), m.symbol, esc) + "</b> " + esc(m.name) +
     ' <span class="tag">' + esc(m.kind) + '</span></h4><span class="mv-change ' + dir + '">' + esc(m.change) + "</span></div>" +
     '<p><span class="mv-label">是什么</span>' + esc(m.about) + "</p>" +
-    '<p><span class="mv-label mv-ai">AI 分析</span>' + esc(m.why) + "</p>" +
+    '<p><span class="mv-label mv-ai">AI 分析</span>' + (m.pending ? '<span class="in-pending">待补</span> ' : "") + esc(m.why) + "</p>" +
     '<p class="in-source">' + m.sources.map(([label, url]) => out(url, label, esc)).join(" · ") + "</p>" +
     (links.length ? '<p class="in-links">' + links.join("") + "</p>" : "") + "</li>";
 }

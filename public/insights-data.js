@@ -1231,6 +1231,457 @@ export const movers = {
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-18",
+      "sessionLabel": "美东周五收盘，即布里斯班周六早上（澳股是周五澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "自选名单里这天有 25 只涨超 3.5%、4 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "source": "每日看盘收盘价（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "gainers": [
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines",
+          "kind": "公司",
+          "change": "+15.47%",
+          "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/LUNR/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BBAI",
+          "name": "BigBear.ai",
+          "kind": "公司",
+          "change": "+15.00%",
+          "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BBAI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "kind": "公司",
+          "change": "+12.78%",
+          "about": "Anthropic 是一家人工智能公司，2021 年成立，总部在旧金山，2026 年 11 月 19 日在纳斯达克上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ANT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "kind": "公司",
+          "change": "+11.10%",
+          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/IONQ/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "INDI",
+          "name": "indie 半导体",
+          "kind": "公司",
+          "change": "+8.75%",
+          "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/INDI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST 太空移动",
+          "kind": "公司",
+          "change": "+8.32%",
+          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ASTS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave",
+          "kind": "公司",
+          "change": "+7.56%",
+          "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRWV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "S",
+          "name": "SentinelOne",
+          "kind": "公司",
+          "change": "+6.08%",
+          "about": "SentinelOne 是美国网络安全公司，总部在加州，2021 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/S/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "APLD",
+          "name": "Applied Digital",
+          "kind": "公司",
+          "change": "+5.96%",
+          "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/APLD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels",
+          "kind": "公司",
+          "change": "+5.91%",
+          "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/UUUU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRWD",
+          "name": "CrowdStrike",
+          "kind": "公司",
+          "change": "+5.82%",
+          "about": "CrowdStrike 是美国网络安全公司，总部在得州奥斯汀，2019 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRWD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ZS",
+          "name": "Zscaler",
+          "kind": "公司",
+          "change": "+5.78%",
+          "about": "Zscaler 是美国云安全公司，总部在加州圣何塞，2018 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ZS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "FTNT",
+          "name": "飞塔",
+          "kind": "公司",
+          "change": "+5.76%",
+          "about": "飞塔（Fortinet）是美国网络安全公司，以防火墙起家，核心是自研的 FortiOS 操作系统和 ASIC 安全芯片。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/FTNT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ETH",
+          "name": "以太坊",
+          "kind": "加密货币",
+          "change": "+5.54%",
+          "about": "以太坊是 2015 年上线的区块链平台，原生币叫以太币（ETH），市值仅次于比特币。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ETH-USD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "TMUS",
+          "name": "T-Mobile",
+          "kind": "公司",
+          "change": "+5.42%",
+          "about": "T-Mobile 美国是美国第二大无线运营商，为个人和企业提供手机通话、短信和 5G 数据服务（后付费、预付费 Metro 和批发）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/TMUS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "OKTA",
+          "name": "Okta",
+          "kind": "公司",
+          "change": "+5.22%",
+          "about": "Okta 是美国最大的独立身份管理公司，总部在旧金山，2017 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/OKTA/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "PLTR",
+          "name": "Palantir",
+          "kind": "公司",
+          "change": "+4.86%",
+          "about": "Palantir 是一家做大数据分析和 AI 软件的公司，总部在科罗拉多州丹佛。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/PLTR/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "PANW",
+          "name": "派拓网络",
+          "kind": "公司",
+          "change": "+4.61%",
+          "about": "派拓网络（Palo Alto Networks）是全球市值最大的网络安全公司之一，总部在加州圣克拉拉。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/PANW/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "TSLA",
+          "name": "特斯拉",
+          "kind": "公司",
+          "change": "+4.60%",
+          "about": "特斯拉是全球最大的电动车公司之一，总部在德州奥斯汀。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/TSLA/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "TQQQ",
+          "name": "三倍做多纳指 100 ETF",
+          "kind": "基金",
+          "change": "+4.60%",
+          "about": "TQQQ 是 ProShares 发行的三倍做多纳斯达克 100 ETF，目标是每天提供纳斯达克 100 指数当日涨幅的三倍，通过持有成分股加掉期和期货实现。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/TQQQ/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CSCO",
+          "name": "思科",
+          "kind": "公司",
+          "change": "+4.59%",
+          "about": "思科是全球最大的网络设备公司，总部在加州圣何塞。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CSCO/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "+4.21%",
+          "about": "SoundHound AI 是美国独立语音 AI 公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOUN/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体",
+          "kind": "公司",
+          "change": "+4.18%",
+          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/DJT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOFI",
+          "name": "SoFi",
+          "kind": "公司",
+          "change": "+4.12%",
+          "about": "SoFi Technologies 是美国数字银行和金融科技公司，持有全国性银行牌照。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOFI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius",
+          "kind": "公司",
+          "change": "+3.74%",
+          "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/NBIS/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "NKE",
+          "name": "耐克",
+          "kind": "公司",
+          "change": "−6.65%",
+          "about": "耐克（Nike）是全球最大的运动鞋服公司，旗下有 Nike、Jordan 和 Converse 品牌，设计并销售运动鞋、服装和装备。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/NKE/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "MU",
+          "name": "美光",
+          "kind": "公司",
+          "change": "−6.22%",
+          "about": "美光是美国最大的存储芯片公司，总部在爱达荷州博伊西。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/MU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRDO",
+          "name": "Credo",
+          "kind": "公司",
+          "change": "−4.41%",
+          "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRDO/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SNDK",
+          "name": "闪迪",
+          "kind": "公司",
+          "change": "−4.38%",
+          "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SNDK/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "pending": true
+    },
+    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
