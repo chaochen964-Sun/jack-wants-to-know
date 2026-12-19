@@ -1237,7 +1237,7 @@ export const movers = {
       "session": "2026-12-18",
       "sessionLabel": "美东周五收盘，即布里斯班周六早上（澳股是周五澳交所收盘）",
       "threshold": 3.5,
-      "summary": "自选名单里这天有 24 只涨超 3.5%、4 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "summary": "自选名单里这天有 25 只涨超 3.5%、4 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
       "source": "每日看盘收盘价（Yahoo Finance）",
       "url": "https://finance.yahoo.com/markets/stocks/most-active/",
       "gainers": [
@@ -1432,6 +1432,21 @@ export const movers = {
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/FTNT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ETH",
+          "name": "以太坊",
+          "kind": "加密货币",
+          "change": "+5.54%",
+          "about": "以太坊是 2015 年上线的区块链平台，原生币叫以太币（ETH），市值仅次于比特币。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ETH-USD/"
             ]
           ],
           "pending": true
