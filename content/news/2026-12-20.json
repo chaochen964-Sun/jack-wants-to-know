@@ -1,0 +1,535 @@
+{
+  "items": [
+    {
+      "id": "nvidia-board-letter-booker-2026-12-20",
+      "time": "2026-12-19T04:40:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "英伟达董事会致信国会：黄仁勋辞职后「没有明显接班人」只能请他回来，复职前先问过贝森特和白宫",
+      "summary": "英伟达董事会周三通过律所 WilmerHale 回复参议员布克，说恢复黄仁勋 CEO 职务是因为当时没有明显的接班人选、担心公司前途。信里披露，黄仁勋 11 月 11 日辞职后，董事会在 11 月 12–16 日和财长贝森特等人谈过；11 月 22 日又和副总统万斯的国家安全顾问通话，得到复职「不构成国家安全风险」的保证，当天就让他复职。此前报道说黄仁勋复职后年薪降到 1 美元，并放弃约 1.89 亿美元未归属股票。这封信让外界更清楚看到英伟达高层变动和美国政府之间的往来，治理问题仍是股价的压力之一。",
+      "sources": [
+        [
+          "GV Wire（纽约时报）：英伟达董事会致国会信",
+          "https://gvwire.com/2026/12/18/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back/"
+        ],
+        [
+          "纽约时报：英伟达董事会信件",
+          "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+        ]
+      ],
+      "body": [
+        [
+          "信里说了什么",
+          "回信是 12 月 16 日（周三）寄给参议院司法委员会反垄断小组的民主党首席议员布克。董事会说当时的决定是被形势推着走：黄仁勋 11 月 11 日辞职，公司没有现成的接班人。信里没说和贝森特谈了几次。",
+          [
+            [
+              "GV Wire（纽约时报）：英伟达董事会致国会信",
+              "https://gvwire.com/2026/12/18/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back/"
+            ]
+          ]
+        ],
+        [
+          "时间线",
+          "11 月 12–16 日：董事会与财长贝森特和 Jay Clayton 沟通；11 月 22 日：董事会代表与万斯的国家安全顾问 Cliff Sims 通话，获告知复职没有国家安全风险，同日董事会决定让黄仁勋复职。另据纽约时报，黄仁勋薪水降到 1 美元、放弃约 1.89 亿美元未归属股票。",
+          [
+            [
+              "GV Wire（纽约时报）：英伟达董事会致国会信",
+              "https://gvwire.com/2026/12/18/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back/"
+            ],
+            [
+              "纽约时报：英伟达董事会信件",
+              "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
+            ]
+          ]
+        ],
+        [
+          "为什么重要",
+          "英伟达是标普 500 权重最大的公司之一，CEO 去留、对华芯片销售和国会调查都会影响股价情绪。国会是否继续追问，是接下来要看的点。",
+          []
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "google-gemini-helium-2026-12-20",
+      "time": "2026-12-19T02:19:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "GOOGL"
+      ],
+      "title": "谷歌发布更便宜的 Gemini Helium：每百万输入词元 1.5 美元、输出 7.5 美元，编程速度最高快一倍",
+      "summary": "谷歌周五推出 Gemini Helium，定价每百万输入词元 1.5 美元、输出 7.5 美元，与现有的 Gemini Hydrogen 同价。谷歌内部测试称，它完成编程任务最快是 Hydrogen 的两倍，部分编程工作的成本可降 20%–30%，回滚修改减少约 40%。这是 AI 模型价格战的又一步，对拼成本的企业客户有吸引力，也让市场继续关注谷歌云的竞争力。",
+      "sources": [
+        [
+          "Quartz：Gemini Helium 降低编程成本",
+          "https://qz.com/google-gemini-helium-coding-costs-ai-model-121826"
+        ],
+        [
+          "CNBC：Gemini Helium",
+          "https://cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        ]
+      ]
+    },
+    {
+      "id": "trump-bessent-lutnick-chip-dispute-2026-12-20",
+      "time": "2026-12-19T12:10:00+10:00",
+      "sector": "uschina",
+      "tickers": [
+        "NVDA"
+      ],
+      "title": "特朗普称贝森特和卢特尼克已「基本理顺」对华芯片出口分歧，参院银行委员会将传唤贝森特和格里尔",
+      "summary": "特朗普周五在海湖庄园接待韩国总统李在明时说，商务部长卢特尼克和财长贝森特在英伟达芯片对华出口限制上的分歧「已经基本理顺」，两人刚开过会。此前卢特尼克 12 月 17 日在参院作证时，把新加坡 Megaspeed 列入黑名单的拖延归咎于财政部和贸易代表格里尔；贝森特则说财政部几个月前就支持列入，是商务部拖住了。参院银行委员会主席蒂姆·斯科特表示会请贝森特和格里尔作证。政府内部对出口管制的说法是否统一，直接关系到英伟达等芯片股的对华销售预期。",
+      "sources": [
+        [
+          "Quartz：特朗普称贝森特和卢特尼克已解决芯片出口分歧",
+          "https://qz.com/trump-bessent-lutnick-settled-china-chip-export-dispute-121826"
+        ]
+      ]
+    },
+    {
+      "id": "bis-entity-list-taiwan-probe-2026-12-20",
+      "time": "2026-12-19T21:37:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "TSM"
+      ],
+      "title": "美国实体清单一次新增 47 家、涉及 12 个国家和地区，台湾宣布调查被列名的本地企业有没有违规",
+      "summary": "美国商务部工业和安全局（BIS）12 月 18 日起把 47 家实体加入实体清单，涉及印尼、马来西亚、新加坡、泰国、台湾、日本、韩国、中国等 12 地，包括 Megaspeed 印尼公司、台湾优必达（Ubitus）等云算力公司，联邦公报 12 月 22 日正式刊登。台湾经济部随后表示，会查被列名的台湾企业是否也违反本地法规，计划现场检查和查核出口文件，并与美方合作。AI 芯片转运管得越来越严，东南亚和台湾的算力转租生意受影响，也关系到英伟达海外云客户的需求。",
+      "sources": [
+        [
+          "Unite.AI：美国商务部实体清单新增 47 家",
+          "https://www.unite.ai/bis-adds-megaspeed-indonesia-in-47-entity-export-control-rule/"
+        ],
+        [
+          "The News：台湾调查被美国列入黑名单的企业",
+          "https://www.thenews.com.pk/latest/1428288-taiwan-launches-probe-into-local-firms-blacklisted-by-us-over-ai-chip-diversion"
+        ]
+      ]
+    },
+    {
+      "id": "amazon-vistra-beaver-valley-smr-2026-12-20",
+      "time": "2026-12-19T13:07:00+10:00",
+      "sector": "power",
+      "tickers": [
+        "AMZN",
+        "VST"
+      ],
+      "title": "彭博：亚马逊拟在 Vistra 宾州 Beaver Valley 核电站建 12 座小型堆、合计最多 960 兆瓦，并谈 20 年购电合同",
+      "summary": "彭博看到的文件显示，亚马逊计划投资在 Vistra 位于匹兹堡西北约 40 公里的 Beaver Valley 核电站建 12 座 X-energy Xe-100 小型核反应堆，总装机最多 960 兆瓦。亚马逊还在谈从该厂现有两台机组（约 1.8 吉瓦）买电 20 年。这将是亚马逊和 X-energy 的第三个项目，双方目标是 2039 年前至少 5 吉瓦。对 Vistra 来说，这意味着核电资产有了长期大客户，也再次说明科技巨头为 AI 数据中心锁定电力的力度。",
+      "sources": [
+        [
+          "Business Standard（彭博）：亚马逊拟支持 Vistra 核电项目",
+          "https://www.business-standard.com/amp/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html"
+        ]
+      ],
+      "body": [
+        [
+          "项目内容",
+          "12 座 X-energy Xe-100 小型堆，合计最多 960 兆瓦，选址 Vistra 的 Beaver Valley 核电站（宾州）。亚马逊同时寻求一份 20 年合同，购买现有两台约 1.8 吉瓦机组的电。",
+          [
+            [
+              "Business Standard（彭博）：亚马逊拟支持 Vistra 核电项目",
+              "https://www.business-standard.com/amp/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html"
+            ]
+          ]
+        ],
+        [
+          "背景",
+          "亚马逊和 X-energy 两年多前宣布合作，目标 2039 年前部署至少 5 吉瓦，印第安纳和华盛顿州也有类似项目。Vistra 10 月获得美国能源部最多 42 亿美元的有条件贷款承诺，用于宾州和俄亥俄的两座核电站。",
+          [
+            [
+              "Business Standard（彭博）：亚马逊拟支持 Vistra 核电项目",
+              "https://www.business-standard.com/amp/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html"
+            ]
+          ]
+        ],
+        [
+          "为什么重要",
+          "AI 用电需求让核电长期合同成为稀缺资源。Constellation、Vistra 等核电运营商这周本已大幅反弹，这类大单会继续支撑市场对它们的估值逻辑。报道未提股价反应，周一开盘值得关注。",
+          []
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "oracle-openai-jupiter-pipeline-delay-2026-12-20",
+      "time": "2026-12-19",
+      "sector": "power",
+      "tickers": [
+        "ORCL"
+      ],
+      "title": "甲骨文为 OpenAI 建的新墨西哥「Jupiter」数据中心，供气管道再延期三个月到 2027 年 5 月 17 日",
+      "summary": "管道开发商 Energy Transfer 周五提交的监管文件显示，给甲骨文-OpenAI「Project Jupiter」数据中心供电用的 Green Chile 天然气管道，投产时间从 2 月 1 日推迟到 2027 年 5 月 17 日，这已是第二次延期，最初目标是 2026 年 8 月 15 日。联邦监管机构前一天刚批准该管道，施工计划 1 月 28 日开工、5 月 10 日左右完工。数据中心没有给出新的启用日期，电力配套跟不上仍是 AI 数据中心建设的主要瓶颈。",
+      "sources": [
+        [
+          "Investing.com：甲骨文-OpenAI 数据中心燃气管道再延期",
+          "https://www.investing.com/news/company-news/oracleopenai-data-center-faces-fresh-setback-as-gas-pipeline-delayed-5095995"
+        ]
+      ]
+    },
+    {
+      "id": "prime-microsoft-self-storage-ai-dc-2026-12-20",
+      "time": "2026-12-19T22:20:00+10:00",
+      "sector": "power",
+      "tickers": [
+        "MSFT"
+      ],
+      "title": "美国最大自存仓运营商 Prime Group 与微软合作，计划把 347 个仓储点改成小型 AI 推理数据中心",
+      "summary": "Tom's Hardware 报道，私募公司 Prime Group Holdings（美国最大自存仓运营商）与微软合作，计划把全美 347 个自存仓改造成低延迟的小型数据中心，其中佐治亚州玛丽埃塔一处规划支持 18 兆瓦推理算力。部分选址遭到当地居民抗议，开发商称项目只服务当地社区。这类「分散式小数据中心」是绕开大型园区并网排队的新做法，也说明推理需求正往离用户更近的地方扩散。",
+      "sources": [
+        [
+          "Tom's Hardware：自存仓改造小型 AI 数据中心",
+          "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community"
+        ]
+      ]
+    },
+    {
+      "id": "bitcoin-weekend-47k-short-squeeze-2026-12-20",
+      "time": "2026-12-19T19:28:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "BITX",
+        "BITU",
+        "BITI"
+      ],
+      "title": "比特币周六重回约 4.71 万美元、较周五低点涨约 7.6%，约 3.49 亿美元空单被清算，以太坊涨超 10% 到约 1,577 美元",
+      "summary": "比特币周六（UTC 8:45）在 Coinbase 报约 47,106 美元，比周五低点 43,774 美元高约 7.6%，夜间最高 47,438 美元，没有单一消息触发。Coinglass 数据显示，截至周六早间 24 小时内约 3.49 亿美元空单被平仓（全部清算约 5.04 亿美元）。现货比特币 ETF 周五净流入约 1,255 万美元，结束连续六天净流出，但全周仍净流出约 9 亿美元。以太坊 24 小时涨超 10% 到约 1,577 美元。这轮反弹主要靠空头回补，新资金流入仍偏弱。",
+      "sources": [
+        [
+          "CryptoTicker：比特币重回 4.7 万美元",
+          "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+        ],
+        [
+          "Bitcoin.com News：周末反弹与圣诞抛压",
+          "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+        ]
+      ],
+      "body": [
+        [
+          "价格",
+          "比特币约 47,106 美元（周六 UTC 8:45，Coinbase），周五低点 43,774 美元，夜间高点 47,438 美元；UTC 0–2 点之间涨了约 1,300 美元。以太坊约 1,577 美元，24 小时涨超 10%（CoinGecko）。",
+          [
+            [
+              "CryptoTicker：比特币重回 4.7 万美元",
+              "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+            ]
+          ]
+        ],
+        [
+          "资金面",
+          "24 小时空单清算约 3.49 亿美元，其中比特币空单约 1.21 亿美元。现货 ETF：周五净流入约 1,255 万美元（SoSoValue），周四净流出约 8,935 万美元，本周累计净流出约 9.02 亿美元（Farside）。",
+          [
+            [
+              "CryptoTicker：比特币重回 4.7 万美元",
+              "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+            ]
+          ]
+        ],
+        [
+          "要注意什么",
+          "Bitcoin.com 等指出，周末反弹掩盖了圣诞前的抛压，周末成交清淡、价格容易被放大。周一美股开盘后，Strategy、Coinbase 等加密股和 BITX/BITU 这类杠杆 ETF 会跟着反应。",
+          [
+            [
+              "Bitcoin.com News：周末反弹与圣诞抛压",
+              "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+            ]
+          ]
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "microsoft-pqc-2027-2026-12-20",
+      "time": "2026-12-19T17:28:00+10:00",
+      "sector": "crypto",
+      "tickers": [
+        "MSFT"
+      ],
+      "title": "微软把后量子加密迁移期限从 2029 年提前到 2027 年底，起因是美国国安局警告 AI 公司已发现可影响现有加密的成果",
+      "summary": "微软宣布，关键产品和服务完成后量子加密（PQC）迁移的期限从 2029 年提前到 2027 年底。起因是美国国安局本月早些时候发布通告，称几家领先 AI 公司私下披露了会影响部分在用加密系统的发现，但政府说目前没有即时、大范围威胁。微软会用传统加密和后量子算法并用的混合方案，详细路线图 2027 年 1 月下旬公布，并加入 Linux 基金会的后量子加密联盟。此前摩根大通也定下明年 7 月前开始采用后量子加密，量子安全正成为网安股的新题材。",
+      "sources": [
+        [
+          "Neowin：微软把后量子加密期限提前两年",
+          "https://www.neowin.net/news/microsoft-accelerates-its-post-quantum-cryptography-transition-by-two-years/"
+        ],
+        [
+          "CNBC：微软加快后量子加密",
+          "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+        ]
+      ]
+    },
+    {
+      "id": "sonicwall-sma1000-patch-2026-12-20",
+      "time": "2026-12-19",
+      "sector": "crypto",
+      "tickers": [],
+      "title": "SonicWall 紧急修补 SMA 1000 远程访问设备两个高危漏洞，可绕过认证接管系统，已发现疑似攻击尝试",
+      "summary": "据 BleepingComputer，SonicWall 为 SMA 1000 系列远程访问设备发布紧急补丁，修复 CVE-2026-152654 和 CVE-2026-102255。漏洞可让远程攻击者在 SSH 可访问时绕过认证、劫持系统；目前未确认被利用，但有疑似攻击尝试，建议升级到 12.4.3-04052 或限制管理访问。SonicWall 今年已多次爆出 SMA 设备零日漏洞，企业边界设备频频出事，是 Palo Alto、Fortinet、Zscaler 等网安公司需求持续的原因之一。",
+      "sources": [
+        [
+          "ByteBrief 12 月 19 日科技简报（BleepingComputer）",
+          "https://bytebrief.ai/brief/2026-12-19"
+        ]
+      ]
+    },
+    {
+      "id": "hormuz-four-tankers-fire-2026-12-20",
+      "time": "2026-12-20T02:16:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "XOM",
+        "CVX"
+      ],
+      "title": "伊朗官媒：霍尔木兹海峡又有四艘正做船对船过驳的油轮爆炸起火；12 月以来已约 30 艘油轮遇袭",
+      "summary": "伊朗官方媒体周六称，霍尔木兹海峡有四艘油轮在爆炸后起火，伊朗革命卫队海军说它们当时正在和其他船做原油过驳，路透无法立即核实。半岛电视台报道，革命卫队表示会对未经许可的船对船过驳实施「情报监控」，伊朗军方说 12 月以来遇袭油轮约 30 艘。海湾阿曼湾的过驳量从 12 月初每天约 600 万桶降到约 175 万桶（Kpler），截至 12 月 16 日的一周海峡通航 174 艘次，比战前低约 80%。周末油价没有交易，周一开盘原油和能源股、航运股可能再受冲击。",
+      "sources": [
+        [
+          "Irish Times（路透）：霍尔木兹海峡四艘油轮起火",
+          "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+        ],
+        [
+          "半岛电视台：伊朗针对船对船过驳",
+          "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        ]
+      ],
+      "body": [
+        [
+          "周六发生了什么",
+          "伊朗官媒称霍尔木兹海峡四艘油轮爆炸起火，伊朗革命卫队海军说这些船在做原油过驳。路透表示无法立即独立核实。",
+          [
+            [
+              "Irish Times（路透）：霍尔木兹海峡四艘油轮起火",
+              "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+            ]
+          ]
+        ],
+        [
+          "航运数据",
+          "过驳量：12 月初约 600 万桶/日，遇袭后降约 200 万桶/日，目前约 175 万桶/日（Kpler）。英国海事贸易行动办公室核实截至 12 月 16 日一周通航 174 艘次，约比战前少 80%；美方称同期 209 艘次。美军不提供一对一护航，而是大范围监视和威慑。",
+          [
+            [
+              "半岛电视台：伊朗针对船对船过驳",
+              "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+            ]
+          ]
+        ],
+        [
+          "市场影响",
+          "上周布伦特原油已在 90 美元附近，伊朗一天袭击至少 8 艘油轮。新的袭击会让周一油价和埃克森美孚、雪佛龙等能源股继续受中东风险驱动。",
+          [
+            [
+              "半岛电视台：伊朗针对船对船过驳",
+              "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+            ]
+          ]
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "trump-wants-fire-cook-2026-12-20",
+      "time": "2026-12-20T02:57:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "特朗普周五说「想」解雇美联储理事库克，称否则美联储会降息；10 年期美债收益率升到约 4.98%",
+      "summary": "特朗普 12 月 18 日被问是否要撤换美联储理事丽莎·库克时说「我想」，并称她不该在那个位置、美联储本会降息。最高法院今年 6 月已裁定总统不能因政策分歧解雇美联储理事，必须有「正当理由」；白宫小组 12 月 14 日刚就库克房贷申请问题开了闭门听证。库克本月 11 日说还需要再加息两三次。总统公开施压美联储，会增加利率和美元的不确定性；周五 10 年期美债收益率约 4.979%，高于 12 月 15 日的 4.839%。",
+      "sources": [
+        [
+          "24/7 Wall St.：特朗普称想解雇库克",
+          "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/"
+        ]
+      ]
+    },
+    {
+      "id": "trump-lee-mar-a-lago-summit-2026-12-20",
+      "time": "2026-12-20T00:25:00+10:00",
+      "sector": "world",
+      "tickers": [],
+      "title": "特朗普与韩国总统李在明海湖庄园会谈：抓住约 900 亿美元贸易逆差，暗示可能撤军；关税仍按 15% 框架谈",
+      "summary": "特朗普 12 月 18 日在海湖庄园与李在明会谈，强调美国对韩国约 900 亿美元的贸易逆差，并提到驻韩美军（实际约 2.85 万人）可能撤出。韩方高官说关税谈判仍在 15% 的现有框架内进行。韩国承诺的投资包括三星把德州芯片投资提高到最多 1,330 亿美元、约 76 亿美元燃气发电项目，以及到 2030 年购买 250 亿美元美国武器；投资框架每年融资上限 200 亿美元。美韩贸易和安全关系的变化，关系到三星、SK 海力士在美布局和亚洲供应链。",
+      "sources": [
+        [
+          "HNGN：特朗普就贸易警告可能从韩国撤军",
+          "https://www.hngn.com/articles/274172/20261219/trump-warns-troop-pullout-south-korea-over-trade.htm"
+        ]
+      ]
+    },
+    {
+      "id": "week-ahead-pce-christmas-2026-12-20",
+      "time": "2026-12-19T09:46:00+10:00",
+      "sector": "world",
+      "tickers": [
+        "QQQ"
+      ],
+      "title": "下周看点：圣诞缩短周，周三公布 11 月 PCE（预期核心 3.3%），周四提前收盘、周五休市，「圣诞行情」窗口周四开启",
+      "summary": "路透周前瞻：美股下周只有三天半交易，周四平安夜提前收盘、周五圣诞休市。周三美东 8:30 公布 11 月 PCE 物价和个人消费，路透调查预期核心 PCE 同比 3.3%，同时公布三季度 GDP 终值；周二有世界大型企业联合会消费者信心。标普 500 今年涨约 6.7%，仍比 10 月 6 日高点低 6% 以上；「圣诞老人行情」从周四持续到 1 月 5 日，1950 年以来平均涨 1.2%。美联储本月已加息，市场预计 2027 年再加两次，PCE 偏高会强化加息预期。",
+      "sources": [
+        [
+          "GV Wire（路透）：通胀数据主导圣诞缩短周",
+          "https://gvwire.com/2026/12/18/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+        ],
+        [
+          "FinancialJuice：12 月 21–25 日美国经济数据",
+          "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/"
+        ]
+      ],
+      "body": [
+        [
+          "日程（美东时间）",
+          "周二 12/22 10:00：12 月消费者信心；周三 12/23 8:30：11 月 PCE 物价指数和个人消费、三季度 GDP 终值；周四 12/24：平安夜提前收盘；周五 12/25：圣诞休市。布里斯班时间要加 15 小时。",
+          [
+            [
+              "FinancialJuice：12 月 21–25 日美国经济数据",
+              "https://features.financialjuice.com/2026/12/18/week-ahead-economic-indicators-21st-25th-december-us/"
+            ]
+          ]
+        ],
+        [
+          "市场背景",
+          "标普 500 周四涨超 3%、周五涨 1.5%，本周涨约 3.3%，但四季度至今仍跌 4% 以上，12 月若收跌将是 1941 年以来首次连续四个月下跌收官。美联储本月加息 25 个基点（今年第二次），LSEG 数据显示市场预计 2027 年再加约两次。",
+          [
+            [
+              "GV Wire（路透）：通胀数据主导圣诞缩短周",
+              "https://gvwire.com/2026/12/18/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+            ]
+          ]
+        ],
+        [
+          "怎么看",
+          "节前成交清淡，单一数据容易放大波动。PCE 高于 3.3% 会推高美债收益率，对高估值科技股不利；低于预期则可能点燃年末反弹。",
+          []
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "berkshire-buys-delta-2026-12-20",
+      "time": "2026-12-19",
+      "sector": "finance",
+      "tickers": [
+        "BRK.B",
+        "DAL"
+      ],
+      "title": "伯克希尔 12 月 16–18 日再买约 382 万股达美航空、花约 3.08 亿美元，持股增至 6,961 万股",
+      "summary": "伯克希尔·哈撒韦披露，12 月 16 日至 18 日买入 3,815,761 股达美航空，总额约 3.084 亿美元，加权均价在 79.40 到 81.97 美元之间。买入后通过旗下 National Indemnity 间接持有 6,960.7 万股。巴菲特时代伯克希尔曾在 2020 年清仓航空股，这次持续加仓达美，说明它看好美国航空业的定价能力，也给达美股价提供支撑。",
+      "sources": [
+        [
+          "Investing.com：伯克希尔买入 3.084 亿美元达美航空",
+          "https://www.investing.com/news/insider-trading-news/berkshire-hathaway-buys-3084m-in-delta-air-lines-stock-93CH-5096068"
+        ]
+      ]
+    },
+    {
+      "id": "nio-day-new-et5t-2026-12-20",
+      "time": "2026-12-20T01:07:00+10:00",
+      "sector": "uschina",
+      "tickers": [
+        "NIO"
+      ],
+      "title": "蔚来 NIO Day 发布全新 ET5T：起售价 27.88 万元、降 6.44%，续航最长 805 公里，2027 年 4 月交付",
+      "summary": "蔚来周六在武汉 NIO Day 发布全新 ET5T 旅行车：长续航单电机版含电池 27.88 万元，比上一代低 1.92 万元（6.44%），双电机性能版 29.88 万元、顶配 31.88 万元，电池租用方案 17.08 万元起。新车基于 900V 平台、102 度电池，CLTC 续航最长 805 公里，2027 年 3 月进店、4 月初交付。老款 ET5T 11 月只卖 988 辆、同比降约 70%，李斌说新 ET5T 和新 ES6 有望把两款合计月销拉回 1 万–1.5 万辆。蔚来美股本周涨 1.52% 到 2.67 美元。",
+      "sources": [
+        [
+          "CnEVPost：蔚来发布全新 ET5T",
+          "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t"
+        ],
+        [
+          "Longbridge：蔚来本周回顾",
+          "https://longbridge.com/en/news/309260757"
+        ]
+      ],
+      "body": [
+        [
+          "价格和配置",
+          "长续航单电机 27.88 万元（BaaS 17.08 万元 + 每月 1,128 元电池租金）；双电机性能版 29.88 万元，480 千瓦、零百 3.7 秒；顶配 31.88 万元。车长 5,060 毫米、轴距 3,050 毫米，NT 3.0 平台、900V 架构、5C 快充、3 分钟换电，搭载自研神玑 NX9031 芯片和 3 颗激光雷达。",
+          [
+            [
+              "CnEVPost：蔚来发布全新 ET5T",
+              "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t"
+            ]
+          ]
+        ],
+        [
+          "销量背景",
+          "老款 ET5T 11 月 988 辆（同比 -69.92%），前 11 个月 18,934 辆（-56.28%）；ES8 11 月 7,500 辆，前 11 个月 126,732 辆，占蔚来品牌交付 58.6%。新 ES6 计划 2027 年上半年推出。",
+          [
+            [
+              "CnEVPost：蔚来发布全新 ET5T",
+              "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t"
+            ]
+          ]
+        ],
+        [
+          "股价",
+          "蔚来美股本周涨 1.52% 到 2.67 美元，落后标普 500 的 3.33%；本周还有奇瑞、江淮与蔚来拟成立合资公司的报道，ES9 获准做最高时速 L3 自动驾驶测试。覆盖的 23 家机构平均目标价约 4.80 美元。",
+          [
+            [
+              "Longbridge：蔚来本周回顾",
+              "https://longbridge.com/en/news/309260757"
+            ]
+          ]
+        ],
+        [
+          "说明",
+          "以上只是对公开报道的整理，不构成投资建议。",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "sharon-ai-brookfield-gpu-loan-2026-12-20",
+      "time": "2026-12-19T04:46:00+10:00",
+      "sector": "growth",
+      "tickers": [],
+      "title": "纳斯达克上市的澳洲 AI 云公司 Sharon AI 获布鲁克菲尔德最多 4 亿美元 GPU 抵押贷款，利率 12.67%、高于 10 月的 9.95%",
+      "summary": "Sharon AI 的 SEC 文件显示，它从布鲁克菲尔德借入最多 4 亿美元（分 1.5 亿和 2.5 亿美元两笔），以英伟达 GPU 和客户合同作抵押，固定利率 12.67%，比 10 月首笔 3.56 亿美元 GPU 贷款的 9.95% 高出一截。贷款 2027 年 1 月起按月还款到 2029 年底，余额不能超过 GPU 价值的 50%。公司已在悉尼装好 8,000 颗英伟达 B300，计划 2026–2027 年部署超过 6.8 万颗。借钱成本上升，说明市场对小型 AI 云（新云）的风险要价在提高。",
+      "sources": [
+        [
+          "The Next Web：Sharon AI 获布鲁克菲尔德 4 亿美元 GPU 抵押贷款",
+          "https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67"
+        ]
+      ]
+    },
+    {
+      "id": "spacex-starship-flight16-double-catch-2026-12-20",
+      "time": "2026-12-19T21:30:00+10:00",
+      "sector": "general",
+      "tickers": [
+        "SPCX"
+      ],
+      "title": "SpaceX 星舰第 16 次试飞定在美东周日 16:00（布里斯班周一 7:00），再次尝试助推器和飞船「双回收」",
+      "summary": "SpaceX 计划美东时间 12 月 20 日（周日）16:00 起、75 分钟窗口内从得州星舰基地发射第 16 次星舰试飞。目标是再次尝试用发射塔同时接住超重型助推器（升空约 6 分半）和星舰飞船（最早美东周一 14:30），并在入轨约 22.5 小时后部署 24 颗 Starlink V3 卫星。上个月那次接住了飞船但助推器坠入墨西哥湾。若成功将是轨道发射系统首次完整回收，对 SpaceX 降低发射成本、推进星链和太空数据中心计划很关键。",
+      "sources": [
+        [
+          "ABC News：星舰第 16 次试飞再试双回收",
+          "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id=139022353"
+        ]
+      ]
+    }
+  ]
+}
