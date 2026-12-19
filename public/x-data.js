@@ -2,6 +2,122 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-20",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：Grok 收集过去 24 小时 X 原帖，Claude 查官网和新闻补充（周末只报重要发言）。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "JD Vance",
+            "role": "副总统",
+            "time": "2026-12-20T05:17:00+10:00",
+            "kind": "转发",
+            "text": "转发官方账号 @VP 关于他在凤凰城讲话的视频，原帖没有写具体政策内容。",
+            "impact": "暂无明确的股市关联。",
+            "status": "表态",
+            "note": "来源：Grok。Claude 补充：搜索未找到这次凤凰城讲话涉及经济政策的报道。"
+          }
+        ]
+      },
+      {
+        "title": "AI 政策",
+        "items": [
+          {
+            "who": "David Sacks",
+            "role": "白宫 AI 政策",
+            "time": "2026-12-20T04:59:00+10:00",
+            "kind": "X 原帖",
+            "text": "“如果 Anthropic 垄断超级智能，奥威尔式的未来就将得到保证。”",
+            "impact": "AI 政策与竞争格局叙事，相关科技股（MSFT、GOOGL、AMZN 等 AI 平台）。",
+            "status": "表态",
+            "note": "来源：Grok。另有多条相关转发。",
+            "tickers": [
+              "MSFT",
+              "GOOGL",
+              "AMZN"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "科技 / AI",
+        "items": [
+          {
+            "who": "Sam Altman",
+            "role": "OpenAI CEO",
+            "time": "2026-12-20T07:45:00+10:00",
+            "kind": "X 原帖",
+            "text": "ChatGPT Windows 桌面版上线“Skydive”功能，假期期间（至 1 月 2 日）Plus 和 Business 用户可有限免费使用。",
+            "impact": "MSFT（OpenAI 合作方）、AI 应用。",
+            "status": "已上线",
+            "note": "来源：Grok。另有转发关于模型安全输出的帖子。",
+            "tickers": [
+              "MSFT"
+            ]
+          },
+          {
+            "who": "Elon Musk",
+            "role": "SpaceX / Tesla",
+            "time": "2026-12-20T08:28:00+10:00",
+            "kind": "X 原帖",
+            "text": "星舰第 16 次飞行正在发射台堆叠，准备周一发射；另有 Cybertruck 的正面转发。",
+            "impact": "TSLA 情绪、太空概念股。",
+            "status": "计划（周一发射）",
+            "note": "来源：Grok。",
+            "tickers": [
+              "TSLA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "华尔街",
+        "items": [
+          {
+            "who": "Bill Ackman",
+            "role": "Pershing Square",
+            "time": "2026-12-20T05:49:00+10:00",
+            "kind": "X 回复",
+            "text": "多为纽约政治话题（政策、犯罪、移民）；一条回复说“没有必要提高 g-fee（房利美/房地美担保费）”。",
+            "impact": "房贷担保费议题与 FNMA/FMCC、房屋相关股，关联有限。",
+            "status": "表态",
+            "note": "来源：Grok。时间为约数。",
+            "tickers": [
+              "FNMA",
+              "FMCC"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "背景",
+        "items": [
+          {
+            "who": "Claude 自查",
+            "role": "官方网站、新闻",
+            "time": "2026-12-20",
+            "kind": "背景",
+            "text": "特朗普、Lutnick、Bessent、Greer、黄仁勋、苏姿丰、美光高管、美联储委员等：美国时间 12-19（周五）没有找到新的正式公告或重要讲话。本周已报过的事项（Lutnick 12-17 参议院听证：NVIDIA 获批向中国客户出售 12.7 万颗 H200；商务部正在起草要求芯片内置“被转运即停用”技术的规则）今天没有新进展。",
+            "impact": "NVDA（对华 H200 销售与芯片出口规则）。",
+            "status": "芯片规则：提案/起草中，尚未正式发布",
+            "note": "来源：Stocktwits 12-17 报道。周末，下次重要发言预计在美国周一。",
+            "tickers": [
+              "NVDA"
+            ]
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪｜完整版｜2026-12-20\n时区：Australia/Brisbane (UTC+10)\n检查范围：过去24小时（约2026-12-19 08:34 至 2026-12-20 08:34 布里斯班时间）\n注：周末仅报重要发言。\n\n一、美国政治与政策\n1. JD Vance (@JDVance)\n时间：2026-12-20 05:17 布里斯班（GMT 19:17）\n内容：转发 @VP 关于副总统JD Vance在凤凰城发表讲话的帖子。\n翻译/关键句：转发官方账号关于凤凰城讲话的直播/视频链接。\n简要说明：可能涉及国内政策或经济议题，但具体内容未直接在原帖详述。对相关政策板块有潜在关注。来源：原帖转发。\n\n二、科技巨头 / AI 模型与平台\n1. Elon Musk (@elonmusk)\n- 时间：2026-12-20 08:28 布里斯班（GMT 22:28）\n内容：引用SpaceX帖子“Starship moving to the launch pad at Starbase for stacking ahead of Flight 16”，并评论：“Starship Flight 16 preparing for launch on Monday”\n翻译/关键句：星舰正在前往发射台进行堆叠，为第16次飞行做准备；马斯克确认周一发射准备。\n简要说明：直接与SpaceX进展相关，可能间接影响特斯拉（TSLA）情绪或太空相关概念股。来源：原帖。\n\n- 其他：多条转发SpaceX发射、捕捉星舰等相关视频/内容，以及关于特斯拉Cybertruck的正面转发。\n简要说明：持续推动太空与电动车叙事。来源：转发。\n\n2. Sam Altman (@sama)\n时间：2026-12-20 07:45 布里斯班（GMT 21:45）\n内容：引用ChatGPT官方帖子关于Windows桌面应用“Skydive”功能，并评论：“Skydive for Windows. And some access for Plus users over the holidays!”\n翻译/关键句：Windows版Skydive功能上线；假期期间为Plus和Business用户提供有限免费使用（至1月2日）。\n简要说明：OpenAI产品更新，可能利好微软（MSFT）合作及AI应用普及。来源：原帖。\n\n另有转发关于模型安全输出的帖子。\n\n三、AI 政策\n1. David Sacks (@DavidSacks)\n时间：2026-12-20 04:59 布里斯班（GMT 18:59）\n内容：“If Anthropic monopolizes superintelligence, an Orwellian future is guaranteed.”\n翻译/关键句：如果Anthropic垄断超级智能，那么奥威尔式的未来就将得到保证。\n简要说明：对AI集中化风险的警告，涉及AI政策与竞争格局，可能影响OpenAI、Anthropic相关叙事及科技股。来源：原帖。\n另有多条相关转发。\n\n四、华尔街\n1. Bill Ackman (@BillAckman)\n时间：约2026-12-20 05:49 布里斯班\n内容：多条转发关于NYC政策、犯罪、移民等政治议题；一条回复“Agreed. There is no need to increase gfees.”\n简要说明：主要政治评论，对股市直接关联有限。来源：转发及原帖。\n\n其他核心人物（如特朗普、Lutnick、Bessent、黄仁勋、苏姿丰、美光高管、美联储委员等）在过去24小时内未查到相关重要原帖。\n\n周末无更多重大市场相关发言。\n完"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-19",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 收集过去 24 小时 X 原帖，Claude 补充听证会等新闻（周末只报重要发言）。时间为布里斯班时间，不构成买卖建议。",
