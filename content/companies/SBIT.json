@@ -1,6 +1,6 @@
 {
   "symbol": "SBIT",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负两倍，主要通过挂钩比特币现货 ETF 的掉期和 CME 比特币期货实现。比特币跌 1%，它大约涨 2%，涨也加倍亏。每天重新平衡会造成长期损耗，只适合短线交易或对冲。",
   "facts": [
     [

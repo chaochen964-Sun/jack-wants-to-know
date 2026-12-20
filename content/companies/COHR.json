@@ -1,6 +1,6 @@
 {
   "symbol": "COHR",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "Coherent（高意）是美国光学和激光公司，总部在宾州，前身是 II-VI，2022 年收购原 Coherent 后改用现名。它生产光模块（数据中心和通信用光收发器）、激光器、光学材料和碳化硅等，收入主要来自 AI 数据中心和通信，其次是工业激光和电子材料。AI 数据中心对高速光模块的需求是它近年股价大涨的主要原因。",
   "facts": [
     [
@@ -43,6 +43,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "美国银行把 Coherent 评级上调为买入、目标价 325 美元，看好光互连取代数据中心铜缆",
+      "url": "https://247wallst.com/investing/2026/12/16/coherent-climbs-4-as-trumps-chip-talks-with-xi-add-fuel-to-a-rally-sparked-by-bank-of-americas-upgrade-and-325-price-target/"
+    },
     {
       "date": "2026-12-09",
       "title": "CEO 和 CFO 出席巴克莱全球科技大会炉边谈话",

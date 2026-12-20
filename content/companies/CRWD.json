@@ -1,11 +1,11 @@
 {
   "symbol": "CRWD",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "CrowdStrike 是美国网络安全公司，总部在得州奥斯汀，2019 年上市。它的 Falcon 平台用云端和 AI 保护终端（电脑、服务器）、云工作负载、身份和数据，按订阅收费，客户是企业和政府，也通过 AWS 云市场大量销售。2026 年 11 月宣布以约 439 亿美元全股票收购 Zscaler，要打造最大的 AI 安全平台。",
   "facts": [
     [
       "市值",
-      "约 2755 亿美元（12月4日）"
+      "约 2630 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -43,6 +43,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-16",
+      "title": "把 Falcon 安全平台接入 Perplexity Computer",
+      "url": "https://stockanalysis.com/news/pr/370888-crowdstrike-brings-the-falcon-platform-to-perplexity-computer/"
+    },
     {
       "date": "2026-12-02",
       "title": "网络安全股因加密安全担忧大涨，CrowdStrike 等走高",

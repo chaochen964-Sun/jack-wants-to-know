@@ -1,11 +1,11 @@
 {
   "symbol": "S",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "SentinelOne 是美国网络安全公司，总部在加州，2021 年上市。它的 Singularity 平台用 AI 做终端、云工作负载和身份的威胁防护、检测和响应，还卖 Purple AI 安全助手、SIEM 数据分析等产品，收入几乎都来自订阅，客户是企业和政府，也通过 Lenovo、Pax8 等渠道销售。目前还在亏损，但年度经常性收入（ARR）已超过 12.8 亿美元。",
   "facts": [
     [
       "市值",
-      "约 76 亿美元（11月6日）"
+      "约 118 亿美元（12月18日）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "Beta",
-      "0.57"
+      "0.54"
     ],
     [
       "股息",
@@ -43,6 +43,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "股价创一年新高，富国银行把目标价从 28 美元上调到 33 美元",
+      "url": "https://www.defenseworld.net/2026/12/19/sentinelone-nyses-reaches-new-1-year-high-following-analyst-upgrade.html"
+    },
     {
       "date": "2026-12-03",
       "title": "第三季度营收和利润好于预期，上调全年指引",

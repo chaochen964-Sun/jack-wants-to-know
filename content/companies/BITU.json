@@ -1,6 +1,6 @@
 {
   "symbol": "BITU",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍，主要通过挂钩比特币现货 ETF 的掉期合约和 CME 比特币期货实现。比特币涨 1%，它大约涨 2%，跌也加倍。因为每天重新平衡，长期持有会偏离两倍并有损耗，只适合短线交易。",
   "facts": [
     [

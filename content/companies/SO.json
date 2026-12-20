@@ -1,6 +1,6 @@
 {
   "symbol": "SO",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "南方电力（Southern Company）是美国东南部最大的受监管电力公司之一，总部在亚特兰大。它通过佐治亚电力、阿拉巴马电力、密西西比电力等子公司向家庭和企业供电，收入大部分来自受州监管的电费，另有天然气分销（Southern Company Gas）和批发发电业务。佐治亚州是数据中心建设热点，用电需求增长是公司扩大发电投资的主要理由。",
   "facts": [
     [
@@ -43,6 +43,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "旗下参股的 Southern Natural Gas「南部系统扩建 4 期」管道（约 35 亿美元）获美国联邦能源监管委员会批准开工",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/southern-company-stock-ferc-clears-south-system-expansion-4/70671563"
+    },
     {
       "date": "2026-11-20",
       "title": "旗下阿拉巴马电力宣布 2027 年下调电价",

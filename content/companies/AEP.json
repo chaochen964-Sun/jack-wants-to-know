@@ -1,11 +1,11 @@
 {
   "symbol": "AEP",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "美国电力（AEP）是美国大型电力公用事业控股公司，总部在俄亥俄州哥伦布，在美国多个州发电、输电和配电。收入主要来自受监管的发电、输电和配电电费，分为垂直一体化公用事业、输配电、输电控股和发电营销四块。数据中心和大工业客户带来的负荷增长，让它把 2027–2031 年资本开支计划提高到 1000 亿美元。",
   "facts": [
     [
       "市值",
-      "约 702 亿美元（10月27日）"
+      "约 666 亿美元（12月15日）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "Beta",
-      "0.47"
+      "0.46"
     ],
     [
       "季度股息",
@@ -34,6 +34,10 @@
     [
       "2027 年营运每股收益指引",
       "6.75–7.05 美元（10月28日）"
+    ],
+    [
+      "市盈率",
+      "约 19.8 倍（滚动，12月15日）"
     ]
   ],
   "earnings": {
@@ -43,6 +47,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-15",
+      "title": "摩根士丹利把目标价从 139 美元微降到 137 美元，维持增持",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-american-electric-power-nasdaq-aep-stock-gets-price-target-cut-from-morgan-stanley-2026-12-15/"
+    },
     {
       "date": "2026-12-08",
       "title": "财务高管调整：DeMontigny 出任首席会计官，Dixon 改任财务高级副总裁",
@@ -72,6 +81,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/aep/"
+    ],
+    [
+      "MarketBeat（12月15日数据）",
+      "https://www.marketbeat.com/instant-alerts/analyst-american-electric-power-nasdaq-aep-stock-gets-price-target-cut-from-morgan-stanley-2026-12-15/"
     ]
   ]
 }
