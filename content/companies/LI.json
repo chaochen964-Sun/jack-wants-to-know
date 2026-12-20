@@ -1,11 +1,11 @@
 {
   "symbol": "LI",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "理想汽车（Li Auto）是中国新能源汽车公司，设计、生产和销售高端智能电动车，主打家庭用户的大型 SUV 和 MPV，产品包括增程式 L 系列、纯电 MEGA 和 i 系列。收入主要来自整车销售，市场集中在中国，在纳斯达克和港交所上市。",
   "facts": [
     [
       "市值",
-      "约 117 亿美元（11月26日）"
+      "约 121 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "Beta",
-      "0.40"
+      "0.36"
     ],
     [
       "股息",
@@ -63,6 +63,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/li/"
+    ],
+    [
+      "MarketBeat 理想汽车概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NASDAQ/LI/"
     ]
   ]
 }
