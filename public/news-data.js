@@ -2,6 +2,737 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "senate-chip-export-bill-2026-12-21",
+    "time": "2026-12-21T04:15:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "AMD",
+      "ASML",
+      "TSM"
+    ],
+    "title": "美国参院周日一致通过 S.6088 芯片出口管制合集：先进 AI 芯片禁售对手国、海外芯片要做位置核查，众院周一表决",
+    "summary": "参议院以一致同意方式通过由汤姆·科顿提出的 S.6088，把《AI 监督法》《芯片安全法》《MATCH 法》等打包，并提高出口违规罚款。法案禁止向中国、伊朗等对手国出口最强 AI 芯片，要求在海外销售的先进 AI 芯片做位置核查，并禁止向对手国企业卖芯片制造设备。众议院周一返回，预计走需三分之二多数的快速程序，通过后送交特朗普签署。这些条款此前塞进国防法案，众院本月三次否决，单独过关意味着英伟达、AMD、ASML 等对华业务的不确定性又升了一级。",
+    "sources": [
+      [
+        "The Next Web",
+        "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+      ]
+    ],
+    "body": [
+      [
+        "法案里有什么",
+        "S.6088 由参议员汤姆·科顿提出，周日凌晨以一致同意通过，打包了《AI 监督法》（禁止向中国、伊朗、古巴、朝鲜出口最强 AI 芯片，国会对对华芯片销售有更大发言权）、《芯片安全法》（海外销售的先进 AI 芯片要做位置核查）和《MATCH 法》（禁止向对手国企业出售芯片制造设备，盟友不跟进就对其企业适用美国规则）。据 Politico，还包括打击窃取美国 AI 模型的 BLADE 法；参议员麦考密克说也包含他的《远程访问安全法》。",
+        [
+          [
+            "The Next Web",
+            "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+          ]
+        ]
+      ],
+      [
+        "接下来",
+        "众议院 12 月 21 日（美东周一）回来，预计用需要三分之二多数的快速程序表决；通过后送交特朗普。荷兰方面反对 MATCH 法，担心影响 ASML 的对华销售。最近的听证会集中在英伟达受限芯片如何流入中国。",
+        [
+          [
+            "The Next Web",
+            "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "anthropic-joins-nasdaq100-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "CRWV",
+      "QQQ",
+      "TQQQ"
+    ],
+    "title": "Anthropic 今天（美东周一开盘前）正式进入纳斯达克 100，摩根大通估权重约 2.4%、指数基金需买入约 187 亿美元；CoreWeave 被剔除",
+    "summary": "纳斯达克 100 年度调整周一开盘前生效：新加入 Anthropic、通用汽车、希尔顿、金佰利和 Medline；剔除 Alnylam、CoreWeave、德康、微芯科技和 Old Dominion。Anthropic 通过上市后快速纳入通道进入，摩根大通估算它的权重约 2.4%，跟踪基金需要买入约 187 亿美元（也有约 190 亿美元的说法），纳斯达克官方尚未公布权重。Anthropic 周五涨 12.8% 到 155.07 美元创新高、一周涨约 27.5%，被剔除的 CoreWeave 则会被被动资金卖出。",
+    "sources": [
+      [
+        "IndMoney",
+        "https://www.indmoney.com/blog/us-stocks/nasdaq-100-rebalancing-anthropic-added-coreweave-removed"
+      ],
+      [
+        "Altcoin Buzz",
+        "https://www.altcoinbuzz.io/anthropic-nasdaq-100-index-fund-buying"
+      ],
+      [
+        "TradingKey",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+      ]
+    ],
+    "body": [
+      [
+        "进出名单",
+        "新加入：Anthropic（ANT）、通用汽车（GM）、希尔顿（HLT）、金佰利（KMB）、Medline（MDLN）。剔除：Alnylam（ALNY）、CoreWeave（CRWV）、德康（DXCM）、微芯科技（MCHP）、Old Dominion（ODFL）。同一天标普 500 季度调整也生效，加入 Cheniere（LNG）和 Roivant（ROIV）。",
+        [
+          [
+            "IndMoney",
+            "https://www.indmoney.com/blog/us-stocks/nasdaq-100-rebalancing-anthropic-added-coreweave-removed"
+          ],
+          [
+            "TradingKey",
+            "https://www.tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+          ]
+        ]
+      ],
+      [
+        "要买多少",
+        "摩根大通估 Anthropic 权重约 2.4%、被动资金需买约 187 亿美元；这是券商估算，因为只有上市的 A 类股计入，纳斯达克没有公布正式权重。通常调仓资金集中在上周五收盘竞价完成，周一要看后续追踪资金和期权的反应。",
+        [
+          [
+            "Altcoin Buzz",
+            "https://www.altcoinbuzz.io/anthropic-nasdaq-100-index-fund-buying"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "anthropic-blocks-pretraining-research-2026-12-21",
+    "time": "2026-12-21T02:01:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "NVDA"
+    ],
+    "title": "Anthropic 宣布下一代 Claude Opus 将拒绝协助「预训练研究」，英伟达公开批评、马斯克附和",
+    "summary": "Anthropic 联合创始人、负责任扩展官 Sam McCandlish 发文说，下一代 Opus 默认对所有用户拒绝预训练数据、分词器、模型架构、优化器和扩展规律方面的帮助，被拦的请求在 Anthropic 应用里会退回旧模型。公司担心「算力倍增器」类算法通过论文和跳槽扩散，让别人用更少芯片做出同等模型；大部分强化学习和内核工作仍可用，内部研究模型不受限。Hugging Face 的 Clem Delangue 等批评这是反竞争，英伟达也公开批评，马斯克表示赞同；新 Opus 发布日期未定。",
+    "sources": [
+      [
+        "The Next Web",
+        "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+      ],
+      [
+        "The Next Web（英伟达批评）",
+        "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence"
+      ]
+    ]
+  },
+  {
+    "id": "openai-bsd-rank-proof-2026-12-21",
+    "time": "2026-12-20T14:35:00+10:00",
+    "sector": "ai",
+    "tickers": [],
+    "title": "OpenAI 公布 896 页手稿，称内部模型证明了 BSD 猜想中的「秩」部分（千禧年难题之一），尚无数学家独立确认",
+    "summary": "OpenAI 在其公开 GitHub 数学仓库放出 896 页手稿，声称证明了有理数域上椭圆曲线的秩等式，这是 Birch–Swinnerton-Dyer 猜想的一部分而非全部，另附三份配套手稿和约 23,600 个 Lean 证明文件。材料由一个未具名的内部模型生成，README 称这是「原始研究数据」、验证程度不一，提交者也写明没有在本地运行 Lean 检查。克雷数学研究所未表态，也没有独立数学家公开确认。消息一度引发比特币椭圆曲线加密的担忧，但多家媒体指出它和比特币用的有限域曲线与离散对数安全无直接关系。",
+    "sources": [
+      [
+        "Crypto Briefing",
+        "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/"
+      ],
+      [
+        "crypto.news",
+        "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+      ]
+    ]
+  },
+  {
+    "id": "openai-lenders-shorter-loans-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "ai",
+    "tickers": [
+      "AVGO",
+      "ORCL"
+    ],
+    "title": "英国《金融时报》：放贷方要求 OpenAI 贷款从 5 年缩到 3 年；OpenAI 2026–27 年预计合计烧钱约 850 亿美元",
+    "summary": "据《金融时报》，正在谈判的放贷方希望 OpenAI 的贷款三年到期而不是通常的五年，私募贷方还要求在租约到期前全额还清。OpenAI 没有主要评级机构的评级，发不了公司债，只能用更贵的贷款；The Information 报道它 2026 年约烧 450 亿美元、2027 年约 400 亿美元。博通据报为 OpenAI 自研芯片「Jalapeño」提供了数百亿美元融资中的大部分，OpenAI 也在为 2027 年春季可能的 IPO 洽谈更大授信。这关系到博通、甲骨文等 OpenAI 供应商的回款风险。",
+    "sources": [
+      [
+        "The Decoder",
+        "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+      ]
+    ]
+  },
+  {
+    "id": "openai-etched-kernel-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "OpenAI 展示模型自己写推理代码：28 小时为 Etched 的 Sohu 芯片写出内核，达到理论上限的 97%",
+    "summary": "OpenAI 说其模型凭训练数据里没有的硬件文档，在 28 小时内为 Kimi K3 模型在 Etched Sohu 芯片上写出一个计算内核，单项操作达到估算性能上限的 97%。另一项测试里，模型用 30 小时把 Kimi K3 每颗芯片的输入处理吞吐提升 14.2%，超过专家与 AI 合作优化的版本；DeepSeek-V3.1 的输出速度提升 27% 到 116%。如果 AI 能快速为新芯片写好软件，英伟达 CUDA 生态的护城河可能被削弱，这也是 Anthropic 担心的「AI 自我优化」。",
+    "sources": [
+      [
+        "The Decoder",
+        "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+      ]
+    ]
+  },
+  {
+    "id": "analyst-moves-anthropic-msft-aapl-2026-12-21",
+    "time": "2026-12-20T19:30:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "MSFT",
+      "AAPL",
+      "ASML"
+    ],
+    "title": "本周分析师动作：大摩首次覆盖 Anthropic 列首选、目标价 175 美元；摩根大通把微软列入重点名单、目标 625 美元；花旗把苹果目标提到 400 美元",
+    "summary": "摩根士丹利首次覆盖 Anthropic，给增持和 175 美元目标价并列为首选，理由是算力规模扩大、研究上的「算力倍增器」和面向企业的策略。摩根大通把微软加入分析师重点名单，给 2027 年 12 月目标价 625 美元，认为远期市盈率从 27 倍降到 21 倍、对 Azure 和前沿实验室放缓的担忧过头。花旗把苹果目标价提到 400 美元（约 2028 年每股收益的 35 倍）。半导体设备方面，瑞银把 ASM International 降到中性、更偏好 ASML。",
+    "sources": [
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html"
+      ]
+    ]
+  },
+  {
+    "id": "nvidia-sheba-research-centre-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "路透：英伟达将协助以色列 Sheba 医疗中心在南部城市斯德罗特建 AI 医疗研究中心，规模约 2,100 万美元",
+    "summary": "路透周日报道，英伟达将与以色列最大医院 Sheba 医疗中心合作，在斯德罗特建设 AI 医疗研究中心，以色列媒体报道项目规模约 2,100 万美元。英伟达在以色列有大量研发团队，这是它把 AI 平台推向医疗场景的又一步。金额对英伟达很小，主要看点是医疗 AI 生态布局。",
+    "sources": [
+      [
+        "Reuters（Yahoo 转载）",
+        "https://www.yahoo.com/news/science/articles/nvidia-help-develop-research-centre-183350229.html"
+      ],
+      [
+        "VIN News",
+        "https://vinnews.com/2026/12/20/nvidia-and-sheba-medical-center-to-establish-21-million-health-ai-lab-in-sderot/"
+      ]
+    ]
+  },
+  {
+    "id": "meta-muse-chats-ads-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "ai",
+    "tickers": [
+      "META"
+    ],
+    "title": "Meta 将用户和 Muse AI 的聊天内容用于 Instagram、Facebook 个性化广告，新用户默认开启、可手动关闭",
+    "summary": "据 The Decoder，Meta 会把用户与其 Muse AI 助手的对话用于 Instagram 和 Facebook 的个性化广告投放，新用户默认开启数据共享，但可以关闭。这让 Meta 的 AI 助手直接变成广告数据来源，有助于提高广告变现效率。同时也可能招来隐私监管的关注，尤其在欧洲。",
+    "sources": [
+      [
+        "The Decoder",
+        "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+      ]
+    ]
+  },
+  {
+    "id": "iran-irgc-tankers-sts-2026-12-21",
+    "time": "2026-12-20T18:02:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "伊朗革命卫队：周六以来霍尔木兹海峡已有 4 艘做船对船过驳的油轮爆炸起火，并威胁扩大打击范围",
+    "summary": "伊朗革命卫队海军说，周六深夜又有两艘在海峡东部做船对船原油过驳的油轮爆炸起火，自周六凌晨以来共 4 艘，但没说明船名和原因。革命卫队称从海峡西端到东端都在其监视下，回应「不限于违规发生地」，「任何旗帜都不是违法的护身符，军舰护航也不是擅自通行的许可证」。美国封锁已让伊朗海运原油出口降到零（此前约每天 200 万桶）。周一油价和航运、油气股要看亚洲开盘反应。",
+    "sources": [
+      [
+        "The Star",
+        "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/the-middle-east-conflict---two-more-oil-tankers-hit-by-explosions-in-the-strait-of-hormuz-says-irgc"
+      ],
+      [
+        "The National",
+        "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+      ]
+    ],
+    "body": [
+      [
+        "发生了什么",
+        "革命卫队海军说，周六深夜海峡东部又有两艘油轮在船对船过驳原油时爆炸起火，指它们违反海事规定；连同周六凌晨的两艘，共 4 艘。声明未说明伤亡和起因。",
+        [
+          [
+            "The Star",
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/the-middle-east-conflict---two-more-oil-tankers-hit-by-explosions-in-the-strait-of-hormuz-says-irgc"
+          ]
+        ]
+      ],
+      [
+        "为什么盯着过驳",
+        "船对船过驳常被用来绕开封锁和制裁。革命卫队说会对参与过驳的船只「更敏感、更严肃地情报监控」。据特朗普的说法，美国封锁已让伊朗海运原油出口从约每天 200 万桶降到零，而石油收入历来约占伊朗财政的三分之一。",
+        [
+          [
+            "The National",
+            "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "asia-week-ahead-lpr-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "world",
+    "tickers": [
+      "TSM",
+      "SKHY"
+    ],
+    "title": "亚洲本周：中国今天公布 LPR（预期 1 年 3%、5 年 3.5% 不变），日本央行周三公布会议纪要；外资已连续 11 个交易日净卖韩股",
+    "summary": "本周亚洲是假期缩短、数据少的一周。周一中国公布 1 年和 5 年期贷款市场报价利率，预期维持 3% 和 3.5%；周二澳洲公布央行会议纪要、台湾公布外销订单，周三日本央行公布会议纪要、泰国议息，周五日本公布失业率和东京 CPI，多数市场圣诞节休市。日本央行上周以 7 比 2 加息到 1.5%，是今年第三次；外资已连续 11 个交易日净卖出韩国股票。美中贸易休战不到一个月到期，双方说会努力延长。",
+    "sources": [
+      [
+        "Asian Market Sense",
+        "https://asianmarketsense.substack.com/p/asia-market-sense-data-impacting-112"
+      ]
+    ]
+  },
+  {
+    "id": "fed-january-hike-odds-pce-2026-12-21",
+    "time": "2026-12-20T23:12:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "QQQ"
+    ],
+    "title": "芝商所 FedWatch 显示 1 月加息 25 个基点概率约 84%；周三 11 月核心 PCE 预期同比 3.3%、三季度 GDP 终值预期 4.3%",
+    "summary": "美联储 12 月 9 日加息后，期货市场押注 1 月再加息的概率约 84%。周三美东 8:30 同时公布 11 月 PCE 和三季度 GDP 第三次估计：核心 PCE 预期环比 0.2%、同比 3.3%，整体 PCE 同比预期 3.8%，GDP 预期年化 4.3%（初值 3.4%）。同日还有新屋销售（预期 65.5 万套，前值 70.1 万），周四公布初请失业金（预期 19 万）。周四股市下午 1 点提前收盘，周五圣诞休市，假期成交清淡时数据的冲击可能被放大。",
+    "sources": [
+      [
+        "MarketIntel Labs",
+        "https://marketintellabs.com/research/week-ahead-pce-holiday-2026-12-21"
+      ],
+      [
+        "Asian Market Sense",
+        "https://asianmarketsense.substack.com/p/asia-market-sense-data-impacting-112"
+      ]
+    ]
+  },
+  {
+    "id": "pjm-dc-blackout-warning-2026-12-21",
+    "time": "2026-12-21T05:25:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "AEP",
+      "EQIX"
+    ],
+    "title": "美国最大电网 PJM 警告：2027 年夏天华盛顿一带可能轮流停电，届时会先让数据中心改用备用发电",
+    "summary": "PJM 说，常规应急手段可能扛不住 2027 年夏季最热的几天，受影响的是马里兰、北弗吉尼亚和华盛顿特区。按其说明，在居民停电之前，会先在联邦或州政府授权下要求数据中心切换到备用发电；此前还会先买应急电力、取消外送售电、请大用户自愿减负荷。PJM 拥有能源部给的临时权力可让数据中心离网，但从未用过；BGE、Pepco 和 Dominion 的用户可能面临轮流停电。北弗吉尼亚是全球最大数据中心集群，这让数据中心备用电源、燃机和储能需求更受关注。",
+    "sources": [
+      [
+        "Unusual Whales",
+        "https://unusualwhales.com/news/pjm-data-center-power-cuts-dc-rolling-blackouts-summer-2026-12-20"
+      ]
+    ],
+    "body": [
+      [
+        "PJM 的应对顺序",
+        "PJM 系统运营执行董事 Dave Souder 说，会先买应急电力、取消对区外的售电、请大用户自愿减少用电；不够时，在联邦或州授权下要求数据中心转用备用发电，最后才是对居民的受控停电。PJM 手里有能源部给的临时权力，可在紧急情况下让数据中心离网，但从未动用过。",
+        [
+          [
+            "Unusual Whales",
+            "https://unusualwhales.com/news/pjm-data-center-power-cuts-dc-rolling-blackouts-summer-2026-12-20"
+          ]
+        ]
+      ],
+      [
+        "州政府也在施压",
+        "上周五，13 位州长和 14 个州公用事业委员会联合向联邦能源监管委员会（FERC）投诉 PJM 的治理，要求在提名 PJM 领导层的委员会中拿一半票、能直接向 FERC 提方案、并参与挑选 10 人董事会。宾州称这是 PJM 百年历史上首次此类挑战。",
+        [
+          [
+            "Foreign Policy Journal",
+            "https://www.foreignpolicyjournal.com/2026/12/19/ai-data-center-power-surge-pushes-13-governors-to-challenge-pjm-grid-authority-at-ferc/"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "governors-ferc-pjm-complaint-2026-12-21",
+    "time": "2026-12-19",
+    "sector": "power",
+    "tickers": [
+      "AEP",
+      "VST",
+      "CEG"
+    ],
+    "title": "13 位州长和 14 个州监管机构向 FERC 投诉 PJM 治理，要求州政府在电网领导层提名中占一半票",
+    "summary": "一个两党组成的 13 州州长联盟和 14 个州公用事业委员会正式向联邦能源监管委员会投诉 PJM，指行业成员为保护市场投资而否决或拖延电网改革。诉求包括：州在 PJM 领导层提名委员会拿一半票、可直接向 FERC 提交方案、正式参与挑选 10 人董事会。FERC 此前把容量价格上限延长到 2030 年，预计为用户省约 450 亿美元。PJM 覆盖 13 个州加华盛顿特区，治理一旦变化，会影响 Vistra、Constellation 等发电商在容量市场的收入。",
+    "sources": [
+      [
+        "Foreign Policy Journal",
+        "https://www.foreignpolicyjournal.com/2026/12/19/ai-data-center-power-surge-pushes-13-governors-to-challenge-pjm-grid-authority-at-ferc/"
+      ]
+    ]
+  },
+  {
+    "id": "amazon-thane-datacentre-water-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "power",
+    "tickers": [
+      "AMZN"
+    ],
+    "title": "亚马逊在印度孟买附近塔那的 422 兆瓦数据中心遭当地居民反对，焦点是用水",
+    "summary": "据 The Next Web，亚马逊在印度马哈拉施特拉邦塔那规划的 422 兆瓦数据中心遭到当地居民就用水问题的反对。数据中心冷却耗水大，印度多地夏季缺水，这类项目越来越多地遇到社区阻力。这说明 AI 数据中心的瓶颈不只是电力，用水和选址审批也在变成约束，液冷和节水冷却方案因此更受重视。",
+    "sources": [
+      [
+        "The Next Web",
+        "https://thenextweb.com/news/india-data-centres-water-backlash-amazon-thane"
+      ]
+    ]
+  },
+  {
+    "id": "bitcoin-sunday-extreme-fear-2026-12-21",
+    "time": "2026-12-20T21:03:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "ETH",
+      "BITX",
+      "BITU",
+      "BITI"
+    ],
+    "title": "比特币周日回落约 1.6% 到 4.62 万–4.65 万美元，恐惧贪婪指数跌到 8–13 的「极度恐惧」；以太坊约 1,550 美元",
+    "summary": "周日美东早上比特币约 46,522 美元，24 小时跌 1.6%、一周跌 2.2%；以太坊约 1,556 美元，一周仍涨 5.9%。加密总市值约 1.72 万亿美元，比特币占比约 54.3%，恐惧贪婪指数在 8 到 13 之间（不同口径），属「极度恐惧」。周末成交清淡，加上 OpenAI 发布椭圆曲线相关数学论文引发的安全担忧（专家称与比特币加密无直接关系）；截至 12 月 18 日这一周，美国现货比特币 ETF 净流出约 9 亿美元，周五小幅净流入 1,260 万美元。",
+    "sources": [
+      [
+        "The Company Chronicle",
+        "https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"
+      ],
+      [
+        "crypto.news",
+        "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+      ],
+      [
+        "The Sunday Crypto Desk",
+        "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"
+      ]
+    ],
+    "body": [
+      [
+        "价格",
+        "据 Coinbase 周日美东 8:10 左右报价：比特币 46,522 美元（24 小时 −1.6%，7 天 −2.2%），以太坊 1,556 美元（−0.4%，+5.9%），Solana 60.11 美元，XRP 0.786 美元。crypto.news 稍后报比特币约 46,236 美元、以太坊约 1,545 美元，总市值约 1.72 万亿美元。",
+        [
+          [
+            "The Company Chronicle",
+            "https://thecompanychronicle.com/story/crypto-prices-today-december-20-2026"
+          ],
+          [
+            "crypto.news",
+            "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+          ]
+        ]
+      ],
+      [
+        "资金和情绪",
+        "截至 12 月 18 日一周，美国现货比特币 ETF 净流出约 9.02 亿美元，此前连续六天流出后周五小幅净流入 1,260 万美元；以太坊 ETF 一周净流入约 4,800 万美元。恐惧贪婪指数周日在 8–13（极度恐惧）。",
+        [
+          [
+            "The Sunday Crypto Desk",
+            "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"
+          ],
+          [
+            "crypto.news",
+            "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上只整理公开报道，不构成投资建议。",
+        []
+      ]
+    ]
+  },
+  {
+    "id": "saylor-hints-christmas-buy-2026-12-21",
+    "time": "2026-12-21T08:30:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "MSTR"
+    ],
+    "title": "塞勒暗示 Strategy 圣诞节前后再买比特币；公司持有 853,500 枚、均价 75,392 美元，按现价浮亏约 247 亿美元",
+    "summary": "Strategy 董事长塞勒周日在 SaylorTracker 图上暗示圣诞节会有新的「橙点」，也就是新一笔比特币购买，但没有给出数量。按图表，Strategy 持有 853,500 枚比特币、平均成本 75,392 美元，按约 46,491 美元计市值 396.8 亿美元，粗算浮亏约 247 亿美元。MSTR 周五收 59.15 美元，盘后涨 3.1% 到 61 美元；通常周一早上会公告上周购买情况。",
+    "sources": [
+      [
+        "The Coin Republic",
+        "https://www.thecoinrepublic.com/2026/12/20/strategy-stock-in-focus-as-saylor-hints-at-christmas-btc-buy/"
+      ]
+    ]
+  },
+  {
+    "id": "palo-alto-clutch-security-2026-12-21",
+    "time": "2026-12-21T03:07:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "PANW",
+      "CRWD",
+      "OKTA"
+    ],
+    "title": "Palo Alto Networks 收购 AI 代理身份安全公司 Clutch Security，报道价约 5 亿美元现金加里程碑付款",
+    "summary": "Palo Alto 同意收购 Clutch Security，未披露价格；TechCrunch 引述消息称是 5 亿美元现金加按里程碑支付，Clutch 年经常性收入接近 1,000 万美元，约合 50 倍收入。Clutch 能找出企业里运行的 AI 代理，并追踪它们用的 API 密钥、令牌、服务账号和借用的人类权限。Palo Alto 会把它并入 Prisma AIRS 平台并和身份平台 Idira 打通，预计 2027 财年第三季度完成；「AI 代理身份」正成为 CrowdStrike、Okta 等网安公司竞争的新战场。",
+    "sources": [
+      [
+        "The Next Web",
+        "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities"
+      ]
+    ]
+  },
+  {
+    "id": "nadella-ai-favors-attackers-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "crypto",
+    "tickers": [
+      "MSFT",
+      "CRWD",
+      "PANW"
+    ],
+    "title": "微软 CEO 纳德拉：AI 目前更有利于网络攻击方，呼吁 AI 实验室先给防守方提前使用新模型",
+    "summary": "据 The Decoder，纳德拉警告 AI 在网络安全上目前偏向攻击者，呼吁 AI 实验室优先让防守方提前拿到新模型。同期有报道称一款名为 Artex 的中国 AI 黑客工具与 81 起美国政府服务器入侵有关。微软上周已把后量子加密迁移期限提前到 2027 年底，AI 安全担忧正在推动企业加大网安投入。",
+    "sources": [
+      [
+        "The Decoder",
+        "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+      ],
+      [
+        "Trak.in（Artex）",
+        "https://trak.in/stories/chinese-ai-hacking-tool-artex-us-government-server-breaches/"
+      ]
+    ]
+  },
+  {
+    "id": "cfpb-johnson-confirmed-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "finance",
+    "tickers": [
+      "COF",
+      "JPM",
+      "BAC",
+      "WFC"
+    ],
+    "title": "参院 50 比 47 确认 Capital One 高管布赖恩·约翰逊出任消费者金融保护局局长，60 天内决定是否裁掉三分之二人员",
+    "summary": "参议院以 50 比 47 打包确认了一批特朗普提名人，其中 Capital One 高管、前 CFPB 副局长布赖恩·约翰逊出任局长；他长期批评 CFPB，但被认为没有前代理局长沃特那么激进。政府计划裁掉 CFPB 三分之二职位、执法和监管人员比拜登时期减少八成以上，法官给了约翰逊上任后 60 天决定是否推进；该局现约 1,000 人，比特朗普上任前少约四成。监管松绑对发卡行、消费贷款和银行业整体偏利好。",
+    "sources": [
+      [
+        "Reuters（KFGO 转载）",
+        "https://kfgo.com/2026/12/20/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees/"
+      ]
+    ]
+  },
+  {
+    "id": "sec-cftc-commissioners-confirmed-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "finance",
+    "tickers": [
+      "CME",
+      "COIN",
+      "HOOD"
+    ],
+    "title": "同一批确认：SEC 新增两位委员（共和党 Steven Levine、民主党 Kristin Johnson），CFTC 新增两位委员",
+    "summary": "参院同一批 50 比 47 的表决还确认了 SEC 委员 Steven Levine（共和党）和 Kristin Johnson（民主党），以及 CFTC 委员 Nathan Anonick（共和党）和 Matthew Rowland（民主党）。SEC 和 CFTC 补齐委员，对加密监管、预测市场和期货交易所规则走向都有影响。另一边，加密市场结构法案 CLARITY Act 会随本届国会在 1 月 3 日失效，明年需重新提出。",
+    "sources": [
+      [
+        "Reuters（KFGO 转载）",
+        "https://kfgo.com/2026/12/20/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees/"
+      ],
+      [
+        "The Sunday Crypto Desk",
+        "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"
+      ]
+    ]
+  },
+  {
+    "id": "cantor-initiates-bullish-2026-12-21",
+    "time": "2026-12-19",
+    "sector": "finance",
+    "tickers": [
+      "BLSH",
+      "COIN"
+    ],
+    "title": "Cantor 首次覆盖加密交易所 Bullish 给强力买入；Bullish 收购 Equiniti 的 42 亿美元交易预计 1 月 6 日完成",
+    "summary": "Cantor Fitzgerald 周五首次覆盖 Bullish（BLSH），给强力买入评级；股价周五开盘 24.14 美元，一年区间 17.04–48.93 美元，分析师平均目标价 41.60 美元。Bullish 面向机构的加密交易所，CEO 是前纽交所总裁 Tom Farley，2023 年买下 CoinDesk。它以 42 亿美元收购股权登记机构 Equiniti，预计 2027 年 1 月 6 日完成，两家上周刚拿到 SEC 允许把股票转换成代币的无异议函。",
+    "sources": [
+      [
+        "MarketBeat",
+        "https://www.marketbeat.com/instant-alerts/analyst-cantor-fitzgerald-initiates-coverage-on-bullish-nyse-blsh-2026-12-19/"
+      ],
+      [
+        "The Block",
+        "https://theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203"
+      ]
+    ]
+  },
+  {
+    "id": "wang-xing-sells-li-auto-2026-12-21",
+    "time": "2026-12-19T20:10:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "LI"
+    ],
+    "title": "美团创始人王兴通过家族信托卖出约 2,703 万股理想汽车 A 类股、套现约 1.54 亿美元，持股比例降到 19.87%",
+    "summary": "据文件，王兴通过家族信托控制的 Zijin Global 于 12 月 19 日卖出约 2,703 万股理想汽车 A 类普通股，约 1.54 亿美元，该主体仍持有约 8,277 万股。美团旗下的 Inspired Elite 仍持约 2.58 亿股，这次没动。王兴是理想早期重要投资者，持续减持会给本就承压的理想股价（新车拉动销量的效果在减弱）带来额外抛压。",
+    "sources": [
+      [
+        "GuruFocus",
+        "https://gurufocus.com/news/9265325/li-meituan-founder-wang-xing-sells-154m-in-li-auto-stock"
+      ]
+    ]
+  },
+  {
+    "id": "china-rare-earth-retaliation-risk-2026-12-21",
+    "time": "2026-12-21T04:15:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "BIDU",
+      "NVDA"
+    ],
+    "title": "参院通过芯片管制合集后，分析师此前警告：法案若成法，中国可能收紧稀土出口许可和配额作为回应",
+    "summary": "参院周日通过 S.6088 芯片出口管制合集，众院周一表决。Argus Media 金属编辑凌志轩此前对《南华早报》说，若美国通过含新芯片管制的法案，北京很可能像过去一样收紧稀土出口许可和配额；若管制被拿掉，中国可能在习特会后放松稀土管制。美中吉隆坡安排正在延长，但中方暂停的 6 项出口管制措施只到 1 月 10 日，阿里、百度等依赖 AI 芯片的中概股和英伟达都处在风口。",
+    "sources": [
+      [
+        "The Next Web",
+        "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+      ],
+      [
+        "南华早报",
+        "https://www.scmp.com/economy/china-economy/article/3378024/china-could-restrict-rare-earth-exports-if-us-passes-new-chip-controls-analyst"
+      ]
+    ]
+  },
+  {
+    "id": "ms-space-picks-rklb-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "growth",
+    "tickers": [
+      "RKLB",
+      "SPCX",
+      "ASTS"
+    ],
+    "title": "大摩 2027 商业航天展望：Rocket Lab 增持、目标价 103 美元，另看好 MDA Space 和 HawkEye 360；预计明年 36 次星舰发射专用于星链",
+    "summary": "摩根士丹利在 2027 商业航天展望里点名三只受益股：Rocket Lab（增持，目标 103 美元）、加拿大 MDA Space（增持，目标 65 加元）和 HawkEye 360（增持，目标 26 美元），SpaceX 本身也是增持。报告预计 2027 年有 36 次星舰发射专门用于星链，网络容量可能提升约 175%，发射运力紧张会持续到 2029 年。Rocket Lab 今年股价跌约两成，但刚拿到 Viasat 5.91 亿美元卫星订单。",
+    "sources": [
+      [
+        "GazeWire",
+        "https://gazewire.com/economy/capital-markets/morgan-stanley-flags-three-space-stocks-as-spacex-resets-sector-economics"
+      ],
+      [
+        "24/7 Wall St.",
+        "https://247wallst.com/investing/2026/12/14/cathie-wood-added-to-her-rocket-lab-bet-this-fall-the-stock-has-sunk-20-this-year-but-viasat-just-handed-it-a-591-million-satellite-order/"
+      ]
+    ]
+  },
+  {
+    "id": "td-cowen-duos-buy-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "growth",
+    "tickers": [
+      "DUOT"
+    ],
+    "title": "TD Cowen 首次覆盖小型边缘数据中心公司 Duos Technologies 给买入、目标价 8 美元（较前收高约 177%），股价周五涨约 9.9%",
+    "summary": "TD Cowen 周五首次覆盖 Duos Technologies（DUOT），评级买入、目标价 8 美元。Duos 提供并管理模块化数据中心，旗下 Duos Edge AI 在较小城市建设 AI 和企业计算用的边缘数据中心。股价周五开盘 2.89 美元、盘中涨约 9.9%，属于押注 AI 基础设施下沉到二三线市场的微盘股，波动很大。",
+    "sources": [
+      [
+        "Defense World",
+        "https://www.defenseworld.net/2026/12/20/duos-technologies-group-nasdaqduot-stock-picked-up-by-analysts-at-td-cowen.html"
+      ]
+    ]
+  },
+  {
+    "id": "starship-flight16-scrub-2026-12-21",
+    "time": "2026-12-21T07:54:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "SPCX"
+    ],
+    "title": "星舰第 16 次试飞因地面推进剂系统严重泄漏取消，改到美东周一 16:00（布里斯班周二早 7:00）再试「双回收」",
+    "summary": "SpaceX 周日加注时发现地面推进剂系统严重泄漏，取消了第 16 次试飞，改到美东周一 16:00 再试，窗口 75 分钟。这次要首次同时用发射塔接住助推器和飞船。SpaceX 股价周五收约 154 美元，过去三次发射里有两次发射后连跌两天，招股书把星舰延误列为最大增长风险；结果会在美股收盘后揭晓，反应要到周二。",
+    "sources": [
+      [
+        "investingLive",
+        "https://investinglive.com/stocks/spacex-retries-starship-double-catch-monday-after-ground-leak-result-lands-at-us-close/"
+      ],
+      [
+        "Spaceflight Now",
+        "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+      ]
+    ]
+  },
+  {
+    "id": "index-rebalance-gm-hlt-lng-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "general",
+    "tickers": [
+      "GM",
+      "HLT",
+      "KMB",
+      "LNG"
+    ],
+    "title": "今天起通用汽车、希尔顿、金佰利、Medline 进入纳斯达克 100；Cheniere 和 Roivant 进入标普 500",
+    "summary": "纳斯达克 100 和标普 500 的调整在美东周一开盘前生效。综合类公司里，通用汽车、希尔顿、金佰利和医疗用品商 Medline 进入纳斯达克 100，Old Dominion 货运、德康和 Alnylam 被剔除；液化天然气出口商 Cheniere Energy 和生物科技公司 Roivant 进入标普 500。被纳入通常意味着被动资金买入，剔除的则要被卖出。",
+    "sources": [
+      [
+        "TradingKey",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262355375-week-ahead-nov-pce-nasdaq-100-reconstitution-christmas-early-closes-tradingkey"
+      ],
+      [
+        "IndMoney",
+        "https://www.indmoney.com/blog/us-stocks/nasdaq-100-rebalancing-anthropic-added-coreweave-removed"
+      ]
+    ]
+  },
+  {
+    "id": "tesla-robotaxi-16m-miles-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "general",
+    "tickers": [
+      "TSLA"
+    ],
+    "title": "特斯拉 Robotaxi 里程计数器周日早上到 1,640 万英里，一天增加约 42 万英里",
+    "summary": "特斯拉 Robotaxi 计数器 12 月 20 日早上显示 16,402,129 英里，前一天约 15,982,069 英里，12 月 16 日刚过 1,500 万。这是按车队当前速度估算的数字，不是实际里程表，也不区分是否载客。另一份覆盖 1 月 22 日到 10 月 18 日的安全报告记录 295 万英里，95% 在奥斯汀、达拉斯和休斯敦；特斯拉还在奥兰多拿到 8.8 万平方英尺场地许可。",
+    "sources": [
+      [
+        "Tesla North",
+        "https://teslanorth.com/2026/12/20/tesla-robotaxi-counter-16-million-estimated-miles"
+      ]
+    ]
+  },
+  {
+    "id": "lilly-ricks-new-obesity-drug-yearly-2026-12-21",
+    "time": "2026-12-20",
+    "sector": "general",
+    "tickers": [
+      "LLY"
+    ],
+    "title": "礼来 CEO 里克斯：未来四五年每年都可能推出一款新减肥药；富国银行目标价 1,700 美元，较 12 月 18 日收盘高约 29%",
+    "summary": "礼来 CEO 大卫·里克斯近日表示，公司未来四到五年每年都可能推出一款新的体重管理药物，并指出美国约十个能受益的人里只有一个在用这类药，预计 2035 年全球肥胖人口约 20 亿。富国银行维持增持、把目标价从 1,500 提到 1,700 美元（约 2028 年预期盈利的 29 倍），以 12 月 18 日收盘 1,315 美元计有约 29% 空间。礼来三季度营收增 39% 到 244 亿美元，而诺和诺德同期按固定汇率只增约 4%。",
+    "sources": [
+      [
+        "Motley Fool",
+        "https://www.fool.com/investing/2026/12/20/eli-lilly-s-ceo-david-ricks-just-announced-great-news-for-investors/"
+      ],
+      [
+        "Yahoo Finance",
+        "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-24-wells-fargo-122026076.html"
+      ]
+    ]
+  },
+  {
     "id": "nvidia-board-letter-booker-2026-12-20",
     "time": "2026-12-19T04:40:00+10:00",
     "sector": "ai",
