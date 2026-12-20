@@ -1,11 +1,11 @@
 {
   "symbol": "ABBV",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "艾伯维（AbbVie）是美国大型生物制药公司，2013 年从雅培分拆。主力产品是免疫药 Skyrizi 和 Rinvoq（接替已失去专利的修美乐 Humira），另有血液肿瘤药 Imbruvica、Venclexta，神经科学药（偏头痛、精神类）和医美业务（Botox 保妥适）。收入主要来自美国药品销售。",
   "facts": [
     [
       "市值",
-      "约 5118 亿美元（12月初）"
+      "约 5041 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,18 +25,23 @@
     ],
     [
       "市盈率",
-      "约 50 倍（滚动），预期约 18.4 倍（12月初）"
+      "约 49 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "0.20"
+      "0.21"
     ],
     [
       "股息率",
-      "约 2.5%（年股息 7.28 美元）"
+      "约 2.6%（12月18日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "Rinvoq（乌帕替尼）治疗中重度化脓性汗腺炎三期试验第 16 周达到主要终点",
+      "url": "https://news.abbvie.com/2026-12-14-AbbVies-Upadacitinib-RINVOQ-R-Succeeds-at-Week-16-in-Phase-3-Study-of-Patients-with-Moderate-to-Severe-Hidradenitis-Suppurativa-Where-Limited-Treatment-Options-Exist"
+    },
     {
       "date": "2026-12-04",
       "title": "与 Genmab 更新 epcoritamab 监管时间表，美国申报推迟",
@@ -62,6 +67,17 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/abbv/"
+    ],
+    [
+      "MarketBeat 艾伯维概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NYSE/ABBV/"
     ]
-  ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-02-03",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

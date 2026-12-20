@@ -1,11 +1,11 @@
 {
   "symbol": "BA",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "波音（Boeing）是美国最大的航空航天公司，业务分为民用飞机（737、787、777 等客机）、防务太空与安全（军机、加油机、卫星、导弹防御）和全球服务（维修和零部件）。收入主要来自飞机交付，近年因 737 MAX 质量问题受到 FAA 严格监管，正在恢复产量。",
   "facts": [
     [
       "市值",
-      "约 1325 亿美元（11月27日）"
+      "约 1239 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,14 +25,23 @@
     ],
     [
       "Beta",
-      "1.33"
+      "1.32"
     ],
     [
       "股息",
       "不派息"
+    ],
+    [
+      "市盈率",
+      "约 17 倍（滚动，12月18日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "777X 宽体机发动机修复方案未通过测试，2027 年首批交付或受影响，股价跌 5.4% 至 52 周新低",
+      "url": "https://unusualwhales.com/news/boeing-stock-falls-widebody-engine-fix-fails-validation-2026-12-14"
+    },
     {
       "date": "2026-11-25",
       "title": "厦门航空订购 50 架 737-8，按目录价约 74 亿美元",
@@ -63,6 +72,17 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/ba/"
+    ],
+    [
+      "MarketBeat 波音概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NYSE/BA/"
     ]
-  ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-26",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

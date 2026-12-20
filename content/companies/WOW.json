@@ -1,11 +1,11 @@
 {
   "symbol": "WOW",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "Woolworths 是澳洲最大的超市集团，经营澳洲和新西兰的 Woolworths 超市、Countdown（新西兰），以及面向企业的批发配送（B2B）、Big W 百货等业务（W Living）。收入主要来自澳洲日常食品杂货，和 Coles 形成双寡头。",
   "facts": [
     [
       "市值",
-      "约 509 亿澳元（10月23日）"
+      "约 436 亿澳元（12月18日）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 45 倍（滚动），预期约 28.5 倍（10月23日）"
+      "约 40.2 倍（滚动，12月18日）"
     ],
     [
       "Beta",
@@ -33,7 +33,11 @@
     ],
     [
       "股息率",
-      "约 2.5%（年股息 1.04 澳元）"
+      "约 2.6%（12月18日）"
+    ],
+    [
+      "股价",
+      "35.69 澳元（12月18日收盘，一个月跌约 11%）"
     ]
   ],
   "earnings": {
@@ -49,6 +53,16 @@
   },
   "events": [
     {
+      "date": "2026-12-16",
+      "title": "确认网购服务要到新年后才分阶段恢复，门店部分商品可能缺货",
+      "url": "https://www.fool.com.au/2026/12/17/woolworths-to-remain-offline-until-2027-are-coles-shares-about-to-rally/"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "第二次网络攻击导致 12月8–13日网购等服务中断，公司称损失约 1.8 亿澳元销售额",
+      "url": "https://www.fool.com.au/2026/12/17/christmas-without-woolworths-online-how-big-a-blow-could-this-be-for-earnings/"
+    },
+    {
       "date": "2026-09-28",
       "title": "与 Pine Labs 续签五年技术合作",
       "url": "https://www.businesswire.com/news/home/20260928451839/en/Pine-Labs-Extends-Five-Year-Technology-Partnership-With-Woolworths-Group/"
@@ -63,6 +77,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/quote/asx/WOW/"
+    ],
+    [
+      "Motley Fool 澳洲 Woolworths 页面（12月18日收盘）",
+      "https://www.fool.com.au/tickers/asx-wow/"
     ]
   ]
 }

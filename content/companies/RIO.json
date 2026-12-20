@@ -1,6 +1,6 @@
 {
   "symbol": "RIO",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "力拓（Rio Tinto）是全球第二大矿业公司，在澳交所、伦敦和纽交所（RIO，ADR）上市。主要业务是铁矿石（西澳皮尔巴拉，全球最大出口商之一）、铝和锂、铜（蒙古奥尤陶勒盖、美国 Kennecott 等）。收入主要来自向中国等亚洲市场出口铁矿石，派息率高。",
   "facts": [
     [
@@ -33,7 +33,15 @@
     ],
     [
       "股息率",
-      "约 5.4%"
+      "约 5.4%（12月18日）"
+    ],
+    [
+      "股价",
+      "76.77 美元（美股 ADR，12月18日收盘）"
+    ],
+    [
+      "预期市盈率",
+      "约 9.8 倍（12月18日）"
     ]
   ],
   "events": [
@@ -57,6 +65,17 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/rio/"
+    ],
+    [
+      "MarketBeat 力拓概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NYSE/RIO/"
     ]
-  ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-02-18",
+      "confirmed": false,
+      "text": "2026 年全年业绩（预估日期，以公司公告为准）。"
+    }
+  }
 }

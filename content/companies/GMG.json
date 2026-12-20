@@ -1,6 +1,6 @@
 {
   "symbol": "GMG",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "古德曼集团（Goodman Group）是澳交所最大的工业地产公司，在澳新、亚洲、欧洲和美洲开发、持有和管理物流仓库和产业园，管理规模约 900 亿澳元。近年把大量土地和电力资源转向建设数据中心，在建项目中数据中心占约八成，并已入股数据中心运营商 NEXTDC，被视为澳股 AI 基建概念股。",
   "facts": [
     [
@@ -30,6 +30,22 @@
     [
       "2027 财年目标",
       "每股经营收益增长 9%，分派 30 澳分"
+    ],
+    [
+      "市值",
+      "约 585 亿澳元（12月18日）"
+    ],
+    [
+      "股价",
+      "28.41 澳元（12月18日收盘）"
+    ],
+    [
+      "市盈率",
+      "约 21.1 倍（滚动，12月18日）"
+    ],
+    [
+      "股息率",
+      "约 1.1%（12月18日）"
     ]
   ],
   "events": [
@@ -51,6 +67,10 @@
     [
       "Kalkine：入股 NEXTDC",
       "https://kalkinemedia.com/au/stocks/artificial-intelligence/goodman-group-asxgmg-deepens-its-data-centre-push-with-a-nextdc-stake-as-ai-infrastructure-debate-intensifies"
+    ],
+    [
+      "Motley Fool 澳洲 Goodman 页面（12月18日收盘）",
+      "https://www.fool.com.au/tickers/asx-gmg/"
     ]
   ]
 }

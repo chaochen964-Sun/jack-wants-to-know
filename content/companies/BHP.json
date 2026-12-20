@@ -1,11 +1,11 @@
 {
   "symbol": "BHP",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "必和必拓（BHP）是全球市值最大的矿业公司，总部在墨尔本，在澳交所上市。主要业务是铁矿石（西澳皮尔巴拉）、铜（智利 Escondida、南澳 Olympic Dam 等）和炼焦煤，并在加拿大建设 Jansen 钾肥项目。收入主要来自卖给中国等亚洲钢厂的铁矿石和全球铜需求，利润随大宗商品价格波动，派息较高。",
   "facts": [
     [
       "市值",
-      "约 2924 亿澳元（10月27日）"
+      "约 2916 亿澳元（12月18日）"
     ],
     [
       "员工",
@@ -21,19 +21,23 @@
     ],
     [
       "市盈率",
-      "约 20.6 倍（滚动，10月27日）"
+      "约 20.5 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "0.82"
+      "0.89"
     ],
     [
       "股息率",
-      "约 4.8%"
+      "约 4.8%（12月18日）"
     ],
     [
       "2026 财年",
       "营收 587.6 亿美元（+14.6%），净利润 98.3 亿美元（+9%）"
+    ],
+    [
+      "股价",
+      "57.37 澳元（12月18日收盘）"
     ]
   ],
   "earnings": {
@@ -44,6 +48,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-09",
+      "title": "智利 Spence 铜矿签署 36 个月劳资协议",
+      "url": "https://www.reuters.com/business/world-at-work/bhp-signs-36-month-labor-agreement-chiles-spence-mine-2026-12-09/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "与 Lundin 批准阿根廷铜矿项目，投资额上调到 87 亿美元",
+      "url": "https://www.reuters.com/business/energy/bhp-lundin-greenlight-costlier-87-billion-investment-argentina-copper-project-2026-12-03/"
+    },
     {
       "date": "2026-10-23",
       "title": "公布 2026 年度股东大会表决结果",
