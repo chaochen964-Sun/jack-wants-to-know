@@ -1,6 +1,6 @@
 {
   "symbol": "UBER",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "优步（Uber）是全球最大的网约车和外卖平台之一，业务分三块：出行（网约车、共享单车、公共交通接驳）、配送（Uber Eats 餐饮和生鲜零售配送）和货运。收入来自每笔订单的抽成和费用，以及广告和会员（Uber One）。近年大力布局自动驾驶合作，2026 年对德国外卖公司 Delivery Hero 发起收购。",
   "facts": [
     [
@@ -34,9 +34,23 @@
     [
       "股息",
       "不派息"
+    ],
+    [
+      "股价",
+      "约 60.2 美元（12月18日盘中）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "与 Darden 达成独家长期外卖合作，橄榄园等 9 个餐饮品牌 2027 年起上线 Uber Eats",
+      "url": "https://benzinga.com/markets/large-cap/26/12/64302086/uber-secures-exclusive-darden-delivery-deal-covering-nine-restaurant-brands"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "特斯拉 Cybercab 定价引发无人驾驶竞争担忧，股价跌 3.4%、创 52 周新低",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64172923/uber-stock-hits-52-week-low-amid-tesla-cybercab-pricing-concerns"
+    },
     {
       "date": "2026-12-02",
       "title": "Motional 无人驾驶出租车在拉斯维加斯通过 Uber 开始全无人运营",

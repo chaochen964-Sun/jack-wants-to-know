@@ -1,11 +1,11 @@
 {
   "symbol": "SPGI",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "标普全球（S&P Global）是金融数据和基准指数公司。四大业务：评级（标普信用评级）、市场情报（数据、分析和工作流程软件）、能源（普氏 Platts 大宗商品价格与分析）和标普道琼斯指数（标普 500 等指数授权）。收入来自评级费、数据订阅和指数授权费，客户是银行、资管、企业和政府。",
   "facts": [
     [
       "市值",
-      "约 1274 亿美元（11月20日）"
+      "约 1333 亿美元（12月11日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 26.2 倍（滚动），预期约 22.7 倍（11月20日）"
+      "约 27.4 倍（滚动），预期约 23.8 倍（12月11日）"
     ],
     [
       "Beta",
-      "1.03"
+      "1.02"
     ],
     [
       "股息率",
@@ -43,6 +43,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-08",
+      "title": "标普道琼斯指数与 Kalshi 推出首批基于篮球事件合约的指数",
+      "url": "https://stockanalysis.com/news/pr/363007-sandp-dow-jones-indices-and-kalshi-launch-first-indices-based-on-kalshi-basketball-event-contracts-powered-by-databricks/"
+    },
     {
       "date": "2026-11-17",
       "title": "任命 Kfir Godrich 为董事，2027 年 1 月 1 日生效",

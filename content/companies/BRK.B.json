@@ -1,7 +1,7 @@
 {
   "symbol": "BRK.B",
-  "updated": "2026-12-12",
-  "about": "伯克希尔·哈撒韦（Berkshire Hathaway）是巴菲特打造的综合控股集团，BRK.B 是其 B 类股。核心业务包括保险和再保险（GEICO 等）、北美货运铁路 BNSF、电力和天然气管道公用事业（伯克希尔能源），以及众多制造、零售和服务企业；另持有苹果、美国运通、可口可乐等大量股票。2026 年起由 Greg Abel 接任 CEO。",
+  "updated": "2026-12-20",
+  "about": "伯克希尔·哈撒韦（Berkshire Hathaway）是巴菲特打造的综合控股集团，BRK.B 是其 B 类股。核心业务包括保险和再保险（GEICO 等）、北美货运铁路 BNSF、电力和天然气管道公用事业（伯克希尔能源），以及众多制造、零售和服务企业；另持有苹果、美国运通、可口可乐等大量股票。2026 年起由 Greg Abel 接任 CEO；巴菲特 2026 年 9 月卸任董事长（由霍华德·巴菲特接任），12 月 1 日去世，享年 96 岁。",
   "facts": [
     [
       "市值",
@@ -34,9 +34,18 @@
     [
       "股息",
       "不派息"
+    ],
+    [
+      "董事长",
+      "霍华德·巴菲特（2026 年 9 月起）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-01",
+      "title": "巴菲特去世，享年 96 岁；次日 B 类股盘前小跌约 0.7%",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/"
+    },
     {
       "date": "2026-11-28",
       "title": "旗下公用事业 PacifiCorp 的野火索赔案进入俄勒冈州最高法院审理，涉及数十亿美元",

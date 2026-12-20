@@ -1,11 +1,11 @@
 {
   "symbol": "BKNG",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "Booking Holdings 是全球最大的在线旅游公司，旗下有 Booking.com、Priceline、Agoda、KAYAK 和 OpenTable。主要提供酒店和民宿预订，也做机票、租车、度假套餐和餐厅预订。收入主要来自酒店等住宿预订的佣金和商户模式收入，以及广告，欧洲是最大市场。",
   "facts": [
     [
       "市值",
-      "约 1170 亿美元（11月3日）"
+      "约 1140 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -21,15 +21,19 @@
     ],
     [
       "市盈率",
-      "约 17.2 倍（滚动，11月3日）"
+      "约 16.7 倍（滚动），预期约 13 倍（12月18日）"
     ],
     [
       "Beta",
-      "1.40"
+      "1.14"
     ],
     [
       "股息",
       "季度股息每股 0.42 美元（12月11日除息）"
+    ],
+    [
+      "股价",
+      "153.22 美元（12月18日收盘；2026 年 4 月已 1 拆 25）"
     ]
   ],
   "earnings": {
@@ -43,6 +47,11 @@
       "date": "2026-12-09",
       "title": "宣布季度股息每股 0.42 美元，12月31日发放",
       "url": "https://www.marketbeat.com/instant-alerts/dividend-booking-holdings-inc-nasdaq-bkng-to-issue-quarterly-dividend-of-042-2026-12-09/"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "古根海姆首次覆盖三家在线旅游公司，其中两家给予买入",
+      "url": "https://www.tipranks.com/news/the-fly/guggenheim-starts-trio-of-otas-with-two-buys-thefly-news"
     },
     {
       "date": "2026-12-03",

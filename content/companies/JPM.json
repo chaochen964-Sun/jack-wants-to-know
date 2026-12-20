@@ -1,11 +1,11 @@
 {
   "symbol": "JPM",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "摩根大通（JPMorgan Chase）是美国资产规模最大的银行和金融控股公司，业务遍及全球。分为三大板块：消费者与社区银行（Chase 零售银行、信用卡、房贷车贷）、商业与投资银行（投行、交易、企业贷款、支付）以及资产与财富管理。收入来自利息收入和投行、交易、管理费等非利息收入。",
   "facts": [
     [
       "市值",
-      "约 8577 亿美元（11月27日）"
+      "约 8079 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,15 +25,15 @@
     ],
     [
       "市盈率",
-      "约 13.6 倍（滚动，11月27日）"
+      "约 12.8 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "1.02"
+      "1.03"
     ],
     [
       "股息率",
-      "约 2.0%（年股息 6.60 美元）"
+      "约 2.2%（年股息 6.60 美元，12月18日）"
     ]
   ],
   "earnings": {
@@ -44,6 +44,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "与美国银行、日本国际协力银行一起向格芯纽约芯片厂提供首笔 4.12 亿美元贷款",
+      "url": "https://stockanalysis.com/news/jbic-jpmorgan-bofa-globalfoundries-new-york-fab-loan/"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "公司宣布将召开 2026 年第四季度和全年财报电话会",
+      "url": "https://stockanalysis.com/news/pr/374429-jpmorganchase-to-host-fourth-quarter-and-full-year-2026-earnings-call/"
+    },
     {
       "date": "2026-11-26",
       "title": "多家银行接近就市政债券操纵价格指控达成约 4 亿美元和解（彭博，经 TipRanks）",
@@ -63,11 +73,6 @@
       "date": "2026-11-17",
       "title": "任命内部高管 Bregje de Best 接替 Jeremy Barnum 出任 CFO",
       "url": "https://www.reuters.com/business/finance/jpmorgan-says-insider-bregje-de-best-will-succeed-barnum-cfo-2026-11-17/"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "系统技术故障导致美国多家大银行网银延迟",
-      "url": "https://techxplore.com/news/2026-11-technical-issue-jpmorgan-triggers-online.html"
     }
   ],
   "sources": [

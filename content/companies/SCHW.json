@@ -1,11 +1,11 @@
 {
   "symbol": "SCHW",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "嘉信理财（Charles Schwab）是美国最大的上市券商和财富管理公司之一，提供证券经纪、银行、资管、托管和投资顾问服务。业务分为个人投资者服务和面向独立理财顾问的托管服务两块。收入主要来自客户现金的净利息收入、资管费和交易收入。",
   "facts": [
     [
       "市值",
-      "约 1605 亿美元（11月13日）"
+      "约 1572 亿美元（12月8日）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 15.9 倍（滚动），预期约 12.4 倍（11月13日）"
+      "约 15.5 倍（滚动，12月8日）"
     ],
     [
       "Beta",
-      "0.75"
+      "0.73"
     ],
     [
       "股息率",
@@ -37,6 +37,11 @@
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-08",
+      "title": "股价盘中创 52 周新高",
+      "url": "https://www.marketbeat.com/instant-alerts/price-charles-schwab-nyse-schw-hits-new-12-month-high-still-a-buy-2026-12-08/"
+    },
     {
       "date": "2026-11-13",
       "title": "公布 10 月业务数据",
@@ -57,6 +62,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/schw/"
+    ],
+    [
+      "MarketBeat（12月8日数据）",
+      "https://www.marketbeat.com/instant-alerts/price-charles-schwab-nyse-schw-hits-new-12-month-high-still-a-buy-2026-12-08/"
     ]
   ]
 }

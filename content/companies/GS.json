@@ -1,11 +1,11 @@
 {
   "symbol": "GS",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "高盛（Goldman Sachs）是美国顶级投资银行，为企业、金融机构、政府和高净值个人提供服务。业务分三块：全球银行与市场（并购顾问、承销、股票和固定收益交易）、资产与财富管理，以及平台解决方案（信用卡合作等）。收入主要来自投行手续费、交易收入和管理费。",
   "facts": [
     [
       "市值",
-      "约 2750 亿美元（11月13日）"
+      "约 2348 亿美元（12月18日）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 13.2 倍（滚动，11月13日）"
+      "约 11.7 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "1.27"
+      "1.29"
     ],
     [
       "股息率",
@@ -37,6 +37,16 @@
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "奥本海默把高盛评级从跑输上调到与大盘持平，股价涨 2.7%",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-the-goldman-sachs-group-nyse-gs-stock-lifted-to-market-perform-by-oppenheimer-2026-12-18/"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "股价跌到一年新低",
+      "url": "https://www.marketbeat.com/instant-alerts/price-the-goldman-sachs-group-nyse-gs-hits-new-1-year-low-heres-why-2026-12-15/"
+    },
     {
       "date": "2026-11-11",
       "title": "高盛、花旗等银行承诺出资 2.7 亿美元建联合稳定币（彭博，经 TipRanks）",
@@ -62,6 +72,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/gs/"
+    ],
+    [
+      "MarketBeat（12月18日数据）",
+      "https://www.marketbeat.com/instant-alerts/analyst-the-goldman-sachs-group-nyse-gs-stock-lifted-to-market-perform-by-oppenheimer-2026-12-18/"
     ]
   ]
 }
