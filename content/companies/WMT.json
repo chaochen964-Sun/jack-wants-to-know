@@ -1,11 +1,11 @@
 {
   "symbol": "WMT",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "沃尔玛（Walmart）是全球营收最大的零售商，经营沃尔玛超市、山姆会员店和电商平台，业务分为沃尔玛美国、国际（墨西哥、加拿大、印度 Flipkart 等）和山姆会员店三块。收入以食品杂货为主，近年电商、广告和 Walmart+ 会员增长很快。2026 年 2 月起由 John Furner 接任 CEO。",
   "facts": [
     [
       "市值",
-      "约 1.02 万亿美元（11月20日）"
+      "约 9563 亿美元（12月15日）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 48.9 倍（滚动，11月20日）"
+      "约 46.1 倍（滚动，12月15日）"
     ],
     [
       "Beta",
-      "0.53"
+      "0.51"
     ],
     [
       "股息率",
@@ -43,6 +43,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "被诉私吞约 30 亿美元关税退款、未返还顾客",
+      "url": "https://nypost.com/2026/12/14/business/walmart-sued-for-allegedly-keeping-3b-in-tariff-refunds-from-customers/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "海外时尚零售业务面临约 5.35 亿美元罚款",
+      "url": "https://www.tipranks.com/news/walmart-stock-wmt-flattens-as-overseas-retail-fashion-business-faces-535m-fine"
+    },
     {
       "date": "2026-11-19",
       "title": "上调全年销售预测，但警告高油价威胁低价目标",

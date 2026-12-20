@@ -1,11 +1,11 @@
 {
   "symbol": "HD",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "家得宝（Home Depot）是全球最大的家装建材零售商，在美国、加拿大和墨西哥经营 2000 多家大型门店，销售建材、工具、园艺、家电和装饰用品，并提供安装和工具租赁服务。客户包括自己动手的家庭和专业承包商（Pro），近年通过收购 SRS 等加大专业客户业务。业绩和美国房地产与装修需求关系密切。",
   "facts": [
     [
       "市值",
-      "约 3560 亿美元（12月4日）"
+      "约 3315 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 24.8 倍（滚动，12月4日）"
+      "约 23.1 倍（滚动，12月18日）"
     ],
     [
       "Beta",
@@ -33,13 +33,18 @@
     ],
     [
       "股息率",
-      "约 2.6%（季度股息 2.33 美元）"
+      "约 2.8%（季度股息 2.33 美元，12月18日）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-11-17",
       "text": "2026 财年第三季度：盈利和营收均高于华尔街预期（纽约邮报）。"
+    },
+    "next": {
+      "date": "2027-02-23",
+      "confirmed": false,
+      "text": "2026 财年第四季度财报（预估日期，以公司公告为准）。"
     }
   },
   "events": [
@@ -47,6 +52,11 @@
       "date": "2026-12-04",
       "title": "扩展 AI 材料清单工具，增加面向专业承包商的功能",
       "url": "https://www.pymnts.com/news/retail/2026/home-depot-expands-ai-planning-tool-to-lock-in-pro-loyalty/"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "TD Cowen 上调目标价，把家得宝列为 2027 年首选股之一",
+      "url": "https://www.tipranks.com/news/the-fly/td-ups-home-depot-target-names-a-best-idea-for-2027-thefly-news"
     },
     {
       "date": "2026-11-20",
@@ -68,6 +78,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/hd/"
+    ],
+    [
+      "MarketBeat 家得宝概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NYSE/HD/"
     ]
   ]
 }

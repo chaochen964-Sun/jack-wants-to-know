@@ -1,11 +1,11 @@
 {
   "symbol": "UNH",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "联合健康（UnitedHealth Group）是美国最大的医疗保险和医疗服务公司。UnitedHealthcare 提供商业保险、联邦医保优势计划（Medicare Advantage）和医疗补助；Optum 提供诊所和医疗服务（Optum Health）、医疗数据与技术（Optum Insight）和药品福利管理（Optum Rx）。收入主要来自保费和医疗服务费，受政府医保政策影响大。",
   "facts": [
     [
       "市值",
-      "约 3245 亿美元（12月4日）"
+      "约 3113 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,15 +25,15 @@
     ],
     [
       "市盈率",
-      "约 20.7 倍（滚动），预期约 16 倍（12月4日）"
+      "约 19.8 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "0.56"
+      "0.55"
     ],
     [
       "股息率",
-      "约 2.6%（季度股息 2.32 美元）"
+      "约 2.7%（季度股息 2.32 美元，12月18日）"
     ]
   ],
   "events": [
@@ -67,6 +67,17 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/unh/"
+    ],
+    [
+      "MarketBeat 联合健康概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NYSE/UNH/"
     ]
-  ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-01-20",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

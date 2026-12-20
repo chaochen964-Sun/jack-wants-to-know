@@ -1,11 +1,11 @@
 {
   "symbol": "TTWO",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "Take-Two Interactive 是美国大型游戏公司，旗下有 Rockstar Games、2K 和 Zynga。代表作包括《侠盗猎车手》（GTA）、《荒野大镖客》、NBA 2K、《文明》、《黑手党》和多款手游。收入来自游戏销售、游戏内购和手游广告。2026 年 11 月推出的《GTA VI》首日销售额近 40 亿美元，创娱乐产品纪录。",
   "facts": [
     [
       "市值",
-      "约 431 亿美元（11月27日）"
+      "约 434 亿美元（12月11日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "GAAP 亏损；预期市盈率约 22 倍（11月27日）"
+      "GAAP 亏损；预期市盈率约 21 倍（12月11日）"
     ],
     [
       "Beta",
-      "0.92"
+      "0.82"
     ],
     [
       "股息",
@@ -37,6 +37,11 @@
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-11",
+      "title": "《GTA VI》夺得 TGA 年度游戏大奖，估计销量约 6000 万份，股价涨约 3%",
+      "url": "https://www.reuters.com/business/media-telecom/grand-theft-auto-vi-caps-record-breaking-run-with-top-game-awards-win-2026-12-11/"
+    },
     {
       "date": "2026-11-22",
       "title": "索尼称《GTA VI》上线 4 天玩家在 PS5 上累计游玩近 7.8 万年",

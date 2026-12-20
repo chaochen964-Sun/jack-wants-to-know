@@ -1,15 +1,15 @@
 {
   "symbol": "DJT",
-  "updated": "2026-12-12",
-  "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 Truth.Fi，并把大量资金投入比特币等数字资产（比特币储备策略）。公司广告收入很小，利润主要受比特币等投资损益影响。2026 年宣布与核聚变公司 TAE Technologies 合并。股价波动大，常随政治新闻变动。",
+  "updated": "2026-12-20",
+  "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 Truth.Fi，并把大量资金投入比特币等数字资产。2026 年 12 月 16 日完成与私营核聚变公司 TAE Technologies 的全股票合并，原两家股东各持约一半，股票代码仍是 DJT；董事会正在评估分拆或出售 Truth Social 等方案。公司广告收入很小，利润主要受比特币等投资损益影响，股价波动大，常随政治新闻变动。",
   "facts": [
     [
       "市值",
-      "约 11 亿美元（11月27日）"
+      "约 8.5 亿美元（12月15日，合并完成前）"
     ],
     [
       "CEO",
-      "德温·努内斯（Devin Nunes）"
+      "联席 CEO：Kevin McGurn、Michl Binderbauer（2026 年 12 月 16 日合并完成后）"
     ],
     [
       "员工",
@@ -34,6 +34,10 @@
     [
       "股息",
       "不派息"
+    ],
+    [
+      "股价",
+      "2.87 美元（12月17日收盘，历史低位）"
     ]
   ],
   "earnings": {
@@ -43,6 +47,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-16",
+      "title": "完成与核聚变公司 TAE 的全股票合并，发行约 2.46 亿股，改为联席 CEO，并评估分拆或出售 Truth Social",
+      "url": "https://financefeeds.com/djt-stock-after-the-tae-merger-closed-co-ceos-fusion-and-a-review-of-truth-social/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "股东大会以约 98.8% 赞成票批准与 TAE 合并，股价收在历史新低 3.05 美元",
+      "url": "https://247wallst.com/investing/2026/12/15/trump-media-stock-closes-at-an-all-time-low-as-shareholders-approve-a-fusion-merger/"
+    },
     {
       "date": "2026-11-17",
       "title": "回购 1 亿美元未偿还可转债",

@@ -1,11 +1,11 @@
 {
   "symbol": "NKE",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "耐克（Nike）是全球最大的运动鞋服公司，旗下有 Nike、Jordan 和 Converse 品牌，设计并销售运动鞋、服装和装备。通过批发给零售商和自营门店、官网及 App 直销，北美、欧洲和大中华区是主要市场。近两年销售下滑，正在推进扭转计划。",
   "facts": [
     [
       "市值",
-      "约 489 亿美元（11月20日）"
+      "约 472 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 15.8 倍（滚动），预期约 26.7 倍（11月20日）"
+      "约 16.6 倍（滚动），预期约 26.8 倍（12月18日）"
     ],
     [
       "Beta",
@@ -33,17 +33,26 @@
     ],
     [
       "股息率",
-      "约 5.0%（季度股息 0.41 美元）"
+      "约 5.2%（年股息 1.64 美元，12月18日）"
     ]
   ],
   "earnings": {
-    "next": {
+    "last": {
       "date": "2026-12-17",
-      "confirmed": true,
-      "text": "2027 财年第二季度财报"
+      "text": "2027 财年第二季度：每股收益 0.37 美元，与预期持平；营收 110.2 亿美元，同比下降约 11%，低于预期的 111 亿美元；净利润 5.43 亿美元，毛利率 40.8%。维持全年指引：营收下降高个位数，调整后每股收益 1.15–1.35 美元。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "据彭博，耐克冻结招聘、削减高管差旅，承认市场份额流失",
+      "url": "https://www.reuters.com/business/retail-consumer/nike-plans-freeze-hiring-cut-back-travel-bloomberg-news-reports-2026-12-18/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "第二财季营收下降约 11%、低于预期，维持全年指引",
+      "url": "https://www.tipranks.com/news/the-fly/midday-fly-by-micron-expands-buyback-nike-reports-q2-sales-miss-thefly-news"
+    },
     {
       "date": "2026-11-20",
       "title": "公布 12月17日发布第二财季业绩",

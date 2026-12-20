@@ -1,11 +1,11 @@
 {
   "symbol": "DIS",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "迪士尼（Walt Disney）是全球最大的娱乐公司之一。业务分三块：娱乐（电影、电视网、Disney+ 和 Hulu 流媒体）、体育（ESPN）和体验（主题乐园、度假村、邮轮和消费品）。收入来自乐园门票和消费、流媒体订阅、广告和授权，2026 年由 Josh D'Amaro 接任 CEO。",
   "facts": [
     [
       "市值",
-      "约 2221 亿美元（12月4日）"
+      "约 2205 亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 23.1 倍（滚动），预期约 17.1 倍（12月4日）"
+      "约 22.9 倍（滚动），预期约 16.9 倍（12月18日）"
     ],
     [
       "Beta",
@@ -33,10 +33,20 @@
     ],
     [
       "股息率",
-      "约 1.5%（年股息 2 美元）"
+      "约 1.6%（年股息 2 美元，12月18日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-17",
+      "title": "美国联邦通信委员会主席称，尽管法院已有裁决，对迪士尼多元化政策的调查仍继续",
+      "url": "https://www.reuters.com/business/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-2026-12-17/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "迪士尼新片与华纳兄弟《沙丘》同周末上映正面对决",
+      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html"
+    },
     {
       "date": "2026-12-03",
       "title": "董事会任命沃尔玛前 CEO 董明伦（Doug McMillon）为董事",
@@ -63,5 +73,12 @@
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/dis/"
     ]
-  ]
+  ],
+  "earnings": {
+    "next": {
+      "date": "2027-02-01",
+      "confirmed": false,
+      "text": "2027 财年第一季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

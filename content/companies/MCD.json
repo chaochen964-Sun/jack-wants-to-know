@@ -1,11 +1,11 @@
 {
   "symbol": "MCD",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "麦当劳（McDonald's）是全球最大的快餐连锁，在 100 多个国家有约 4 万多家餐厅，绝大多数由加盟商经营。公司收入主要来自加盟商缴纳的租金和特许权使用费，以及直营店销售，因此是「房东 + 品牌」型的稳定现金流生意，也是长期连续加息的派息股。",
   "facts": [
     [
       "市值",
-      "约 2009 亿美元（12月4日）"
+      "约 1996 亿美元（12月18日）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 22.5 倍（滚动，12月4日）"
+      "约 22.4 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "0.40"
+      "0.39"
     ],
     [
       "股息率",
@@ -62,6 +62,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/mcd/"
+    ],
+    [
+      "MarketBeat（12月18日数据）",
+      "https://www.marketbeat.com/instant-alerts/price-mcdonalds-nyse-mcd-stock-jumps-11-heres-what-happened-2026-12-18/"
     ]
   ]
 }

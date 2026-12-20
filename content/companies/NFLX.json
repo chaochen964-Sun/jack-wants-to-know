@@ -1,11 +1,11 @@
 {
   "symbol": "NFLX",
-  "updated": "2026-12-12",
+  "updated": "2026-12-20",
   "about": "奈飞（Netflix）是全球最大的付费流媒体平台，在 190 多个国家提供电视剧、电影、纪录片、游戏和直播节目。收入主要来自会员订阅费，近年增加了含广告的低价套餐和广告收入，并大量投资自制内容和体育直播。",
   "facts": [
     [
       "市值",
-      "约 2381 亿美元（12月4日）"
+      "约 2527 亿美元（12月18日收盘）"
     ],
     [
       "联席 CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 16.8 倍（滚动，12月4日）"
+      "约 17.8 倍（滚动，12月18日）"
     ],
     [
       "Beta",
@@ -44,6 +44,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "国际足联确认与奈飞的世界杯转播协议",
+      "url": "https://www.euronews.com/2026/12/18/netflix-lands-us-broadcast-rights-for-2030-and-2034-mens-football-world-cups"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "击败亚马逊和 Fox-Univision，拿下 2030 和 2034 年男足世界杯美国转播权（约 38 亿美元）",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+    },
     {
       "date": "2026-12-01",
       "title": "意大利因调侃大卫像的笑话对奈飞罚款",
@@ -64,6 +74,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/nflx/"
+    ],
+    [
+      "MarketBeat 奈飞概览（12月18日收盘）",
+      "https://www.marketbeat.com/stocks/NASDAQ/NFLX/"
     ]
   ]
 }
