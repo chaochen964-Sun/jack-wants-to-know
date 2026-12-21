@@ -127,174 +127,199 @@
         "session": "2026-12-21",
         "sessionLabel": "美东周一收盘，即布里斯班周二早上（澳股是周一澳交所收盘）",
         "threshold": 3.5,
-        "summary": "自选名单里这天有 11 只涨超 3.5%、8 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-        "source": "每日看盘收盘价（Yahoo Finance）",
-        "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+        "summary": "AI 分析：自选名单里 11 只涨超 3.5%、8 只跌超 3.5%。上涨主要靠合作和合同消息：AST 太空移动被三大运营商的合资公司选中、大涨 16.8%，Vistra 有亚马逊核电合作，Cloudflare 的 AI 算力合同热度延续；中国智能车、太空和国防股也走强。下跌集中在 AI 算力（Nebius 被降级，Applied Digital、Astera Labs、Anthropic 同跌）和比特币相关产品，特朗普媒体延续合并后的跌势。",
+        "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+        "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall",
         "gainers": [
           {
             "symbol": "ASTS",
             "name": "AST 太空移动",
             "kind": "公司",
             "change": "+16.75%",
-            "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国卫星通信公司，用大型低轨卫星直接给普通手机提供信号和上网，补上没有地面基站的地方。",
+            "why": "AT&T、T-Mobile 和 Verizon 的合资公司选它做首个卫星合作伙伴，预计 2027 年开始商用。协议是初步的、不排他，还要签正式合同和过监管；股价盘中最高到 35.46 美元，收盘回落到 32.83 美元。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ASTS/"
+                "Yahoo 财经 / Proactive",
+                "https://finance.yahoo.com/technology/articles/ast-spacemobile-shares-surge-21-155800536.html"
+              ],
+              [
+                "Motley Fool",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "PONY",
             "name": "小马智行",
             "kind": "公司",
             "change": "+8.01%",
-            "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车，也做自动驾驶卡车和技术授权。",
+            "why": "和克罗地亚公司 Verne 把萨格勒布的全无人试运营从 22 公里线路扩大到 100 多公里道路，目标是 2027 年年中开始收费。当天港股自动驾驶和电动车股也普遍上涨，带动情绪。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/PONY/"
+                "Shattered.io",
+                "https://shattered.io/pony-ai-verne-zagreb-fully-driverless-robotaxi-100-km-400-km-mid-2027-dec-21/"
+              ],
+              [
+                "EverHint 早间快讯",
+                "https://www.everhint.com/stock-market-news-december-21-2026-morning-update-last-10-hours-pacific-time/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SERV",
             "name": "Serve 机器人",
             "kind": "公司",
             "change": "+7.87%",
-            "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国人行道配送机器人公司，用自动驾驶小车为 DoorDash、Grubhub 等平台送外卖。",
+            "why": "没有查到公司自身的消息。报道认为是低价股反弹和空头回补：股价 12 月 16 日盘中跌到 1.70 美元，17 日大涨约 22%，当天继续走高，收 2.33 美元。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SERV/"
+                "Tickeron",
+                "https://tickeron.com/blogs/why-is-serve-robotics-serv-stock-up-6-02-today-71242/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "VST",
             "name": "Vistra 维斯特拉",
             "kind": "公司",
             "change": "+6.46%",
-            "about": "维斯特拉是美国最大的独立发电和电力零售公司之一，总部在得州欧文。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国大型电力公司，拥有核电、天然气和储能电站，是 AI 数据中心用电的主要受益股。",
+            "why": "和亚马逊签下 20 年合同，出售宾州 Beaver Valley 核电站的电力；亚马逊还出资做前期研究，考虑在当地建 12 座 X-Energy 小型堆、最多新增 960 兆瓦。新堆仍要看可行性、审批和成本。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/VST/"
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "NET",
             "name": "Cloudflare",
             "kind": "公司",
             "change": "+6.18%",
-            "about": "Cloudflare 是美国云网络与安全公司，在全球数百个城市运营边缘网络。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国云网络和安全公司，做网站加速、防攻击和零信任办公网络，也给开发者提供边缘计算和 AI 推理平台。",
+            "why": "上周公布的 7 年、超过 86 亿美元 AI 算力合同热度还在，Stifel 把目标价从 370 美元提到 410 美元，Susquehanna 从 300 美元提到 350 美元。股价收 398 美元，盘中创历史新高。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/NET/"
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64350240/cloudflare-stock-hits-52-week-high-whats-going-on"
+              ],
+              [
+                "Investing.com",
+                "https://www.investing.com/news/company-news/cloudflare-stock-reaches-alltime-high-at-38926-usd-93CH-5098571"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "LI",
             "name": "理想汽车",
             "kind": "公司",
             "change": "+4.79%",
-            "about": "理想汽车（Li Auto）是中国新能源汽车公司，设计、生产和销售高端智能电动车，主打家庭用户的大型 SUV 和 MPV。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "中国新能源车企，主打家庭用户的大型 SUV 和 MPV，有增程和纯电车型。",
+            "why": "没有查到公司自身的消息，跟随中国电动车股上涨：小鹏被报道要分拆自研芯片业务、引入外部投资，小鹏港股涨 13.2%、蔚来涨 9.9%，理想港股涨 5.5%，美股随后补涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/LI/"
+                "Tesla Newswire",
+                "https://teslanewswire.com/articles/xpeng-shares-jump-turing-chip-unit-spinoff-external-funding-jirui-zhixin-dec-2026"
+              ],
+              [
+                "EletricVehicles",
+                "https://eletric-vehicles.com/nio/nio-xpeng-extend-gains-in-u-s-premarket-after-hong-kong-shares-jump/"
+              ],
+              [
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9266560/li-auto-li-up-48-gf-value-2069-vs-1224"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SBIT",
             "name": "两倍做空比特币 ETF",
             "kind": "基金",
             "change": "+4.44%",
-            "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "ProShares 发行的两倍做空比特币 ETF，比特币当天跌 1%，它大约涨 2%。",
+            "why": "比特币下跌，反向产品上涨。比特币跌破 4.5 万美元：上周美国现货比特币 ETF 净流出约 9.02 亿美元，10 年期美债收益率又回到 5% 以上。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SBIT/"
+                "CoinDesk 实时更新",
+                "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "AVAV",
             "name": "AeroVironment",
             "kind": "公司",
             "change": "+4.33%",
-            "about": "AeroVironment（AV）是美国国防科技公司。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国国防科技公司，生产小型无人机、Switchblade 巡飞弹、反无人机系统和激光武器。",
+            "why": "没有查到公司当天的消息，主要是国防和无人机股走强：日本批准的五年防卫计划比上一期增加约 54%，同行 Ondas 因陆军反无人机合同大涨。公司 12 月 8 日财报超预期并上调指引后，股价也一直偏强。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/AVAV/"
+                "24/7 Wall St.",
+                "https://247wallst.com/investing/2026/12/21/ondas-jumps-11-as-oppenheimer-calls-the-armys-dzyne-counter-drone-pick-a-massive-win-putting-it-on-track-to-snap-a-three-month-losing-streak/"
+              ],
+              [
+                "Tickeron",
+                "https://tickeron.com/blogs/why-is-defiance-daily-target-2x-long-avav-etf-avxx-stock-up-6-37-today-71598/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SOUN",
             "name": "SoundHound",
             "kind": "公司",
             "change": "+4.04%",
-            "about": "SoundHound AI 是美国独立语音 AI 公司。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国语音 AI 公司，给汽车、餐厅点餐和客服中心提供语音助手和 AI 客服。",
+            "why": "没有查到公司自身的消息。报道认为是 AI 软件股反弹加上空头回补：它 12 月 16 日刚收在 2.34 美元的 52 周低点，之后连续回升。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SOUN/"
+                "Tickeron",
+                "https://tickeron.com/blogs/why-is-soundhound-ai-soun-stock-up-4-78-today-71509/"
+              ],
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-soundhound-ai-nasdaq-soun-shares-climb-72-heres-why-2026-12-21/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ETHD",
             "name": "两倍做空以太坊 ETF",
             "kind": "基金",
             "change": "+3.60%",
-            "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "ProShares 发行的两倍做空以太坊 ETF，以太坊当天跌 1%，它大约涨 2%。",
+            "why": "以太坊跟随比特币下跌，反向产品上涨。以太坊 24 小时跌约 4.4% 到 1,487 美元附近；大买家 Bitmine 已达到持有总量 5% 的目标，市场担心它停止买入。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ETHD/"
+                "CoinDesk 实时更新",
+                "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+              ],
+              [
+                "The Block",
+                "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "LUNR",
             "name": "Intuitive Machines",
             "kind": "公司",
             "change": "+3.51%",
-            "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国太空公司，设计和运营月球着陆器，为 NASA 和商业客户把载荷送上月球。",
+            "why": "没有查到公司自身的消息，太空和国防股整体走强：Rocket Lab 完成 2.66 亿美元太空军合同的首次发射，日本又批准大幅增加防卫预算。它延续了周五的涨势。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/LUNR/"
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64343888/intuitive-machines-stock-is-gaining-monday-whats-going-on"
               ]
-            ],
-            "pending": true
+            ]
           }
         ],
         "losers": [
@@ -303,123 +328,146 @@
             "name": "特朗普媒体",
             "kind": "公司",
             "change": "−9.70%",
-            "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "特朗普媒体科技集团，运营社交平台 Truth Social 和流媒体 Truth+，12 月 16 日完成和核聚变公司 TAE 的合并。",
+            "why": "没有查到当天的新消息，延续合并后的跌势：和 TAE 的全股票合并完成时新发约 2.46 亿股，摊薄老股东，TAE 又在亏损、还需要大量资金。股价收 2.70 美元，盘中低至 2.69 美元。",
             "sources": [
+              [
+                "FinanceFeeds",
+                "https://financefeeds.com/djt-stock-after-the-tae-merger-closed-co-ceos-fusion-and-a-review-of-truth-social/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/DJT/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "APLD",
             "name": "Applied Digital",
             "kind": "公司",
             "change": "−7.25%",
-            "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国 AI 数据中心开发商，在北达科他州等地建设和出租高性能计算园区。",
+            "why": "没有查到公司自身的消息。AI 算力和数据中心股当天偏弱：Nebius 被 Cantor 下调评级、跌 6.4%，《金融时报》又报道 Nscale 为 Anthropic 建的数据中心钢架倒塌后停工，可能让市场更担心这类项目的工期和融资。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/APLD/"
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-applied-digital-nasdaq-apld-stock-falls-63-whats-next-2026-12-21/"
+              ],
+              [
+                "TipRanks",
+                "https://www.tipranks.com/news/nbis-crwv-cantor-fitzgerald-downgrades-nebius-calls-coreweave-one-of-its-top-picks-for-2027"
+              ],
+              [
+                "Chip Dispatch（引述《金融时报》）",
+                "https://chipdispatch.com/articles/steel-collapse-hits-nscale-s-45-billion-anthropic-build"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ALAB",
             "name": "Astera Labs",
             "kind": "公司",
             "change": "−6.70%",
-            "about": "Astera Labs 是美国芯片设计公司，总部在加州圣何塞。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "做 AI 数据中心高速连接芯片的公司，帮助处理器、加速卡和内存之间传数据。",
+            "why": "没有查到公司自身的消息。报道认为是前几天急涨后的回吐，当天半导体板块整体也偏弱。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ALAB/"
+                "Seeking Alpha",
+                "https://seekingalpha.com/news/4685188-astera-labs-retreats-8-giving-back-part-of-recent-four-day-gain"
+              ],
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-astera-labs-nasdaq-alab-shares-down-67-should-you-sell-2026-12-21/"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "NBIS",
             "name": "Nebius",
             "kind": "公司",
             "change": "−6.40%",
-            "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "AI 云算力公司，用英伟达 GPU 建数据中心，出租给 AI 企业。",
+            "why": "Cantor Fitzgerald 把它从增持降到中性，目标价从 182 美元砍到 125 美元，理由包括新增产能延迟。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/NBIS/"
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-nebius-group-nasdaq-nbis-shares-down-64-after-analyst-downgrade-2026-12-21/"
+              ],
+              [
+                "Investrade 每日市场回顾",
+                "https://investrade.com/market-review-december-21-2026/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CRNC",
             "name": "Cerence",
             "kind": "公司",
             "change": "−4.93%",
-            "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "汽车语音 AI 公司，给车企提供车内语音助手，从 Nuance 分拆而来。",
+            "why": "没有查到利空消息。公司当天只宣布前英特尔高管 Christine Boles 加入董事会；股价周四、周五连涨后回落，可能是获利了结。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CRNC/"
+                "Investing.com",
+                "https://investing.com/news/company-news/cerence-ai-adds-exintel-executive-christine-boles-to-board-93CH-5098194"
+              ],
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/stocks/NASDAQ/CRNC/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BITX",
             "name": "两倍做多比特币 ETF",
             "kind": "基金",
             "change": "−4.52%",
-            "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Volatility Shares 发行的两倍做多比特币 ETF，比特币当天跌 1%，它大约跌 2%。",
+            "why": "比特币跌破 4.5 万美元，两倍产品把跌幅放大。上周美国现货比特币 ETF 净流出约 9.02 亿美元，10 年期美债收益率回到 5% 以上，也压制这类资产。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/BITX/"
+                "CoinDesk 实时更新",
+                "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ANT",
             "name": "Anthropic",
             "kind": "公司",
             "change": "−4.24%",
-            "about": "Anthropic 是一家人工智能公司，2021 年成立，总部在旧金山，2026 年 11 月 19 日在纳斯达克上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅。",
+            "why": "进入纳指 100 的首日，指数基金的被动买盘大多已在周五收盘完成，周五大涨近 13% 后有人获利了结，盘中一度跌近 12%。《金融时报》还报道，为它建的西弗吉尼亚数据中心本月部分坍塌、工程暂停；1 月 5 日又有最多 3.03 亿股解禁。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ANT/"
+                "Yahoo Finance",
+                "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+              ],
+              [
+                "Chip Dispatch 收盘报道",
+                "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BITU",
             "name": "两倍做多比特币 ETF（ProShares）",
             "kind": "基金",
             "change": "−4.16%",
-            "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "ProShares 发行的两倍做多比特币 ETF，比特币当天跌 1%，它大约跌 2%。",
+            "why": "和 BITX 同一原因：比特币跌破 4.5 万美元，现货 ETF 资金流出，两倍产品放大跌幅。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/BITU/"
+                "CoinDesk 实时更新",
+                "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
               ]
-            ],
-            "pending": true
+            ]
           }
-        ],
-        "pending": true
+        ]
       },
       {
         "id": "us",
