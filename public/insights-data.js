@@ -342,6 +342,21 @@ export const calendar = {
       "confirmed": true
     },
     {
+      "date": "2026-12-23",
+      "brisbane": "时间未公布（美东 12 月 22 日）",
+      "title": "美国最大电网 PJM 公布 2029/30 年度容量拍卖结果",
+      "kind": "政策",
+      "why": "决定发电厂 2029 年 6 月起一年的待命收入，价格上限每兆瓦日 337.83 美元；影响 Vistra、星座能源等发电商和数据中心用电成本。",
+      "source": "Premier Energy Management",
+      "url": "https://www.premierenergymanagement.com/post/pjm-s-capacity-auction-opened-on-schedule-and-data-centers-have-already-added-29-4-billion",
+      "confirmed": false,
+      "tickers": [
+        "VST",
+        "CEG",
+        "NRG"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "brisbane": "晚上 23:30（美东周四 8:30）",
       "title": "美国每周初请失业金人数；美股平安夜下午 1 点提前收盘",
