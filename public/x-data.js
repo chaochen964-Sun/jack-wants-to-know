@@ -2,6 +2,194 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-22",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时 X 原帖，Claude 查新闻和公司公告补充。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "JD Vance",
+            "role": "副总统",
+            "time": "2026-12-22T01:18:00+10:00",
+            "kind": "X 原帖",
+            "text": "他说应由父母而不是联邦政府决定如何抚养孩子，支持扩大家长选择、降低养育成本的儿童保育改革。",
+            "impact": "对股市影响有限。",
+            "status": "表态",
+            "note": "来源：Grok。"
+          },
+          {
+            "who": "Howard Lutnick",
+            "role": "商务部长",
+            "time": "2026-12-22T00:14:00+10:00",
+            "kind": "X 原帖（附视频）",
+            "text": "他发了一条“Nature is healing.”（自然正在愈合），没有具体政策内容。",
+            "status": "表态",
+            "note": "来源：Grok。"
+          },
+          {
+            "who": "美国参议院",
+            "role": "出口管制",
+            "kind": "立法进展",
+            "text": "美国时间 12 月 20 日（周日）一致通过一项加强对华先进 AI 芯片出口管制的法案，现送交众议院，众议院预计加快审议。",
+            "impact": "NVDA、AMD、AVGO 等芯片股。",
+            "status": "立法提案：已过参议院，尚未成为法律、尚未生效",
+            "note": "来源：Claude，BNN Bloomberg / AP 12 月 21 日收盘报道、TLDR Daily News；不是 X 原帖。",
+            "tickers": [
+              "NVDA",
+              "AMD",
+              "AVGO"
+            ]
+          },
+          {
+            "who": "美国国会",
+            "role": "对 NVIDIA 的调查",
+            "kind": "新闻报道",
+            "text": "报道说国会正在调查 NVIDIA 和黄仁勋是否在先进芯片流入中国一事上危害美国国家安全。",
+            "impact": "NVDA。周一收涨 0.2%，盘中在涨 3.3% 和小跌之间波动。",
+            "status": "调查中",
+            "note": "来源：Claude，BNN Bloomberg 12 月 21 日报道；不是 X 原帖。",
+            "tickers": [
+              "NVDA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "科技 / AI",
+        "items": [
+          {
+            "who": "Sam Altman",
+            "role": "OpenAI CEO",
+            "time": "2026-12-22T00:25:00+10:00",
+            "kind": "X 原帖",
+            "text": "他说 OpenAI 推出了“非常非常强大的新模型”，可帮助科学发现和多种发明，会用从这个项目学到的东西，尽快、安全地改进向所有人开放的模型。",
+            "impact": "AI 应用、芯片设计软件、网络安全板块。",
+            "status": "已发布",
+            "note": "来源：Grok。这是 Voyager 项目，首个模型 GPT-Ada，已在芯片设计、软件工程等领域测试。OpenAI 官方账号同日（布里斯班 06:46）还介绍了网络安全模型 GPT-6.2 Cyber。"
+          },
+          {
+            "who": "Elon Musk",
+            "role": "SpaceX / xAI / Tesla",
+            "time": "2026-12-22",
+            "kind": "X 原帖（多帖）",
+            "text": "他说星舰已进入轨道、完成第四次助推器捕获，Starlink V3 卫星带宽是 V2 的 10 倍以上；并附和“Grok 是唯一政治中立的超级智能”。",
+            "impact": "TSLA、太空和卫星通信板块情绪。",
+            "status": "表态 / 进展",
+            "note": "来源：Grok。发帖时间约布里斯班 07:30–08:00，Grok 那条较早。",
+            "tickers": [
+              "TSLA"
+            ]
+          },
+          {
+            "who": "David Sacks",
+            "role": "白宫 AI 政策",
+            "time": "2026-12-21",
+            "kind": "X 转发",
+            "text": "主要是转发，涉及开源 AI、网络安全防御和 AI 政治中立。",
+            "impact": "AI 监管讨论。",
+            "status": "转发",
+            "note": "来源：Grok。"
+          },
+          {
+            "who": "CoreWeave、NVIDIA",
+            "role": "公司官方账号",
+            "kind": "X 官方帖",
+            "text": "CoreWeave 发产品推广，NVIDIA 转发 GTC 活动帖，没有实质业务更新。",
+            "note": "来源：Grok。黄仁勋、苏姿丰、美光高管等没有关于 HBM/DRAM 价格、产能、订单的新帖。"
+          }
+        ]
+      },
+      {
+        "title": "华尔街",
+        "items": [
+          {
+            "who": "Bill Ackman",
+            "role": "Pershing Square",
+            "time": "2026-12-22T02:39:00+10:00",
+            "kind": "X 原帖（附图片）",
+            "text": "他说“特朗普账户”正在改变世界，朋友女儿的账户收到了两股 SpaceX 股份；每个美国人都需要拥有资本主义的一部分，系统才能运作。",
+            "impact": "SpaceX 相关情绪。",
+            "status": "表态",
+            "note": "来源：Grok。Claude 补充：The College Investor 报道，SpaceX 股份已开始发放到儿童的“特朗普账户”里。"
+          }
+        ]
+      },
+      {
+        "title": "美联储",
+        "items": [
+          {
+            "who": "市场预期",
+            "role": "美联储加息",
+            "kind": "新闻报道",
+            "text": "报道说市场普遍预期美联储明年至少再加息两次以压制通胀；10 年期美债收益率升到 5.01%。",
+            "impact": "成长股和利率敏感板块。",
+            "status": "市场预期",
+            "note": "来源：Claude，BNN Bloomberg 12 月 21 日报道。这是报道概述，不是某位官员的新讲话。"
+          }
+        ]
+      },
+      {
+        "title": "公司与指数",
+        "items": [
+          {
+            "who": "Capital One",
+            "role": "收购 Cars.com",
+            "kind": "公司公告",
+            "text": "宣布以每股 17 美元现金收购 Cars.com（估值约 9.93 亿美元）。",
+            "impact": "CARS 大涨 32%。",
+            "status": "已宣布",
+            "note": "来源：Claude，BNN Bloomberg 12 月 21 日报道。",
+            "tickers": [
+              "CARS"
+            ]
+          },
+          {
+            "who": "Vistra、X-Energy",
+            "role": "核电合作",
+            "kind": "公司公告",
+            "text": "两家公司研究在宾州 Shippingport 电厂增建核电，电力可能供给 Amazon。",
+            "impact": "VST 涨 6.5%。",
+            "status": "研究阶段",
+            "note": "来源：Claude，BNN Bloomberg 12 月 21 日报道。",
+            "tickers": [
+              "VST"
+            ]
+          },
+          {
+            "who": "纳斯达克 100 指数",
+            "role": "成分股调整",
+            "kind": "指数调整",
+            "text": "Anthropic 和 GM 当日加入纳斯达克 100 指数。",
+            "status": "已执行",
+            "note": "来源：Claude，BNN Bloomberg 12 月 21 日报道。",
+            "tickers": [
+              "GM"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "背景",
+        "items": [
+          {
+            "who": "其他说明",
+            "kind": "背景",
+            "text": "特朗普本时段在 X 上没有新原帖；美联储官员、RFK Jr./FDA、Pulte、中国商务部、OPEC 本时段没有找到新的正式表态。",
+            "note": "仅事实转述，不含买卖建议。"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪｜完整版｜2026-12-22（布里斯班时间）\n\n追踪范围：过去约24小时（自2026-12-21 08:34 AEST起）X上核心人物原帖。\n时区已统一换算为Australia/Brisbane (AEST, UTC+10)。\n仅收录原帖/直接转发，优先原帖。无第三方分析师观点，无买卖建议。\n\n========================================\n一、美国政治与政策\n========================================\n\n1. JD Vance (@JDVance)\n时间：2026-12-21 15:18 GMT（布里斯班 2026-12-22 01:18 AEST）\n来源：X原帖（引用他人）\n内容：Parents, not the federal government, should decide how best to raise their kids. Proud of this effort to expand options and make raising a family more affordable in America.\n中文：父母而非联邦政府应决定如何最好地抚养孩子。为这项扩大选择、让美国家庭养育更负担得起的努力感到自豪。\n说明：涉及联邦儿童保育补贴政策改革，强调反欺诈、扩大家长选择权。可能影响相关福利政策讨论，对消费、家庭服务板块影响有限。\n\n2. Howard Lutnick (@howardlutnick，商务部长)\n时间：2026-12-21 14:14 GMT（布里斯班 2026-12-22 00:14 AEST）\n来源：X原帖（附视频）\n内容：Nature is healing.\n中文：自然正在愈合。\n说明：简短评论，可能指向经济、市场或政策环境改善（具体视频内容需结合原视频，属原帖）。\n\n注：特朗普 (@realDonaldTrump) 在本时段内无新原帖（最近帖子为12月20日）。Scott Bessent、Jamieson Greer、Jeffrey Kessler等本时段无原帖。\n\n========================================\n二、科技巨头 / AI模型与平台\n========================================\n\n1. Sam Altman (@sama，OpenAI)\n时间：2026-12-21 14:25 GMT（布里斯班 2026-12-22 00:25 AEST）\n来源：X原帖（引用OpenAI官方帖）\n内容：A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention. We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can. The future should be awesome, and broadly distributed.\n中文：一个非常非常强大的新模型。我们希望赋能人们用前沿AI推动世界前进；它现在可以帮助科学发现和多种发明。我们将利用此项目学到的东西，尽可能快速、安全地推进向所有人开放的模型。未来应该很棒，并且广泛分布。\n说明：OpenAI推出Voyager项目，首个模型GPT-Ada，已在芯片设计、内核优化、软件工程、动画游戏开发、物理工程、预测量化研究、宇宙学、粒子物理等领域测试有效。可能利好AI应用、半导体设计工具、相关科技股。\n\n相关OpenAI官方帖（同日）：\n- 介绍GPT-6.2 Cyber模型，用于查找漏洞、编写补丁、红队测试等网络安全能力。\n时间约2026-12-21 20:46 GMT（布里斯班 2026-12-22 06:46 AEST）\n说明：强调网络安全防御能力提升，可能影响网络安全、AI安全板块。\n\n2. Elon Musk (@elonmusk)\n多条原帖/转发，集中于2026-12-21 21:30-22:00 GMT（布里斯班 2026-12-22 07:30-08:00 AEST）左右：\n\n- Starship now in orbit（星舰现已进入轨道）\n- Fourth catch today（今天第四次捕获）\n- Each Starlink V3 satellite has >10X the bandwidth of V2（每颗Starlink V3卫星带宽超过V2的10倍）\n- K3 or bust!（针对Starlink生产设施）\n- 转发SpaceX多条：Super Heavy被Mechazilla捕获、热分离、入轨燃烧等。\n- 另有较早帖子（约07:37 GMT / 17:37 AEST前一日）：回复“Grok is the only politically centered Super Intelligence. No one else is close.” 说 “Yes”\n\n中文摘要：星舰成功入轨并完成第四次助推器捕获；Starlink V3带宽大幅提升；强调Grok为政治中立的超级智能。\n说明：SpaceX重大进展（虽为私有公司），可能间接利好特斯拉、xAI、卫星通信、太空板块情绪。Grok相关强化xAI定位。\n\n3. David Sacks (@DavidSacks，AI政策)\n本时段主要为转发：\n- 转发关于开源AI、网络安全防御、政治立场对AI的影响等。\n时间分散于12月21日。\n说明：关注AI政策、开源与闭源平衡、政治中立性。可能影响AI监管讨论。\n\n4. CoreWeave (@CoreWeave)\n时间：2026-12-21 20:25 GMT 等（布里斯班次日）\n内容：推广Serverless Inference、Agent Lens等产品功能。\n说明：AI基础设施公司营销帖，可能影响AI云/算力板块。\n\n注：Satya Nadella、Sundar Pichai、Andy Jassy、Zuckerberg等本时段无新原帖。\n\n========================================\n三、芯片、存储与设备\n========================================\n\n1. NVIDIA (@nvidia)\n时间：2026-12-21 18:25 GMT（布里斯班 2026-12-22 04:25 AEST）\n内容：RT @NVIDIAGTC 感谢2026年GTC，明年3月圣何塞见。\n说明：活动相关，无实质业务更新。\n\n注：黄仁勋、Colette Kress、苏姿丰、美光高管、陈立武、魏哲家、ASML等本时段无HBM/DRAM价格、产能、订单等新变化原帖。无出口管制正式新动态原帖。\n\n========================================\n四、华尔街\n========================================\n\n1. Bill Ackman (@BillAckman)\n时间：2026-12-21 16:39 GMT（布里斯班 2026-12-22 02:39 AEST）\n来源：X原帖（附图片）\n内容：Trump accounts are changing the world. This is from a friend’s daughter’s account giving her notice of the receipt of two shares of @SpaceX. Every American needs to own a piece of capitalism in order for the system to work. This is a great way to start. Thank you @elonmusk!\n中文：特朗普账户正在改变世界。这是朋友女儿账户收到两股SpaceX股份的通知。每个美国人需要拥有资本主义的一部分，系统才能运作。这是一个很好的开始。谢谢Elon Musk！\n说明：提及Trump账户收到SpaceX股份（可能为捐赠或分配），强调广泛股权参与。可能影响SpaceX估值感知、资本市场、特斯拉相关情绪。\n\n注：Jamie Dimon、巴菲特/Greg Abel、Ray Dalio、Cathie Wood等本时段无相关原帖。\n\n========================================\n五、其他板块\n========================================\n\n- 美联储及FOMC委员：本时段无原帖。\n- 医药监管（RFK Jr.、FDA）：无。\n- 房地产（Bill Pulte）：无。\n- 中国政策相关人物：X上无相关原帖。\n- 能源（OPEC、沙特能源部长）：无。\n\n========================================\n总结\n========================================\n过去24小时核心人物原帖集中在AI进展（OpenAI GPT-Ada/Voyager、Elon星舰与Grok）、政策评论（Vance儿童保育、Lutnick简短帖）、华尔街对Trump账户/SpaceX的提及。\n芯片存储板块无高管原帖新变化。无重大出口管制正式发布原帖。\n周末非本次，今日为周二。\n\n（完）\n来源均为X原帖，时间已换算。如有漏网可后续补充。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时 X 原帖，Claude 查官网和新闻补充（周末，官方新闻较少）。时间为布里斯班时间，不构成买卖建议。",
