@@ -1,11 +1,15 @@
 {
   "symbol": "SERV",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来，用自动驾驶小车在洛杉矶、迈阿密、芝加哥等城市为 Uber Eats 和 DoorDash 配送外卖。英伟达和 Uber 是股东。收入很小，主要来自配送服务和品牌广告，仍处于扩张车队阶段。",
   "facts": [
     [
       "市值",
-      "约 2.15 亿美元（12月4日）"
+      "约 1.8 亿美元（12月中旬）"
+    ],
+    [
+      "股价",
+      "2.08 美元（12月中旬收盘）"
     ],
     [
       "CEO",
@@ -29,7 +33,7 @@
     ],
     [
       "Beta",
-      "3.00"
+      "2.13"
     ],
     [
       "股息",
@@ -43,6 +47,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-11",
+      "title": "与 T-Mobile 签多年战略合作，配送机器人接入其 5G 网络",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419877/0/en/serve-robotics-and-t-mobile-announce-strategic-partnership-to-advance-physical-ai-with-5g-advanced-connectivity.html"
+    },
     {
       "date": "2026-12-02",
       "title": "发布人行道端到端自动驾驶基础模型",
@@ -65,6 +74,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/SERV/"
+    ],
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/serv/"

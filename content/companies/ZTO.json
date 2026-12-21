@@ -1,11 +1,11 @@
 {
   "symbol": "ZTO",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "中通快递（ZTO Express）是中国包裹量最大的快递公司，市场份额约 20%，采用加盟网点 + 自营干线运输和分拣中心的模式，另做快运、仓储和国际货代。收入主要来自向加盟网点收取的分拣和运输费，在纽交所和港交所上市。",
   "facts": [
     [
-      "市值",
-      "约 153 亿美元（10月22日）"
+      "股价",
+      "20.88 美元（12月中旬收盘，约 12月14日前后）"
     ],
     [
       "CEO",
@@ -25,36 +25,45 @@
     ],
     [
       "市盈率",
-      "约 10.6 倍（滚动，10月22日）"
+      "约 11 倍（滚动，12月中旬）"
     ],
     [
       "Beta",
-      "-0.19"
+      "-0.17"
     ],
     [
       "股息率",
-      "约 3.3%"
+      "约 1.8%（12月中旬）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-11-17",
-      "text": "2026 年第三季度：营收同比增长 21%，高于预期；包裹量 102 亿件，市场份额 20.1%；零售包裹增长 57%。"
+      "text": "2026 年第三季度：每股收益 0.48 美元，略高于预期的 0.47 美元；营收同比增长约 21%，高于预期；包裹量 102 亿件，市场份额 20.1%；零售包裹增长 57%。"
     }
   },
   "events": [
     {
+      "date": "2026-11-24",
+      "title": "国盛证券给出「买入」评级",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/ZTO/pressreleases/8977989/zto-express-cayman-inc-class-a-2057-receives-a-buy-from-guosheng-securities/"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "花旗维持「买入」评级",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/ZTO/pressreleases/8945032/citi-remains-a-buy-on-zto-express-cayman-inc-class-a-2057/"
+    },
+    {
       "date": "2026-11-17",
       "title": "第三季度营收增长 21%，市场份额升至 20.1%",
       "url": "https://zto.investorroom.com/2026-11-17-ZTO-Reports-Third-Quarter-2026-Unaudited-Financial-Results"
-    },
-    {
-      "date": "2026-08-18",
-      "title": "第二季度包裹量 105 亿件，市场份额 19.9%",
-      "url": "https://www.prnewswire.com/news-releases/zto-reports-second-quarter-2026-unaudited-financial-results-302854342.html"
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NYSE/ZTO/"
+    ],
     [
       "GuruFocus：中通第三季度业绩会",
       "https://www.gurufocus.com/news/9207084/zto-express-cayman-inc-zto-q3-2026-earnings-call-highlights-market-share-tops-20-as-revenue-jumps-21-and-retail-parcels-surge-57"

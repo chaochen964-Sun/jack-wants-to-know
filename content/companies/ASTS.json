@@ -1,11 +1,23 @@
 {
   "symbol": "ASTS",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。与 AT&T、Verizon、沃达丰等运营商合作，按收入分成。目前仍处于发射卫星、建设网络阶段，营收很小、持续亏损，股价对发射进度非常敏感。",
   "facts": [
     [
+      "市值",
+      "约 110 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "28.12 美元（12月18日收盘）"
+    ],
+    [
       "CEO",
-      "Abel Avellan（创始人）"
+      "Abel Avellan（创始人、董事长）"
+    ],
+    [
+      "员工",
+      "约 1126 人"
     ],
     [
       "成立",
@@ -25,24 +37,39 @@
     ],
     [
       "Beta",
-      "1.56"
+      "2.95"
     ],
     [
-      "今年以来",
-      "股价下跌约 67%（截至 12月11日，发射延误拖累）"
+      "股息",
+      "不派息"
     ]
   ],
   "earnings": {
     "last": {
-      "date": "2026-11-10",
-      "text": "2026 年第三季度：营收 4230 万美元，同比增长 187%，但低于预期；每股亏损 0.44 美元，差于预期，股价下跌。"
+      "date": "2026-11-09",
+      "text": "2026 年第三季度：营收 4230 万美元，同比增长约 187%，但低于预期；每股亏损 0.44 美元，差于预期的亏损 0.41 美元，股价下跌。"
+    },
+    "next": {
+      "date": "2027-03-01",
+      "confirmed": false,
+      "text": "下次财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
     {
+      "date": "2026-12-18",
+      "title": "首席会计官宣布辞职",
+      "url": "https://www.tipranks.com/news/company-announcements/ast-spacemobile-chief-accounting-officer-announces-resignation"
+    },
+    {
       "date": "2026-12-11",
       "title": "发射延误拖累，股价一个月跌 28%、今年以来跌 67%",
       "url": "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "亚马逊 Leo 卫星网络扩张 20 亿美元，竞争压力加大",
+      "url": "https://www.marketbeat.com/articles/amazon-leos-2-billion-expansion-raises-the-stakes-for-ast-spacemobile-stock/"
     },
     {
       "date": "2026-11-10",
@@ -51,6 +78,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/ASTS/"
+    ],
     [
       "GuruFocus：AST SpaceMobile 第三季度",
       "https://www.gurufocus.com/news/9186263/ast-spacemobile-inc-reports-q3-2026-loss-of-044-per-share-on-revenue-of-423-million-missing-estimates"

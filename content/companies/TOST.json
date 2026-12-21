@@ -1,11 +1,15 @@
 {
   "symbol": "TOST",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Toast 是美国餐厅云软件和支付平台，为餐厅提供收银 POS 系统、在线点餐、外卖、工资、库存管理和 AI 助手 Toast IQ，并扩展到零售和便利店。收入主要来自按交易额收取的支付处理费，以及软件订阅费，客户主要是美国中小餐厅。",
   "facts": [
     [
       "市值",
-      "约 186 亿美元（10月26日）"
+      "约 172 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "33.09 美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +29,11 @@
     ],
     [
       "市盈率",
-      "约 41 倍（滚动），预期约 20.6 倍（10月26日）"
+      "约 36 倍（滚动），预期约 24.7 倍（12月18日收盘）"
     ],
     [
       "Beta",
-      "1.74"
+      "1.66"
     ],
     [
       "股息",
@@ -39,10 +43,20 @@
   "earnings": {
     "last": {
       "date": "2026-11-03",
-      "text": "2026 年第三季度：营收符合预期，财报后股价下跌；全年调整后 EBITDA 指引上调至 8.4–8.5 亿美元。"
+      "text": "2026 年第三季度：营收同比增长约 21%，符合预期；每股收益 0.29 美元，低于预期的 0.37 美元，财报后股价下跌；全年调整后 EBITDA 指引上调至 8.4–8.5 亿美元。"
+    },
+    "next": {
+      "date": "2027-02-11",
+      "confirmed": false,
+      "text": "下次财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-17",
+      "title": "Vertex Hospitality 再把 33 家门店换成 Toast，合作门店达 200 家",
+      "url": "https://www.verdictfoodservice.com/news/toast-expands-partnership-with-vertex-hospitality-group/"
+    },
     {
       "date": "2026-11-03",
       "title": "第三季度营收符合预期但股价下跌，上调全年 EBITDA 指引",
@@ -60,6 +74,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NYSE/TOST/"
+    ],
     [
       "Toast 第三季度财报",
       "https://www.nasdaq.com/press-release/toast-announces-third-quarter-2026-financial-results-2026-11-03"

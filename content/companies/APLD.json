@@ -1,15 +1,19 @@
 {
   "symbol": "APLD",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区），长期租给 CoreWeave 和超大规模云厂商，另有为加密矿企供电托管的业务。收入来自数据中心租金和托管费，扩张主要靠举债和股权融资。",
   "facts": [
     [
       "市值",
-      "约 58.5 亿美元（10月27日）"
+      "约 37 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "12.28 美元（12月18日收盘）"
     ],
     [
       "CEO",
-      "Wes Cummins（联合创始人）"
+      "Wes Cummins（联合创始人、董事长）"
     ],
     [
       "员工",
@@ -29,7 +33,7 @@
     ],
     [
       "Beta",
-      "约 6（波动极大）"
+      "约 5.6（波动极大）"
     ],
     [
       "已签租约",
@@ -39,10 +43,25 @@
   "earnings": {
     "last": {
       "date": "2026-10-07",
-      "text": "2027 财年第一季度：营收约 3.419 亿美元，同比增长 322%；调整后 EBITDA 6440 万美元；净亏损扩大。"
+      "text": "2027 财年第一季度：营收约 3.419 亿美元，同比增长 322%；调整后每股亏损 0.01 美元，远好于预期的亏损 0.30 美元；调整后 EBITDA 6440 万美元。"
+    },
+    "next": {
+      "date": "2027-01-06",
+      "confirmed": false,
+      "text": "2027 财年第二季度财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-19",
+      "title": "摩根士丹利给出 22 美元目标价",
+      "url": "https://www.americanbankingnews.com/?p=31268708"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "董事 Douglas Miller 买入 2 万股",
+      "url": "https://www.insidertrades.com/alerts/nasdaq-apld-insider-buying-and-selling-2026-12-02/"
+    },
     {
       "date": "2026-11-26",
       "title": "签下最大一笔租约：与超大规模云厂商签 18 年、150 兆瓦租约，总值约 54 亿美元，同时增加融资",
@@ -65,6 +84,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/APLD/"
+    ],
     [
       "Applied Digital 第一财季业绩",
       "https://www.globenewswire.com/news-release/2026/10/07/3376854/0/en/applied-digital-reports-fiscal-first-quarter-2027-results.html"

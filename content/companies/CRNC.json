@@ -1,11 +1,15 @@
 {
   "symbol": "CRNC",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来，为全球大部分主要车企提供车载语音助手、语音识别、自然语言理解、语音合成和生成式 AI（Cerence xUI），装在数亿辆汽车上。收入来自按车收取的授权费和云服务订阅，客户集中在车企。",
   "facts": [
     [
       "市值",
-      "约 3.85 亿美元（10月26日）"
+      "约 4.2 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "9.04 美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -13,7 +17,7 @@
     ],
     [
       "员工",
-      "约 1300 人"
+      "约 1200 人"
     ],
     [
       "上市",
@@ -25,11 +29,11 @@
     ],
     [
       "预期市盈率",
-      "约 11 倍（10月26日）"
+      "约 15.6 倍（12月18日收盘）"
     ],
     [
       "Beta",
-      "3.05"
+      "3.04"
     ],
     [
       "股息",
@@ -40,9 +44,24 @@
     "last": {
       "date": "2026-11-18",
       "text": "2026 财年第四季度：营收 6290 万美元，低于预期；GAAP 每股收益 0.04 美元，低于预期的 0.09 美元；全年营收创纪录，因新财年展望较好，股价上涨。"
+    },
+    "next": {
+      "date": "2027-02-03",
+      "confirmed": false,
+      "text": "2026 财年第一季度财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-17",
+      "title": "推出基于英伟达 DRIVE AGX Thor「AI 盒子」的车载语音和视觉 xUI 平台",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423443/0/en/cerence-ai-advances-in-vehicle-voice-and-vision-experiences-with-an-ai-box-built-on-nvidia.html"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "与高通合作，车端生成式 AI 已在量产车上部署",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cerence-ai-advances-production-grade-130000763.html"
+    },
     {
       "date": "2026-11-18",
       "title": "第四财季每股收益不及预期，但新财年展望带动股价上涨",
@@ -60,6 +79,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/CRNC/"
+    ],
     [
       "Cerence 第四财季新闻稿",
       "https://www.sec.gov/Archives/edgar/data/1768267/000162828026076471/cerenceaiq4fy26pressrele.htm"

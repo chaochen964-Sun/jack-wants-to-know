@@ -1,11 +1,19 @@
 {
   "symbol": "UUUU",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa），同时生产钒、稀土（包括重稀土氧化物）和重矿砂，在澳洲、马达加斯加和巴西有矿砂和稀土项目。收入来自铀和稀土销售，受核电和美国关键矿产政策推动。",
   "facts": [
     [
       "市值",
-      "约 18.9 亿美元（10月26日）"
+      "约 15.7 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "5.91 美元（12月18日收盘）"
+    ],
+    [
+      "CEO",
+      "Mark Chalmers"
     ],
     [
       "员工",
@@ -25,7 +33,7 @@
     ],
     [
       "Beta",
-      "1.87"
+      "1.90"
     ],
     [
       "股息",
@@ -35,10 +43,20 @@
   "earnings": {
     "last": {
       "date": "2026-11-04",
-      "text": "2026 年第三季度：营收 2918 万美元，高于预期；净亏损约 5220 万美元（含证券投资损失），每股亏损 0.20 美元，差于预期。"
+      "text": "2026 年第三季度：营收 2918 万美元，同比增长约 65%，高于预期；净亏损约 5220 万美元（含证券投资损失），每股亏损 0.20 美元，差于预期的亏损 0.10 美元。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-17",
+      "title": "律所就 VAC 收购的信息披露展开投资者调查",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423309/0/en/energy-fuels-uuuu-investor-alert-johnson-fistel-continues-investigation-into-disclosures-surrounding-proposed-vac-acquisition.html"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "与德国、荷兰政府和欧洲企业签谅解备忘录，计划把德国稀土磁体产能翻倍；同时提交收购德国磁体厂 VAC（约 14 亿美元现金加股票，最早 2027 年一季度完成）的备考财务",
+      "url": "https://www.heygotrade.com/en/news/energy-fuels-vac-acquisition-pro-forma-financials/"
+    },
     {
       "date": "2026-11-04",
       "title": "第三季度营收超预期但每股亏损差于预期",
@@ -56,6 +74,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/"
+    ],
     [
       "Energy Fuels 第三季度财报",
       "https://www.nasdaq.com/press-release/energy-fuels-announces-q3-2026-results-2026-11-04"

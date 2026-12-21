@@ -1,15 +1,23 @@
 {
   "symbol": "EDU",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "新东方（New Oriental）是中国最大的民办教育公司，提供出国考试培训、留学咨询、成人和大学生课程、素质教育和教材，并通过东方甄选做直播电商。2021 年「双减」后停掉义务教育学科培训，转型后业务恢复增长。财年截至每年 5 月 31 日。",
   "facts": [
     [
       "市值",
-      "约 90.5 亿美元（10月23日）"
+      "约 70 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "45.19 美元（12月18日收盘）"
+    ],
+    [
+      "CEO",
+      "俞敏洪（创始人、董事长）"
     ],
     [
       "员工",
-      "约 8.1 万人"
+      "约 8.8 万人"
     ],
     [
       "上市",
@@ -21,24 +29,44 @@
     ],
     [
       "市盈率",
-      "约 19.7 倍（滚动，10月23日）"
+      "约 14.1 倍（滚动，12月18日收盘）"
     ],
     [
       "Beta",
-      "0.18"
+      "0.22"
     ],
     [
       "股息率",
-      "约 2.1%（年股息 1.20 美元）"
+      "约 3.4%（12月18日收盘）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-10-28",
       "text": "2027 财年第一季度（截至 8 月 31 日）：营收 18.75 亿美元，同比增长 23.1%，高于预期；但美股盘前大跌超过 13%。"
+    },
+    "next": {
+      "date": "2027-01-27",
+      "confirmed": false,
+      "text": "2027 财年第二季度（截至 11 月 30 日）财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-16",
+      "title": "高盛给出「买入」评级",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EDU/pressreleases/9303947/new-oriental-education-tech-edu-receives-a-buy-from-goldman-sachs/"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "董事谢东萤（Louis Hsieh）卖出 1 万股",
+      "url": "https://www.insidertrades.com/alerts/nyse-edu-insider-buying-and-selling-2026-12-01/"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "国泰海通给出「买入」评级",
+      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EDU/pressreleases/8892741/new-oriental-education-technology-group-n1u0-receives-a-buy-from-guotai-haitong/"
+    },
     {
       "date": "2026-11-13",
       "title": "召开年度股东大会",
@@ -56,6 +84,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NYSE/EDU/"
+    ],
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/edu/"

@@ -1,11 +1,15 @@
 {
   "symbol": "SOFI",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "SoFi Technologies 是美国数字银行和金融科技公司，持有全国性银行牌照，通过 App 提供个人贷款、学生贷款再融资、房贷、存款、投资和信用卡等服务，会员上千万。另有 Galileo 和 Technisys 技术平台，为其他金融机构提供支付和核心银行系统。收入来自贷款利息、贷款出售和平台服务费。",
   "facts": [
     [
       "市值",
-      "约 170 亿美元（11月25日）"
+      "约 170 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "13.13 美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +29,11 @@
     ],
     [
       "市盈率",
-      "约 24 倍（滚动），预期约 15.6 倍（11月25日）"
+      "约 23.9 倍（滚动，12月18日收盘）"
     ],
     [
       "Beta",
-      "2.24"
+      "2.27"
     ],
     [
       "股息",
@@ -39,10 +43,20 @@
   "earnings": {
     "last": {
       "date": "2026-10-27",
-      "text": "2026 年第三季度：调整后营收同比增长 44%，调整后 EBITDA 利润率创纪录 34%。"
+      "text": "2026 年第三季度：每股收益 0.18 美元，高于预期的 0.17 美元；调整后营收同比增长 44%，调整后 EBITDA 利润率创纪录 34%。"
+    },
+    "next": {
+      "date": "2027-01-29",
+      "confirmed": false,
+      "text": "下次财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "EDX Markets 与 SoFi 合作，上线 SoFiUSD 稳定币、支持代币化存款",
+      "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
+    },
     {
       "date": "2026-11-19",
       "title": "发布研究：加密资产正成为用户整体理财的一部分",
@@ -60,6 +74,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/SOFI/"
+    ],
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/sofi/"

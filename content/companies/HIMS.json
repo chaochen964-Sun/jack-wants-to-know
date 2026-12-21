@@ -1,11 +1,15 @@
 {
   "symbol": "HIMS",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Hims & Hers 是美国线上医疗健康平台，用户通过网站和 App 问诊持牌医生，购买处方药和非处方药，涵盖脱发、性健康、减肥（GLP-1 类药物）、皮肤护理、心理健康和男性睾酮治疗等，并拓展到海外。收入主要来自订阅制处方服务。",
   "facts": [
     [
       "市值",
-      "约 64.4 亿美元（10月26日）"
+      "约 31 亿美元（12月18日收盘）"
+    ],
+    [
+      "股价",
+      "13.32 美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -24,12 +28,12 @@
       "专科与仿制药 / 远程医疗"
     ],
     [
-      "预期市盈率",
-      "约 80 倍（10月26日）"
+      "市盈率",
+      "亏损"
     ],
     [
       "Beta",
-      "2.43"
+      "2.64"
     ],
     [
       "股息",
@@ -39,10 +43,30 @@
   "earnings": {
     "last": {
       "date": "2026-11-09",
-      "text": "2026 年第三季度：营收 8.904 亿美元，同比增长 49%，但低于预期；GAAP 每股亏损 0.14 美元，差于预期；下调 2026 年利润指引。"
+      "text": "2026 年第三季度：营收 8.904 亿美元，同比增长 49%，但低于预期；调整后每股收益 0.03 美元，低于预期的 0.06 美元；下调 2026 年利润指引。"
+    },
+    "next": {
+      "date": "2027-03-01",
+      "confirmed": false,
+      "text": "下次财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "律所 Kahn Swick & Foti 宣布调查公司高管和董事",
+      "url": "https://www.prnewswire.com/news-releases/hims--hers-health-investigation-initiated-kahn-swick--foti-llc-investigates-the-officers-and-directors-of-hims--hers-health-inc---hims-302972077.html"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "诺和诺德减重药 Glemway 获 FDA 批准后上架 Hims & Hers 平台",
+      "url": "https://www.businesswire.com/news/home/20261217279285/en/hims-hers-adds-novos-glemway%c2%ae-to-weight-loss-offering-following-fda-approval/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "男性健康新品：每日软糖和按需口腔喷雾两种 ED 治疗",
+      "url": "https://www.businesswire.com/news/home/20261217253747/en/hims-expands-erectile-dysfunction-care-with-new-daily-tropical-gummy-and-on-demand-oral-spray/"
+    },
     {
       "date": "2026-11-09",
       "title": "第三季度营收增长 49% 但不及预期，下调全年利润指引",
@@ -60,6 +84,10 @@
     }
   ],
   "sources": [
+    [
+      "MarketBeat 概览（12月18日收盘数据）",
+      "https://www.marketbeat.com/stocks/NYSE/HIMS/"
+    ],
     [
       "Hims & Hers 第三季度财报",
       "https://investors.hims.com/news/news-details/2026/Hims--Hers-Health-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx"

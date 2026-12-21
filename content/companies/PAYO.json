@@ -1,12 +1,8 @@
 {
   "symbol": "PAYO",
-  "updated": "2026-12-12",
+  "updated": "2026-12-21",
   "about": "Payoneer 是跨境支付金融科技公司，为全球中小企业、跨境电商卖家和自由职业者提供多币种账户、收付款、换汇、营运资金贷款和员工薪酬管理。收入来自交易手续费和客户资金利息。2026 年 6 月支付公司 Nuvei 同意以每股 7.40 美元现金（约 27.5 亿美元）收购它，交易完成后将退市。",
   "facts": [
-    [
-      "市值",
-      "约 24.2 亿美元（10月23日）"
-    ],
     [
       "CEO",
       "John Caplan"
@@ -24,34 +20,39 @@
       "基础设施软件 / 跨境支付"
     ],
     [
-      "市盈率",
-      "约 50.8 倍（滚动，10月23日）"
+      "收购价",
+      "每股 7.40 美元现金（Nuvei，股权价值约 27.5 亿美元）"
+    ],
+    [
+      "交易进度",
+      "股东已于 9月14日批准，等待监管审批，目标 2027 年年中完成"
     ],
     [
       "Beta",
       "0.88"
-    ],
-    [
-      "收购价",
-      "每股 7.40 美元现金（Nuvei）"
     ]
   ],
   "earnings": {
     "last": {
-      "date": "2026-08-06",
-      "text": "2026 年第二季度：营收 2.743 亿美元，高于预期的 2.71 亿美元；每股收益 0.01 美元；因收购交易撤回全年指引。"
+      "date": "2026-11-05",
+      "text": "2026 年第三季度：营收 2.769 亿美元，同比增长 2%，低于预期；摊薄每股收益 0.04 美元，与去年持平；B2B 交易量 50 亿美元，增长 59%。"
     }
   },
   "events": [
+    {
+      "date": "2026-11-05",
+      "title": "第三季度营收增长 2%，B2B 交易量增长 59%",
+      "url": "https://www.stocktitan.net/news/PAYO/payoneer-reports-third-quarter-2026-financial-efpmdxntau3k.html"
+    },
     {
       "date": "2026-09-30",
       "title": "与 Etsy 的合作续签到 2029 年",
       "url": "https://www.prnewswire.com/news-releases/payoneer-renews-partnership-with-etsy-through-2029-302892969.html"
     },
     {
-      "date": "2026-07-13",
-      "title": "在印度开设技术中心并扩招",
-      "url": "https://www.reuters.com/world/india/us-based-fintech-firm-payoneer-opens-tech-hub-india-boosts-hiring-2026-07-13/"
+      "date": "2026-09-14",
+      "title": "股东投票批准被 Nuvei 收购",
+      "url": "https://www.stocktitan.net/news/PAYO/payoneer-reports-third-quarter-2026-financial-efpmdxntau3k.html"
     },
     {
       "date": "2026-06-15",
@@ -60,6 +61,14 @@
     }
   ],
   "sources": [
+    [
+      "StockTitan 第三季度财报",
+      "https://www.stocktitan.net/news/PAYO/payoneer-reports-third-quarter-2026-financial-efpmdxntau3k.html"
+    ],
+    [
+      "StockTitan 收购公告 8-K",
+      "https://www.stocktitan.net/sec-filings/PAYO/8-k-payoneer-global-inc-reports-material-event-a4bbe1e872ed.html"
+    ],
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/payo/"
