@@ -2,6 +2,50 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-chip-bill-anthropic-2026-12-21",
+    "time": "2026-12-22T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ANT",
+      "NVDA",
+      "AVGO",
+      "GOOGL",
+      "KLAC",
+      "AMAT",
+      "LRCX",
+      "NBIS",
+      "ALAB",
+      "VST",
+      "AMZN",
+      "GM"
+    ],
+    "lead": true,
+    "title": "美股收盘：标普连涨四天，对华芯片法案拖累设备股；Anthropic 进纳指 100 首日跌 4.2%",
+    "summary": "美东 12 月 21 日周一，标普 500 涨 0.66% 到 7,349.16，纳指涨 0.52% 到 25,017.28，道指涨 0.45%，都连涨第四天；纳指 100 只涨 0.26%。国会通过收紧对华芯片和设备出口的法案，众议院以 331 比 0 放行、送总统签署，科磊跌 3.8%、应用材料跌 3.2%、泛林跌 3.1%，费城半导体指数跌 0.67%；英伟达微涨 0.2%，博通涨约 2%。Anthropic 盘中一度跌近 12%，收跌 4.24% 到 148.50 美元；Nebius 被 Cantor 下调评级，跌 6.4%。Alphabet 涨 2.7%，通用汽车涨 7.4%，Vistra 因和亚马逊的核电合作涨约 6.5%。10 年期美债收益率约 5.01%，布油约 90.6 美元，金价跌约 1.1%，比特币约 4.5 万美元。",
+    "sources": [
+      [
+        "Chip Dispatch 收盘报道",
+        "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
+      ],
+      [
+        "Investrade 每日市场回顾",
+        "https://investrade.com/market-review-december-21-2026/"
+      ],
+      [
+        "aktiencheck 标普 500 当日分析",
+        "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+      ],
+      [
+        "Axios：众议院通过芯片出口管制",
+        "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+      ],
+      [
+        "finanzen.net 纳指 100 收盘",
+        "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+      ]
+    ]
+  },
+  {
     "id": "senate-chip-export-bill-2026-12-21",
     "time": "2026-12-21T04:15:00+10:00",
     "sector": "ai",

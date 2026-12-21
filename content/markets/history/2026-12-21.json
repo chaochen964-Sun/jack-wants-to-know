@@ -1,0 +1,515 @@
+{
+  "session": "2026-12-21",
+  "overview": {
+    "asOf": "2026-12-21",
+    "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+    "groups": [
+      {
+        "id": "equities",
+        "title": "股市",
+        "items": [
+          {
+            "name": "标普 500",
+            "value": "7,349.16",
+            "change": "+0.66%",
+            "asOf": "2026-12-21",
+            "why": "涨约 48 点，连续第四天上涨。Alphabet、亚马逊、微软、Meta、苹果等大型科技股和汽车股带动，通用汽车涨 7.4%；必需消费品最弱，对应 ETF 跌约 2.1%。圣诞假期周成交偏清淡。",
+            "source": "Chip Dispatch 收盘报道",
+            "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
+          },
+          {
+            "name": "纳斯达克综合指数",
+            "value": "25,017.28",
+            "change": "+0.52%",
+            "asOf": "2026-12-21",
+            "why": "涨约 129 点，重新站上 25,000。Alphabet 涨 2.7%、博通涨约 2%；Anthropic 进入纳指 100 首日跌 4.24%，加上芯片设备股下跌，纳指 100 只涨 0.26% 到 27,897.92。",
+            "source": "Chip Dispatch 收盘报道",
+            "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
+          },
+          {
+            "name": "道琼斯工业指数",
+            "value": "49,799.83",
+            "change": "+0.45%",
+            "asOf": "2026-12-21",
+            "why": "涨约 225 点，连涨第四天。微软、苹果、亚马逊等大型科技股上涨带动。",
+            "source": "Investrade 每日市场回顾",
+            "url": "https://investrade.com/market-review-december-21-2026/"
+          },
+          {
+            "name": "费城半导体指数 SOX",
+            "value": "10,125.62",
+            "change": "-0.67%",
+            "asOf": "2026-12-21",
+            "why": "盘中一度跌约 1.8%，收盘跌幅收窄。参议院周日通过收紧对华芯片和设备出口的法案，众议院周一以 331 比 0 通过、送总统签署：科磊跌 3.8%、应用材料跌 3.2%、泛林跌 3.1%；博通涨约 2%、英伟达微涨 0.2% 抵消一部分。",
+            "source": "Chip Dispatch 收盘报道",
+            "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
+          }
+        ]
+      },
+      {
+        "id": "rates",
+        "title": "利率",
+        "items": [
+          {
+            "name": "美国 10 年期国债收益率",
+            "value": "约 5.01%",
+            "change": "约 +3 个基点",
+            "asOf": "2026-12-21",
+            "why": "继续在 5% 附近走高。市场押注美联储 1 月再加息的概率约 83%，等周三公布的 11 月 PCE 物价。",
+            "source": "Investrade 每日市场回顾",
+            "url": "https://investrade.com/market-review-december-21-2026/"
+          }
+        ]
+      },
+      {
+        "id": "fx",
+        "title": "汇率",
+        "items": [
+          {
+            "name": "澳元兑美元 AUD/USD",
+            "value": "约 0.649",
+            "change": "约 +0.5%（对比周一亚洲早盘约 0.646）",
+            "asOf": "2026-12-21",
+            "why": "美元指数小跌约 0.1%，澳元延续上周反弹；澳洲 11 月失业率降到 4.8% 也有支撑，但美联储偏鹰限制涨幅。（Alpha Vantage 美东收盘后报价）",
+            "source": "Alpha Vantage 汇率；TMGM 外汇报道",
+            "url": "https://www.tmgm.com/en/analysis/market-news/article/australian-dollar-edges-higher-above-06450-despite-fed-hawkish-rhetoric-rba-minutes-looms-202612202321"
+          }
+        ]
+      },
+      {
+        "id": "commodities",
+        "title": "大宗商品",
+        "items": [
+          {
+            "name": "布伦特原油",
+            "value": "约 90.6 美元/桶",
+            "change": "约 +0.7%",
+            "asOf": "2026-12-21",
+            "why": "波斯湾油轮遇袭让供应担心持续。WTI 约 81.7 美元，涨约 1.2%；油价今年已涨超 40%。",
+            "source": "Investrade 每日市场回顾",
+            "url": "https://investrade.com/market-review-december-21-2026/"
+          },
+          {
+            "name": "黄金",
+            "value": "约 3,636 美元/盎司",
+            "change": "约 -1.1%",
+            "asOf": "2026-12-21",
+            "why": "美债收益率升到 5% 以上，不付息的黄金吸引力下降；股市连涨也减少避险需求。",
+            "source": "Investrade 每日市场回顾",
+            "url": "https://investrade.com/market-review-december-21-2026/"
+          }
+        ]
+      },
+      {
+        "id": "crypto",
+        "title": "加密货币",
+        "items": [
+          {
+            "name": "比特币 BTC",
+            "value": "约 45,000 美元",
+            "change": "约 -2%（24 小时约 -2% 至 -3%）",
+            "asOf": "2026-12-21",
+            "why": "美国现货比特币 ETF 上周净流出约 9 亿美元，各国央行收紧、量子计算威胁加密安全的担心也压制买盘；Strategy 又买 1,500 枚没有带动价格。今年已跌约 48%。",
+            "source": "Investing.com；CoinGecko",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
+          }
+        ]
+      }
+    ]
+  },
+  "movers": {
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "boards": [
+      {
+        "id": "us",
+        "title": "美股 · 标普 500",
+        "universe": "标普 500 成分股",
+        "session": "2026-12-21",
+        "sessionLabel": "美东周一收盘，即布里斯班周二早上",
+        "index": "标普 500 当天 +0.66%（收 7,349.16）",
+        "summary": "AI 分析：标普 500 连涨第四天，领涨的是汽车、软件和核电股，零售和必需消费品垫底。半导体与 AI 板块内部分化：国会通过收紧对华芯片出口的法案，科磊、应用材料、泛林跌 3%–4%，费城半导体指数跌 0.67%，但英伟达微涨、博通涨约 2%。AI 用电需求仍是主线，Vistra 因亚马逊的核电合作涨超 6%。",
+        "source": "aktiencheck 标普 500 当日分析；Alpha Vantage 收盘行情核对",
+        "url": "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026",
+        "gainers": [
+          {
+            "symbol": "CSGP",
+            "name": "CoStar Group",
+            "kind": "公司",
+            "change": "+8.77%",
+            "about": "美国房地产数据和在线平台公司，经营商业地产数据库和 Apartments.com 租房网站。",
+            "why": "公司发布公寓市场展望，预计 2027 年美国多户住宅继续复苏、新增供应减少，买盘随之推高股价。",
+            "sources": [
+              [
+                "GuruFocus",
+                "https://www.gurufocus.com/news/9266316/csgp-stock-jumps-7-on-multifamily-recovery-outlook"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "GM",
+            "name": "通用汽车",
+            "kind": "公司",
+            "change": "+7.44%",
+            "about": "美国最大的汽车制造商之一，旗下有雪佛兰、凯迪拉克、GMC 等品牌。",
+            "why": "几件利好叠加：高盛预计 2027 年全球车企利润增长约 20%，汇丰把它从持有上调到买入、目标价从 75 美元升到 105 美元；当天又是它进入纳指 100 的第一天，指数基金需要配置。国会通过的法案还限制中国相关车辆进入美国市场，福特同步大涨。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "VST",
+            "name": "Vistra 维斯特拉",
+            "kind": "公司",
+            "change": "+6.46%",
+            "about": "美国大型电力公司，拥有核电、天然气和储能电站，是 AI 数据中心用电的主要受益股。",
+            "why": "和亚马逊签下 20 年合同，出售宾州 Beaver Valley 核电站的电力；亚马逊还出资做前期研究，考虑在当地建 12 座 X-Energy 小型堆、最多新增 960 兆瓦。新堆仍要看可行性、审批和成本。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "TWLO",
+            "name": "Twilio",
+            "kind": "公司",
+            "change": "+5.58%",
+            "about": "云通信软件公司，让企业用接口发短信、打电话和做客户互动。",
+            "why": "没有查到公司自身的消息。当天软件和互联网股气氛好，资金从芯片设备股转出，它收回了周五约 4.7% 的跌幅。",
+            "sources": [
+              [
+                "aktiencheck Twilio",
+                "https://aktiencheck.de/en/artikel/warum-steigt-twilio-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "F",
+            "name": "福特汽车",
+            "kind": "公司",
+            "change": "+5.40%",
+            "about": "美国第二大传统车企，主力是 F-150 皮卡、SUV 和商用车。",
+            "why": "没有查到公司自身的重大消息，主要跟随汽车板块：高盛预计 2027 年全球车企利润增长约 20%，通用汽车同日涨 7.4%。",
+            "sources": [
+              [
+                "FX Leaders",
+                "https://www.fxleaders.com/news/2026/12/21/gm-and-ford-stock-soar-on-tariff-policy-and-goldman-sachs-20-auto-profit-growth-forecast/"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "HAS",
+            "name": "孩之宝",
+            "kind": "公司",
+            "change": "-6.50%",
+            "about": "美国玩具和游戏公司，旗下有变形金刚、大富翁和《万智牌》。",
+            "why": "当天没有公司新消息，延续周五的下跌：Seaport Global 把它从买入降到中性，担心《万智牌》增长放慢。两个交易日合计跌近 9%，消费股整体也弱。",
+            "sources": [
+              [
+                "aktiencheck 孩之宝",
+                "https://aktiencheck.de/en/artikel/warum-faellt-hasbro-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "CHTR",
+            "name": "Charter 通讯",
+            "kind": "公司",
+            "change": "-4.89%",
+            "about": "美国大型有线电视和宽带公司，品牌是 Spectrum。",
+            "why": "没有查到公司的利空消息。周五刚涨 6.2%，报道认为是获利了结；花旗当天维持买入、把目标价从 150 美元升到 212 美元也没挡住卖压，市场仍担心高负债和宽带客户流失。",
+            "sources": [
+              [
+                "aktiencheck Charter",
+                "https://aktiencheck.de/en/artikel/warum-faellt-charter-communications-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "TGT",
+            "name": "塔吉特",
+            "kind": "公司",
+            "change": "-4.58%",
+            "about": "美国大型连锁百货超市，卖日用品、服装、家居和食品。",
+            "why": "没有查到公司自身的消息。零售股当天普遍下跌（百思买、Ulta、Dollar Tree 都跌约 4%），资金偏向科技和汽车；高盛 12 月 10 日刚把它降到卖出，情绪一直偏弱。",
+            "sources": [
+              [
+                "aktiencheck 塔吉特",
+                "https://aktiencheck.de/en/artikel/warum-faellt-target-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "CLX",
+            "name": "高乐氏",
+            "kind": "公司",
+            "change": "-4.32%",
+            "about": "美国家用清洁和日用品公司，主打 Clorox 漂白水和清洁剂。",
+            "why": "没有查到公司自身的消息。必需消费品是当天最弱的板块，对应 ETF 跌约 2.1%，资金从防御股转向科技和汽车。",
+            "sources": [
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "BBY",
+            "name": "百思买",
+            "kind": "公司",
+            "change": "-4.21%",
+            "about": "美国最大的消费电子连锁零售商。",
+            "why": "没有查到公司自身的消息，跟随零售板块下跌；市场可能在担心假日季消费，周二将公布消费者信心指数。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ndx",
+        "title": "美股 · 纳斯达克 100",
+        "universe": "纳斯达克 100 成分股",
+        "session": "2026-12-21",
+        "sessionLabel": "美东周一收盘，即布里斯班周二早上",
+        "index": "纳斯达克 100 当天 +0.26%（收 27,897.92）",
+        "summary": "AI 分析：纳指 100 年度调整后的第一天，下午一度转跌，最后小涨 0.26%。跌幅榜全是半导体与 AI：Astera Labs 和 Nebius 跌超 6%，新成员 Anthropic 跌 4.24%，芯片设备股受对华出口法案拖累；大型科技股和软件股上涨把指数托住。另一个新成员通用汽车领涨。",
+        "source": "finanzen.net 纳指 100 收盘",
+        "url": "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218",
+        "gainers": [
+          {
+            "symbol": "GM",
+            "name": "通用汽车",
+            "kind": "公司",
+            "change": "+7.44%",
+            "about": "美国最大的汽车制造商之一，旗下有雪佛兰、凯迪拉克、GMC 等品牌。",
+            "why": "几件利好叠加：高盛预计 2027 年全球车企利润增长约 20%，汇丰把它从持有上调到买入、目标价从 75 美元升到 105 美元；当天又是它进入纳指 100 的第一天，指数基金需要配置。国会通过的法案还限制中国相关车辆进入美国市场，福特同步大涨。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "SHOP",
+            "name": "Shopify",
+            "kind": "公司",
+            "change": "+4.79%",
+            "about": "加拿大电商软件公司，帮商家开网店、收款和管理订单。",
+            "why": "没有单一明确的原因。软件股整体反弹，公司当天还推出 AI 应用 Shell；商家在黑五到网络星期一的销售额达 181 亿美元、同比增 24%，也支撑情绪。",
+            "sources": [
+              [
+                "aktiencheck Shopify",
+                "https://aktiencheck.de/en/artikel/warum-steigt-shopify-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+              ]
+            ]
+          },
+          {
+            "symbol": "CPRT",
+            "name": "Copart",
+            "kind": "公司",
+            "change": "+3.47%",
+            "about": "美国在线汽车拍卖公司，主要处理保险公司的事故车和二手车。",
+            "why": "公司周五晚间公布新融资：17.5 亿美元无抵押贷款，并把信用额度增加 5 亿到 17.5 亿美元，用于一般用途。报道没有找到其他原因。",
+            "sources": [
+              [
+                "aktiencheck Copart",
+                "https://aktiencheck.de/en/artikel/warum-steigt-copart-aktie-heute-21-dezember-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+              ]
+            ]
+          },
+          {
+            "symbol": "ISRG",
+            "name": "直觉外科",
+            "kind": "公司",
+            "change": "+2.97%",
+            "about": "手术机器人龙头，卖达芬奇手术系统和配套耗材。",
+            "why": "没有查到公司自身的消息，也没有查到明确的板块原因，当天大盘整体上涨。",
+            "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+              ]
+            ]
+          },
+          {
+            "symbol": "FTNT",
+            "name": "飞塔",
+            "kind": "公司",
+            "change": "+2.80%",
+            "about": "网络安全公司，主要卖防火墙设备和安全订阅服务。",
+            "why": "TD Cowen 维持买入，并把目标价从 190 美元上调到 225 美元；网络安全股当天整体偏强，延续上周涨势。",
+            "sources": [
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-fortinet-nasdaq-ftnt-shares-up-28-on-analyst-upgrade-2026-12-21/"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs",
+            "kind": "公司",
+            "change": "-6.70%",
+            "about": "做 AI 数据中心高速连接芯片的公司，帮助处理器、加速卡和内存之间传数据。",
+            "why": "没有查到公司自身的消息。报道认为是前几天急涨后的回吐，当天半导体板块整体也偏弱。",
+            "sources": [
+              [
+                "Seeking Alpha",
+                "https://seekingalpha.com/news/4685188-astera-labs-retreats-8-giving-back-part-of-recent-four-day-gain"
+              ],
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-astera-labs-nasdaq-alab-shares-down-67-should-you-sell-2026-12-21/"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/handel-in-new-york-nasdaq-100-zum-ende-des-montagshandels-mit-gruenem-vorzeichen-16128218"
+              ]
+            ]
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius",
+            "kind": "公司",
+            "change": "-6.40%",
+            "about": "AI 云算力公司，用英伟达 GPU 建数据中心，出租给 AI 企业。",
+            "why": "Cantor Fitzgerald 把它从增持降到中性，目标价从 182 美元砍到 125 美元，理由包括新增产能延迟。",
+            "sources": [
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-nebius-group-nasdaq-nbis-shares-down-64-after-analyst-downgrade-2026-12-21/"
+              ],
+              [
+                "Investrade 每日市场回顾",
+                "https://investrade.com/market-review-december-21-2026/"
+              ]
+            ]
+          },
+          {
+            "symbol": "ANT",
+            "name": "Anthropic",
+            "kind": "公司",
+            "change": "-4.24%",
+            "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅。",
+            "why": "进入纳指 100 的首日，指数基金的被动买盘大多已在周五收盘完成，周五大涨近 13% 后有人获利了结，盘中一度跌近 12%。《金融时报》还报道，为它建的西弗吉尼亚数据中心本月部分坍塌、工程暂停；1 月 5 日又有最多 3.03 亿股解禁。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html"
+              ],
+              [
+                "Chip Dispatch 收盘报道",
+                "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
+              ]
+            ]
+          },
+          {
+            "symbol": "KLAC",
+            "name": "科磊",
+            "kind": "公司",
+            "change": "-3.78%",
+            "about": "芯片制造检测和量测设备龙头，客户是台积电、三星等晶圆厂。",
+            "why": "国会通过收紧对华出口的法案，其中 MATCH 法案限制向中国卖关键芯片制造设备。科磊约三分之一收入来自中国，盘中一度跌约 6%，收盘收窄。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/kla-sinks-6-senate-passes-165044367.html"
+              ],
+              [
+                "Axios：众议院通过芯片出口管制",
+                "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "AMAT",
+            "name": "应用材料",
+            "kind": "公司",
+            "change": "-3.20%",
+            "about": "全球最大的芯片制造设备公司之一，做沉积、刻蚀等设备。",
+            "why": "和科磊同一原因：对华芯片和设备出口法案在众议院以 331 比 0 通过。公司约四分之一收入来自中国，法案还需总统签署。",
+            "sources": [
+              [
+                "Axios：众议院通过芯片出口管制",
+                "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+              ],
+              [
+                "aktiencheck 标普 500 当日分析",
+                "https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-21-12-2026"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

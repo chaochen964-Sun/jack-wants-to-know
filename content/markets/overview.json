@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,301.33",
-          "change": "+1.46%",
-          "asOf": "2026-12-18",
-          "why": "涨约 105 点，连续第三天上涨，本周累计涨 3.33%（周二曾跌到 6,893.46）。资金从存储芯片转向软件、网络安全和大型科技股：微软、苹果涨约 3%，特斯拉涨约 4.6%；嘉年华邮轮财报好、达登饭店上调指引。当天是季度「四巫日」，指数调仓让尾盘波动放大。",
-          "source": "The Company Chronicle 收盘报道；Investrade 每日市场回顾",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          "value": "7,349.16",
+          "change": "+0.66%",
+          "asOf": "2026-12-21",
+          "why": "涨约 48 点，连续第四天上涨。Alphabet、亚马逊、微软、Meta、苹果等大型科技股和汽车股带动，通用汽车涨 7.4%；必需消费品最弱，对应 ETF 跌约 2.1%。圣诞假期周成交偏清淡。",
+          "source": "Chip Dispatch 收盘报道",
+          "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "24,888.18",
-          "change": "+1.92%",
-          "asOf": "2026-12-18",
-          "why": "涨约 468 点。纳指 100 涨 1.53% 到 27,826.76：AppLovin 涨 9.25%，CoreWeave、CrowdStrike、Fortinet、Palo Alto 等网络安全和软件股涨 5%–8%；美光财报后跌 6.22%，拖累存储股。",
-          "source": "The Company Chronicle 收盘报道；finanzen.at 纳指 100 收盘",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          "value": "25,017.28",
+          "change": "+0.52%",
+          "asOf": "2026-12-21",
+          "why": "涨约 129 点，重新站上 25,000。Alphabet 涨 2.7%、博通涨约 2%；Anthropic 进入纳指 100 首日跌 4.24%，加上芯片设备股下跌，纳指 100 只涨 0.26% 到 27,897.92。",
+          "source": "Chip Dispatch 收盘报道",
+          "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "49,574.63",
-          "change": "+1.23%",
-          "asOf": "2026-12-18",
-          "why": "涨约 602 点。思科涨超 4% 创历史新高，领涨道指；耐克财报后跌约 6.7%，是道指里最弱的。密歇根大学 12 月消费者信心终值 56.4，好于预期的 55.7。",
-          "source": "Investrade 每日市场回顾；The Company Chronicle",
-          "url": "https://investrade.com/market-review-december-18-2026/"
+          "value": "49,799.83",
+          "change": "+0.45%",
+          "asOf": "2026-12-21",
+          "why": "涨约 225 点，连涨第四天。微软、苹果、亚马逊等大型科技股上涨带动。",
+          "source": "Investrade 每日市场回顾",
+          "url": "https://investrade.com/market-review-december-21-2026/"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "10,194.41",
-          "change": "+0.14%",
-          "asOf": "2026-12-18",
-          "why": "前两天累计大涨约 15% 后基本持平：美光财报创纪录但下季指引增长放缓、提到 NAND 需求逆风，跌 6.22%，闪迪、西部数据、希捷、泰瑞达跟跌；英伟达等大型芯片股小涨抵消。",
-          "source": "The Company Chronicle 收盘报道；aktiencheck 纳指 100 收盘",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+          "value": "10,125.62",
+          "change": "-0.67%",
+          "asOf": "2026-12-21",
+          "why": "盘中一度跌约 1.8%，收盘跌幅收窄。参议院周日通过收紧对华芯片和设备出口的法案，众议院周一以 331 比 0 通过、送总统签署：科磊跌 3.8%、应用材料跌 3.2%、泛林跌 3.1%；博通涨约 2%、英伟达微涨 0.2% 抵消一部分。",
+          "source": "Chip Dispatch 收盘报道",
+          "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 4.98%",
-          "change": "约持平（±1 个基点）",
-          "asOf": "2026-12-18",
-          "why": "欧洲央行前一天加息后全球利率维持高位；2 年期收益率从 4.74% 升到约 4.81%，短端更受加息预期影响。密歇根大学 1 年期通胀预期 3.5%。不同来源对前一天收盘略有出入（4.97%–4.99%）。",
-          "source": "Investrade 每日市场回顾；The Company Chronicle",
-          "url": "https://investrade.com/market-review-december-18-2026/"
+          "value": "约 5.01%",
+          "change": "约 +3 个基点",
+          "asOf": "2026-12-21",
+          "why": "继续在 5% 附近走高。市场押注美联储 1 月再加息的概率约 83%，等周三公布的 11 月 PCE 物价。",
+          "source": "Investrade 每日市场回顾",
+          "url": "https://investrade.com/market-review-december-21-2026/"
         }
       ]
     },
@@ -65,12 +65,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.645",
-          "change": "约 +1%",
-          "asOf": "2026-12-17",
-          "why": "美元指数从 21 个月高点回落约 0.5% 到约 106.1，风险偏好回升；澳洲 11 月失业率意外降到 4.8%（预期 4.9%），但全职岗位减少约 4.2 万个。（Alpha Vantage 美东收盘后报价，前一天约 0.638）",
-          "source": "Alpha Vantage 汇率；FinScans 外汇报道",
-          "url": "https://finscans.com/news/2026/12/17/audusd-rebounds-above-06400-as-bbh-calls-recent-losses"
+          "value": "约 0.649",
+          "change": "约 +0.5%（对比周一亚洲早盘约 0.646）",
+          "asOf": "2026-12-21",
+          "why": "美元指数小跌约 0.1%，澳元延续上周反弹；澳洲 11 月失业率降到 4.8% 也有支撑，但美联储偏鹰限制涨幅。（Alpha Vantage 美东收盘后报价）",
+          "source": "Alpha Vantage 汇率；TMGM 外汇报道",
+          "url": "https://www.tmgm.com/en/analysis/market-news/article/australian-dollar-edges-higher-above-06450-despite-fed-hawkish-rhetoric-rba-minutes-looms-202612202321"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 90.0 美元/桶",
-          "change": "约 +0.4%",
-          "asOf": "2026-12-18",
-          "why": "中东油轮遇袭让供应担心持续，布油本周涨约 6.2%；美国原油库存减少约 210 万桶，但市场预期 2027 年供应过剩，周五涨幅很小。WTI 收 81.25 美元，跌 0.3%。",
-          "source": "EnergyNow（引用路透结算价）",
-          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          "value": "约 90.6 美元/桶",
+          "change": "约 +0.7%",
+          "asOf": "2026-12-21",
+          "why": "波斯湾油轮遇袭让供应担心持续。WTI 约 81.7 美元，涨约 1.2%；油价今年已涨超 40%。",
+          "source": "Investrade 每日市场回顾",
+          "url": "https://investrade.com/market-review-december-21-2026/"
         },
         {
           "name": "黄金",
-          "value": "约 3,670–3,680 美元/盎司",
-          "change": "约 -1.5% 至 -1.7%",
-          "asOf": "2026-12-18",
-          "why": "前一天大涨后回吐；美元偏强、短端美债收益率上升，股市回暖也减少了避险需求。",
-          "source": "Investrade 每日市场回顾；The Company Chronicle",
-          "url": "https://investrade.com/market-review-december-18-2026/"
+          "value": "约 3,636 美元/盎司",
+          "change": "约 -1.1%",
+          "asOf": "2026-12-21",
+          "why": "美债收益率升到 5% 以上，不付息的黄金吸引力下降；股市连涨也减少避险需求。",
+          "source": "Investrade 每日市场回顾",
+          "url": "https://investrade.com/market-review-december-21-2026/"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 45,800 美元",
-          "change": "约 +0.4%（24 小时）",
-          "asOf": "2026-12-18",
-          "why": "在 4.4 万–4.8 万美元区间横盘，本周整体偏弱；股市风险偏好回升没有明显带动加密货币。",
-          "source": "CoinGecko",
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
+          "value": "约 45,000 美元",
+          "change": "约 -2%（24 小时约 -2% 至 -3%）",
+          "asOf": "2026-12-21",
+          "why": "美国现货比特币 ETF 上周净流出约 9 亿美元，各国央行收紧、量子计算威胁加密安全的担心也压制买盘；Strategy 又买 1,500 枚没有带动价格。今年已跌约 48%。",
+          "source": "Investing.com；CoinGecko",
+          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
         }
       ]
     }
