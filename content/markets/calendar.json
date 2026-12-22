@@ -17,29 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-15",
-      "brisbane": "早上（美东周一收盘后）",
-      "title": "甲骨文发布季度财报",
-      "kind": "财报",
-      "why": "已公布：第二财季营收 221 亿美元、调整后每股收益 2.04 美元，都高于预期；云收入增 80% 到 143 亿美元，本季指引也高于预期，盘后股价涨约 3%–4%。",
-      "source": "Unusual Whales 收盘报道",
-      "url": "https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14",
-      "confirmed": true,
-      "tickers": [
-        "ORCL"
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "brisbane": "晚上 11:30",
-      "title": "美国 11 月 PPI 生产者物价",
-      "kind": "数据",
-      "why": "已公布：11 月 PPI 环比 −0.1%（汽油大跌 15.6%），符合预期，同比 5.7%；但核心 PPI 环比 +0.4%，是预期的两倍，加深明年继续加息的担心，当天标普 500 跌 1.30%。",
-      "source": "investingLive 收盘外汇汇总",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
-      "confirmed": true
-    },
-    {
       "date": "2026-12-16",
       "brisbane": "晚上 11:30",
       "title": "美国 11 月零售销售",
@@ -180,7 +157,7 @@
       "brisbane": "早上（美东 12 月 21 日）",
       "title": "美国众议院通过对华芯片出口管制法案，送总统签署",
       "kind": "政策",
-      "why": "已通过：参议院周日全票、众议院周一 331 比 0 通过《出口管制现代化法案》，收紧先进 AI 芯片和芯片制造设备对华销售。接下来看特朗普是否签署，以及中国会不会反制。",
+      "why": "已通过：参议院周日全票、众议院周一 331 比 0 通过，收紧先进 AI 芯片和芯片制造设备对华销售。中国商务部警告会反制，12 月 22 日费城半导体指数跌 4.57%。接下来看特朗普是否签署，白宫还没有表态。",
       "source": "Axios：众议院通过芯片出口管制",
       "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
       "confirmed": true,
@@ -205,9 +182,9 @@
       "brisbane": "晚上 10:30 前后（美东 12 月 22 日开盘前）",
       "title": "Paychex 发布季度财报",
       "kind": "财报",
-      "why": "美国中小企业薪资服务商，财报可以看出小企业招聘和用工情况。",
-      "source": "Earnings Whispers 财报日程",
-      "url": "https://www.earningswhispers.com/calweek/20261221",
+      "why": "已公布：第二财季营收 16.26 亿美元，增 4%；调整后每股收益 1.30 美元，增 3%。全年营收增幅指引维持 5%–6%，每股收益增幅下限从 7% 提到 8%。",
+      "source": "Paychex 公告",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425943/0/en/paychex-reports-second-quarter-fiscal-2027-results.html",
       "confirmed": true,
       "tickers": [
         "PAYX"
@@ -218,9 +195,9 @@
       "brisbane": "凌晨 1:00（美东 12 月 22 日上午 10 点）",
       "title": "美国 12 月世界大型企业联合会消费者信心指数",
       "kind": "数据",
-      "why": "看加息和股市下跌后消费者信心有没有转弱，影响假日季和明年消费预期。",
-      "source": "纽约联储经济数据日程",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "why": "已公布：12 月降到 92.2，远低于约 101.5 的预期（11 月修正为 102.4）；预期分项 73.8，低于常和衰退风险联系的 80。经济学家提到股市下跌、加息、物价和就业转弱。",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
       "confirmed": true
     },
     {
@@ -228,10 +205,10 @@
       "brisbane": "时间未公布（美东 12 月 22 日）",
       "title": "美国最大电网 PJM 公布 2029/30 年度容量拍卖结果",
       "kind": "政策",
-      "why": "决定发电厂 2029 年 6 月起一年的待命收入，价格上限每兆瓦日 337.83 美元；影响 Vistra、星座能源等发电商和数据中心用电成本。",
-      "source": "Premier Energy Management",
-      "url": "https://www.premierenergymanagement.com/post/pjm-s-capacity-auction-opened-on-schedule-and-data-centers-have-already-added-29-4-billion",
-      "confirmed": false,
+      "why": "已公布：价格又顶到上限每兆瓦日 337.83 美元，容量比可靠性要求少 16,313 兆瓦，缺口是前两次的两倍多，用电增长主要来自数据中心。发电商的待命收入有保障，但供电缺口可能引来更多政策干预。",
+      "source": "PJM 公告",
+      "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
+      "confirmed": true,
       "tickers": [
         "VST",
         "CEG",
@@ -313,6 +290,22 @@
       ]
     },
     {
+      "date": "2027-01-03",
+      "brisbane": "最早 1 月 3 日前后（美东 1 月 2 日），取决于法案何时送达总统",
+      "title": "特朗普签署对华芯片出口法案的期限",
+      "kind": "政策",
+      "why": "法案送达后总统有 10 天（不算周日）决定；如果 12 月 22 日送达，第 10 天是美东 1 月 2 日。送得更晚就会碰上本届国会 1 月 3 日结束，不签的话法案可能作废（法律上有争议）。结果直接影响芯片和设备股。",
+      "source": "Tech Times",
+      "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+      "confirmed": false,
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SNPS",
+        "ASML"
+      ]
+    },
+    {
       "date": "2027-01-05",
       "brisbane": "晚上 9:00 起（美东上午 6 点）",
       "title": "Anthropic 最多 3.03 亿股解禁",
@@ -341,6 +334,26 @@
       ]
     },
     {
+      "date": "2027-01-06",
+      "brisbane": "凌晨 1:00（美东 1 月 5 日上午 10 点）",
+      "title": "美国 12 月 ISM 制造业 PMI",
+      "kind": "数据",
+      "why": "新年第一个重要景气数据，看加息和芯片管制争端有没有拖累工厂订单和物价。",
+      "source": "ISM 发布日程",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-06",
+      "brisbane": "凌晨 1:00（美东 1 月 5 日上午 10 点）",
+      "title": "美国 11 月职位空缺（JOLTS）",
+      "kind": "数据",
+      "why": "看企业招人意愿有没有降温，是周五非农就业报告前的参考。",
+      "source": "Lynx Trades（引用劳工统计局日程）",
+      "url": "https://www.lynxtrades.com/economic-calendar/jolts",
+      "confirmed": true
+    },
+    {
       "date": "2027-01-08",
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国 12 月非农就业报告",
@@ -348,6 +361,16 @@
       "why": "1 月底美联储议息前最重要的就业数据；就业太强会推高再加息的预期。",
       "source": "EconGlance 经济日历",
       "url": "https://econglance.com/economic-calendar",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-08",
+      "brisbane": "凌晨 1:00（美东 1 月 7 日上午 10 点）",
+      "title": "美国 12 月 ISM 服务业 PMI",
+      "kind": "数据",
+      "why": "服务业占美国经济大头，其中的价格分项能看出通胀压力。",
+      "source": "ISM 发布日程",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
       "confirmed": true
     },
     {

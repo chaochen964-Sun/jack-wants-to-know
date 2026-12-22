@@ -2,6 +2,57 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-chip-selloff-cadence-2026-12-22",
+    "time": "2026-12-23T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "AMD",
+      "CDNS",
+      "SNPS",
+      "COHR",
+      "LITE",
+      "MRVL",
+      "AMAT",
+      "ANT",
+      "MSTR",
+      "GILD"
+    ],
+    "lead": true,
+    "title": "美股收盘：对华芯片法案压垮芯片股，费城半导体指数跌 4.6%、楷登电子跌近 14%；标普止步四连涨",
+    "summary": "美东 12 月 22 日周二，标普 500 跌 0.42% 到 7,318.07，纳指跌 1.08% 到 24,745.98，道指只跌 0.04%；纳指 100 跌 1.33%。国会通过的对华芯片出口法案在等特朗普签署，中国商务部警告会反制，费城半导体指数跌 4.57%：楷登电子跌 13.9%、Coherent 跌 12.6%、新思科技跌 10.7%、迈威尔跌 7.6%、AMD 跌 5.8%。英伟达跌 4.6%，标普全球还把它的信用评级从 AA 降到 AA-；Anthropic 跌 7.2% 到 137.85 美元。不过标普 500 里上涨的股票更多，天然气和石油股领涨，吉利德因新药获批涨 3.8%。12 月消费者信心意外降到 92.2。布油涨约 3.6% 到约 93.9 美元，10 年期美债收益率 5.02%，比特币尾盘拉升到约 4.7 万美元。",
+    "sources": [
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+      ],
+      [
+        "aktiencheck 标普 500 当日分析",
+        "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-22-12-2026"
+      ],
+      [
+        "aktiencheck 纳指 100 收盘分析",
+        "https://aktiencheck.de/artikel/nasdaq-100-aktuell-22-12-2026-abend"
+      ],
+      [
+        "Unusual Whales 收盘报道",
+        "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
+      ],
+      [
+        "AI Stock Wire",
+        "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+      ],
+      [
+        "Bitcoin Magazine",
+        "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+      ],
+      [
+        "StockAnalysis",
+        "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/"
+      ]
+    ]
+  },
+  {
     "id": "us-close-chip-bill-anthropic-2026-12-21",
     "time": "2026-12-22T07:00:00+10:00",
     "sector": "ai",
