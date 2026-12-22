@@ -1361,84 +1361,91 @@ export const movers = {
       "session": "2026-12-22",
       "sessionLabel": "美东周二收盘，即布里斯班周三早上（澳股是周二澳交所收盘）",
       "threshold": 3.5,
-      "summary": "自选名单里这天有 5 只涨超 3.5%、33 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-      "source": "每日看盘收盘价（Yahoo Finance）",
-      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "summary": "AI 分析：自选名单里 5 只涨超 3.5%、33 只跌超 3.5%。主线是国会通过、等特朗普签署的对华芯片出口法案：芯片、设计软件、光通信和 AI 算力股一起大跌，新思科技和 Coherent 跌超 10%。上周涨得多的太空、量子和小型 AI 股也在回吐。上涨的很少：比特币尾盘拉升带动两倍做多产品，稀土题材带动 Energy Fuels，中通快递随中概股走强。",
+      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
       "gainers": [
         {
           "symbol": "SOXS",
           "name": "三倍做空半导体 ETF",
           "kind": "基金",
           "change": "+13.91%",
-          "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Direxion 发行的三倍做空半导体 ETF，半导体指数当天跌 1%，它大约涨 3%。",
+          "why": "半导体股大跌，反向产品跟着大涨。国会通过的对华芯片出口法案在等特朗普签署，中国商务部警告会反制，费城半导体指数跌 4.57%，它大约放大三倍。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SOXS/"
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITX",
           "name": "两倍做多比特币 ETF",
           "kind": "基金",
           "change": "+10.65%",
-          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Volatility Shares 发行的两倍做多比特币 ETF，比特币当天涨 1%，它大约涨 2%。",
+          "why": "比特币在美东下午 3:25 起突然拉升，美股收盘时到约 4.7 万美元，比周一收盘高约 4.5%，两倍产品放大涨幅。交易员提到 Anthropic 公布的抗量子密码研究笔记和空头被强平，但没有证据证明是笔记带动的。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BITX/"
+              "Bitcoin Magazine",
+              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+            ],
+            [
+              "Finwire",
+              "https://finwire.io/news/stock-markets-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITU",
           "name": "两倍做多比特币 ETF（ProShares）",
           "kind": "基金",
           "change": "+9.95%",
-          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做多比特币 ETF，比特币当天涨 1%，它大约涨 2%。",
+          "why": "和 BITX 同一原因：比特币尾盘突然拉升，收盘时比周一高约 4.5%，两倍产品放大涨幅。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BITU/"
+              "Bitcoin Magazine",
+              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "UUUU",
           "name": "Energy Fuels",
           "kind": "公司",
           "change": "+4.64%",
-          "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国铀和稀土生产商，在犹他州运营 White Mesa 加工厂，提炼铀，也分离稀土。",
+          "why": "中国商务部警告会反制芯片法案后，资金押注稀土可能成为反制手段，美国本土稀土股普遍大涨，MP Materials 涨 16%。但中国并没有提到稀土。公司周一还宣布买入约 1,048 吨澳洲独居石（稀土原料），预计明年初运到。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/UUUU/"
+              "FinancialMarkets",
+              "https://www.financialmarkets.com/article/rare-earth-stocks-surged-after-beijing-threatened-to-answer-the-chip-bill-china"
+            ],
+            [
+              "Yahoo Finance",
+              "https://finance.yahoo.com/energy/articles/uuuu-stock-gains-energy-fuels-132928030.html"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ZTO",
           "name": "中通快递",
           "kind": "公司",
           "change": "+3.86%",
-          "about": "中通快递（ZTO Express）是中国包裹量最大的快递公司，市场份额约 20%，采用加盟网点 + 自营干线运输和分拣中心的模式，另做快运、仓储和国际货代。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "中国包裹量最大的快递公司，用加盟网点加自营干线和分拣中心的模式，也做快运和仓储。",
+          "why": "没有查到公司自身的消息。中概股当天逆市走强，纳斯达克中国金龙指数涨 1.24%，领涨的多是快递、消费和娱乐公司，和芯片管制关系不大。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ZTO/"
+              "星岛环球网",
+              "https://m.stnn.cc/detail/6b2af0108f9d2b19ddb32e64.html"
+            ],
+            [
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9268290/zto-express-cayman-zto-up-39-and-still-undervalued"
             ]
-          ],
-          "pending": true
+          ]
         }
       ],
       "losers": [
@@ -1447,498 +1454,540 @@ export const movers = {
           "name": "三倍做多半导体 ETF",
           "kind": "基金",
           "change": "−13.77%",
-          "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Direxion 发行的三倍做多半导体 ETF，半导体指数当天跌 1%，它大约跌 3%。",
+          "why": "对华芯片出口法案送到特朗普桌上，芯片股普遍大跌，费城半导体指数跌 4.57%，三倍产品把跌幅放大。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SOXL/"
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "COHR",
           "name": "Coherent 高意",
           "kind": "公司",
           "change": "−12.62%",
-          "about": "Coherent（高意）是美国光学和激光公司，总部在宾州，前身是 II-VI，2022 年收购原 Coherent 后改用现名。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国光学和激光公司，卖数据中心光模块、光通信器件和工业激光器。",
+          "why": "国会通过收紧对华芯片出口的法案，芯片板块普遍下跌，它跌得更重：中国约占收入 11%，而且生产光芯片要用的磷化铟，出口许可由中国掌握，市场担心反制。没有查到其他公司利空。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/COHR/"
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-22-12-2026"
+            ],
+            [
+              "Invezz",
+              "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SNPS",
           "name": "新思科技",
           "kind": "公司",
           "change": "−10.68%",
-          "about": "新思科技是美国芯片设计软件公司，总部在加州桑尼维尔，是全球两大 EDA（电子设计自动化）厂商之一，另一家是楷登电子（Cadence）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "全球两大芯片设计软件（EDA）厂商之一，另一家是楷登电子（Cadence）。",
+          "why": "和楷登电子同一个原因：市场担心对华出口法案会管到芯片设计软件。中国约占它收入的 10%，而它的 2027 年目标是按出口规则不再变化来定的。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SNPS/"
+              "AI Stock Wire",
+              "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-22-12-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SBIT",
           "name": "两倍做空比特币 ETF",
           "kind": "基金",
           "change": "−10.60%",
-          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做空比特币 ETF，比特币当天涨 1%，它大约跌 2%。",
+          "why": "比特币尾盘突然拉升，美股收盘时比周一高约 4.5%，两倍做空产品反向大跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SBIT/"
+              "Bitcoin Magazine",
+              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+            ],
+            [
+              "Finwire",
+              "https://finwire.io/news/stock-markets-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "DJT",
           "name": "特朗普媒体",
           "kind": "公司",
           "change": "−10.37%",
-          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "特朗普媒体科技集团，运营社交平台 Truth Social 和流媒体 Truth+，12 月 16 日完成和核聚变公司 TAE 的合并。",
+          "why": "没有查到当天的单一导火索，延续跌势：收 2.42 美元，跌破 52 周低点。报道提到公司持续亏损、自由现金流为负，长期靠增发股票维持；和 TAE 合并时又新发约 2.46 亿股，摊薄了老股东。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/DJT/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9268021/djt-stock-sinks-9-breaks-below-52week-low-of-268"
+            ],
+            [
+              "FinanceFeeds",
+              "https://financefeeds.com/djt-stock-after-the-tae-merger-closed-co-ceos-fusion-and-a-review-of-truth-social/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "IONQ",
           "name": "IonQ",
           "kind": "公司",
           "change": "−9.74%",
-          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国量子计算公司，用离子阱技术造量子计算机，通过云平台和直接销售提供算力。",
+          "why": "公司提交文件，为一名现有股东登记转售约 345 万股。没有新增股票，但市场担心多出卖盘。它过去一个月涨了约 60%，又碰上科技股抛售，其他量子股也一起回落。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/IONQ/"
+              "GazeWire",
+              "https://gazewire.com/economy/capital-markets/ionq-falls-9-as-resale-filing-adds-a-supply-overhang-to-chip-policy-selloff"
+            ],
+            [
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SERV",
           "name": "Serve 机器人",
           "kind": "公司",
           "change": "−9.66%",
-          "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国人行道配送机器人公司，用自动驾驶小车为 DoorDash、Grubhub 等平台送外卖。",
+          "why": "没有查到公司自身的消息。报道认为是急涨后的获利了结：它 12 月 17 日涨约 22%，周一又涨 7.9%，当天随高风险科技股回吐。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SERV/"
+              "Kalkine",
+              "https://kalkine.com/news/artificial-intelligence/why-is-serve-robotics-nasdaqserv-down-687-after-a-sharp-two-session-rally"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "LUNR",
           "name": "Intuitive Machines",
           "kind": "公司",
           "change": "−9.02%",
-          "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国太空公司，设计和运营月球着陆器，为 NASA 和商业客户把载荷送上月球。",
+          "why": "没有查到公司自身的消息。太空股当天普遍走弱，火箭实验室跌约 8%；它前三个交易日连涨，周五一天就涨了 15.5%，这次回吐了一部分。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/LUNR/"
+              "The Lincolnian",
+              "https://www.thelincolnianonline.com/2026/12/22/intuitive-machines-nasdaqlunr-stock-price-down-8-6-whats-next.html"
+            ],
+            [
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/22/rocket-lab-is-down-8-today-and-19-this-year-as-space-stocks-slide-what-will-it-take-to-get-rklb-stock-back-to-70/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ASTS",
           "name": "AST 太空移动",
           "kind": "公司",
           "change": "−8.25%",
-          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国卫星通信公司，用大型低轨卫星直接给普通手机提供信号和上网，补上没有地面基站的地方。",
+          "why": "没有查到新的利空，像是获利了结：周一因被三大运营商的合资公司选为卫星伙伴，大涨 16.8%，当天成长股又普遍下跌。那份协议不排他，也还没签正式合同。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ASTS/"
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SOUN",
           "name": "SoundHound",
           "kind": "公司",
           "change": "−8.13%",
-          "about": "SoundHound AI 是美国独立语音 AI 公司。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国语音 AI 公司，给汽车、餐厅点餐和客服中心提供语音助手和 AI 客服。",
+          "why": "没有查到公司自身的消息。芯片法案拖累 AI 股整体回落，它从 12 月 16 日的低点连涨三天后，回吐了部分涨幅。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SOUN/"
+              "Kalkine",
+              "https://kalkine.com/news/artificial-intelligence/soundhound-ai-nasdaqsoun-stock-falls-5-today-as-ai-software-names-give-back-part-of-the-rally"
+            ],
+            [
+              "MarketBeat",
+              "https://www.marketbeat.com/instant-alerts/price-soundhound-ai-nasdaq-soun-stock-falls-83-heres-what-happened-2026-12-22/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "LITE",
           "name": "Lumentum",
           "kind": "公司",
           "change": "−8.12%",
-          "about": "Lumentum 是美国光通信和激光公司，总部在加州，2015 年从 JDSU 分拆。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国光通信和激光公司，卖数据中心和电信网络用的光模块、光芯片和激光器。",
+          "why": "迈威尔正用股票收购它，迈威尔当天跌 7.6%，收购价值跟着缩水；交易还在反垄断审查，加上芯片和光通信股普遍下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/LITE/"
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-22-12-2026"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-chip-export-bill-tech-selloff-2026-12-22"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BBAI",
           "name": "BigBear.ai",
           "kind": "公司",
           "change": "−7.78%",
-          "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 决策软件公司，主要客户是国防和国家安全部门，也做机场和边境的人脸识别、安检。",
+          "why": "没有查到公司当天的消息。它上周五在没有公司新闻的情况下涨了 15%，周末被 Wall Street Zen 从持有降到卖出；周二 AI 股普遍下跌，低价小盘股可能因此继续回吐。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BBAI/"
+              "Defense World",
+              "https://www.defenseworld.net/2026/12/19/bigbear-ai-nysebbai-stock-rating-cut-to-sell-at-wall-street-zen.html"
+            ],
+            [
+              "Kalkine",
+              "https://kalkine.com/news/artificial-intelligence/bigbearai-nysebbai-catches-a-bid-as-traders-embrace-low-priced-ai-plays"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "MRVL",
           "name": "迈威尔",
           "kind": "公司",
           "change": "−7.64%",
-          "about": "迈威尔科技是美国芯片设计公司（无晶圆厂，生产外包给台积电等），总部注册在特拉华州。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国芯片设计公司，主做数据中心的定制 AI 芯片、光通信和网络芯片，生产外包给台积电等。",
+          "why": "市场担心对华芯片出口法案：上季约 43% 的收入发货到中国，虽然公司说产品一般不受管制。它又正用股票收购 Lumentum，两只股票一起跌。当天公司宣布安全芯片通过抗量子算法认证，没能托住股价。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/MRVL/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9267651/marvell-stock-falls-7-as-china-chip-bill-overshadows-security-win"
+            ],
+            [
+              "Yahoo Finance",
+              "https://finance.yahoo.com/markets/stocks/articles/lumentum-sinks-8-marvell-congress-194103906.html"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "CRDO",
           "name": "Credo",
           "kind": "公司",
           "change": "−7.46%",
-          "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "高速连接芯片和线缆公司，产品用来连接 AI 数据中心里的服务器和交换机。",
+          "why": "没有查到公司自身的消息。芯片法案引发板块抛售，做数据中心连接的同行迈威尔、Astera Labs 也跌超 7%；它前五天刚涨了约 9%，报道看作短线涨势的反转。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/CRDO/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9267821/crdo-stock-falls-7-as-chip-selloff-spreads-across-peers"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ETHD",
           "name": "两倍做空以太坊 ETF",
           "kind": "基金",
           "change": "−7.21%",
-          "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做空以太坊 ETF，以太坊当天涨 1%，它大约跌 2%。",
+          "why": "以太坊跟随比特币在尾盘拉升，两倍做空产品反向下跌。加密市场当天有大量空头被强平，也推高了价格。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ETHD/"
+              "Coinpaper",
+              "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
+            ],
+            [
+              "Bitcoin Magazine",
+              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ALAB",
           "name": "Astera Labs",
           "kind": "公司",
           "change": "−7.19%",
-          "about": "Astera Labs 是美国芯片设计公司，总部在加州圣何塞。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "做 AI 数据中心高速连接芯片的公司，帮助处理器、加速卡和内存之间传数据。",
+          "why": "对华芯片出口法案让市场担心它的销售：报道统计，中国约占它收入的 29.8%，美国只占 2.3%。法案对它的实际影响还不清楚，没有查到其他公司利空。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ALAB/"
+              "Invezz",
+              "https://invezz.com/news/2026/12/22/astera-labs-stock-falls-on-china-chip-bill-is-a-rebound-ahead/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ANT",
           "name": "Anthropic",
           "kind": "公司",
           "change": "−7.17%",
-          "about": "Anthropic 是一家人工智能公司，2021 年成立，总部在旧金山，2026 年 11 月 19 日在纳斯达克上市。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅，2026 年 11 月在纳斯达克上市。",
+          "why": "报道列出三个原因：芯片出口法案拖累整个 AI 板块、纳入纳指 100 后有人获利了结，以及 1 月有两批股票解禁，第一批在 1 月 5 日。前一天发布的新模型没能托住股价。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ANT/"
+              "Motley Fool",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "VRT",
           "name": "维谛技术",
           "kind": "公司",
           "change": "−6.85%",
-          "about": "维谛技术是美国的数据中心基础设施公司，总部在俄亥俄州韦斯特维尔，2016 年从艾默生电气分拆独立。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国数据中心设备公司，卖供电、散热和液冷系统。",
+          "why": "没有查到公司自身的坏消息，主要跟随科技股抛售。做 AI 电力和散热配套的股票当天普遍回吐，股价收 181.71 美元，约为 52 周高点的一半。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/VRT/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9267930/vrt-shares-fall-7-as-tech-selloff-hits-vertiv"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "PONY",
           "name": "小马智行",
           "kind": "公司",
           "change": "−6.77%",
-          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车，也做自动驾驶卡车和技术授权。",
+          "why": "没有查到公司当天的消息。周一因克罗地亚无人出租车扩大试运营涨了 8%，周二回吐了大部分；同一天中概股整体是涨的，所以不是中概股的普遍问题。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/PONY/"
+              "长桥隔夜美股",
+              "https://longbridge.com/en/news/309525933"
+            ],
+            [
+              "Shattered.io",
+              "https://shattered.io/pony-ai-verne-zagreb-fully-driverless-robotaxi-100-km-400-km-mid-2027-dec-21/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "NBIS",
           "name": "Nebius",
           "kind": "公司",
           "change": "−6.38%",
-          "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "AI 云算力公司，用英伟达 GPU 建数据中心，出租给 AI 企业。",
+          "why": "芯片法案有一条要求商务部制定规则，管理中国等地用户远程使用先进芯片，出租算力的公司因此受关注。当天以色列政府公布和它的 6 年、约 7.78 亿美元算力合同，也没能止跌；周一它刚被 Cantor 下调评级。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/NBIS/"
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/22/nebius-falls-7-despite-landing-a-778-million-ai-computing-deal-with-israel-as-chip-curbs-rattle-ai-infrastructure-stocks/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "APLD",
           "name": "Applied Digital",
           "kind": "公司",
           "change": "−6.15%",
-          "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 数据中心开发商，在北达科他州等地建设和出租高性能计算园区。",
+          "why": "没有查到公司自身的新消息。市场担心靠借钱盖数据中心的公司融资太贵，同行 IREN 被 Cantor 把目标价从 47 美元砍到 24 美元，AI 股当天又普遍下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/APLD/"
+              "FX Leaders",
+              "https://www.fxleaders.com/news/2026/12/22/applied-digital-apld-and-iren-stock-sink-toward-10-as-data-centre-funding-concerns-hit-ai-shares/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SNDK",
           "name": "闪迪",
           "kind": "公司",
           "change": "−6.00%",
-          "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国闪存公司，做固态硬盘和数据中心用的 NAND 闪存，2025 年从西部数据分拆上市。",
+          "why": "存储股随芯片法案一起被抛售，虽然法案针对的是先进计算芯片，不是闪存。另一个担心是需求：美光 12 月 17 日说有几个因素影响闪存的短期需求，而闪迪没有内存业务可以弥补。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SNDK/"
+              "Chip Dispatch",
+              "https://chipdispatch.com/articles/sandisk-falls-7-5-to-84-95-as-export-bill-and-nand-worries-stack-up"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "AMD",
           "name": "AMD 超威",
           "kind": "公司",
           "change": "−5.80%",
-          "about": "AMD（超威半导体）是美国芯片设计公司，总部在加州圣克拉拉，芯片主要由台积电代工。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国芯片设计公司，做电脑和服务器处理器，也是英伟达在 AI 芯片上的主要对手。",
+          "why": "对华芯片出口法案等特朗普签署，市场担心丢掉中国生意、中国又会反制。不过公司财务长 12 月初说，中国数据中心 GPU 收入今年二、三季度都不大，2027 年展望也按这个假设。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/AMD/"
+              "Invezz",
+              "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/"
+            ],
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITI",
           "name": "做空比特币 ETF",
           "kind": "基金",
           "change": "−5.31%",
-          "about": "BITI 是 ProShares 发行的做空比特币 ETF（ProShares Short Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负一倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的一倍做空比特币 ETF，比特币当天涨 1%，它大约跌 1%。",
+          "why": "比特币尾盘突然拉升，美股收盘时比周一高约 4.5%，做空产品反向下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BITI/"
+              "Bitcoin Magazine",
+              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ARM",
           "name": "Arm",
           "kind": "公司",
           "change": "−5.11%",
-          "about": "Arm 是英国剑桥的芯片架构公司，软银集团持有绝大多数股份。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "英国芯片架构公司，把处理器设计授权给手机和服务器芯片厂收取费用，软银是大股东。",
+          "why": "随芯片板块一起下跌，没有查到新的公司利空。中国约占它上季收入的 15%，而且那部分收入同比已经下降 15%；股价 12 月 17 日刚涨了约 13%，也有回吐空间。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ARM/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9267861/arms-china-revenue-fell-15-while-everything-else-grew-39"
+            ],
+            [
+              "Benzinga",
+              "https://www.benzinga.com/trading-ideas/movers/26/12/64385950/why-is-arm-stock-falling-on-tuesday"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SMH",
           "name": "半导体 ETF",
           "kind": "基金",
           "change": "−4.74%",
-          "about": "SMH 是 VanEck 发行的半导体 ETF，跟踪 MVIS 美国上市半导体 25 指数。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "VanEck 发行的半导体 ETF，一次买入 25 家在美国上市的大型芯片公司，不带杠杆。",
+          "why": "对华芯片出口法案压低整个芯片板块，英伟达跌 4.6%、AMD 跌 5.8%、迈威尔跌 7.6%，基金跟着下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SMH/"
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "CRWV",
           "name": "CoreWeave",
           "kind": "公司",
           "change": "−4.72%",
-          "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 云算力公司，用英伟达 GPU 建数据中心，出租给大型科技和 AI 公司。",
+          "why": "做空名人 Steve Eisman 警告它负债太高、最终可能破产；公司 9 月底总债务 475 亿美元。它周一起被移出纳指 100，指数基金要调仓，加上芯片法案拖累 AI 股。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/CRWV/"
+              "Invezz",
+              "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "NVDA",
           "name": "英伟达",
           "kind": "公司",
           "change": "−4.60%",
-          "about": "英伟达是全球最大的 AI 芯片公司，总部在加州圣克拉拉，1993 年由黄仁勋等人创立。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "全球最大的 AI 芯片公司，卖数据中心 GPU、网络设备和配套软件。",
+          "why": "国会通过的法案禁止向中国卖较先进的 Blackwell 芯片，还要求出口芯片能核实位置，中国商务部警告会反制。当天标普全球又把它的信用评级从 AA 降到 AA-，理由是内部控制缺陷和未结束的出口调查，但股价在降级前已经在跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/NVDA/"
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+            ],
+            [
+              "The Company Chronicle",
+              "https://thecompanychronicle.com/story/sp-cuts-nvidia-credit-rating-aa-minus-negative-outlook"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SKHY",
           "name": "SK 海力士",
           "kind": "公司",
           "change": "−4.59%",
-          "about": "SK 海力士是韩国存储芯片公司，属于 SK 集团，总部在韩国利川，主要在韩国证券交易所交易，2026 年 7 月在美国纳斯达克发行 ADR（代码 SKHY。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "韩国存储芯片公司，AI 芯片用的高带宽内存（HBM）主要供应商之一，2026 年 7 月在美国上市。",
+          "why": "韩国股价先跌 5.2%，美股跟跌。投资者担心芯片法案会影响它在中国的工厂：能不能拿到豁免，设备供应和维修会不会受限。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SKHY/"
+              "Chip Dispatch",
+              "https://chipdispatch.com/articles/house-sends-ai-chip-export-controls-to-trump-sk-hynix-tumbles-5-2"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ASML",
           "name": "阿斯麦",
           "kind": "公司",
           "change": "−4.16%",
-          "about": "阿斯麦是荷兰的芯片制造设备公司，总部在费尔德霍芬，是全球唯一能造 EUV 极紫外光刻机的厂商，光刻机是生产先进芯片最关键的设备。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "荷兰芯片设备公司，全球唯一能造 EUV 极紫外光刻机的厂商。",
+          "why": "芯片法案里的 MATCH 部分要求盟友同步限制对华设备，市场担心它向中国出货和维修 DUV 光刻机受阻。公司回应说，国会投票不会马上改变业务，2027 年扩产计划照旧。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ASML/"
+              "阿斯麦声明",
+              "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
+            ],
+            [
+              "Investrade 盘中点评",
+              "https://investrade.com/mid-morning-look-december-22-2026/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "INDI",
           "name": "indie 半导体",
           "kind": "公司",
           "change": "−4.07%",
-          "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国汽车芯片公司，做辅助驾驶、车内监控和车联网用的芯片。",
+          "why": "没有查到公司自身的消息，主要随半导体板块下跌。它是 1 美元多的低价股，波动大，上周四、周五两天合计涨了约 20%，这次回吐一部分。",
           "sources": [
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/INDI/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "INTC",
           "name": "英特尔",
           "kind": "公司",
           "change": "−3.94%",
-          "about": "英特尔是美国老牌芯片公司，总部在加州圣克拉拉，主要设计和制造电脑和服务器用的 CPU 处理器。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国老牌芯片公司，设计并制造电脑和服务器处理器，也做芯片代工。",
+          "why": "路透报道，字节、阿里、腾讯等承诺买超过 200 万颗它的 AI 芯片，估计值 160 亿到 220 亿美元。但这还不是正式订单，新的出口法案又可能挡住这笔生意，股价随芯片板块下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/INTC/"
+              "The Next Web（引路透独家）",
+              "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"
+            ],
+            [
+              "Invezz",
+              "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "TQQQ",
           "name": "三倍做多纳指 100 ETF",
           "kind": "基金",
           "change": "−3.89%",
-          "about": "TQQQ 是 ProShares 发行的三倍做多纳斯达克 100 ETF，目标是每天提供纳斯达克 100 指数当日涨幅的三倍，通过持有成分股加掉期和期货实现。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的三倍做多纳斯达克 100 ETF，指数当天跌 1%，它大约跌 3%。",
+          "why": "纳斯达克 100 当天跌 1.33%，三倍产品放大跌幅。拖累主要来自芯片和 AI 股：楷登电子跌近 14%，英伟达跌 4.6%。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/TQQQ/"
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/schwacher-handel-in-new-york-nasdaq-100-faellt-zum-ende-des-dienstagshandels-16129983"
+            ],
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
             ]
-          ],
-          "pending": true
+          ]
         }
-      ],
-      "pending": true
+      ]
     },
     {
       "id": "us",
