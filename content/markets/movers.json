@@ -2,6 +2,487 @@
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-23",
+      "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "自选名单里这天有 6 只涨超 3.5%、25 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "source": "每日看盘收盘价（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "gainers": [
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels",
+          "kind": "公司",
+          "change": "+12.54%",
+          "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/UUUU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITX",
+          "name": "两倍做多比特币 ETF",
+          "kind": "基金",
+          "change": "+11.24%",
+          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITX/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITU",
+          "name": "两倍做多比特币 ETF（ProShares）",
+          "kind": "基金",
+          "change": "+10.46%",
+          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOXS",
+          "name": "三倍做空半导体 ETF",
+          "kind": "基金",
+          "change": "+8.33%",
+          "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOXS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ZTO",
+          "name": "中通快递",
+          "kind": "公司",
+          "change": "+3.95%",
+          "about": "中通快递（ZTO Express）是中国包裹量最大的快递公司，市场份额约 20%，采用加盟网点 + 自营干线运输和分拣中心的模式，另做快运、仓储和国际货代。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ZTO/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SMCI",
+          "name": "超微电脑",
+          "kind": "公司",
+          "change": "+3.59%",
+          "about": "超微电脑是美国服务器公司，总部在加州圣何塞，由梁见后创立。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SMCI/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体",
+          "kind": "公司",
+          "change": "−21.48%",
+          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/DJT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ETHD",
+          "name": "两倍做空以太坊 ETF",
+          "kind": "基金",
+          "change": "−14.19%",
+          "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ETHD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "kind": "公司",
+          "change": "−13.86%",
+          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/IONQ/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST 太空移动",
+          "kind": "公司",
+          "change": "−13.01%",
+          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ASTS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币 ETF",
+          "kind": "基金",
+          "change": "−11.17%",
+          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SBIT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SNPS",
+          "name": "新思科技",
+          "kind": "公司",
+          "change": "−10.61%",
+          "about": "新思科技是美国芯片设计软件公司，总部在加州桑尼维尔，是全球两大 EDA（电子设计自动化）厂商之一，另一家是楷登电子（Cadence）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SNPS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BBAI",
+          "name": "BigBear.ai",
+          "kind": "公司",
+          "change": "−10.56%",
+          "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BBAI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "−10.25%",
+          "about": "SoundHound AI 是美国独立语音 AI 公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOUN/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines",
+          "kind": "公司",
+          "change": "−9.73%",
+          "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/LUNR/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOXL",
+          "name": "三倍做多半导体 ETF",
+          "kind": "基金",
+          "change": "−9.47%",
+          "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOXL/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SERV",
+          "name": "Serve 机器人",
+          "kind": "公司",
+          "change": "−9.01%",
+          "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SERV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITI",
+          "name": "做空比特币 ETF",
+          "kind": "基金",
+          "change": "−8.17%",
+          "about": "BITI 是 ProShares 发行的做空比特币 ETF（ProShares Short Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负一倍。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "COHR",
+          "name": "Coherent 高意",
+          "kind": "公司",
+          "change": "−8.02%",
+          "about": "Coherent（高意）是美国光学和激光公司，总部在宾州，前身是 II-VI，2022 年收购原 Coherent 后改用现名。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/COHR/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRNC",
+          "name": "Cerence",
+          "kind": "公司",
+          "change": "−6.93%",
+          "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRNC/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "LITE",
+          "name": "Lumentum",
+          "kind": "公司",
+          "change": "−6.50%",
+          "about": "Lumentum 是美国光通信和激光公司，总部在加州，2015 年从 JDSU 分拆。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/LITE/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "MRVL",
+          "name": "迈威尔",
+          "kind": "公司",
+          "change": "−5.90%",
+          "about": "迈威尔科技是美国芯片设计公司（无晶圆厂，生产外包给台积电等），总部注册在特拉华州。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/MRVL/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ALAB",
+          "name": "Astera Labs",
+          "kind": "公司",
+          "change": "−5.58%",
+          "about": "Astera Labs 是美国芯片设计公司，总部在加州圣何塞。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ALAB/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行",
+          "kind": "公司",
+          "change": "−5.16%",
+          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/PONY/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SNDK",
+          "name": "闪迪",
+          "kind": "公司",
+          "change": "−4.94%",
+          "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SNDK/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ARM",
+          "name": "Arm",
+          "kind": "公司",
+          "change": "−4.87%",
+          "about": "Arm 是英国剑桥的芯片架构公司，软银集团持有绝大多数股份。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ARM/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "VRT",
+          "name": "维谛技术",
+          "kind": "公司",
+          "change": "−4.16%",
+          "about": "维谛技术是美国的数据中心基础设施公司，总部在俄亥俄州韦斯特维尔，2016 年从艾默生电气分拆独立。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/VRT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius",
+          "kind": "公司",
+          "change": "−4.09%",
+          "about": "Nebius 是总部在荷兰阿姆斯特丹的 AI 云计算公司，前身是 Yandex N.V.，2024 年 8 月剥离俄罗斯业务后改名。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/NBIS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "AVAV",
+          "name": "AeroVironment",
+          "kind": "公司",
+          "change": "−4.05%",
+          "about": "AeroVironment（AV）是美国国防科技公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/AVAV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRDO",
+          "name": "Credo",
+          "kind": "公司",
+          "change": "−3.81%",
+          "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRDO/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "MU",
+          "name": "美光",
+          "kind": "公司",
+          "change": "−3.62%",
+          "about": "美光是美国最大的存储芯片公司，总部在爱达荷州博伊西。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/MU/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "pending": true
+    },
+    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
