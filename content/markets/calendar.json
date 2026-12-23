@@ -17,26 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-16",
-      "brisbane": "晚上 11:30",
-      "title": "美国 11 月零售销售",
-      "kind": "数据",
-      "why": "看假日季消费强不强。消费太强会推高加息预期，太弱则引发衰退担忧。",
-      "source": "PYE Markets 日程（引用人口普查局）",
-      "url": "https://proveyouredge.com/earnings",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-16",
-      "brisbane": "凌晨 0:00（美东 12 月 15 日上午 10 点）",
-      "title": "美联储副主席鲍曼到参议院银行委员会作证",
-      "kind": "利率",
-      "why": "负责金融监管的副主席，市场会听她对银行监管和利率路径的说法；当天银行股刚因网络安全担忧下跌。",
-      "source": "ZeroHedge 本周要事",
-      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
-      "confirmed": true
-    },
-    {
       "date": "2026-12-17",
       "brisbane": "晚上 11:15",
       "title": "欧洲央行议息",
@@ -172,9 +152,9 @@
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 PCE 物价、个人收支、第三季度 GDP 终值和耐用品订单",
       "kind": "数据",
-      "why": "同一天早上 8:30（美东）集中公布。PCE 是美联储最看重的通胀指标，10 月 PCE 同比 3.8%、核心 3.3%；如果继续偏高，市场会更相信明年要加息两到三次。",
-      "source": "纽约联储经济数据日程",
-      "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+      "why": "已公布：11 月 PCE 同比 3.8%（预期 3.7%），核心 3.4%，是三年来最高；第三季度 GDP 增长 4.3%，耐用品订单降 1.6%。期货市场估计 1 月再加息的概率约 83%。",
+      "source": "aktiencheck 道指收盘分析",
+      "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce",
       "confirmed": true
     },
     {
@@ -231,9 +211,19 @@
       "brisbane": "凌晨 1:00（美东 12 月 23 日上午 10 点）",
       "title": "美国 11 月新屋销售",
       "kind": "数据",
-      "why": "10 年期美债收益率回到 5% 附近，看高房贷利率有没有压住买房需求。",
-      "source": "Kagels Trading 经济日历",
-      "url": "https://kagels-trading.com/blog/economic-calendar/",
+      "why": "已公布：年化 56.2 万套，比上月降 11.1%，远低于约 65 万套的预期，是 2022 年 9 月以来最低，高房贷利率明显压住了买房需求。",
+      "source": "Unusual Whales 收盘报道",
+      "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-24",
+      "brisbane": "早上（美东 12 月 23 日）",
+      "title": "中美贸易休战延长六个月，到 2027 年 7 月 10 日",
+      "kind": "政策",
+      "why": "已公布：财政部长贝森特和贸易代表格里尔宣布延期，原定 1 月 10 日到期。关税和稀土出口管制暂时不会升级，稀土股 MP Materials 从盘中涨超 10% 转为收跌约 1.9%。芯片出口法案仍可能引来中方反制。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html",
       "confirmed": true
     },
     {
@@ -290,14 +280,14 @@
       ]
     },
     {
-      "date": "2027-01-03",
-      "brisbane": "最早 1 月 3 日前后（美东 1 月 2 日），取决于法案何时送达总统",
-      "title": "特朗普签署对华芯片出口法案的期限",
+      "date": "2027-01-02",
+      "brisbane": "美东 1 月 1 日为止",
+      "title": "特朗普签署或否决对华芯片出口法案的期限",
       "kind": "政策",
-      "why": "法案送达后总统有 10 天（不算周日）决定；如果 12 月 22 日送达，第 10 天是美东 1 月 2 日。送得更晚就会碰上本届国会 1 月 3 日结束，不签的话法案可能作废（法律上有争议）。结果直接影响芯片和设备股。",
-      "source": "Tech Times",
-      "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
-      "confirmed": false,
+      "why": "法案 12 月 21 日送达，总统有 10 天（不算周日）决定。特朗普 12 月 23 日说法案可能引发大规模贸易战，只想限制最先进的英伟达芯片，还没说签不签。即使否决，1 月 3 日开始的新一届国会也可能再通过一次。",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+      "confirmed": true,
       "tickers": [
         "NVDA",
         "AMD",
@@ -354,6 +344,19 @@
       "confirmed": true
     },
     {
+      "date": "2027-01-07",
+      "brisbane": "早上（美东 1 月 6 日收盘后）",
+      "title": "星座品牌（Corona 啤酒）发布季度财报",
+      "kind": "财报",
+      "why": "看美国消费者在高物价和高利率下还愿不愿意花钱买啤酒。电话会在布里斯班时间 1 月 7 日晚上 11 点。",
+      "source": "星座品牌公告",
+      "url": "https://ir.cbrands.com/news-events/press-releases/detail/349/constellation-brands-to-report-third-quarter-fiscal-2027-financial-results-on-january-6-2027-after-market-close-and-host-conference-call-on-january-7-2027-at-8-00-am-et",
+      "confirmed": true,
+      "tickers": [
+        "STZ"
+      ]
+    },
+    {
       "date": "2027-01-08",
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国 12 月非农就业报告",
@@ -374,14 +377,17 @@
       "confirmed": true
     },
     {
-      "date": "2027-01-10",
-      "brisbane": "时间未公布",
-      "title": "中美贸易休战到期",
-      "kind": "政策",
-      "why": "到期的包括中国暂停的 24% 对美附加关税、部分关键矿产出口管制豁免，以及美国的 50% 关联企业规则。中国商务部 12 月 17 日说会延长，但没说延多久；新的芯片出口法案可能增加变数。",
-      "source": "Chip Dispatch",
-      "url": "https://chipdispatch.com/articles/beijing-confirms-trade-truce-extension-talks-deadline",
-      "confirmed": true
+      "date": "2027-01-13",
+      "brisbane": "凌晨 1:00 电话会（美东 1 月 12 日上午 10 点）",
+      "title": "达美航空公布第四季度和全年业绩",
+      "kind": "财报",
+      "why": "通常是财报季最早的航空公司，看假期出行需求和油价波动对利润的影响。",
+      "source": "达美航空公告",
+      "url": "https://news.delta.com/delta-air-lines-announces-webcast-december-quarter-and-full-year-2026-financial-results",
+      "confirmed": true,
+      "tickers": [
+        "DAL"
+      ]
     }
   ]
 }

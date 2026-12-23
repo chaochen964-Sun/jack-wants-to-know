@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "us-close-nvidia-rebound-dow-50000-2026-12-23",
+      "time": "2026-12-24T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "ANT",
+        "SPCX",
+        "AVGO",
+        "AMD",
+        "SMCI",
+        "COHR",
+        "BE",
+        "WDC",
+        "STX"
+      ],
+      "lead": true,
+      "title": "美股收盘：芯片股反弹，英伟达涨 4.4%、Anthropic 涨近 11%；道指重回 5 万点",
+      "summary": "美东 12 月 23 日周三，标普 500 涨 0.82% 到 7,378.44，纳指涨 1.14% 到 25,028.96，道指涨 0.65% 到 50,106.46，是 12 月 9 日以来首次收在 5 万点以上。费城半导体指数涨 1.75%，只收回周二跌幅的一部分：特朗普说对华芯片法案可能引发贸易战，还没决定签不签；纽约时报报道 SpaceX 明年可能买约 2,500 亿美元英伟达芯片。Anthropic 涨 10.9% 到 152.91 美元，超微电脑涨 5.5%，Coherent 涨 5.3%。中美贸易休战延长到 2027 年 7 月 10 日。11 月核心 PCE 同比 3.4%，是三年来最高，1 月再加息的概率约 83%，10 年期美债收益率 5.03%。WTI 原油跌约 3.5% 到约 81 美元。周四美股下午 1 点（布里斯班周五凌晨 4 点）提前收盘，周五圣诞节休市。",
+      "sources": [
+        [
+          "The Company Chronicle 收盘报道",
+          "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+        ],
+        [
+          "钜亨网美股盘后",
+          "https://news.cnyes.com/news/id/6703128"
+        ],
+        [
+          "aktiencheck 标普 500 当日分析",
+          "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+        ],
+        [
+          "StockAnalysis：特朗普与芯片法案",
+          "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+        ],
+        [
+          "Unusual Whales（引述纽约时报）",
+          "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
+        ],
+        [
+          "Yahoo Finance：贸易休战延长",
+          "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+        ],
+        [
+          "aktiencheck 道指收盘分析",
+          "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce"
+        ]
+      ]
+    }
+  ]
+}
