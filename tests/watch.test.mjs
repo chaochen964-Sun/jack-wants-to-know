@@ -59,6 +59,17 @@ test("Yahoo 返回旧缓存时不盖掉已经抓到的较新收盘", () => {
   assert.deepEqual(mergeBars(stale, null), stale);
 });
 
+test("Yahoo 漏掉中间某一天时用旧数据补上，拆股调整过的不混用", () => {
+  const old = [["2026-12-18", 1, 2, 1, 2.99, 5], ["2026-12-21", 2, 3, 2, 2.7, 6], ["2026-12-22", 2, 3, 2, 2.42, 7]];
+  const gap = [["2026-12-18", 1, 2, 1, 2.99, 5], ["2026-12-21", 2, 3, 2, 2.7, 6], ["2026-12-23", 2, 3, 2, 2.12, 8]];
+  assert.deepEqual(mergeBars(gap, old), [gap[0], gap[1], old[2], gap[2]]);
+  // 10 合 1 之后旧价格都乘了 10：旧文件里的 12-22 口径不同，不能补。
+  const split = gap.map(([d, o, h, l, c, v]) => [d, o * 10, h * 10, l * 10, c * 10, v]);
+  assert.deepEqual(mergeBars(split, old), split);
+  // 比新数据范围还早的旧日线不带回来（只保留约 13 个月）。
+  assert.deepEqual(mergeBars(gap.slice(1), old).map((b) => b[0]), ["2026-12-21", "2026-12-22", "2026-12-23"]);
+});
+
 test("看盘页：板块标签、往日日期、OCHL 和点进详情", async () => {
   const w = await import("../public/watch.js");
   const { sectors } = await import("../public/watch-data.js");
