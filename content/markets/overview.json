@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,378.44",
-          "change": "+0.82%",
-          "asOf": "2026-12-23",
-          "why": "涨约 60 点，收回周二跌幅还有余，约八成成分股上涨，11 个板块全部收高。芯片股反弹、油价大跌、特朗普对签署对华芯片法案犹豫，盖过了偏高的通胀数据。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "7,430.93",
+          "change": "+0.71%",
+          "asOf": "2026-12-24",
+          "why": "涨约 52 点，11 个板块全部收高，438 只股票上涨，收在 11 月 13 日以来最高。中美贸易休战延长到 7 月 10 日提振气氛，大型科技股走强。平安夜下午 1 点提前收盘，成交清淡。",
+          "source": "TheStreet Pro 收盘整理",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "25,028.96",
-          "change": "+1.14%",
-          "asOf": "2026-12-23",
-          "why": "涨约 283 点，重回 25,000 以上。英伟达涨 4.4%、Anthropic 涨 10.9% 贡献最大；纳指 100 涨 1.22% 到 27,865.04。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "25,187.15",
+          "change": "+0.63%",
+          "asOf": "2026-12-24",
+          "why": "涨约 158 点。微软涨 1.4%、Alphabet 涨 1.2%，Anthropic 涨 2.7%、收盘创上市以来新高；尾盘芯片股转弱压缩了涨幅。纳指 100 涨 0.50% 到 28,003.51。",
+          "source": "钜亨网美股盘后",
+          "url": "https://news.cnyes.com/news/id/6704454"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,106.46",
-          "change": "+0.65%",
-          "asOf": "2026-12-23",
-          "why": "涨约 325 点，12 月 9 日以来首次收在 50,000 以上。英伟达涨 4.4%，迪士尼和卡特彼勒各涨约 2.1%；30 只成分股里 26 只上涨。",
+          "value": "50,539.15",
+          "change": "+0.86%",
+          "asOf": "2026-12-24",
+          "why": "涨约 433 点，30 只成分股全部上涨。Salesforce 涨 1.87%、思科涨 1.63%、IBM 涨 1.59% 领先。",
           "source": "aktiencheck 道指收盘分析",
-          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce"
+          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "9,831.27",
-          "change": "+1.75%",
-          "asOf": "2026-12-23",
-          "why": "周二跌 4.57% 后收回一部分。特朗普说对华芯片法案可能引发贸易战，市场觉得他未必签；纽约时报又报道 SpaceX 明年可能买约 2,500 亿美元英伟达芯片。英伟达涨 4.4%、博通涨 2.8%、AMD 涨 2.5%，美光微跌 0.4%。",
+          "value": "9,743.25",
+          "change": "-0.90%",
+          "asOf": "2026-12-24",
+          "why": "尾盘转跌：特朗普对 NBC 说，国会送来对华芯片出口法案后他会签署，不会否决。美光跌约 1.4%、迈威尔跌 2.4%，英伟达仍涨 0.72%。整周跌约 4.4%。",
           "source": "钜亨网美股盘后",
-          "url": "https://news.cnyes.com/news/id/6703128"
+          "url": "https://news.cnyes.com/news/id/6704454"
         }
       ]
     },
@@ -51,11 +51,11 @@
         {
           "name": "美国 10 年期国债收益率",
           "value": "5.03%",
-          "change": "约 +1 个基点",
-          "asOf": "2026-12-23",
-          "why": "11 月核心 PCE 物价同比 3.4%，是三年来最高，期货市场估计 1 月再加息的概率约 83%；但新屋销售大跌 11.1%，收益率只小幅上升。2 年期 4.86%。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "change": "大致持平",
+          "asOf": "2026-12-24",
+          "why": "节前交易清淡，收益率在 5% 上方小幅波动，2 年期约 4.86%。每周初请失业金 18.1 万人，低于预期的 19 万，市场基本按 1 月底再加息 25 个基点定价。",
+          "source": "aktiencheck 道指收盘分析",
+          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon"
         }
       ]
     },
@@ -65,12 +65,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.650",
-          "change": "大致持平",
-          "asOf": "2026-12-23",
-          "why": "连涨四天后停下。美国核心通胀偏高推升美元，澳洲 12 月 PMI 初值又明显走弱，澳元守在 0.65 附近。（数值为 Alpha Vantage 美东收盘后报价）",
-          "source": "Alpha Vantage 汇率；FXStreet",
-          "url": "https://www.fxstreet.com/analysis/australian-dollar-price-forecast-the-price-is-bearish-the-market-less-so-202612231834"
+          "value": "约 0.652",
+          "change": "约 +0.3%",
+          "asOf": "2026-12-24",
+          "why": "中美贸易休战延长，对澳洲最大贸易伙伴的担忧减轻，美元指数又跌约 0.3%，澳元站回 0.65 上方。铁矿石价格偏低仍是压力。（数值为 Alpha Vantage 美东收盘后报价）",
+          "source": "Alpha Vantage 汇率；FinScans",
+          "url": "https://finscans.com/news/2026/12/24/audusd-rallies-for-fifth-day-as-trade-truce-extension"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 88.3 美元/桶",
-          "change": "约 -3.4%",
-          "asOf": "2026-12-23",
-          "why": "3 月合约。特朗普说暂时没有对伊朗采取新军事行动的计划，中东供应担忧降温。WTI 约 81.2–81.4 美元，跌约 3.5%–3.8%。（周二记录的约 93.9 美元是另一个合约，不能直接相减）",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "约 88.2 美元/桶",
+          "change": "大致持平",
+          "asOf": "2026-12-24",
+          "why": "3 月合约结算价 88.22 美元；2 月合约 90.80 美元，涨 0.2%。WTI 2 月合约 80.93 美元，跌 0.4%。特朗普说暂时没有对伊朗的新行动计划，但阿曼附近又有油轮遇袭，跌势止住。",
+          "source": "Global Oil Shock 原油结算",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
         },
         {
           "name": "黄金",
-          "value": "约 3,636–3,640 美元/盎司",
+          "value": "约 3,648 美元/盎司",
           "change": "约 +0.8%",
-          "asOf": "2026-12-23",
-          "why": "期货收盘附近的价格。现货受偏高的通胀数据和强美元压制，盘中一度低于 3,600 美元；期货报价则小幅收高，不同口径方向不一致。",
-          "source": "Yahoo Finance；TheStreet Pro",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          "asOf": "2026-12-24",
+          "why": "美元走弱，金价小幅上涨，是 12 月 18 日以来的高位。（期货午间到收盘附近的价格）",
+          "source": "TheStreet Pro 收盘整理",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 47,100 美元（美股收盘时）",
-          "change": "大致持平（对比周二美股收盘）",
-          "asOf": "2026-12-23",
-          "why": "周二晚间冲上 4.9 万美元后没有站稳，周三大部分时间在 4.62 万到 4.75 万美元之间。加息预期升温不利于比特币，但没有查到单一的下跌原因。",
-          "source": "CoinGecko；Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          "value": "约 4.9 万美元（美股收盘前后）",
+          "change": "约 +4%（对比周三美股收盘）",
+          "asOf": "2026-12-24",
+          "why": "一度突破 5 万美元，是 12 月 9 日以来首次。报道归因于约 100 亿美元期权在圣诞节到期前空头被迫回补，以及对量子计算破解加密的担忧缓和。",
+          "source": "CoinGecko；Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
         }
       ]
     }

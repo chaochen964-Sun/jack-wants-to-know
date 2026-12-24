@@ -1,6 +1,6 @@
 // 由 scripts/build-content.mjs 根据 content/ 生成，请勿直接修改。改 content/ 后运行 npm run content。
 export const overview = {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -9,39 +9,39 @@ export const overview = {
       "items": [
         {
           "name": "标普 500",
-          "value": "7,378.44",
-          "change": "+0.82%",
-          "asOf": "2026-12-23",
-          "why": "涨约 60 点，收回周二跌幅还有余，约八成成分股上涨，11 个板块全部收高。芯片股反弹、油价大跌、特朗普对签署对华芯片法案犹豫，盖过了偏高的通胀数据。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "7,430.93",
+          "change": "+0.71%",
+          "asOf": "2026-12-24",
+          "why": "涨约 52 点，11 个板块全部收高，438 只股票上涨，收在 11 月 13 日以来最高。中美贸易休战延长到 7 月 10 日提振气氛，大型科技股走强。平安夜下午 1 点提前收盘，成交清淡。",
+          "source": "TheStreet Pro 收盘整理",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "25,028.96",
-          "change": "+1.14%",
-          "asOf": "2026-12-23",
-          "why": "涨约 283 点，重回 25,000 以上。英伟达涨 4.4%、Anthropic 涨 10.9% 贡献最大；纳指 100 涨 1.22% 到 27,865.04。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "25,187.15",
+          "change": "+0.63%",
+          "asOf": "2026-12-24",
+          "why": "涨约 158 点。微软涨 1.4%、Alphabet 涨 1.2%，Anthropic 涨 2.7%、收盘创上市以来新高；尾盘芯片股转弱压缩了涨幅。纳指 100 涨 0.50% 到 28,003.51。",
+          "source": "钜亨网美股盘后",
+          "url": "https://news.cnyes.com/news/id/6704454"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,106.46",
-          "change": "+0.65%",
-          "asOf": "2026-12-23",
-          "why": "涨约 325 点，12 月 9 日以来首次收在 50,000 以上。英伟达涨 4.4%，迪士尼和卡特彼勒各涨约 2.1%；30 只成分股里 26 只上涨。",
+          "value": "50,539.15",
+          "change": "+0.86%",
+          "asOf": "2026-12-24",
+          "why": "涨约 433 点，30 只成分股全部上涨。Salesforce 涨 1.87%、思科涨 1.63%、IBM 涨 1.59% 领先。",
           "source": "aktiencheck 道指收盘分析",
-          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce"
+          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "9,831.27",
-          "change": "+1.75%",
-          "asOf": "2026-12-23",
-          "why": "周二跌 4.57% 后收回一部分。特朗普说对华芯片法案可能引发贸易战，市场觉得他未必签；纽约时报又报道 SpaceX 明年可能买约 2,500 亿美元英伟达芯片。英伟达涨 4.4%、博通涨 2.8%、AMD 涨 2.5%，美光微跌 0.4%。",
+          "value": "9,743.25",
+          "change": "-0.90%",
+          "asOf": "2026-12-24",
+          "why": "尾盘转跌：特朗普对 NBC 说，国会送来对华芯片出口法案后他会签署，不会否决。美光跌约 1.4%、迈威尔跌 2.4%，英伟达仍涨 0.72%。整周跌约 4.4%。",
           "source": "钜亨网美股盘后",
-          "url": "https://news.cnyes.com/news/id/6703128"
+          "url": "https://news.cnyes.com/news/id/6704454"
         }
       ]
     },
@@ -52,11 +52,11 @@ export const overview = {
         {
           "name": "美国 10 年期国债收益率",
           "value": "5.03%",
-          "change": "约 +1 个基点",
-          "asOf": "2026-12-23",
-          "why": "11 月核心 PCE 物价同比 3.4%，是三年来最高，期货市场估计 1 月再加息的概率约 83%；但新屋销售大跌 11.1%，收益率只小幅上升。2 年期 4.86%。",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "change": "大致持平",
+          "asOf": "2026-12-24",
+          "why": "节前交易清淡，收益率在 5% 上方小幅波动，2 年期约 4.86%。每周初请失业金 18.1 万人，低于预期的 19 万，市场基本按 1 月底再加息 25 个基点定价。",
+          "source": "aktiencheck 道指收盘分析",
+          "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon"
         }
       ]
     },
@@ -66,12 +66,12 @@ export const overview = {
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.650",
-          "change": "大致持平",
-          "asOf": "2026-12-23",
-          "why": "连涨四天后停下。美国核心通胀偏高推升美元，澳洲 12 月 PMI 初值又明显走弱，澳元守在 0.65 附近。（数值为 Alpha Vantage 美东收盘后报价）",
-          "source": "Alpha Vantage 汇率；FXStreet",
-          "url": "https://www.fxstreet.com/analysis/australian-dollar-price-forecast-the-price-is-bearish-the-market-less-so-202612231834"
+          "value": "约 0.652",
+          "change": "约 +0.3%",
+          "asOf": "2026-12-24",
+          "why": "中美贸易休战延长，对澳洲最大贸易伙伴的担忧减轻，美元指数又跌约 0.3%，澳元站回 0.65 上方。铁矿石价格偏低仍是压力。（数值为 Alpha Vantage 美东收盘后报价）",
+          "source": "Alpha Vantage 汇率；FinScans",
+          "url": "https://finscans.com/news/2026/12/24/audusd-rallies-for-fifth-day-as-trade-truce-extension"
         }
       ]
     },
@@ -81,21 +81,21 @@ export const overview = {
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 88.3 美元/桶",
-          "change": "约 -3.4%",
-          "asOf": "2026-12-23",
-          "why": "3 月合约。特朗普说暂时没有对伊朗采取新军事行动的计划，中东供应担忧降温。WTI 约 81.2–81.4 美元，跌约 3.5%–3.8%。（周二记录的约 93.9 美元是另一个合约，不能直接相减）",
-          "source": "The Company Chronicle 收盘报道",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+          "value": "约 88.2 美元/桶",
+          "change": "大致持平",
+          "asOf": "2026-12-24",
+          "why": "3 月合约结算价 88.22 美元；2 月合约 90.80 美元，涨 0.2%。WTI 2 月合约 80.93 美元，跌 0.4%。特朗普说暂时没有对伊朗的新行动计划，但阿曼附近又有油轮遇袭，跌势止住。",
+          "source": "Global Oil Shock 原油结算",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
         },
         {
           "name": "黄金",
-          "value": "约 3,636–3,640 美元/盎司",
+          "value": "约 3,648 美元/盎司",
           "change": "约 +0.8%",
-          "asOf": "2026-12-23",
-          "why": "期货收盘附近的价格。现货受偏高的通胀数据和强美元压制，盘中一度低于 3,600 美元；期货报价则小幅收高，不同口径方向不一致。",
-          "source": "Yahoo Finance；TheStreet Pro",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          "asOf": "2026-12-24",
+          "why": "美元走弱，金价小幅上涨，是 12 月 18 日以来的高位。（期货午间到收盘附近的价格）",
+          "source": "TheStreet Pro 收盘整理",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
         }
       ]
     },
@@ -105,12 +105,12 @@ export const overview = {
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 47,100 美元（美股收盘时）",
-          "change": "大致持平（对比周二美股收盘）",
-          "asOf": "2026-12-23",
-          "why": "周二晚间冲上 4.9 万美元后没有站稳，周三大部分时间在 4.62 万到 4.75 万美元之间。加息预期升温不利于比特币，但没有查到单一的下跌原因。",
-          "source": "CoinGecko；Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          "value": "约 4.9 万美元（美股收盘前后）",
+          "change": "约 +4%（对比周三美股收盘）",
+          "asOf": "2026-12-24",
+          "why": "一度突破 5 万美元，是 12 月 9 日以来首次。报道归因于约 100 亿美元期权在圣诞节到期前空头被迫回补，以及对量子计算破解加密的担忧缓和。",
+          "source": "CoinGecko；Benzinga",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
         }
       ]
     }
@@ -133,46 +133,6 @@ export const calendar = {
       "tickers": [
         "SPCX"
       ]
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "晚上 11:15",
-      "title": "欧洲央行议息",
-      "kind": "利率",
-      "why": "已公布：加息 25 个基点，存款利率升到 2.75%，并表示可能继续收紧。欧美同时加息推高全球债券收益率，美国 10 年期收益率当天升到约 4.97%。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "凌晨 0:45（美东 12 月 16 日上午 9:45）",
-      "title": "美国 12 月 S&P Global 制造业和服务业 PMI 初值",
-      "kind": "数据",
-      "why": "最新的景气度数据，同一天还有 11 月工业产出，看经济在加息后是否放慢。",
-      "source": "ZeroHedge 本周要事",
-      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "晚上 11:30（美东 12 月 17 日上午 8:30）",
-      "title": "美国每周初请失业金人数、费城联储制造业指数",
-      "kind": "数据",
-      "why": "已公布：初请失业金 18.1 万人（前值 19.5 万，符合预期），续请升到 168.3 万；费城联储制造业指数只有 2.3，远低于预期的 12。新屋开工和建筑许可也下滑。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "晚上（时间未公布）",
-      "title": "英国央行议息",
-      "kind": "利率",
-      "why": "已公布：以 5 比 4 的投票维持利率 4% 不变。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
     },
     {
       "date": "2026-12-18",
@@ -314,13 +274,13 @@ export const calendar = {
       ]
     },
     {
-      "date": "2026-12-24",
-      "brisbane": "晚上 23:30（美东周四 8:30）",
-      "title": "美国每周初请失业金人数；美股平安夜下午 1 点提前收盘",
+      "date": "2026-12-23",
+      "brisbane": "晚上 11:30（美东 12 月 23 日上午 8:30，因圣诞提前一天）",
+      "title": "美国每周初请失业金人数",
       "kind": "数据",
-      "why": "假期前最后一份就业周数据，近期初请在 18 万人左右，劳动力市场仍稳；平安夜美股提前收盘，成交清淡容易放大波动。",
-      "source": "eOption 每周事件日历",
-      "url": "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/",
+      "why": "已公布：18.1 万人，低于预期的 19 万，和前一周持平，就业市场仍然偏紧，支持 1 月再加息的预期。",
+      "source": "aktiencheck 道指收盘分析",
+      "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon",
       "confirmed": true,
       "tickers": []
     },
@@ -349,10 +309,24 @@ export const calendar = {
       "brisbane": "清晨 4:00（美东 12 月 24 日下午 1 点）",
       "title": "美股平安夜提前收盘，圣诞节休市一天",
       "kind": "休市",
-      "why": "12 月 24 日纽约股市提前到下午 1 点收盘，25 日圣诞节全天休市，节前成交通常偏清淡。",
-      "source": "Deutsche Börse（dpa-AFX）两周日程",
-      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "why": "12 月 24 日已提前收盘：标普 500 涨 0.71%，费城半导体指数跌 0.90%。25 日圣诞节全天休市，周一（12 月 28 日）恢复交易。",
+      "source": "The Company Chronicle 收盘报道",
+      "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-25",
+      "brisbane": "晚上 6:00（美东凌晨 3 点）",
+      "title": "约 100 亿美元比特币期权到期",
+      "kind": "市场",
+      "why": "Deribit 年底大额到期。到期前空头回补推动比特币一度突破 5 万美元，到期后波动可能变大，影响 Strategy、Coinbase 等股票。",
+      "source": "Global View（引用 QCP Capital）",
+      "url": "https://global-view.com/market-desk/christmas-eve-market-wrap-santa-rally/",
+      "confirmed": true,
+      "tickers": [
+        "MSTR",
+        "COIN"
+      ]
     },
     {
       "date": "2026-12-28",
@@ -398,14 +372,14 @@ export const calendar = {
       ]
     },
     {
-      "date": "2027-01-02",
-      "brisbane": "美东 1 月 1 日为止",
-      "title": "特朗普签署或否决对华芯片出口法案的期限",
+      "date": "2027-01-04",
+      "brisbane": "美东 1 月 3 日前后，签署日期未定",
+      "title": "特朗普签署对华芯片出口法案（他已说会签）",
       "kind": "政策",
-      "why": "法案 12 月 21 日送达，总统有 10 天（不算周日）决定。特朗普 12 月 23 日说法案可能引发大规模贸易战，只想限制最先进的英伟达芯片，还没说签不签。即使否决，1 月 3 日开始的新一届国会也可能再通过一次。",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
-      "confirmed": true,
+      "why": "特朗普 12 月 24 日对 NBC 说，法案送到后就会签，不会否决。报道说法案当时还没送达；如果拖过 1 月 3 日本届国会结束仍未签，法案会作废。北京在考虑用稀土管制等反制。",
+      "source": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law",
+      "confirmed": false,
       "tickers": [
         "NVDA",
         "AMD",
@@ -495,6 +469,19 @@ export const calendar = {
       "confirmed": true
     },
     {
+      "date": "2027-01-08",
+      "brisbane": "下午 3:30（美东凌晨 0:30）",
+      "title": "台积电公布 12 月营收",
+      "kind": "个股",
+      "why": "可以算出第四季度总营收，是 AI 芯片需求最早的硬数据之一。正式季报预计 1 月下旬，日期还没确认。",
+      "source": "CM Elite Group 整理的台积电日程",
+      "url": "https://www.cmelitegroup.com/knowledge-hub/tsmc-earnings-date/",
+      "confirmed": true,
+      "tickers": [
+        "TSM"
+      ]
+    },
+    {
       "date": "2027-01-13",
       "brisbane": "凌晨 1:00 电话会（美东 1 月 12 日上午 10 点）",
       "title": "达美航空公布第四季度和全年业绩",
@@ -506,6 +493,16 @@ export const calendar = {
       "tickers": [
         "DAL"
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 12 月 CPI 通胀",
+      "kind": "数据",
+      "why": "1 月底美联储议息前最后一份 CPI。11 月核心 PCE 同比已到 3.4%，再偏高会巩固加息预期，压力主要在高估值科技股。",
+      "source": "Kagels Trading 经济日历",
+      "url": "https://kagels-trading.com/blog/economic-calendar/",
+      "confirmed": true
     }
   ]
 };
@@ -1361,336 +1358,159 @@ export const movers = {
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
-      "id": "jack",
-      "title": "杰克关注",
-      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
-      "session": "2026-12-23",
-      "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
-      "threshold": 3.5,
-      "summary": "AI 分析：自选名单里 10 只涨超 3.5%、6 只跌超 3.5%。上涨的主线是 AI 算力和芯片反弹：Anthropic 涨近 11%，CoreWeave、Applied Digital、超微电脑和英伟达一起回升，背景是特朗普对签署对华芯片法案犹豫。Energy Fuels 靠稀土题材上涨。下跌的比较分散：特朗普媒体再创新低，量子和太空概念股继续回吐。",
-      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
-      "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026",
-      "gainers": [
-        {
-          "symbol": "ANT",
-          "name": "Anthropic",
-          "kind": "公司",
-          "change": "+10.92%",
-          "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅，2026 年 11 月在纳斯达克上市。",
-          "why": "收 152.91 美元，收回周一、周二约 11% 跌幅的大部分。Jefferies 维持首选股和 165 美元目标价，分析师 Dan Ives 给出 200 美元的乐观情景价；特朗普对芯片法案的犹豫也带动 AI 股。1 月 5 日起有大批股票解禁，仍是压力。",
-          "sources": [
-            [
-              "The Motley Fool",
-              "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
-            ],
-            [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/dan-ives-just-set-a-200-bull-case-for-anthropic-today-ant-stock-is-climbing-7-as-he-says-it-keeps-shipping-product-without-cutting-price/"
-            ],
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ]
-          ]
-        },
-        {
-          "symbol": "APLD",
-          "name": "Applied Digital",
-          "kind": "公司",
-          "change": "+8.43%",
-          "about": "美国 AI 数据中心开发商，建好后长期租给 CoreWeave 等算力公司和云厂商。",
-          "why": "没有查到确定的当天原因，随 AI 算力股反弹。近期利好是它持股 51% 的合资公司签下得州 52.8 兆瓦数据中心的 10 年租约，基本租金约 10.53 亿美元。",
-          "sources": [
-            [
-              "MarketBeat",
-              "https://www.marketbeat.com/instant-alerts/price-applied-digital-nasdaq-apld-shares-up-84-whats-next-2026-12-23/"
-            ]
-          ]
-        },
-        {
-          "symbol": "UUUU",
-          "name": "Energy Fuels",
-          "kind": "公司",
-          "change": "+7.55%",
-          "about": "美国主要铀生产商之一，也在发展稀土加工。",
-          "why": "有报道说中国在考虑扩大稀土出口管制，回应美国芯片法案，美国稀土概念股大涨。它盘中最高约 7 美元，尾盘财政部长宣布中美贸易休战延长六个月，涨幅收窄。",
-          "sources": [
-            [
-              "The Motley Fool",
-              "https://www.fool.com/investing/2026/12/23/why-energy-fuels-stock-popped-on-wednesday/"
-            ],
-            [
-              "TheStreet Pro 收盘整理",
-              "https://pro.thestreet.com/stock-market-today/2026-12-23"
-            ]
-          ]
-        },
-        {
-          "symbol": "CRWV",
-          "name": "CoreWeave",
-          "kind": "公司",
-          "change": "+6.64%",
-          "about": "美国 AI 算力云公司，建数据中心、部署英伟达 GPU，再按合同租给 AI 公司。",
-          "why": "投资机构 Altimeter 的负责人说重新买入了它，认为大跌后太便宜。公司还宣布在密西西比州投资超过 61 亿美元建 140 兆瓦数据中心，刚完成的 43 亿美元融资利率约 7.5%，减轻了市场对债务的担心。",
-          "sources": [
-            [
-              "Investing.com",
-              "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-rallying-today-93CH-5102821"
-            ],
-            [
-              "FX Leaders",
-              "https://www.fxleaders.com/news/2026/12/23/cheaper-financing-and-new-coreweave-investment-boost-crwv-stock/"
-            ]
-          ]
-        },
-        {
-          "symbol": "SMCI",
-          "name": "超微电脑",
-          "kind": "公司",
-          "change": "+5.47%",
-          "about": "美国服务器公司，组装和销售 AI 服务器和液冷机柜，大量采用英伟达 GPU。",
-          "why": "没有查到公司自身的消息，跟着 AI 硬件股一起反弹。它一周已经涨了约 29%，属于年底超跌后的急涨。",
-          "sources": [
-            [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "COHR",
-          "name": "Coherent 高意",
-          "kind": "公司",
-          "change": "+5.27%",
-          "about": "美国光学和激光公司，卖数据中心光模块、光通信器件和工业激光器。",
-          "why": "没有查到公司自身的消息，是周二跌 12.62% 之后的反弹，只收回一小部分。芯片法案能不能落地仍不确定，它对中国市场和原料的依赖也没有变。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ],
-            [
-              "TheStreet Pro 收盘整理",
-              "https://pro.thestreet.com/stock-market-today/2026-12-23"
-            ]
-          ]
-        },
-        {
-          "symbol": "BE",
-          "name": "Bloom 能源",
-          "kind": "公司",
-          "change": "+5.07%",
-          "about": "美国燃料电池公司，卖可以现场发电的固体氧化物燃料电池，数据中心是主要新客户。",
-          "why": "没有查到公司当天的消息，随 AI 数据中心概念股反弹。此前 12 月 17 日，和甲骨文数据中心有关的天然气管道获批，对它是支撑。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ],
-            [
-              "TheStreet Pro 收盘整理",
-              "https://pro.thestreet.com/stock-market-today/2026-12-23"
-            ]
-          ]
-        },
-        {
-          "symbol": "SOXL",
-          "name": "三倍做多半导体 ETF",
-          "kind": "基金",
-          "change": "+4.98%",
-          "about": "跟踪 ICE 半导体指数，目标是当日涨幅的三倍，做多。",
-          "why": "芯片股反弹，费城半导体指数涨 1.75%，三倍杠杆放大了涨幅。",
-          "sources": [
-            [
-              "钜亨网美股盘后",
-              "https://news.cnyes.com/news/id/6703128"
-            ]
-          ]
-        },
-        {
-          "symbol": "NVDA",
-          "name": "英伟达",
-          "kind": "公司",
-          "change": "+4.36%",
-          "about": "全球最大的 AI 芯片公司，卖数据中心 GPU、网络设备和配套软件。",
-          "why": "收回周二大部分跌幅，收 140.81 美元。特朗普说对华芯片法案可能引发大规模贸易战，还没决定签不签；纽约时报又引述知情人士说，SpaceX 明年可能买约 2,500 亿美元英伟达芯片，这个消息还没有得到证实。",
-          "sources": [
-            [
-              "StockAnalysis：特朗普与芯片法案",
-              "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
-            ],
-            [
-              "Unusual Whales（引述纽约时报）",
-              "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "CRDO",
-          "name": "Credo",
-          "kind": "公司",
-          "change": "+3.94%",
-          "about": "高速连接芯片和线缆公司，产品用在数据中心里连接服务器和交换机。",
-          "why": "没有查到公司自身的消息，周二随芯片股下跌后反弹。",
-          "sources": [
-            [
-              "MarketBeat",
-              "https://www.marketbeat.com/instant-alerts/price-credo-technology-group-nasdaq-crdo-stock-price-up-39-heres-why-2026-12-23/"
-            ]
-          ]
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "DJT",
-          "name": "特朗普媒体",
-          "kind": "公司",
-          "change": "−12.40%",
-          "about": "经营社交平台 Truth Social，并持有大量比特币等数字资产。",
-          "why": "继周二创收盘新低后再跌，收 2.12 美元。报道提到的压力有：董事会在评估分拆或出售媒体业务，以及比特币抵押贷款此前被追加保证金；没有查到当天的新公告。",
-          "sources": [
-            [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/truth-social-could-be-sold-or-spun-off-and-trump-media-stock-is-down-to-a-record-low/"
-            ],
-            [
-              "Yahoo Finance 当日直播",
-              "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-            ]
-          ]
-        },
-        {
-          "symbol": "ETHD",
-          "name": "两倍做空以太坊 ETF",
-          "kind": "基金",
-          "change": "−7.52%",
-          "about": "目标是彭博以太坊指数当日涨跌幅的负两倍，做空。",
-          "why": "它反向放大以太坊的走势。下跌说明以太坊在两次美股收盘之间上涨，主要是周二晚间加密货币那波拉升。",
-          "sources": [
-            [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ETHD/"
-            ],
-            [
-              "Bitcoin Magazine",
-              "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
-            ]
-          ]
-        },
-        {
-          "symbol": "CRNC",
-          "name": "Cerence",
-          "kind": "公司",
-          "change": "−5.78%",
-          "about": "汽车语音 AI 公司，为车企提供车载语音助手。",
-          "why": "没有查到公司自身当天的利空，也没有查到确定原因；大盘上涨时它这样的小盘股没有跟上。",
-          "sources": [
-            [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/CRNC/"
-            ]
-          ]
-        },
-        {
-          "symbol": "ASTS",
-          "name": "AST 太空移动",
-          "kind": "公司",
-          "change": "−5.18%",
-          "about": "建设低轨卫星网络，让普通手机直接连卫星上网。",
-          "why": "连续第二天回吐周一近 17% 的涨幅。当时上涨是因为美国三大运营商的合资公司选它做首个卫星伙伴，但目前只是原则协议，正式合同还没签。",
-          "sources": [
-            [
-              "Benzinga",
-              "https://www.benzinga.com/trading-ideas/movers/26/12/64408082/why-is-ast-spacemobile-stock-falling-wednesday"
-            ]
-          ]
-        },
-        {
-          "symbol": "SOXS",
-          "name": "三倍做空半导体 ETF",
-          "kind": "基金",
-          "change": "−4.90%",
-          "about": "跟踪 ICE 半导体指数，目标是当日涨跌幅的负三倍，做空。",
-          "why": "芯片股反弹，费城半导体指数涨 1.75%，做空产品反向放大下跌。",
-          "sources": [
-            [
-              "钜亨网美股盘后",
-              "https://news.cnyes.com/news/id/6703128"
-            ]
-          ]
-        },
-        {
-          "symbol": "IONQ",
-          "name": "IonQ",
-          "kind": "公司",
-          "change": "−4.56%",
-          "about": "美国量子计算公司，用离子阱技术造量子计算机。",
-          "why": "量子股连续第二天下跌。公司 12 月 22 日登记了 345 万股，供一名现有股东转售，市场担心供应增加；10 月的 20 亿美元增发也稀释了股东。",
-          "sources": [
-            [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/"
-            ],
-            [
-              "Unusual Whales 收盘报道",
-              "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23"
-            ]
-          ]
-        }
-      ]
-    },
-    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
-      "session": "2026-12-23",
-      "sessionLabel": "美东周三收盘，即布里斯班周四早上",
-      "index": "标普 500 当天 +0.82%（收 7,378.44）",
-      "summary": "AI 分析：周二跌得最重的芯片和 AI 链条带头反弹，涨得最多的四只都和数据中心建设有关，费城半导体指数涨 1.75%。但英伟达以外，多数没有公司自身的新消息，更像是特朗普对芯片法案犹豫后的修复，法案风险还没有解除。跌得最多的集中在在线消费和房地产平台，受评级下调和疲弱的新屋销售影响，跌幅都不到 3%。",
-      "source": "aktiencheck 标普 500 当日分析；TheStreet Pro 收盘整理核对",
-      "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026",
+      "session": "2026-12-24",
+      "sessionLabel": "美东周四下午 1 点提前收盘，即布里斯班周五凌晨 4 点",
+      "index": "标普 500 当天 +0.71%（收 7,430.93）",
+      "summary": "AI 分析：大盘普涨，但芯片和 AI 链条掉队。跌得最多的五只是芯片测试、光通信和数据中心供电，跌幅都不到 3%，多数是回吐周三的反弹；特朗普说会签署对华芯片出口法案，尾盘压低了半导体。上涨的一边比较分散：Generac 因电网设备新规比担心的温和而大涨，Coinbase 跟着比特币走高。",
+      "source": "aktiencheck 标普 500 当日分析；TheStreet Pro、Unusual Whales 核对",
+      "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026",
       "gainers": [
         {
-          "symbol": "SMCI",
-          "name": "超微电脑",
+          "symbol": "GNRC",
+          "name": "Generac",
           "kind": "公司",
-          "change": "+5.47%",
-          "about": "美国服务器公司，组装和销售 AI 服务器和液冷机柜，大量采用英伟达 GPU。",
-          "why": "没有查到公司自身的消息，跟着 AI 硬件股一起反弹。它一周已经涨了约 29%，属于年底超跌后的急涨。",
+          "change": "+6.41%",
+          "about": "美国发电机公司，卖家用和商用备用发电机，数据中心备用电源是增长最快的业务。",
+          "why": "美国能源部关于外国电网设备的规则草案，比投资者担心的温和：会审查部分交易的安全风险，但不直接禁止特定设备，也不要求拆除已装的。Piper Sandler 提醒审查过长仍可能拖慢采购，规则也还没定稿。",
           "sources": [
             [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/"
+              "Yahoo Finance（GuruFocus）",
+              "https://finance.yahoo.com/energy/articles/piper-sandler-calls-grid-rule-172640942.html"
             ],
             [
               "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ]
           ]
         },
         {
-          "symbol": "COHR",
-          "name": "Coherent 高意",
+          "symbol": "TPR",
+          "name": "Tapestry",
           "kind": "公司",
-          "change": "+5.27%",
-          "about": "美国光学和激光公司，卖数据中心光模块、光通信器件和工业激光器。",
-          "why": "没有查到公司自身的消息，是周二跌 12.62% 之后的反弹，只收回一小部分。芯片法案能不能落地仍不确定，它对中国市场和原料的依赖也没有变。",
+          "change": "+5.79%",
+          "about": "美国轻奢集团，旗下有 Coach（蔻驰）和 Kate Spade，Coach 是主要收入来源。",
+          "why": "没有查到公司自身的消息。股价 12 月上旬曾明显回落，这次可能是反弹。11 月公布的季度营收增 11%，Coach 增 16%，并上调了全年营收指引。",
+          "sources": [
+            [
+              "Kalkine",
+              "https://kalkine.com/news/retail/tapestry-nysetpr-stock-jumps-6-as-coach-maker-leads-the-sp-500-on-christmas-eve"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "LVS",
+          "name": "金沙集团 Las Vegas Sands",
+          "kind": "公司",
+          "change": "+3.98%",
+          "about": "赌场度假村公司，主要业务在澳门和新加坡。",
+          "why": "没有查到公司自身的消息。中美贸易休战延长，缓和了对澳门业务的担心，同行永利也涨 2.5%。它 12 月 17 日刚因花旗下调跌到 2025 年 4 月以来最低，也有超跌反弹的成分。",
           "sources": [
             [
               "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ],
+            [
+              "24/7 Wall St.（12 月 17 日）",
+              "https://247wallst.com/investing/2026/12/17/las-vegas-sands-stock-sinks-to-its-lowest-since-april-2025-after-a-citi-cut/"
+            ]
+          ]
+        },
+        {
+          "symbol": "AXON",
+          "name": "Axon Enterprise",
+          "kind": "公司",
+          "change": "+3.92%",
+          "about": "做泰瑟电击枪、警用执法记录仪和配套云软件的公司。",
+          "why": "没有查到公司自身的消息。当天软件股普遍走强，Workday 涨 2.6%、Adobe 涨 2.1%；它收回了前两天大部分跌幅，节前成交少也容易放大波动。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-steigt-axon-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "COIN",
+          "name": "Coinbase",
+          "kind": "公司",
+          "change": "+3.55%",
+          "about": "美国最大的加密货币交易平台。",
+          "why": "跟着比特币上涨。比特币当天涨约 4%，一度突破 5 万美元，加密概念股一起走强。",
+          "sources": [
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ],
             [
               "TheStreet Pro 收盘整理",
-              "https://pro.thestreet.com/stock-market-today/2026-12-23"
+              "https://pro.thestreet.com/stock-market-today/2026-12-24"
+            ]
+          ]
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "TER",
+          "name": "泰瑞达",
+          "kind": "公司",
+          "change": "-2.67%",
+          "about": "做半导体测试设备和工业机器人的公司，AI 芯片和存储芯片测试是重点业务。",
+          "why": "没有查到公司自身的消息。特朗普说会签署更严的对华芯片出口法案后，芯片设备股走弱。它 2025 年约 14% 的收入来自中国，但法案是否管到测试设备还不清楚。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-teradyne-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "CIEN",
+          "name": "Ciena",
+          "kind": "公司",
+          "change": "-2.56%",
+          "about": "光网络设备公司，做数据中心之间和电信网络的高速光传输设备。",
+          "why": "没有查到公司自身的消息，随光通信股一起在午后走弱。此前公布的季度调整后每股收益 1.89 美元低于预期，12 月 Needham 和瑞银下调了目标价，利润率仍是担心的重点。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-ciena-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "MRVL",
+          "name": "迈威尔",
+          "kind": "公司",
+          "change": "-2.41%",
+          "about": "美国芯片设计公司，主做数据中心的定制 AI 芯片、光通信和网络芯片，生产外包给台积电等。",
+          "why": "没有公司新公告。特朗普说会签芯片出口法案，让芯片股转跌；市场也担心中美争端使它用股票收购 Lumentum 的交易更难拿到中国批准。美国 FTC 12 月 21 日已要求补充材料。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-marvell-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ]
           ]
         },
@@ -1698,141 +1518,31 @@ export const movers = {
           "symbol": "BE",
           "name": "Bloom 能源",
           "kind": "公司",
-          "change": "+5.07%",
+          "change": "-2.34%",
           "about": "美国燃料电池公司，卖可以现场发电的固体氧化物燃料电池，数据中心是主要新客户。",
-          "why": "没有查到公司当天的消息，随 AI 数据中心概念股反弹。此前 12 月 17 日，和甲骨文数据中心有关的天然气管道获批，对它是支撑。",
+          "why": "没有查到公司自身的消息，回吐了周三 5.07% 涨幅的将近一半。",
           "sources": [
             [
               "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ],
-            [
-              "TheStreet Pro 收盘整理",
-              "https://pro.thestreet.com/stock-market-today/2026-12-23"
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ]
           ]
         },
         {
-          "symbol": "NVDA",
-          "name": "英伟达",
+          "symbol": "GLW",
+          "name": "康宁 Corning",
           "kind": "公司",
-          "change": "+4.36%",
-          "about": "全球最大的 AI 芯片公司，卖数据中心 GPU、网络设备和配套软件。",
-          "why": "收回周二大部分跌幅，收 140.81 美元。特朗普说对华芯片法案可能引发大规模贸易战，还没决定签不签；纽约时报又引述知情人士说，SpaceX 明年可能买约 2,500 亿美元英伟达芯片，这个消息还没有得到证实。",
+          "change": "-1.82%",
+          "about": "美国玻璃和光纤公司，做手机盖板玻璃、显示玻璃，以及数据中心用的光纤光缆。",
+          "why": "没有查到公司自身的消息，和 Ciena、迈威尔、Lumentum 等光通信股一起走弱。",
           "sources": [
             [
-              "StockAnalysis：特朗普与芯片法案",
-              "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ],
             [
-              "Unusual Whales（引述纽约时报）",
-              "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "LULU",
-          "name": "露露乐蒙 Lululemon",
-          "kind": "公司",
-          "change": "+4.11%",
-          "about": "加拿大运动服饰品牌，主打瑜伽裤和高端运动休闲装。",
-          "why": "没有查到公司自身的消息。股价此前接近 2018 年以来的最低周收盘位，这次上涨可能是低位反弹。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "EBAY",
-          "name": "eBay",
-          "kind": "公司",
-          "change": "-2.80%",
-          "about": "美国老牌电商平台，个人和商家在上面卖新品、二手货和收藏品。",
-          "why": "Erste 集团把评级从买入降到持有，理由是营收增长放慢、公司正在裁员重组，以及 GameStop 提出收购带来的不确定性。GameStop 持有约 9.9% 的股份，报价曾被 eBay 董事会拒绝。",
-          "sources": [
-            [
-              "GuruFocus（TradingView）",
-              "https://www.tradingview.com/news/gurufocus:802233a9e094b:0-erste-downgrades-ebay-stock-as-gamestop-s-9-9-stake-adds-risk/"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "EXPE",
-          "name": "Expedia",
-          "kind": "公司",
-          "change": "-2.55%",
-          "about": "美国大型在线旅游平台，旗下有 Expedia、Hotels.com、Vrbo 等。",
-          "why": "花旗把目标价从 330 美元下调到 265 美元，12 月以来已有多家机构下调。油价下跌带动航空股上涨，但没有帮到它。",
-          "sources": [
-            [
-              "GuruFocus",
-              "https://www.gurufocus.com/news/9269314/expe-maintained-by-citigroup-pt-lowered-to-265"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "CSGP",
-          "name": "CoStar Group",
-          "kind": "公司",
-          "change": "-2.46%",
-          "about": "美国房地产数据和在线平台公司，经营商业地产数据库和 Apartments.com 租房网站。",
-          "why": "吐回周一 8.77% 涨幅的一部分。11 月新屋销售比上月下降 11.1%，10 年期美债收益率又在 5% 附近，对利率敏感的房地产平台股一起走弱。",
-          "sources": [
-            [
-              "Kalkine",
-              "https://kalkine.com/news/technology/costar-group-nasdaqcsgp-stock-trading-down-4-today-as-an-apartment-supply-outlook-rally-fades"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "RKT",
-          "name": "Rocket Companies",
-          "kind": "公司",
-          "change": "-2.04%",
-          "about": "美国大型房贷公司，经营 Rocket Mortgage 线上贷款和房产经纪业务。",
-          "why": "没有查到公司自身的消息。11 月新屋销售年化只有 56.2 万套，是 2022 年 9 月以来最低，加上 1 月再加息的预期升温，房贷需求前景变差。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ],
-            [
-              "aktiencheck 道指收盘分析",
-              "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce"
-            ]
-          ]
-        },
-        {
-          "symbol": "GDDY",
-          "name": "GoDaddy",
-          "kind": "公司",
-          "change": "-2.01%",
-          "about": "美国域名注册和建站服务公司，主要客户是小企业。",
-          "why": "没有查到公司自身的消息。当天资金回到芯片和 AI 硬件，多只软件和互联网服务股逆势下跌。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-ciena-aktie-heute-24-dezember-2026"
             ]
           ]
         }
@@ -1842,132 +1552,32 @@ export const movers = {
       "id": "ndx",
       "title": "美股 · 纳斯达克 100",
       "universe": "纳斯达克 100 成分股",
-      "session": "2026-12-23",
-      "sessionLabel": "美东周三收盘，即布里斯班周四早上",
-      "index": "纳斯达克 100 当天 +1.22%（收 27,865.04）",
-      "summary": "AI 分析：反弹由少数大公司带动，Anthropic 涨近 11%，英伟达涨 4.36%，SpaceX 涨 3%，两只硬盘存储股也回升。背景是特朗普对签署对华芯片法案犹豫，周二的恐慌缓和。下跌的一边有四只是软件股，跌幅都在 2% 以内，说明资金继续从应用软件转向 AI 硬件和模型公司。",
+      "session": "2026-12-24",
+      "sessionLabel": "美东周四下午 1 点提前收盘，即布里斯班周五凌晨 4 点",
+      "index": "纳斯达克 100 当天 +0.50%（收 28,003.51）",
+      "summary": "AI 分析：比特币概念和软件股领涨，Anthropic 再涨 2.7%，收盘创上市以来新高，说明资金仍愿意买 AI 模型公司。跌得最多的五只里有四只是芯片和光通信股：特朗普说会签署对华芯片出口法案后，半导体尾盘转跌，费城半导体指数跌 0.90%。跌幅都不到 3%，节前成交很少，信号不宜看得太重。",
       "source": "finanzen.net 纳指 100 收盘",
-      "url": "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793",
+      "url": "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917",
       "gainers": [
         {
-          "symbol": "ANT",
-          "name": "Anthropic",
+          "symbol": "MSTR",
+          "name": "Strategy（原 MicroStrategy）",
           "kind": "公司",
-          "change": "+10.92%",
-          "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅，2026 年 11 月在纳斯达克上市。",
-          "why": "收 152.91 美元，收回周一、周二约 11% 跌幅的大部分。Jefferies 维持首选股和 165 美元目标价，分析师 Dan Ives 给出 200 美元的乐观情景价；特朗普对芯片法案的犹豫也带动 AI 股。1 月 5 日起有大批股票解禁，仍是压力。",
+          "change": "+7.31%",
+          "about": "大量持有比特币的公司，股价基本跟着比特币走。",
+          "why": "跟着比特币上涨。比特币一度突破 5 万美元，报道归因于大额期权到期前空头回补，以及对量子计算破解加密的担忧缓和。股价仍远低于 52 周高点。",
           "sources": [
             [
-              "The Motley Fool",
-              "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+              "GuruFocus",
+              "https://www.gurufocus.com/news/9270838/mstr-stock-jumps-7-as-bitcoin-recovers-toward-50k"
             ],
             [
-              "24/7 Wall St.",
-              "https://247wallst.com/investing/2026/12/23/dan-ives-just-set-a-200-bull-case-for-anthropic-today-ant-stock-is-climbing-7-as-he-says-it-keeps-shipping-product-without-cutting-price/"
+              "Benzinga 当日市场",
+              "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
             ],
             [
               "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ]
-          ]
-        },
-        {
-          "symbol": "NVDA",
-          "name": "英伟达",
-          "kind": "公司",
-          "change": "+4.36%",
-          "about": "全球最大的 AI 芯片公司，卖数据中心 GPU、网络设备和配套软件。",
-          "why": "收回周二大部分跌幅，收 140.81 美元。特朗普说对华芯片法案可能引发大规模贸易战，还没决定签不签；纽约时报又引述知情人士说，SpaceX 明年可能买约 2,500 亿美元英伟达芯片，这个消息还没有得到证实。",
-          "sources": [
-            [
-              "StockAnalysis：特朗普与芯片法案",
-              "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
-            ],
-            [
-              "Unusual Whales（引述纽约时报）",
-              "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
-            ],
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ]
-          ]
-        },
-        {
-          "symbol": "WDC",
-          "name": "西部数据",
-          "kind": "公司",
-          "change": "+3.16%",
-          "about": "做机械硬盘（数据中心大容量硬盘为主）的存储公司。",
-          "why": "没有查到公司自身的消息，随 AI 硬件和芯片股反弹，同行希捷也涨近 3%。",
-          "sources": [
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ],
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ]
-          ]
-        },
-        {
-          "symbol": "SPCX",
-          "name": "SpaceX 太空探索",
-          "kind": "公司",
-          "change": "+3.03%",
-          "about": "SpaceX 是马斯克 2002 年创立的火箭和卫星公司，经营猎鹰火箭发射和星链卫星上网，2026 年 6 月在纳斯达克上市。",
-          "why": "星舰的助推器和飞船都成功回收后，分析师上调目标价，盘中一度涨约 6%。纽约时报还报道它明年可能花约 2,500 亿美元买英伟达芯片，这笔开支很大，收盘时涨幅收窄。",
-          "sources": [
-            [
-              "Yahoo Finance 当日直播",
-              "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
-            ],
-            [
-              "Unusual Whales（引述纽约时报）",
-              "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23"
-            ],
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ]
-          ]
-        },
-        {
-          "symbol": "STX",
-          "name": "希捷科技",
-          "kind": "公司",
-          "change": "+2.91%",
-          "about": "做机械硬盘的存储公司，数据中心大容量硬盘是主力。",
-          "why": "没有查到确定的当天原因，随存储和 AI 硬件股反弹。Baird 近期把它列入 2027 年看好名单，认为硬盘供应偏紧。",
-          "sources": [
-            [
-              "MarketBeat",
-              "https://www.marketbeat.com/instant-alerts/price-seagate-technology-nasdaq-stx-shares-climb-29-should-you-buy-2026-12-23/"
-            ],
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
-            ]
-          ]
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "ADSK",
-          "name": "Autodesk",
-          "kind": "公司",
-          "change": "-1.96%",
-          "about": "设计软件公司，产品有 AutoCAD、Revit 等，用于建筑、工程和制造设计。",
-          "why": "没有查到公司自身的消息，基本吐回周二 1.92% 的涨幅。周一它曾因市场担心新 AI 模型抢走三维建模生意而下跌，软件股整体仍偏弱。",
-          "sources": [
-            [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
-            ],
-            [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
             ]
           ]
         },
@@ -1975,17 +1585,57 @@ export const movers = {
           "symbol": "AXON",
           "name": "Axon Enterprise",
           "kind": "公司",
-          "change": "-1.87%",
+          "change": "+3.92%",
           "about": "做泰瑟电击枪、警用执法记录仪和配套云软件的公司。",
-          "why": "没有查到公司自身的消息。它前一个月涨了约 48%，这次更像是获利回吐。",
+          "why": "没有查到公司自身的消息。当天软件股普遍走强，Workday 涨 2.6%、Adobe 涨 2.1%；它收回了前两天大部分跌幅，节前成交少也容易放大波动。",
           "sources": [
             [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-steigt-axon-aktie-heute-24-dezember-2026"
+            ],
+            [
               "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "KHC",
+          "name": "卡夫亨氏 Kraft Heinz",
+          "kind": "公司",
+          "change": "+2.80%",
+          "about": "包装食品公司，品牌有亨氏番茄酱、卡夫芝士等。",
+          "why": "没有查到公司自身的消息，也没有查到确定原因。当天 11 个板块全部上涨，节前成交清淡。",
+          "sources": [
+            [
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+            ]
+          ]
+        },
+        {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "kind": "公司",
+          "change": "+2.71%",
+          "about": "美国 AI 公司，开发 Claude 系列大模型，向企业和个人卖模型调用和订阅，2026 年 11 月在纳斯达克上市。",
+          "why": "收 157.05 美元，创上市以来收盘新高，盘中一度超过 160 美元。报道提到 AI 股重新受追捧，以及新模型 Claude Opus 5.6 和 Sonnet 5.6 能力提升而没有涨价。1 月 5 日起有大批股票解禁，仍是压力。",
+          "sources": [
+            [
+              "The Motley Fool",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+            ],
+            [
+              "钜亨网美股盘后",
+              "https://news.cnyes.com/news/id/6704454"
             ],
             [
               "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
             ]
           ]
         },
@@ -1993,53 +1643,109 @@ export const movers = {
           "symbol": "WDAY",
           "name": "Workday",
           "kind": "公司",
-          "change": "-1.53%",
+          "change": "+2.62%",
           "about": "美国企业软件公司，卖人力资源和财务管理的云软件。",
-          "why": "没有查到公司自身的消息，和其他软件股一起走弱。市场担心 AI 助手会减少企业购买的软件账号。",
+          "why": "没有查到公司自身的消息，随软件股整体反弹，Adobe 涨 2.1%、Intuit 涨 1.9%。",
           "sources": [
             [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-steigt-axon-aktie-heute-24-dezember-2026"
             ],
             [
-              "aktiencheck 道指收盘分析",
-              "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce"
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
+            ]
+          ]
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "TER",
+          "name": "泰瑞达",
+          "kind": "公司",
+          "change": "-2.67%",
+          "about": "做半导体测试设备和工业机器人的公司，AI 芯片和存储芯片测试是重点业务。",
+          "why": "没有查到公司自身的消息。特朗普说会签署更严的对华芯片出口法案后，芯片设备股走弱。它 2025 年约 14% 的收入来自中国，但法案是否管到测试设备还不清楚。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-teradyne-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ]
           ]
         },
         {
-          "symbol": "ROP",
-          "name": "Roper Technologies",
+          "symbol": "MRVL",
+          "name": "迈威尔",
           "kind": "公司",
-          "change": "-1.36%",
-          "about": "美国多元化科技公司，收购并经营一批行业专用软件和测量设备业务。",
-          "why": "没有查到公司自身的消息，随软件板块走弱。",
+          "change": "-2.41%",
+          "about": "美国芯片设计公司，主做数据中心的定制 AI 芯片、光通信和网络芯片，生产外包给台积电等。",
+          "why": "没有公司新公告。特朗普说会签芯片出口法案，让芯片股转跌；市场也担心中美争端使它用股票收购 Lumentum 的交易更难拿到中国批准。美国 FTC 12 月 21 日已要求补充材料。",
           "sources": [
             [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-marvell-aktie-heute-24-dezember-2026"
             ],
             [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
+              "aktiencheck 标普 500 当日分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
             ]
           ]
         },
         {
-          "symbol": "BKNG",
-          "name": "Booking 缤客",
+          "symbol": "ALAB",
+          "name": "Astera Labs",
           "kind": "公司",
-          "change": "-1.05%",
-          "about": "全球最大的在线旅游公司之一，旗下有 Booking.com、Agoda 和 Priceline。",
-          "why": "没有查到公司自身的消息。同行 Expedia 被花旗下调目标价后跌 2.55%，在线旅游股情绪偏弱。",
+          "change": "-2.32%",
+          "about": "做 AI 数据中心高速连接芯片的公司，帮助处理器、加速卡和内存之间传数据。",
+          "why": "没有查到公司自身的消息。它做 AI 处理器之间的连接芯片，如果对华 AI 芯片出口收紧，相关需求可能减少，特朗普说会签法案后随芯片股走弱。",
           "sources": [
             [
-              "finanzen.net 纳指 100 收盘",
-              "https://www.finanzen.net/nachricht/aktien/optimismus-in-new-york-schlussendlich-pluszeichen-im-nasdaq-100-16131793"
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-astera-labs-aktie-heute-24-dezember-2026"
             ],
             [
-              "aktiencheck 标普 500 当日分析",
-              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-23-12-2026"
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
+            ]
+          ]
+        },
+        {
+          "symbol": "LITE",
+          "name": "Lumentum",
+          "kind": "公司",
+          "change": "-1.81%",
+          "about": "美国光通信和激光公司，卖数据中心和电信网络用的光模块、光芯片和激光器。",
+          "why": "被迈威尔拖累：收购对价是每股换 4.5 股迈威尔股票，迈威尔下跌，报价就缩水。股价比报价低约 12%，反映交易还要过美国 FTC 和中国审批，双方股东 2 月 9 日投票。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-marvell-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
+            ]
+          ]
+        },
+        {
+          "symbol": "RKLB",
+          "name": "火箭实验室 Rocket Lab",
+          "kind": "公司",
+          "change": "-1.66%",
+          "about": "小型火箭发射和卫星零部件公司，正在研发中型火箭 Neutron。",
+          "why": "没有查到新的利空，回吐了周三因 NASA 发射成功带来的大部分涨幅。新火箭 Neutron 的首飞已推迟到 2027 年。",
+          "sources": [
+            [
+              "aktiencheck 个股分析",
+              "https://aktiencheck.de/artikel/warum-faellt-rocket-lab-aktie-heute-24-dezember-2026"
+            ],
+            [
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
             ]
           ]
         }
@@ -2048,4 +1754,4 @@ export const movers = {
   ]
 };
 // 有往日记录的美股交易日，最新的在前。内容在 market-history.js，点开往日时才读取。
-export const historyDays = ["2026-12-23","2026-12-22","2026-12-21","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-04"];
+export const historyDays = ["2026-12-24","2026-12-23","2026-12-22","2026-12-21","2026-12-18","2026-12-17","2026-12-16","2026-12-15","2026-12-14","2026-12-11","2026-12-10","2026-12-09","2026-12-08","2026-12-07","2026-12-04"];

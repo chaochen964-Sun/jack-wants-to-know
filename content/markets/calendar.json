@@ -17,46 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-17",
-      "brisbane": "晚上 11:15",
-      "title": "欧洲央行议息",
-      "kind": "利率",
-      "why": "已公布：加息 25 个基点，存款利率升到 2.75%，并表示可能继续收紧。欧美同时加息推高全球债券收益率，美国 10 年期收益率当天升到约 4.97%。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "凌晨 0:45（美东 12 月 16 日上午 9:45）",
-      "title": "美国 12 月 S&P Global 制造业和服务业 PMI 初值",
-      "kind": "数据",
-      "why": "最新的景气度数据，同一天还有 11 月工业产出，看经济在加息后是否放慢。",
-      "source": "ZeroHedge 本周要事",
-      "url": "https://www.zerohedge.com/markets/key-events-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "晚上 11:30（美东 12 月 17 日上午 8:30）",
-      "title": "美国每周初请失业金人数、费城联储制造业指数",
-      "kind": "数据",
-      "why": "已公布：初请失业金 18.1 万人（前值 19.5 万，符合预期），续请升到 168.3 万；费城联储制造业指数只有 2.3，远低于预期的 12。新屋开工和建筑许可也下滑。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-17",
-      "brisbane": "晚上（时间未公布）",
-      "title": "英国央行议息",
-      "kind": "利率",
-      "why": "已公布：以 5 比 4 的投票维持利率 4% 不变。",
-      "source": "Investrade 每日市场回顾",
-      "url": "https://investrade.com/market-review-december-17-2026/",
-      "confirmed": true
-    },
-    {
       "date": "2026-12-18",
       "brisbane": "早上（美东周四收盘后）",
       "title": "美光发布季度财报",
@@ -196,13 +156,13 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "brisbane": "晚上 23:30（美东周四 8:30）",
-      "title": "美国每周初请失业金人数；美股平安夜下午 1 点提前收盘",
+      "date": "2026-12-23",
+      "brisbane": "晚上 11:30（美东 12 月 23 日上午 8:30，因圣诞提前一天）",
+      "title": "美国每周初请失业金人数",
       "kind": "数据",
-      "why": "假期前最后一份就业周数据，近期初请在 18 万人左右，劳动力市场仍稳；平安夜美股提前收盘，成交清淡容易放大波动。",
-      "source": "eOption 每周事件日历",
-      "url": "https://www.eoption.com/weekly-event-calendar-12-21-2026-12-25-2026/",
+      "why": "已公布：18.1 万人，低于预期的 19 万，和前一周持平，就业市场仍然偏紧，支持 1 月再加息的预期。",
+      "source": "aktiencheck 道指收盘分析",
+      "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon",
       "confirmed": true,
       "tickers": []
     },
@@ -231,10 +191,24 @@
       "brisbane": "清晨 4:00（美东 12 月 24 日下午 1 点）",
       "title": "美股平安夜提前收盘，圣诞节休市一天",
       "kind": "休市",
-      "why": "12 月 24 日纽约股市提前到下午 1 点收盘，25 日圣诞节全天休市，节前成交通常偏清淡。",
-      "source": "Deutsche Börse（dpa-AFX）两周日程",
-      "url": "https://app.bigdata.com/documents/C3C89BF4B74E2438F0B836D19F46A458",
+      "why": "12 月 24 日已提前收盘：标普 500 涨 0.71%，费城半导体指数跌 0.90%。25 日圣诞节全天休市，周一（12 月 28 日）恢复交易。",
+      "source": "The Company Chronicle 收盘报道",
+      "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-25",
+      "brisbane": "晚上 6:00（美东凌晨 3 点）",
+      "title": "约 100 亿美元比特币期权到期",
+      "kind": "市场",
+      "why": "Deribit 年底大额到期。到期前空头回补推动比特币一度突破 5 万美元，到期后波动可能变大，影响 Strategy、Coinbase 等股票。",
+      "source": "Global View（引用 QCP Capital）",
+      "url": "https://global-view.com/market-desk/christmas-eve-market-wrap-santa-rally/",
+      "confirmed": true,
+      "tickers": [
+        "MSTR",
+        "COIN"
+      ]
     },
     {
       "date": "2026-12-28",
@@ -280,14 +254,14 @@
       ]
     },
     {
-      "date": "2027-01-02",
-      "brisbane": "美东 1 月 1 日为止",
-      "title": "特朗普签署或否决对华芯片出口法案的期限",
+      "date": "2027-01-04",
+      "brisbane": "美东 1 月 3 日前后，签署日期未定",
+      "title": "特朗普签署对华芯片出口法案（他已说会签）",
       "kind": "政策",
-      "why": "法案 12 月 21 日送达，总统有 10 天（不算周日）决定。特朗普 12 月 23 日说法案可能引发大规模贸易战，只想限制最先进的英伟达芯片，还没说签不签。即使否决，1 月 3 日开始的新一届国会也可能再通过一次。",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
-      "confirmed": true,
+      "why": "特朗普 12 月 24 日对 NBC 说，法案送到后就会签，不会否决。报道说法案当时还没送达；如果拖过 1 月 3 日本届国会结束仍未签，法案会作废。北京在考虑用稀土管制等反制。",
+      "source": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law",
+      "confirmed": false,
       "tickers": [
         "NVDA",
         "AMD",
@@ -377,6 +351,19 @@
       "confirmed": true
     },
     {
+      "date": "2027-01-08",
+      "brisbane": "下午 3:30（美东凌晨 0:30）",
+      "title": "台积电公布 12 月营收",
+      "kind": "个股",
+      "why": "可以算出第四季度总营收，是 AI 芯片需求最早的硬数据之一。正式季报预计 1 月下旬，日期还没确认。",
+      "source": "CM Elite Group 整理的台积电日程",
+      "url": "https://www.cmelitegroup.com/knowledge-hub/tsmc-earnings-date/",
+      "confirmed": true,
+      "tickers": [
+        "TSM"
+      ]
+    },
+    {
       "date": "2027-01-13",
       "brisbane": "凌晨 1:00 电话会（美东 1 月 12 日上午 10 点）",
       "title": "达美航空公布第四季度和全年业绩",
@@ -388,6 +375,16 @@
       "tickers": [
         "DAL"
       ]
+    },
+    {
+      "date": "2027-01-13",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 12 月 CPI 通胀",
+      "kind": "数据",
+      "why": "1 月底美联储议息前最后一份 CPI。11 月核心 PCE 同比已到 3.4%，再偏高会巩固加息预期，压力主要在高估值科技股。",
+      "source": "Kagels Trading 经济日历",
+      "url": "https://kagels-trading.com/blog/economic-calendar/",
+      "confirmed": true
     }
   ]
 }

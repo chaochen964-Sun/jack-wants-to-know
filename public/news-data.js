@@ -2,6 +2,50 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-christmas-eve-chip-bill-2026-12-24",
+    "time": "2026-12-25T04:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "ANT",
+      "MRVL",
+      "TER",
+      "MU",
+      "GNRC",
+      "MSTR",
+      "COIN"
+    ],
+    "lead": true,
+    "title": "美股平安夜收高：标普涨 0.71%，道指涨 433 点；特朗普说会签芯片法案，费半跌 0.9%",
+    "summary": "美东 12 月 24 日周四提前收盘，标普 500 涨 0.71% 到 7,430.93，道指涨 0.86% 到 50,539.15，纳指涨 0.63% 到 25,187.15，中美贸易休战延长提振气氛。芯片股尾盘转弱：特朗普对 NBC 说，对华芯片出口法案「会带来很多问题，但我会签」，费城半导体指数跌 0.90% 到 9,743.25，泰瑞达跌 2.7%、迈威尔跌 2.4%，英伟达仍涨 0.72% 到 141.83 美元。Anthropic 涨 2.7% 到 157.05 美元，收盘创上市以来新高。比特币一度突破 5 万美元，Strategy 涨 7.3%。10 年期美债收益率约 5.03%，WTI 原油结算价 80.93 美元。周五圣诞节休市，下周一恢复交易。",
+    "sources": [
+      [
+        "钜亨网美股盘后",
+        "https://news.cnyes.com/news/id/6704454"
+      ],
+      [
+        "TheStreet Pro 收盘整理",
+        "https://pro.thestreet.com/stock-market-today/2026-12-24"
+      ],
+      [
+        "Yahoo Finance：特朗普说会签芯片法案",
+        "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+      ],
+      [
+        "aktiencheck 标普 500 当日分析",
+        "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-24-12-2026"
+      ],
+      [
+        "finanzen.net 纳指 100 收盘",
+        "https://www.finanzen.net/nachricht/aktien/gewinne-in-new-york-nasdaq-100-beendet-die-donnerstagssitzung-mit-gewinnen-16132917"
+      ],
+      [
+        "Global Oil Shock 原油结算",
+        "https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/"
+      ]
+    ]
+  },
+  {
     "id": "us-close-nvidia-rebound-dow-50000-2026-12-23",
     "time": "2026-12-24T07:00:00+10:00",
     "sector": "ai",
