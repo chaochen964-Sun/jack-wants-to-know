@@ -123,10 +123,20 @@ async function chart(item, query) {
 // Yahoo 有时会返回旧缓存：2026-12-18 布里斯班上午一次补跑，61 只股票拿到的日线只到 12-16，
 // 把前一次已经抓到的 12-17 收盘盖掉了，看盘页这些股票显示「当天休市或没有交易」。
 // 所以合并新旧日线：同一天以新抓的为准，旧文件里比新数据更晚的日子保留，绝不倒退。
+//
+// 2026-12-24 又遇到另一种：137 只股票的新数据有 12-23，中间却漏了 12-22，单日涨跌变成了两天的涨跌。
+// 所以新数据范围内缺的日子也用旧文件补上。例外是拆股：Yahoo 会把以前的价格全部按拆股调整，
+// 旧价格就不能混进来，因此先核对漏掉那天前后最近的共同交易日，收盘价对得上（误差 1% 以内）才补。
 export function mergeBars(fresh, old) {
-  const last = fresh.at(-1)?.[0] || "";
-  const later = (old || []).filter((b) => b[0] > last);
-  return later.length ? fresh.concat(later) : fresh;
+  const first = fresh[0]?.[0] || "", last = fresh.at(-1)?.[0] || "";
+  const byDay = new Map(fresh.map((b) => [b[0], b]));
+  const shared = (old || []).filter((b) => byDay.has(b[0]));
+  const sameScale = (day) => {
+    const near = shared.filter((b) => b[0] < day).at(-1) || shared.find((b) => b[0] > day);
+    return !!near && Math.abs(near[4] / byDay.get(near[0])[4] - 1) <= 0.01;
+  };
+  const kept = (old || []).filter((b) => b[0] > last || (b[0] > first && !byDay.has(b[0]) && sameScale(b[0])));
+  return kept.length ? fresh.concat(kept).sort((a, b) => (a[0] < b[0] ? -1 : 1)) : fresh;
 }
 
 export async function fetchOne(item, old = null) {
