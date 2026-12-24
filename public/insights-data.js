@@ -339,6 +339,18 @@ export const calendar = {
       "confirmed": true
     },
     {
+      "date": "2026-12-28",
+      "title": "新加坡法院起诉英伟达前客户 Megaspeed",
+      "kind": "个股",
+      "why": "两项处理犯罪所得的罪名，和英伟达芯片是否被转运到中国的调查有关。指控只针对公司，没有起诉英伟达。",
+      "source": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/",
+      "confirmed": true,
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "brisbane": "清晨 5:00",
       "title": "美联储 12 月会议纪要",
