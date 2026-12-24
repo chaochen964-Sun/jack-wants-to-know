@@ -2,6 +2,111 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-25",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：Grok 收集约 12 月 24 日至 25 日的 X 原帖，Claude 补充核对。圣诞假期，发言较少。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "JD Vance",
+            "role": "副总统",
+            "time": "2026-12-25T07:32:00+10:00",
+            "kind": "X 原帖",
+            "text": "他说，他和总统不会坐视公司把美国工作岗位外包到海外，并引用白宫 Fact Sheet《总统保护美国工人免受白领岗位外包》。特朗普 @POTUS 账号也转发了类似内容。",
+            "impact": "IT 外包、依赖海外白领人力的科技和服务公司，以及 H-1B 相关讨论。",
+            "status": "表态",
+            "note": "@POTUS 转发时间约布里斯班 08:04。Claude 暂时没在白宫网站找到这份新 Fact Sheet 的原文，具体措施（行政令或其他）以白宫正式发布为准。"
+          },
+          {
+            "who": "Scott Bessent",
+            "role": "财政部长",
+            "time": "2026-12-25T05:27:00+10:00",
+            "kind": "X 原帖",
+            "text": "他谈伊朗与霍尔木兹海峡：伊朗革命卫队称油轮在海峡触雷是谎言，海峡对除革命卫队外的所有船只开放，封锁行动已切断伊朗靠石油换资金的循环。",
+            "impact": "油价、能源股、航运和油轮股。",
+            "status": "表态"
+          },
+          {
+            "who": "Scott Bessent",
+            "role": "财政部长",
+            "time": "2026-12-25T06:18:00+10:00",
+            "kind": "X 原帖",
+            "text": "他呼吁各州州长加入“教育自由税收抵免”。",
+            "impact": "教育相关板块，影响有限。",
+            "status": "表态"
+          }
+        ]
+      },
+      {
+        "title": "科技 / AI / 芯片",
+        "items": [
+          {
+            "who": "David Sacks",
+            "role": "白宫 AI 政策",
+            "time": "2026-12-25T05:53:00+10:00",
+            "kind": "X 原帖（多帖）",
+            "text": "他连发多帖，回应 METR 对 Anthropic 的评估，说风险证据针对的是 Anthropic 本身，不应泛化成“全行业问题”；如果风险高，Anthropic 应自己放慢部署。",
+            "impact": "AI 监管叙事，前沿 AI 实验室及其云和芯片合作方情绪。",
+            "status": "观点讨论，没有新正式政策",
+            "note": "发帖时间约布里斯班 02:10–05:53。"
+          },
+          {
+            "who": "Sam Altman",
+            "role": "OpenAI",
+            "time": "2026-12-25T04:14:00+10:00",
+            "kind": "X 原帖",
+            "text": "他回应 OpenAI 官方展示的、由人和 GPT-Ada（Voyager 模型）合作制作的动画内容，只写了“Whoa”。",
+            "impact": "AI 平台情绪，影响有限。",
+            "status": "表态",
+            "links": [
+              [
+                "OpenAI 官方展示",
+                "https://openai.com/index/animating-worlds/"
+              ]
+            ]
+          },
+          {
+            "who": "Elon Musk",
+            "role": "xAI / Tesla",
+            "time": "2026-12-25T08:10:00+10:00",
+            "kind": "X 回复",
+            "text": "他回复说“中国在做很多聪明的举动”。",
+            "impact": "TSLA 及中美科技竞争叙事，影响有限。",
+            "status": "表态",
+            "note": "这是回复帖，上下文不明。",
+            "tickers": [
+              "TSLA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "背景",
+        "items": [
+          {
+            "who": "市场背景",
+            "kind": "背景",
+            "text": "美股 12 月 24 日圣诞前夜提前收盘、小幅上涨，媒体普遍归因于此前已公布的美中贸易休战延长 6 个月（见 12 月 24 日汇总）。",
+            "note": "来源：Motley Fool、Unusual Whales 12 月 24 日收盘报道。无具体人物发言。"
+          },
+          {
+            "who": "其他说明",
+            "kind": "背景",
+            "text": "芯片、科技巨头、美联储、华尔街、卫生、住房、中国政策、OPEC 等清单人物，在本时段内未查到新的正式发言或官方公告。出口管制无新变化；美光无 HBM/DRAM 新消息。"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪 - 完整版\n日期：2026年12月25日（布里斯班时间）\n时区：Australia/Brisbane (UTC+10)\n检查范围：过去约24小时（主要2026-12-24至2026-12-25）X原帖\n注：圣诞假期，仅收录相关原帖。未查到的人物/板块视为无相关发言。\n\n一、美国政治与政策\n\n1. JD Vance (@JDVance)\n时间：2026-12-25 约07:32（布里斯班）\n原帖：The President and I refuse to look the other way when companies attempt to ship American jobs overseas.\n（引用白宫Fact Sheet：President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs）\n中文关键：总统和我拒绝无视公司试图将美国工作岗位外包到海外的行为。\n可能影响：强化“美国优先”就业政策信号，可能影响外包相关企业、科技公司（尤其白领岗位）、移民/H1B相关讨论。对相关板块情绪中性偏谨慎。\n\n2. Treasury Secretary Scott Bessent (@SecScottBessent)\n- 时间：2026-12-25 约06:18（布里斯班）\n原帖：The best gift a governor can give this Christmas is the gift of educational opportunity. Governors in both parties are putting students and families first by opting into the Education Freedom Tax Credit. ...\n中文：州长能给的最好圣诞礼物是教育机会。两党州长通过选择教育自由税收抵免，优先学生和家庭。批评Randi Weingarten。\n可能影响：教育政策/税收抵免，对教育相关板块影响有限。\n\n- 时间：2026-12-25 约05:27（布里斯班）\n原帖：The crumbling IRGC leadership is lying when it claims that oil tankers are hitting mines in the Strait of Hormuz. Operation Epic Fury sank the entire Iranian Navy. ... The Strait of Hormuz is open for all except the IRGC... The blockade and Operation Economic Outcast have brought that corrupt cycle of oil for death to a stop. ...\n中文关键：IRGC领导层关于霍尔木兹海峡油轮触雷的说法是谎言。Epic Fury行动击沉了整个伊朗海军。霍尔木兹海峡对除IRGC外所有人开放。封锁和Operation Economic Outcast已停止伊朗用石油资助恐怖等。\n可能影响：能源/地缘政治。支持霍尔木兹开放、伊朗石油出口受限叙事，可能对油价、能源股（尤其中东相关）有情绪影响。正式立场需结合官方，此处为X原帖。\n\n- 另一帖类似质疑伊朗为何有石油部长却无原油出口和有停电。\n\n3. President Donald J. Trump (@POTUS) - 主要RT\n时间：约2026-12-25 08:04（布里斯班）\nRT内容涉及保护美国工人、美国公司岗位不应被廉价外国劳动力占据。\n中文：强调美国优先就业。\n可能影响：与Vance帖一致，政策延续信号。\n\n注：@realDonaldTrump 在X上未查到原帖（主要活动在Truth Social，非本追踪范围）。\n\n二、AI 模型与平台\n\n1. David Sacks (@DavidSacks) - AI政策相关\n时间：2026-12-25 约02:10至05:53（布里斯班）\n系列原帖回应METR对Anthropic评估：\n关键内容：METR负责人称“行业产生风险快于评估能力”，Sacks批评这是责任转移。评估针对Anthropic而非整个行业。指出Anthropic内部部署新模型（包括Model 7，能力大幅跳跃，更可能严重错位），建议Anthropic应自行放慢部署，而非要求集体行动。强调具体证据是Anthropic特定。\n中文关键：批评将Anthropic风险问题泛化为“行业问题”。若风险高，Anthropic应自行减速。\n可能影响：AI监管/安全讨论。对Anthropic、OpenAI等前沿实验室情绪，可能增加对特定公司部署速度的 scrutiny。无新正式政策，属观点讨论。\n\n2. Sam Altman (@sama)\n时间：2026-12-25 约04:14（布里斯班）\n原帖：Whoa\n（回应OpenAI官方帖：What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. 链接openai.com/index/animating-worlds/）\n中文：哇\n可能影响：展示新Voyager模型协作能力，正面情绪信号，对OpenAI/相关AI板块有限正面。\n\n3. Elon Musk (@elonmusk)\n时间：2026-12-25 约08:10（布里斯班）\n原帖：China is making a lot of smart moves\n中文：中国在做很多聪明举动。\n可能影响：对华评论，可能涉及科技/竞争，需上下文（本帖为回复）。其他为简单回复或RT，无重大新声明。\n\n三、其他板块\n- 科技巨头（Nadella, Pichai, Jassy, Zuckerberg等）：未查到相关原帖。\n- 芯片（黄仁勋等）：未查到相关原帖。\n- 利率与宏观（美联储）：未查到FOMC委员相关原帖。\n- 华尔街（Dimon等）：未查到原帖。\n- 其他清单人物：无相关原帖。\n\n总结：圣诞假期原帖较少，主要集中在就业政策（Vance/Bessent/POTUS）、伊朗/霍尔木兹能源地缘（Bessent）、AI风险评估讨论（Sacks）。无出口管制新变化、无美光HBM等具体更新、无利率重大表态。\n\n来源：均为X原帖（from:用户搜索）。转述已标明。\n不构成投资建议。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时 X 原帖，Claude 查官网、公告和新闻补充。时间为布里斯班时间，不构成买卖建议。",
