@@ -8,69 +8,93 @@
       "session": "2026-12-24",
       "sessionLabel": "美东周四收盘，即布里斯班周五早上（澳股是周四澳交所收盘）",
       "threshold": 3.5,
-      "summary": "自选名单里这天有 4 只涨超 3.5%、3 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-      "source": "每日看盘收盘价（Yahoo Finance）",
-      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "summary": "AI 分析：自选名单里 4 只涨超 3.5%、3 只跌超 3.5%。主线只有一条，就是加密货币反弹：比特币一度突破 5 万美元，两只两倍做多的基金涨约 10%，三只做空基金相应下跌，七只里占了五只。另外两只是 Serve 机器人和 SoundHound，没有新消息，属于超跌小盘 AI 股的反弹。平安夜提前收盘、成交清淡，涨跌信号不宜看得太重。",
+      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+      "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24",
       "gainers": [
         {
           "symbol": "BITX",
           "name": "两倍做多比特币 ETF",
           "kind": "基金",
           "change": "+10.46%",
-          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Volatility Shares 发行的比特币 ETF，目标是每天提供比特币涨跌幅的两倍，做多。",
+          "why": "它放大比特币的走势。比特币当天盘中涨近 6%，逼近并一度突破 5 万美元。报道提到三个原因：中美贸易休战延长到明年 7 月 10 日，伊朗局势缓和，以及约 100 亿美元期权圣诞节到期前空头被迫回补。节前成交少，也容易放大波动。",
           "sources": [
+            [
+              "Cointelegraph",
+              "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            ],
+            [
+              "Benzinga 当日市场",
+              "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BITX/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITU",
           "name": "两倍做多比特币 ETF（ProShares）",
           "kind": "基金",
           "change": "+10.16%",
-          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的比特币 ETF，目标是彭博比特币指数当日涨跌幅的两倍，做多。",
+          "why": "和 BITX 同一原因：比特币在中美休战延长、空头回补推动下大涨，两倍做多的基金跟着放大。",
           "sources": [
+            [
+              "Cointelegraph",
+              "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            ],
+            [
+              "Benzinga 当日市场",
+              "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BITU/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SERV",
           "name": "Serve 机器人",
           "kind": "公司",
           "change": "+6.13%",
-          "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国人行道配送机器人公司，用自动驾驶小车在洛杉矶、迈阿密、芝加哥等城市送外卖。",
+          "why": "没有查到公司自身的消息。它周二刚大跌近一成，这次更像超跌反弹，加上节前成交清淡、大盘普涨。压力还在：9 月底现金 5,080 万美元，而今年运营开支预计约 1.5 亿美元，做空的人押注它还要再融资。",
           "sources": [
+            [
+              "Kalkine（12 月 23 日）",
+              "https://kalkine.com/news/artificial-intelligence/why-is-serve-robotics-nasdaqserv-down-263-as-cash-runway-questions-follow-its-december-rally"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SERV/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SOUN",
           "name": "SoundHound",
           "kind": "公司",
           "change": "+4.33%",
-          "about": "SoundHound AI 是美国独立语音 AI 公司。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国语音 AI 公司，为汽车、电视、餐厅点餐和客服中心提供语音助手。",
+          "why": "没有查到公司自身的消息，更像连跌两天后的反弹。此前的下跌被归因于年底避税抛售，股价今年已跌约 74%。第三季度营收增 48.5% 到 6,240 万美元，但主要靠收购拉动，公司仍在亏损。",
           "sources": [
+            [
+              "The Motley Fool",
+              "https://www.fool.com/investing/2026/12/24/soundhound-ai-stock-down-88-from-peak-heading-into-2027-buy-dip-run-hills/"
+            ],
+            [
+              "Kalkine（12 月 23 日）",
+              "https://kalkine.com/news/artificial-intelligence/is-the-ai-and-robotics-rally-fading-for-agility-robotics-nasdaqaglt-serve-robotics-nasdaqserv-soundhound-ai-nasdaqsoun-and-maase-nasdaqmaas"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SOUN/"
             ]
-          ],
-          "pending": true
+          ]
         }
       ],
       "losers": [
@@ -79,48 +103,64 @@
           "name": "两倍做空比特币 ETF",
           "kind": "基金",
           "change": "−10.45%",
-          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的比特币 ETF，目标是彭博比特币指数当日涨跌幅的负两倍，做空。",
+          "why": "它反向放大比特币的走势。比特币因中美休战延长和空头回补大涨，两倍做空的基金就加倍下跌。",
           "sources": [
+            [
+              "Cointelegraph",
+              "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            ],
+            [
+              "Benzinga 当日市场",
+              "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SBIT/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ETHD",
           "name": "两倍做空以太坊 ETF",
           "kind": "基金",
           "change": "−6.66%",
-          "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的以太坊 ETF，目标是彭博以太坊指数当日涨跌幅的负两倍，做空。",
+          "why": "它反向放大以太坊的走势。以太坊当天随比特币一起反弹，美股开盘时报约 1,568 美元，24 小时涨约 3.2%；24 小时内约 2,270 万美元的以太坊空单被强制平仓，也推高了价格。",
           "sources": [
+            [
+              "The Coin Republic",
+              "https://www.thecoinrepublic.com/2026/12/24/why-is-the-crypto-market-up-today-2/"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/ETHD/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITI",
           "name": "做空比特币 ETF",
           "kind": "基金",
           "change": "−5.19%",
-          "about": "BITI 是 ProShares 发行的做空比特币 ETF（ProShares Short Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负一倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的比特币 ETF，目标是彭博比特币指数当日涨跌幅的负一倍，做空，不加杠杆。",
+          "why": "和 SBIT 同一原因：比特币大涨，做空的基金下跌。它没有加杠杆，所以跌幅约为 SBIT 的一半。",
           "sources": [
+            [
+              "Cointelegraph",
+              "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            ],
+            [
+              "Benzinga 当日市场",
+              "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BITI/"
             ]
-          ],
-          "pending": true
+          ]
         }
-      ],
-      "pending": true
+      ]
     },
     {
       "id": "us",
