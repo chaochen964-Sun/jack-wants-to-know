@@ -1358,6 +1358,127 @@ export const movers = {
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-24",
+      "sessionLabel": "美东周四收盘，即布里斯班周五早上（澳股是周四澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "自选名单里这天有 4 只涨超 3.5%、3 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "source": "每日看盘收盘价（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "gainers": [
+        {
+          "symbol": "BITX",
+          "name": "两倍做多比特币 ETF",
+          "kind": "基金",
+          "change": "+10.46%",
+          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITX/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITU",
+          "name": "两倍做多比特币 ETF（ProShares）",
+          "kind": "基金",
+          "change": "+10.16%",
+          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SERV",
+          "name": "Serve 机器人",
+          "kind": "公司",
+          "change": "+6.13%",
+          "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SERV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "+4.33%",
+          "about": "SoundHound AI 是美国独立语音 AI 公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOUN/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币 ETF",
+          "kind": "基金",
+          "change": "−10.45%",
+          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SBIT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ETHD",
+          "name": "两倍做空以太坊 ETF",
+          "kind": "基金",
+          "change": "−6.66%",
+          "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ETHD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITI",
+          "name": "做空比特币 ETF",
+          "kind": "基金",
+          "change": "−5.19%",
+          "about": "BITI 是 ProShares 发行的做空比特币 ETF（ProShares Short Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的负一倍。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITI/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "pending": true
+    },
+    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
