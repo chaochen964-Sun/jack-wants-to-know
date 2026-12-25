@@ -1,0 +1,1074 @@
+{
+ "items": [
+  {
+   "id": "samsung-overtake-hynix-hbm-2027-2026-12-25",
+   "time": "2026-12-25T12:55:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "SKHY",
+    "MU",
+    "NVDA",
+    "AMD",
+    "GOOGL"
+   ],
+   "title": "TrendForce：三星 2027 年将反超 SK 海力士成 HBM 老大，份额升到 40%；美光也升到 23%",
+   "summary": "研究机构 TrendForce 预计，按收入算，三星在高带宽内存（HBM）的份额会从今年的 34% 升到明年的 40%；SK 海力士从 45% 降到 32%，美光从 21% 升到 23%。另一家机构 Counterpoint 预计三星 40%、SK 海力士 37%、美光 23%，方向一致。韩国媒体说，三星半导体部门把「重回 HBM 第一」和「代工业务扭亏」定为明年两大目标。SK 海力士美股周四已跌 2.4% 到 124.43 美元，周五休市。",
+   "sources": [
+    [
+     "TrendForce：2027 年 HBM 份额预测",
+     "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+    ],
+    [
+     "Korea Times：三星想夺回 HBM 第一",
+     "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
+    ]
+   ],
+   "body": [
+    [
+     "为什么会换位",
+     "TrendForce 说，三星的 HBM4 表现稳定，会受益于英伟达 Rubin Ultra 和 AMD MI500 放量，以及谷歌自研芯片对 HBM3e 的需求。SK 海力士和英伟达绑得深，HBM4 定价略低，限制了收入增长。",
+     [
+      [
+       "TrendForce：2027 年 HBM 份额预测",
+       "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+      ]
+     ]
+    ],
+    [
+     "三星手里的筹码",
+     "三星已和 10 家大客户签了长期供货协议，还在和另外 10 家谈，目标是到 2030 年让长约覆盖六到七成内存产能。HBM4E 计划明年上半年量产。特斯拉 AI6 芯片代工合同约 165 亿美元，预计明年下半年开始贡献收入。",
+     [
+      [
+       "Korea Times：三星想夺回 HBM 第一",
+       "https://www.koreatimes.co.kr/business/companies/20261225/samsung-aims-to-reclaim-hbm-crown-eyes-foundry-rebound-in-2027"
+      ]
+     ]
+    ],
+    [
+     "要留意的风险",
+     "同一家 TrendForce 在 12 月 23 日把 2027 年 AI 服务器出货增速下调到 28%–29%，并预计 2028 年只增约 8%，理由包括出口管制、美国数据中心政策和零件短缺。份额都是机构预测，不是公司指引。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "TrendForce：下调 AI 服务器出货预测",
+       "https://www.trendforce.com/presscenter/news/20261223-13370.html"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "nyt-supermicro-chip-diversion-2026-12-25",
+   "time": "2026-12-25T09:12:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "SMCI",
+    "NVDA"
+   ],
+   "title": "纽约时报：英伟达老伙伴超微电脑成走私案焦点，约 25 亿美元服务器疑流向中国",
+   "summary": "纽约时报周四报道，美国和台湾的调查都追到超微电脑的员工，涉嫌经东南亚中间商把受限芯片转去中国，涉案约 25 亿美元。报道说 2024 年起就有举报、政府调查和安永辞任审计师等警讯，英伟达仍继续供货。研究机构估计，超微最多占英伟达收入的 9%。超微本身没有被列为被告。它的股价周四收 27.68 美元，涨 1.0%。",
+   "sources": [
+    [
+     "Aju Press：纽约时报报道摘要",
+     "https://www.ajupress.com/view/20261225081112318"
+    ],
+    [
+     "TMC Insight：芯片走私案梳理",
+     "https://insight.tmcnet.com/insight/why-ai-chip-smuggling-probes-keep-leading-back-to-super-micro-dbdcf0"
+    ]
+   ],
+   "body": [
+    [
+     "案子走到哪一步",
+     "美国司法部 12 月 8 日公开了追加起诉书，称约 25 亿美元装有英伟达芯片的服务器被转移，其中至少约 5.1 亿美元在 2025 年 4 月底到 5 月中运到中国。四名被告里一人认罪、一人不认罪、两人在逃。台湾 8 月也起诉了相关人员。",
+     [
+      [
+       "TMC Insight：芯片走私案梳理",
+       "https://insight.tmcnet.com/insight/why-ai-chip-smuggling-probes-keep-leading-back-to-super-micro-dbdcf0"
+      ]
+     ]
+    ],
+    [
+     "两家公司怎么说",
+     "超微说，董事会主导的调查没有发现现任高管知情，也没发现直接卖给已知受限对象；公司已因违反政策辞退部分员工，并继续配合调查。英伟达打算对部分云客户保留设备所有权，并要求一些海外数据中心装定位验证。",
+     [
+      [
+       "TMC Insight：芯片走私案梳理",
+       "https://insight.tmcnet.com/insight/why-ai-chip-smuggling-probes-keep-leading-back-to-super-micro-dbdcf0"
+      ]
+     ]
+    ],
+    [
+     "为什么重要",
+     "特朗普已说会签更严的芯片出口法案。对超微来说，看点是会不会从员工涉案升级到公司受罚；对英伟达来说，是大客户的合规风险。案件仍是指控，尚未定罪。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "Aju Press：纽约时报报道摘要",
+       "https://www.ajupress.com/view/20261225081112318"
+      ],
+      [
+       "TMC Insight：芯片走私案梳理",
+       "https://insight.tmcnet.com/insight/why-ai-chip-smuggling-probes-keep-leading-back-to-super-micro-dbdcf0"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "amazon-talks-meta-openai-agents-2026-12-25",
+   "time": "2026-12-25T21:00:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "AMZN",
+    "META",
+    "WMT"
+   ],
+   "title": "金融时报：亚马逊在谈让 Meta 和 OpenAI 的 AI 代理进店购物，780 亿美元广告生意面临考验",
+   "summary": "金融时报圣诞节报道，亚马逊正讨论让 Meta 和 OpenAI 的 AI 代理接入自家商店，目前没有达成协议。9 月它还封锁了 Meta 的 Muse，12 月 21 日才首次向创业公司 Instinct 开放商品推荐。担心在于广告：截至 9 月的 12 个月，亚马逊广告收入约 780 亿美元，AI 代理替人下单就不看广告了。沃尔玛已先一步开放。亚马逊周四收 274.21 美元，涨 0.4%。",
+   "sources": [
+    [
+     "CTOL Digital：亚马逊与 AI 购物代理",
+     "https://www.ctol.digital/news/amazon-ai-shopping-agents-instinct-meta-openai-advertising-profit-risk-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "japan-160-trillion-yen-ai-chip-plan-2026-12-25",
+   "time": "2026-12-25T18:02:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "title": "日本内阁通过 160 万亿日元五年投资计划：芯片占 39.4 万亿，2 纳米明年下半财年量产",
+   "summary": "日本内阁周五批准增长战略，估计五年内官民合计投资约 160 万亿日元，其中政府出约 38 万亿。半导体部分约 39.4 万亿日元，目标是 2030 年国产芯片销售 15 万亿日元，2 纳米芯片在 2027 财年下半年量产。云、数据中心和电池约 21.9 万亿日元，到 2031 财年新增 10 吉瓦以上数据中心容量。这是投资估计，多数要靠民间出钱，部分政府资金还需立法。",
+   "sources": [
+    [
+     "Unite.AI：日本内阁通过五年计划",
+     "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/"
+    ]
+   ]
+  },
+  {
+   "id": "sk-hynix-13-4-trillion-won-fund-2026-12-25",
+   "time": "2026-12-25T09:13:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "SKHY"
+   ],
+   "title": "SK 海力士拿出 13.4 万亿韩元（约 100 亿美元）现金，投外部 AI 和半导体基金",
+   "summary": "SK 海力士董事会批准向一只外部 AI 与半导体基金承诺 13.4 万亿韩元现金，2027 年按季度分期支付。基金的注册地和投资对象都还没定，金额和时间也可能变。公司现金很充裕：第三季度营业利润 83.3 万亿韩元，利润率约 80%。这笔钱说明内存大厂开始把周期高点赚的现金投向产业链，而不只是买债券和分红。",
+   "sources": [
+    [
+     "The Next Web：SK 海力士 AI 基金",
+     "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027"
+    ]
+   ]
+  },
+  {
+   "id": "tencent-hy41-flash-open-weights-2026-12-25",
+   "time": "2026-12-25T12:45:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "BABA",
+    "BIDU"
+   ],
+   "title": "腾讯开源 Hy4.1 Flash：2,200 亿参数、能读 100 万词元，每百万输入词元只收 0.07 美元",
+   "summary": "腾讯混元放出 Hy4.1 Flash 的权重，总参数约 2,200 亿，每次只调用约 120 亿，所以便宜。它能看图和文字，在电脑操作测试 OSWorld 2.1 上完成率 74.9%，比上一代高 6.8 个百分点（腾讯自己公布的成绩）。官方价每百万词元输入 0.07 美元、输出 0.281 美元。许可证是腾讯自定的，拿去对外做大型 API 服务要另谈。这会继续压低阿里、百度等同行的模型价格。",
+   "sources": [
+    [
+     "LavX News：腾讯开源 Hy4.1 Flash",
+     "https://news.lavx.hu/article/tencent-hunyuan-releases-open-weight-hy4-1-flash-with-220b-parameters-and-1m-context"
+    ],
+    [
+     "DEV：价格和许可证",
+     "https://dev.to/paullovelace/tencent-hy41-flash-open-weights-are-live-220b-model-12b-active-6-cents-per-agent-task-and-a-4075"
+    ]
+   ]
+  },
+  {
+   "id": "bytedance-wu-yonghui-leaves-2026-12-25",
+   "time": "2026-12-25T20:07:00+10:00",
+   "sector": "ai",
+   "tickers": [],
+   "title": "南华早报：字节跳动前 AI 负责人吴永辉已离职，人在美国",
+   "summary": "南华早报引述知情人士说，字节跳动前 AI 主管吴永辉已离开公司，目前在美国。12 月 8 日，CEO 梁汝波直接接管了负责大模型的 Seed 部门；消息人士说，吴永辉在那之前已失去不少决策权，管理层对模型进度越来越不满。字节没有上市，但它是英伟达、英特尔等芯片商的大买家，也是阿里、百度的直接对手。消息来自匿名人士。",
+   "sources": [
+    [
+     "南华早报：吴永辉离开字节",
+     "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source"
+    ]
+   ]
+  },
+  {
+   "id": "metr-sacks-anthropic-oversight-2026-12-26",
+   "time": "2026-12-26T05:14:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "ANT"
+   ],
+   "title": "AI 安全争论升温：前白宫 AI 主管说风险是 Anthropic 自家问题；它的审查员漏掉全部 861 次模拟攻击",
+   "summary": "独立机构 METR 本周的第二份报告说，Anthropic 的人工审查员没有标出 861 次由 AI 代理发起的模拟攻击中的任何一次。前白宫 AI 主管萨克斯回应说，这说明的是 Anthropic 自己的问题，不是整个行业的问题。Anthropic 已把下一代模型的训练从 11 月推迟到明年 1 月。公司股价周四收 157.05 美元、涨 2.7%，市场暂时没有把这当成利空。",
+   "sources": [
+    [
+     "The Next Web：METR 报告与萨克斯回应",
+     "https://thenextweb.com/news/metr-ai-risk-warning-sacks-cotra-anthropic-industry"
+    ]
+   ]
+  },
+  {
+   "id": "deepmind-multiverse-agent-benchmark-2026-12-25",
+   "time": "2026-12-25T18:00:00+10:00",
+   "sector": "ai",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title": "谷歌 DeepMind 新测试：最强 AI 代理仍搞砸近三成日常任务，GPT-6 Astra 以约 70% 领先",
+   "summary": "谷歌 DeepMind 推出 MultiVerse 测试，让 12 个 AI 模型在仿真的 Gmail、Slack 等 35 个服务里办日常事务。成绩最好的 GPT-6 Astra 成功率约 70%。一个主要毛病是缺信息时不会回头问人，接近 30% 的尝试因此失败。这对「AI 代理明年大规模替人干活」的投资故事是个提醒：能力进步快，但还不能完全放手。",
+   "sources": [
+    [
+     "The Decoder：MultiVerse 基准测试",
+     "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    ]
+   ]
+  },
+  {
+   "id": "ueda-ai-rate-hikes-tokyo-cpi-2026-12-25",
+   "time": "2026-12-25T12:19:00+10:00",
+   "sector": "world",
+   "tickers": [],
+   "title": "东京 12 月核心通胀升到 3.1%、约一年半来最快；日本央行行长：AI 热潮决定下次加息的时点",
+   "summary": "东京 12 月核心消费物价同比涨 3.1%，略低于预期的 3.2%，但连续第四个月高于 2% 的目标。日本央行行长植田和男在今年最后一次演讲里说，全球 AI 热潮是决定加息时间和节奏的关键因素，没有给出明确时点；不少经济学家预计是 3 月。日本央行上周刚把利率升到 1.5%，是今年第三次加息。日元仍弱，约 161.8 兑 1 美元。",
+   "sources": [
+    [
+     "Kaohoon：东京通胀与亚洲开盘",
+     "https://www.kaohooninternational.com/markets/597173"
+    ],
+    [
+     "Taipei Times / 彭博：植田和男谈 AI 与加息",
+     "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045"
+    ]
+   ],
+   "body": [
+    [
+     "AI 怎么影响日本利率",
+     "植田说，短期内 AI 需求带动日本出口和投资，也通过更贵的芯片推高物价；长期看，AI 可能提高生产力、压低通胀。两股力量相反，所以央行要边走边看。",
+     [
+      [
+       "Taipei Times / 彭博：植田和男谈 AI 与加息",
+       "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045"
+      ]
+     ]
+    ],
+    [
+     "对美股的意义",
+     "日元长期低息，很多资金借日元买海外资产。如果日本加息比预期快、日元急升，这些交易会平仓，过去曾带动美国科技股急跌。眼下日元还在弱势，压力不大。",
+     [
+      [
+       "KSAT / 美联社：日本和中国股市下跌",
+       "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+      ],
+      [
+       "Taipei Times / 彭博：植田和男谈 AI 与加息",
+       "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045"
+      ]
+     ]
+    ],
+    [
+     "接下来看什么",
+     "副行长内田真一 1 月 12 日讲话，10 天后就是下次议息。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "Taipei Times / 彭博：植田和男谈 AI 与加息",
+       "https://www.taipeitimes.com/News/biz/archives/2026/12/25/2003870045"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "asia-christmas-session-2026-12-25",
+   "time": "2026-12-25T17:47:00+10:00",
+   "sector": "world",
+   "tickers": [
+    "TSM",
+    "NVDA"
+   ],
+   "title": "圣诞节亚洲清淡走低：日经跌 0.6%，上证跌 0.8%；美股、港股、韩股休市",
+   "summary": "美联社报道，日经 225 周五跌 0.6% 到 60,245 点，上证综指跌 0.8% 到 3,557.74 点，多数市场休市、成交稀少。软银跌 3.7%。投资者还在消化两件相反的事：中美贸易休战延到明年 7 月，但特朗普说会签对华芯片法案，中国警告反制。美国 10 年期国债收益率停在 5.03%。美股周一（12 月 28 日）恢复交易。",
+   "sources": [
+    [
+     "KSAT / 美联社：日本和中国股市下跌",
+     "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+    ],
+    [
+     "Energy Connects / 彭博：软银股价反应",
+     "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+    ]
+   ]
+  },
+  {
+   "id": "week-ahead-fed-minutes-auctions-2026-12-25",
+   "time": "2026-12-25T06:14:00+10:00",
+   "sector": "world",
+   "tickers": [],
+   "title": "下周看点：1,830 亿美元国债拍卖加美联储纪要；市场估计 1 月再加息的概率约 80%–85%",
+   "summary": "节后只剩四个交易日。周一拍卖 690 亿美元 2 年期和 700 亿美元 5 年期国债，周二拍 440 亿美元 7 年期；美东周三下午公布美联储 12 月会议纪要。那次会议全票加息到 4.00%–4.25%，点阵图显示明年可能还要加两次。10 年期收益率已在 5.03%，如果拍卖冷清、利率再升，高估值科技股压力最大。标普 500 今年涨约 8.6%，离 10 月纪录还差约 5%。",
+   "sources": [
+    [
+     "Kalkine：节后一周展望",
+     "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    ],
+    [
+     "Kitco：假期缩短周的关注点",
+     "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+    ]
+   ]
+  },
+  {
+   "id": "houthi-claims-saudi-energy-sites-2026-12-25",
+   "time": "2026-12-25",
+   "sector": "world",
+   "tickers": [
+    "XOM",
+    "CVX"
+   ],
+   "title": "胡塞武装称袭击沙特利雅得和延布炼油厂、一座天然气厂；沙特只确认拦下导弹，未证实受损",
+   "summary": "沙特领导的联军说拦截了一枚射向东部省的弹道导弹，没有人受伤。胡塞武装声称打击了利雅得的电厂和炼油厂、延布炼油厂和谢德古姆天然气厂，沙特官方和沙特阿美都没有证实损失。同时伊朗外长说，霍尔木兹海峡能否重开取决于美国是否结束战争；有媒体称海峡一周通行量降了 41.4%。原油期货周五休市，真正的反应要等周一。",
+   "sources": [
+    [
+     "Fontes Ablaze：12 月 25 日地缘摘要",
+     "https://fontesablaze.substack.com/p/geopolitics-daily-friday-dec-25-2026"
+    ],
+    [
+     "半岛电视台：胡塞称击中能源设施",
+     "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    ]
+   ]
+  },
+  {
+   "id": "ndaa-fails-first-time-65-years-2026-12-25",
+   "time": "2026-12-25",
+   "sector": "world",
+   "tickers": [
+    "LMT",
+    "RTX",
+    "NOC",
+    "GD"
+   ],
+   "title": "美国国会 65 年来首次没通过年度国防授权法案，因伊朗战争条款谈崩",
+   "summary": "国会放假前没有通过年度国防政策法案，是 65 年来第一次。民主党要求写入结束伊朗战争的条款，共和党拒绝；民主党打算 1 月推出自己的版本。授权法案决定军方项目和政策，实际拨款走另外的法案，所以军工股订单不会马上断，但新项目启动可能延后。军工股周五休市，没有价格反应。",
+   "sources": [
+    [
+     "The Moderate Case：12 月 25 日新闻简报",
+     "https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026"
+    ],
+    [
+     "Fox News：国防法案为何卡住",
+     "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it"
+    ]
+   ]
+  },
+  {
+   "id": "softbank-pauses-sb-energy-ipo-2026-12-25",
+   "time": "2026-12-25T20:10:00+10:00",
+   "sector": "power",
+   "tickers": [
+    "NVDA"
+   ],
+   "title": "软银暂停 SB Energy 上市：它要给 OpenAI 建 8 吉瓦、5,000 亿美元的俄亥俄数据中心，已签项目共要花约 1,760 亿",
+   "summary": "彭博报道，软银暂停了旗下 SB Energy 的上市计划，原本想募 50 亿到 70 亿美元。这家公司负责给 OpenAI 建俄亥俄州 8 吉瓦数据中心园区，已签约项目合计约需 1,760 亿美元，俄亥俄项目计划九成靠借债，而 9 月底手上不受限现金不到 10 亿美元。英伟达为项目提供最高 1,050 亿美元的信用担保。软银在东京跌 3.7%。公司说 2028 年首期投用的目标不变。",
+   "sources": [
+    [
+     "The Next Web：SB Energy 暂停上市",
+     "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+    ],
+    [
+     "Energy Connects / 彭博：孙正义的 5,000 亿美元赌注",
+     "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+    ]
+   ],
+   "body": [
+    [
+     "为什么市场紧张",
+     "OpenAI 签了 20 年、4,300 亿美元的租约，但楼得先建起来。上市受阻意味着更依赖借债，而美国 10 年期利率已在 5% 以上。截至 9 月，软银付了 95 亿美元设备订金，其中 29 亿被没收，并出现四年多来最大的季度净亏损。",
+     [
+      [
+       "Energy Connects / 彭博：孙正义的 5,000 亿美元赌注",
+       "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+     ]
+    ],
+    [
+     "和英伟达有什么关系",
+     "英伟达的担保覆盖约 4.25 吉瓦，只在 OpenAI 破产或付不出租金时赔付，而且只算建好的楼。它还承诺向 SB Energy 投 15 亿美元，上市时再投 15 亿。",
+     [
+      [
+       "The Next Web：SB Energy 暂停上市",
+       "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      ],
+      [
+       "Energy Connects / 彭博：孙正义的 5,000 亿美元赌注",
+       "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+      ]
+     ]
+    ],
+    [
+     "不是孤例",
+     "数据中心公司 Nscale 把上市推迟到 2027 年，澳洲的 Firmus 10 月也放弃了上市。湿地许可决定已延到 1 月 29 日，是下一个节点。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "The Next Web：SB Energy 暂停上市",
+       "https://thenextweb.com/news/sb-energy-ipo-pause-softbank-ohio-data-centre"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "new-york-data-center-1m-per-mw-2026-12-25",
+   "time": "2026-12-25T10:06:00+10:00",
+   "sector": "power",
+   "tickers": [
+    "EQIX",
+    "DLR",
+    "VRT"
+   ],
+   "title": "纽约数据中心新法细节：36 兆瓦以上每兆瓦至少交 100 万美元社区基金，2040 年七成用可再生电",
+   "summary": "12 月 24 日签署的纽约州法案公布了更多要求。20 兆瓦以上的数据中心，到 2040 年至少七成用电要来自可再生能源，并失去州销售税优惠。36 兆瓦以上的还要开至少两场听证会、签社区协议，并按每兆瓦至少 100 万美元出资，100 兆瓦的园区就是 1 亿美元。36 兆瓦这条线还要等议会明年修法确认。成本上升可能把项目推向其他州，也可能被别的州模仿。",
+   "sources": [
+    [
+     "Asumetech：纽约数据中心法案",
+     "https://asumetech.com/2026/12/25/new-york-responsible-data-center-development-act-signed/"
+    ],
+    [
+     "Spectrum News：州长签署新规",
+     "https://spectrumlocalnews.com/nys/central-ny/news/2026/12/24/hochul-signs-new-data-center-protections-into-law-in-new-york"
+    ]
+   ]
+  },
+  {
+   "id": "ge-vernova-backlog-2027-2026-12-26",
+   "time": "2026-12-26T05:00:00+10:00",
+   "sector": "power",
+   "tickers": [
+    "GEV"
+   ],
+   "title": "GE Vernova 积压订单 1,970 亿美元，CEO 预计明年底超 2,500 亿；有分析文章押 2,750 亿",
+   "summary": "Motley Fool 周五的文章梳理了 GE Vernova 的订单：第三季度积压 1,970 亿美元，比上季多 200 亿；CEO 预计到 2027 年底超过 2,500 亿，作者自己估约 2,750 亿。燃气轮机订单加预留产能，明年底预计至少 150 吉瓦，高于今年底的 130 吉瓦。电气化设备积压 422 亿美元，同比增 60%。股价周四收 813.74 美元。2,750 亿是作者预测，不是公司指引。",
+   "sources": [
+    [
+     "Motley Fool：GE Vernova 2027 年预测",
+     "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "nuclear-stocks-2026-scorecard-2026-12-25",
+   "time": "2026-12-25T06:14:00+10:00",
+   "sector": "power",
+   "tickers": [
+    "OKLO",
+    "SMR",
+    "XE",
+    "CEG",
+    "VST"
+   ],
+   "title": "核电股今年冷热不均：Oklo 跌约 71%、NuScale 跌约 79%，X-energy 平安夜涨 9.8%",
+   "summary": "Kalkine 统计，还没有收入的小型堆公司今年跌得最惨：Oklo 约 20.96 美元，今年跌约 71%；NuScale 周四涨 6%，全年仍跌约 79%。X-energy 周四涨约 9.8% 到 10.99 美元，它本周拿到亚马逊和 Vistra 的合作研究。已有电厂的公司稳得多，Vistra 靠亚马逊 20 年购电合同一周涨约 14%，星座能源今年跌约 20%。市场现在更愿意为现成的电付钱。",
+   "sources": [
+    [
+     "Kalkine：核电股今年表现",
+     "https://kalkine.com/news/general-news/is-oklo-nyseoklo-still-down-71-for-2026-with-shares-near-usd-2096"
+    ]
+   ]
+  },
+  {
+   "id": "coinbase-christmas-exploit-2026-12-26",
+   "time": "2026-12-26T05:00:00+10:00",
+   "sector": "crypto",
+   "tickers": [
+    "COIN"
+   ],
+   "title": "Coinbase 圣诞节被盗：黑客利用存款漏洞拿走公司资金，链上估计约 8,000 万到 8,600 万美元",
+   "summary": "Coinbase 确认，有人利用存款处理程序的漏洞盗走「少量」公司现金，漏洞已修补，客户资金和账户没有受影响。公司没有公布金额；链上追踪者估计约 8,000 万到 8,600 万美元，大多已换成以太币。这不到它 86 亿美元现金的 1%，但比第三季度 6,170 万美元的营业利润还多。股价周四收 101.72 美元，要到下周一开盘才会反应。",
+   "sources": [
+    [
+     "The Hacker News：Coinbase 存款漏洞",
+     "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    ],
+    [
+     "CryptoSlate：Coinbase 圣诞节被盗",
+     "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+    ],
+    [
+     "AI Stock Wire：放到财报里看",
+     "https://aistockwire.com/blog/coinbase-coin-theft-small-amount-80-million-corporate-cash-december-2026"
+    ]
+   ],
+   "body": [
+    [
+     "发生了什么",
+     "存款系统负责判断一笔钱到账没有、该给账户记多少，出错就等于平台自己掏钱。追踪机构 Lookonchain 数出约 40 个钱包提走资金，换成约 4.25 万枚以太币和 1,868 万枚 DAI。Coinbase 没有确认这些钱包和漏洞有关。",
+     [
+      [
+       "The Hacker News：Coinbase 存款漏洞",
+       "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+      ],
+      [
+       "CryptoSlate：Coinbase 圣诞节被盗",
+       "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ]
+     ]
+    ],
+    [
+     "放大来看",
+     "Chainalysis 统计，今年到 12 月 25 日，加密平台共被盗超过 89.6 亿美元，是去年全年的三倍多，其中 10 月币安一案约 64 亿美元。",
+     [
+      [
+       "CryptoSlate：Coinbase 圣诞节被盗",
+       "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+      ]
+     ]
+    ],
+    [
+     "接下来看什么",
+     "截至美东周五下午，Coinbase 还没有为此向证监会提交 8-K 文件；如果认定影响重大，要在四个工作日内披露。看点是实际损失金额，以及会不会有更多漏洞。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "AI Stock Wire：放到财报里看",
+       "https://aistockwire.com/blog/coinbase-coin-theft-small-amount-80-million-corporate-cash-december-2026"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "bitcoin-holds-50k-etf-inflow-2026-12-25",
+   "time": "2026-12-25T21:56:00+10:00",
+   "sector": "crypto",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "BITX",
+    "BITU",
+    "BITI",
+    "SBIT",
+    "MSTR"
+   ],
+   "title": "比特币站上 5 万美元：ETF 单日净流入 2.82 亿美元、12 月 8 日以来最多，约 3.4 亿美元空单被强平",
+   "summary": "比特币圣诞节约报 50,340 美元，24 小时涨约 4.5%，一周涨约 13.7%。美国现货比特币 ETF 周四净流入 2.817 亿美元，富达和贝莱德的两只基金占了大头，前一天只有 1,980 万。24 小时内全市场约 4.62 亿美元合约被强平，其中约 3.43 亿是做空的。约 90 亿美元期权已在周五到期。价格离去年 10 月的 126,080 美元高点仍低约六成，ETF 周一才恢复交易。",
+   "sources": [
+    [
+     "Crypto Times：比特币重回 5 万美元",
+     "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
+    ],
+    [
+     "FX Leaders：90 亿美元期权到期",
+     "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+    ]
+   ]
+  },
+  {
+   "id": "crypto-2026-year-review-strategy-2026-12-25",
+   "time": "2026-12-25",
+   "sector": "crypto",
+   "tickers": [
+    "MSTR",
+    "BTC",
+    "COIN",
+    "BITX"
+   ],
+   "title": "加密年终盘点：比特币 ETF 全年净流出超 70 亿美元；Strategy 持币 85.5 万枚、均价超 7.5 万，股价跌约六成",
+   "summary": "The Block 盘点今年大事：比特币 ETF 11 月单月净流出超过 60 亿美元，是有史以来最多，全年净流出超过 70 亿。Strategy 截至 12 月 20 日持有 85.5 万枚比特币，平均成本超过 7.5 万美元，按 5 万美元算仍大幅浮亏；它今年还卖过约 7,000 枚。币安 10 月被盗约 63.4 亿美元，是史上最大加密盗窃。加密市场结构法案 9 月在参议院受阻，监管明朗化还得等明年。",
+   "sources": [
+    [
+     "The Block：2026 年加密 12 件大事",
+     "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+    ]
+   ]
+  },
+  {
+   "id": "korea-singapore-suspected-ai-hacks-2026-12-25",
+   "time": "2026-12-25T16:30:00+10:00",
+   "sector": "crypto",
+   "tickers": [],
+   "title": "疑似 AI 助攻的黑客两天曝光两起：韩国海关 86 万旅客资料或外泄，新加坡医疗集团 110 万人资料遭非法访问",
+   "summary": "韩国海关周五说，网上旅客申报系统遭入侵，约 86 万人的姓名、生日和护照号前三位等可能外泄，怀疑攻击者用了 AI，但没有解释依据。新加坡 NHG 医疗集团周四公布，约 110 万人的个人资料在 8 到 9 月间被三次非法访问，12 月 22 日才发现；病历和银行资料没有受影响。前几天 Cloudflare 也说求助电话暴增。需求上升有利网安公司，但这两起没有点名任何美股网安公司。",
+   "sources": [
+    [
+     "半岛电视台 / 路透：韩国海关遭入侵",
+     "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+    ],
+    [
+     "The Star：NHG 资料外泄",
+     "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/personal-information-of-11-million-people-accessed-in-nhg-health-cyberbreach"
+    ]
+   ]
+  },
+  {
+   "id": "supreme-court-prediction-markets-jan-8-2026-12-26",
+   "time": "2026-12-26T02:12:00+10:00",
+   "sector": "finance",
+   "tickers": [
+    "HOOD",
+    "IBKR",
+    "CME"
+   ],
+   "title": "美国最高法院 1 月 8 日讨论是否接手预测市场案：Robinhood、Kalshi 的体育合约归联邦还是归各州管",
+   "summary": "最高法院将在 1 月 8 日的闭门会议上考虑三份上诉请求，核心问题是联邦商品法能不能压过各州的赌博法。第三巡回法院判 Kalshi 赢，第九巡回法院却判内华达州赢，两边打架。Robinhood 说各州各管造成「无法忍受的混乱」。九位大法官里有四位同意就会受理。预测合约是 Robinhood 等券商的新业务，结果会决定它能不能在全美开展。",
+   "sources": [
+    [
+     "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
+     "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html"
+    ]
+   ],
+   "body": [
+    [
+     "三份请求",
+     "新泽西州对 Kalshi 的胜诉不服；Robinhood 和 Crypto.com 则对第九巡回法院 8 月 28 日的判决不服。Kalshi 反而说现在审还不成熟，并另外要求撤销对它不利的判决。",
+     [
+      [
+       "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
+       "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html"
+      ]
+     ]
+    ],
+    [
+     "生意有多大",
+     "The Block 说，Kalshi 11 月交易量达到 1,246 亿美元，创纪录。",
+     [
+      [
+       "The Block：Kalshi 交易量纪录",
+       "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+      ]
+     ]
+    ],
+    [
+     "接下来看什么",
+     "1 月 8 日只是内部讨论，受理与否会在之后公布。美国期货监管机构关于禁止某些事件合约的规则 2027 年 2 月 8 日生效，也会影响业务范围。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
+       "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "visa-mastercard-record-highs-2026-12-25",
+   "time": "2026-12-25T22:47:00+10:00",
+   "sector": "finance",
+   "tickers": [
+    "V",
+    "MA"
+   ],
+   "title": "Visa、万事达双双创新高：本季各涨约 24%，同期标普跌 2.9%，Visa 领先幅度或为 2008 年来最大",
+   "summary": "24/7 Wall St 统计，从 9 月底到平安夜，Visa 涨 24.5%、万事达涨 24.3%，标普 500 跌 2.9%；两只股票周四都收在历史新高，连涨七天。Visa 最近一季营收增 13% 到 121 亿美元，万事达增 14% 到 98 亿美元。资金把它们当成不受 AI 波动影响的稳定增长股。风险是估值：Visa 市盈率约 37 倍，约四分之一支付量的合同明年要续签。万事达预计 1 月 28 日公布财报。",
+   "sources": [
+    [
+     "24/7 Wall St：Visa 和万事达创新高",
+     "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/"
+    ]
+   ]
+  },
+  {
+   "id": "berkshire-heading-into-2027-2026-12-25",
+   "time": "2026-12-25",
+   "sector": "finance",
+   "tickers": [
+    "BRK.B",
+    "DAL",
+    "GOOGL"
+   ],
+   "title": "伯克希尔今年涨约 17%、大胜标普，但股价已高过分析师平均目标价约 4%",
+   "summary": "伯克希尔 B 股周四收 587.84 美元，今年涨约 16.8%，几乎都是 10 月以来涨的；分析师平均目标价约 565 美元，比现价低约 4%。这是阿贝尔接任 CEO 的第一年。《财富》报道，巴菲特退居后，董事会在为可能出现的激进投资者做准备，业绩是最好的防线。它最近还把达美航空的持股加到 10.6%。Motley Fool 作者认为适合长期持有，但建议等更低的价格。",
+   "sources": [
+    [
+     "Motley Fool：伯克希尔还能买吗",
+     "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/"
+    ],
+    [
+     "Kingswell：伯克希尔一周",
+     "https://www.kingswell.io/p/the-berkshire-beat-december-25-2026"
+    ]
+   ]
+  },
+  {
+   "id": "credit-card-delinquencies-two-year-low-2026-12-25",
+   "time": "2026-12-25T02:47:00+10:00",
+   "sector": "finance",
+   "tickers": [
+    "SYF",
+    "ALLY",
+    "OMF"
+   ],
+   "title": "美国信用卡逾期率降到 2.83%、两年来最低；消费信贷公司坏账好转，Ally 上调股息",
+   "summary": "第三季度，美国信用卡余额里逾期 30 天以上的占 2.83%，是两年来最低。专做高风险贷款的 OneMain 坏账率从上季的 7.77% 降到 6.89%；Ally 把季度股息从 0.30 美元提到 0.35 美元；Synchrony 第三季度向股东返还 12 亿美元。这和近期疲弱的消费者信心正好相反，说明多数家庭还付得起账单。不过美联储仍在加息，明年还款压力可能回升。",
+   "sources": [
+    [
+     "AOL / 24/7 Wall St：信用卡逾期两年新低",
+     "https://www.aol.com/articles/credit-card-delinquencies-hit-2-164758000.html"
+    ]
+   ]
+  },
+  {
+   "id": "pboc-explicit-market-support-2026-12-25",
+   "time": "2026-12-25T23:03:00+10:00",
+   "sector": "uschina",
+   "tickers": [
+    "BABA",
+    "PDD",
+    "JD",
+    "BIDU"
+   ],
+   "title": "中国央行更明确承诺托市：完善稳定资本市场机制、保持流动性充裕；沪深 300 近 18 个月低位",
+   "summary": "中国央行周五公布第四季度货币政策例会内容，说要完善稳定资本市场的机制、确保流动性充裕，财新说措辞比上季度更明确。政策基调仍是「适度宽松」，降准降息都还在选项里。背景是沪深 300 近期接近 18 个月低点，10 年期国债收益率跌破 1.5%。央行同时警告债市的非理性交易。对中概股来说这是情绪支撑，但公告没有给出新的资金规模。",
+   "sources": [
+    [
+     "财新：央行更明确承诺稳市场",
+     "https://www.caixinglobal.com/2026-12-25/chinas-central-bank-makes-market-support-pledge-more-explicit-102519115.html"
+    ],
+    [
+     "10BM News：央行四季度例会",
+     "https://10bmnews.com/china-central-bank-vows-market-stability-and-ample-liquidity-as-bond-yields-slide/"
+    ]
+   ],
+   "body": [
+    [
+     "和上次有什么不同",
+     "第三季度只笼统说维护金融市场稳定，这次点明了资本市场的稳定机制。2024 年 10 月推出的两项工具是现成渠道：一是帮机构换取资金买股的互换便利，二是给上市公司回购的低息贷款。",
+     [
+      [
+       "财新：央行更明确承诺稳市场",
+       "https://www.caixinglobal.com/2026-12-25/chinas-central-bank-makes-market-support-pledge-more-explicit-102519115.html"
+      ]
+     ]
+    ],
+    [
+     "为什么现在说",
+     "国债收益率一路走低，说明资金在躲进债券而不是投向经济；股市又弱。央行说会用结构性工具支持科技创新、民营小企业和服务消费。",
+     [
+      [
+       "10BM News：央行四季度例会",
+       "https://10bmnews.com/china-central-bank-vows-market-stability-and-ample-liquidity-as-bond-yields-slide/"
+      ]
+     ]
+    ],
+    [
+     "怎么看对中概股的影响",
+     "表态之后要看有没有真的降准降息或扩大额度。港股周五休市，中概股要到周一才有反应。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "财新：央行更明确承诺稳市场",
+       "https://www.caixinglobal.com/2026-12-25/chinas-central-bank-makes-market-support-pledge-more-explicit-102519115.html"
+      ],
+      [
+       "10BM News：央行四季度例会",
+       "https://10bmnews.com/china-central-bank-vows-market-stability-and-ample-liquidity-as-bond-yields-slide/"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "baidu-xiaoda-enterprise-assistant-2026-12-25",
+   "time": "2026-12-25T17:49:00+10:00",
+   "sector": "uschina",
+   "tickers": [
+    "BIDU"
+   ],
+   "title": "百度推出主动型办公助手 Xiaoda，企业 AI 平台已有 7,000 多家客户；AI 云收入上季增 94%",
+   "summary": "百度推出能同时推进多件工作的 AI 助手 Xiaoda，目前开放内测申请。它所在的企业平台 DuMate 已有 7,000 多家企业使用、覆盖 70 多种行业场景。百度说千帆平台的外部客户模型调用量一年增 30 倍。第三季度 AI 云基础设施收入 82 亿元，同比增 94%；但 AI 应用收入 26 亿元，持平。美股周四收 63.41 美元，涨 0.9%。能不能让应用收入也动起来，是关键。",
+   "sources": [
+    [
+     "crypto.news：百度发布 Xiaoda",
+     "https://crypto.news/baidu-xiaoda-ai-assistant-dumate-7000-businesses/"
+    ]
+   ]
+  },
+  {
+   "id": "nio-catl-large-cylindrical-2026-12-25",
+   "time": "2026-12-25T11:00:00+10:00",
+   "sector": "uschina",
+   "tickers": [
+    "NIO"
+   ],
+   "title": "蔚来和宁德时代深化合作：一起做大圆柱电池、推换电标准，蔚来明年要新建 1,000 座换电站",
+   "summary": "蔚来和宁德时代 12 月 22 日在上海签约，重点是大圆柱电池的开发和量产供应，另外还合作换电和长寿命电池，两家老板李斌和曾毓群都到场。协议没有公布金额和时间表。蔚来计划 2027 年新建 1,000 座换电站，和电池龙头共用标准，可以分摊换电网络的高成本。眼下车市转弱，市场更关心 1 月初公布的 12 月交付量。",
+   "sources": [
+    [
+     "EVCN Brief：蔚来与宁德时代",
+     "https://www.evcnbrief.com/nio-catl-deepen-partnership-large-cylindrical-batteries/"
+    ]
+   ]
+  },
+  {
+   "id": "li-auto-third-gen-range-extender-2026-12-25",
+   "time": "2026-12-25T12:00:00+10:00",
+   "sector": "uschina",
+   "tickers": [
+    "LI"
+   ],
+   "title": "理想汽车说第三代增程器冬天更省：实测能耗比上一代低约 19%",
+   "summary": "理想汽车的增程器研发负责人在微博说，冬季测试中第三代增程器比第二代少用约 19% 的能量，测试时装了雪地胎、开了暖风。公司没有公布车型、地点、气温和绝对油耗，所以还不能和对手直接比较。增程车是理想的主力，省油是它对抗降价竞争的卖点。第三季度营收增 5.4%，净亏损收窄。美股周四收 12.46 美元，涨 2.0%。",
+   "sources": [
+    [
+     "EVCN Brief：理想第三代增程器",
+     "https://www.evcnbrief.com/li-auto-third-generation-range-extender-19-percent-saving/"
+    ]
+   ]
+  },
+  {
+   "id": "xpeng-xos-640-vla-2026-12-25",
+   "time": "2026-12-25T11:30:00+10:00",
+   "sector": "uschina",
+   "tickers": [
+    "XPEV"
+   ],
+   "title": "小鹏推送 XOS 6.4.0：用自研图灵芯片自动减速，称拥堵时踩刹车少 95%、市区续航多 12.4%",
+   "summary": "小鹏 12 月 23 日起向搭载图灵芯片的车型推送新系统，主打由 AI 模型控制的自适应减速。公司说，堵车时踩刹车的次数少 95%，市区通勤实际续航增加 12.4%，都是自家数据。更多图灵芯片车型要到明年第二季度起分批升级，用英伟达双 Orin-X 芯片的旧车还在适配。小鹏 11 月交付 60,041 辆，连续两个月创纪录；此前有报道说它想把芯片业务分拆出去融资。",
+   "sources": [
+    [
+     "EVCN Brief：小鹏 XOS 6.4.0",
+     "https://www.evcnbrief.com/xpeng-xos-6-4-0-ota-vla-adaptive-deceleration/"
+    ]
+   ]
+  },
+  {
+   "id": "ondas-army-500m-counter-drone-2026-12-25",
+   "time": "2026-12-25T14:07:00+10:00",
+   "sector": "growth",
+   "tickers": [
+    "ONDS",
+    "RCAT",
+    "UMAC",
+    "AVAV"
+   ],
+   "title": "反无人机公司 Ondas 涨 10%：拿下最高 5 亿美元陆军合同，但首单只有 86.6 万美元",
+   "summary": "Ondas 子公司获得美国陆军三年期反无人机合同，上限 5 亿美元，执行到 2029 年 12 月。股价周四涨 10% 到 5.17 美元，带动 Red Cat 涨近 8%、Unusual Machines 涨 5.2%。首张订单只有 865,716 美元，5 亿是上限，不是保证收入。Ondas 今年仍跌超过五成；第三季度营收创纪录，达到 1.675 亿美元，积压订单 8.35 亿美元。",
+   "sources": [
+    [
+     "TipRanks：无人机股平安夜上涨",
+     "https://www.tipranks.com/news/onds-rcat-umac-drone-stocks-rallied-into-christmas-led-by-ondas-500m-army-deal"
+    ]
+   ],
+   "body": [
+    [
+     "怎么看这个合同",
+     "这类合同先定上限，军方按需要下单。首单买的是手持式干扰设备 Dronebuster，服务于美国本土反无人机计划。真正的收入要看后续订单节奏。",
+     [
+      [
+       "TipRanks：无人机股平安夜上涨",
+       "https://www.tipranks.com/news/onds-rcat-umac-drone-stocks-rallied-into-christmas-led-by-ondas-500m-army-deal"
+      ]
+     ]
+    ],
+    [
+     "公司目标和分歧",
+     "公司的目标是 2027 年营收至少 11 亿美元，明年第三季度调整后盈亏平衡。TipRanks 统计九位分析师里八位看多，平均目标价 15.22 美元；但 Lake Street 刚把目标价从 19 美元降到 14 美元。",
+     [
+      [
+       "TipRanks：无人机股平安夜上涨",
+       "https://www.tipranks.com/news/onds-rcat-umac-drone-stocks-rallied-into-christmas-led-by-ondas-500m-army-deal"
+      ]
+     ]
+    ],
+    [
+     "风险",
+     "国会没有通过年度国防法案，新项目可能拖慢；公司还没有盈利，股价波动大。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "TipRanks：无人机股平安夜上涨",
+       "https://www.tipranks.com/news/onds-rcat-umac-drone-stocks-rallied-into-christmas-led-by-ondas-500m-army-deal"
+      ],
+      [
+       "The Moderate Case：国防法案未过",
+       "https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "ark-buys-archer-four-sessions-2026-12-26",
+   "time": "2026-12-26T02:07:00+10:00",
+   "sector": "growth",
+   "tickers": [
+    "ACHR",
+    "JOBY",
+    "EH",
+    "RKLB"
+   ],
+   "title": "木头姐连买四天 Archer：ARK 主基金一周加仓约 276 万股，股价今年仍跌六成",
+   "summary": "ARK 在 12 月 17、18、21、22 日连续买入飞行出租车公司 Archer，主基金持股从 1,684 万股增到 1,960 万股。Archer 周四涨 2% 到 2.99 美元，今年跌约 60%；同行 Joby 跌约 73%、亿航跌约 81%。Archer 第三季度营收 510 万美元，净亏 2.746 亿美元，第四季度预计调整后再亏 1.85 亿到 2.05 亿美元。ARK 的仓位只占主基金约 1%，不是重押。",
+   "sources": [
+    [
+     "24/7 Wall St：ARK 连续买入 Archer",
+     "https://247wallst.com/investing/2026/12/25/cathie-wood-bought-archer-aviation-four-sessions-in-a-row-heres-what-it-means-for-a-65-year-old-with-100000-in-achr/"
+    ]
+   ]
+  },
+  {
+   "id": "rare-earth-after-hours-gain-2026-12-25",
+   "time": "2026-12-25T08:15:00+10:00",
+   "sector": "growth",
+   "tickers": [
+    "USAR",
+    "CRML",
+    "MP",
+    "UUUU"
+   ],
+   "title": "稀土股盘后继续涨：USA Rare Earth 再涨 5.7%、Critical Metals 涨 5.4%，等特朗普签芯片法案",
+   "summary": "平安夜收盘后，USA Rare Earth 又涨 5.66%，Critical Metals 涨 5.44%，MP Materials 涨 3.44%。当天正常交易时段它们已分别收涨 4.7%、2.1% 和 3.7%。逻辑是：法案一旦签署，中国可能收紧稀土出口，美国本土供应商更值钱。到美东周四傍晚，法案还没有出现在已签署名单里。盘后成交少，价格容易失真，周一开盘才算数。",
+   "sources": [
+    [
+     "StockTitan：12 月 24 日盘中与盘后",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    ]
+   ]
+  },
+  {
+   "id": "sofi-servicenow-trade-desk-2027-picks-2026-12-25",
+   "time": "2026-12-25T00:31:00+10:00",
+   "sector": "growth",
+   "tickers": [
+    "SOFI",
+    "NOW",
+    "TTD"
+   ],
+   "title": "SoFi 今年腰斩但业绩在涨：第三季营收增 44% 创纪录，被列为 2027 年超跌买入名单",
+   "summary": "Motley Fool 分析师 Matt Frankel 列出三只他打算为 2027 年买入的大跌股。SoFi 今年跌约 50%，第三季度调整后净营收增 44% 到 13.7 亿美元，会员 1,710 万，公司预计 2027 年营收 64 亿美元、每股收益 0.90 美元；周四收 13.36 美元。ServiceNow 跌约 49%，订阅收入仍增 21%。Trade Desk 跌约 60%，营收首次同比下滑 0.5%，风险最大。这是作者个人观点。",
+   "sources": [
+    [
+     "Motley Fool：三只今年大跌的股票",
+     "https://www.fool.com/investing/2026/12/24/3-stocks-down-49-or-more-in-2026-that-i-m-buying-for-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "moderna-best-sp500-stock-2026-2026-12-25",
+   "time": "2026-12-25T20:32:00+10:00",
+   "sector": "general",
+   "tickers": [
+    "MRNA",
+    "MRK"
+   ],
+   "title": "Moderna 今年涨约 751%、标普 500 第一，但华尔街平均目标价比现价低三成以上",
+   "summary": "Moderna 周四收 250.86 美元，去年底只有 29.49 美元，被 24/7 Wall St 评为标普 500 今年表现最好的股票。推动力是和默沙东合作的黑色素瘤疫苗：1,137 人的试验里，复发或死亡风险比单用 Keytruda 低 42%，FDA 定在明年 6 月 28 日前给结果。但市值已约 1,015 亿美元，相当于约 52 倍销售额；平均目标价只有约 132 到 170 美元。",
+   "sources": [
+    [
+     "FinanceFeeds：Moderna 今年涨 751%",
+     "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma"
+    ]
+   ],
+   "body": [
+    [
+     "为什么分歧这么大",
+     "看多的人押注癌症疫苗能扩展到更多癌种，12 月 17 日膀胱癌数据又让股价涨了 9.6%。看空的人说，分析师预计明年收入只有约 27 亿美元，而且仍会亏损。摩根大通 11 月把目标价提到 102 美元，仍建议减持。",
+     [
+      [
+       "FinanceFeeds：Moderna 今年涨 751%",
+       "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma"
+      ]
+     ]
+    ],
+    [
+     "内部人在卖",
+     "总裁 Stephen Hoge 12 月 3 日行使期权并卖出约 91.7 万股，约 2.2 亿美元，按 6 月定下的预设计划执行，他仍直接持有约 131.7 万股。",
+     [
+      [
+       "FinanceFeeds：Moderna 今年涨 751%",
+       "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma"
+      ]
+     ]
+    ],
+    [
+     "接下来看什么",
+     "最重要的日子是 6 月 28 日的审批期限。10 月完整数据提前外泄时，股价一天跌过 17.6%，说明好消息已经反映很多。以上为公开信息整理，不构成投资建议。",
+     [
+      [
+       "FinanceFeeds：Moderna 今年涨 751%",
+       "https://financefeeds.com/moderna-stock-up-751-percent-2026-melanoma"
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "christmas-storm-flight-disruptions-2026-12-26",
+   "time": "2026-12-26T04:59:00+10:00",
+   "sector": "general",
+   "tickers": [
+    "DAL",
+    "ALK",
+    "JBLU",
+    "LUV"
+   ],
+   "title": "圣诞节暴风雪打乱美国航班：早上取消超 360 班、延误 1,860 班，达美支线受影响最大",
+   "summary": "FlightAware 数据显示，圣诞节早上美国相关航班取消超过 360 班、延误约 1,860 班。达美旗下支线 Endeavor 取消 70 班，占它航班的 13%；阿拉斯加航空 56 班，达美和捷蓝各 47 班，西南航空取消 35 班、延误 241 班。布法罗机场半数出发航班取消。缅因州超过 13 万户停电。规模还不算大，如果风暴拖过周末返程高峰，才会影响航空公司第四季度业绩。",
+   "sources": [
+    [
+     "Yahoo / Fox News：圣诞节航班取消",
+     "https://travel.yahoo.com/news/articles/storms-force-hundreds-us-flight-185908482.html"
+    ]
+   ]
+  },
+  {
+   "id": "tesla-cybercab-fsd-week-2026-12-26",
+   "time": "2026-12-26T03:07:00+10:00",
+   "sector": "general",
+   "tickers": [
+    "TSLA",
+    "RIVN",
+    "F"
+   ],
+   "title": "特斯拉一周涨约 8%：首辆 29,990 美元 Cybercab 交给个人车主，FSD 订阅增到 174 万",
+   "summary": "特斯拉周三在奥斯汀把第一辆 Cybercab 无人出租车交给个人买家，车从工厂自己开到买家家里，售价 29,990 美元。股价一周涨约 8%，周四收 393.52 美元。第三季度活跃的 FSD 订阅有 174 万，一年前是 104 万；但营业利润从 16.2 亿降到 7.18 亿美元。同一周 Rivian 涨 13%、福特涨 12%，说明是整个汽车板块反弹，不只是特斯拉。下一个看点是 1 月初公布的交付量。",
+   "sources": [
+    [
+     "24/7 Wall St：马斯克谈 FSD",
+     "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+    ],
+    [
+     "EVCN Brief：首辆 Cybercab 交付",
+     "https://www.evcnbrief.com/tesla-first-cybercab-delivery-private-buyer-austin/"
+    ]
+   ]
+  },
+  {
+   "id": "japan-tobacco-altria-imperial-deadline-2026-12-25",
+   "time": "2026-12-25T16:08:00+10:00",
+   "sector": "general",
+   "tickers": [
+    "MO"
+   ],
+   "title": "帝国烟草收购进入倒计时：奥驰亚和日本烟草须在 1 月 15 日前正式出价，日烟股价涨 1.3%",
+   "summary": "帝国烟草表示倾向接受每股 40 英镑、约 385 亿美元的现金报价后，日本烟草周五在东京涨 1.3% 到 6,127 日元。两家买方说这是「最终」报价，1 月 15 日前要么正式出价、要么退出。结构是奥驰亚控制的公司买下帝国烟草，日本烟草随即接手它的美国业务。日本烟草正需要新增长：俄罗斯业务被接管后，它预计今年净亏 7,240 亿日元。",
+   "sources": [
+    [
+     "Yahoo Finance：日本烟草股价上涨",
+     "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html"
+    ]
+   ]
+  },
+  {
+   "id": "doomsday-christmas-weekend-forecast-2026-12-25",
+   "time": "2026-12-25",
+   "sector": "general",
+   "tickers": [
+    "DIS",
+    "SONY",
+    "WBD"
+   ],
+   "title": "圣诞票房：《复仇者联盟：毁灭日》次周末预计 1.4 亿到 1.5 亿美元仍居首，《勇敢者游戏》新片约 6,000 万起",
+   "summary": "Boxoffice Pro 预测，迪士尼《毁灭日》这个周末再收 1.4 亿到 1.5 亿美元，比首周末的 3.653 亿美元约跌六成，跌幅偏大和口碑一般有关（CinemaScore 只有 B）。索尼《勇敢者游戏：开放世界》预计开出 6,000 万到 7,000 万，华纳《沙丘 3》次周约 4,000 万到 4,500 万。以上都是映前预测，实际数字周日才有。迪士尼股价周四收 136.27 美元。",
+   "sources": [
+    [
+     "Boxoffice Pro：圣诞周末预测",
+     "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+    ]
+   ]
+  }
+ ]
+}

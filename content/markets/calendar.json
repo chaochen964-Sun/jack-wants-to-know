@@ -397,6 +397,34 @@
       "source": "Kagels Trading 经济日历",
       "url": "https://kagels-trading.com/blog/economic-calendar/",
       "confirmed": true
+    },
+    {
+      "date": "2027-01-09",
+      "brisbane": "凌晨（美东 1 月 8 日）",
+      "title": "美国最高法院讨论是否受理预测市场案",
+      "kind": "政策",
+      "why": "三份上诉请求涉及 Kalshi、Robinhood 和 Crypto.com，核心是体育预测合约归联邦还是归各州管。这天只是闭门讨论，是否受理会在之后公布，具体时间未定。",
+      "source": "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
+      "url": "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html",
+      "confirmed": true,
+      "tickers": [
+        "HOOD",
+        "IBKR",
+        "CME"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "brisbane": "期限在英国时间 1 月 15 日，具体时刻未查到",
+      "title": "奥驰亚和日本烟草收购帝国烟草：正式出价期限",
+      "kind": "个股",
+      "why": "报价每股 40 英镑、约 385 亿美元。两家要在这天之前正式出价或宣布退出，之前也可能提前公布或申请延期。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
+      "confirmed": true,
+      "tickers": [
+        "MO"
+      ]
     }
   ]
 }
