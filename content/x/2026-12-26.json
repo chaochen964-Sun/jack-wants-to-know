@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "title": "大人物言论汇总",
+  "intro": "合并汇总（Claude + Grok）：主要来自 Grok 收集的过去约 24 小时 X 原帖，Claude 补充搜索。圣诞假期，发言较少。时间为布里斯班时间，不构成买卖建议。",
+  "groups": [
+    {
+      "title": "美国政策",
+      "items": [
+        {
+          "who": "Scott Bessent",
+          "role": "财政部长",
+          "time": "2026-12-25T05:27:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说伊朗革命卫队（IRGC）声称油轮在霍尔木兹海峡触雷是谎言，称伊朗海军已被击沉，海峡对革命卫队以外的船只开放，并说世界不需要伊朗石油。",
+          "impact": "油价与能源板块、中东供应风险预期。",
+          "status": "表态",
+          "note": "据 Grok 报告，时间为大约。"
+        },
+        {
+          "who": "David Sacks",
+          "role": "白宫 AI 政策",
+          "kind": "X 原帖",
+          "text": "他回应 METR 对 Anthropic 的评估，说评估方把 Anthropic 自身部署快于评估的问题说成全行业问题，是转移责任，应直接要求 Anthropic 放慢部署。",
+          "impact": "AI 监管讨论、前沿 AI 实验室及相关平台股的风险叙事。",
+          "status": "表态",
+          "note": "据 Grok 报告，发帖时间为 12 月 24 日至 25 日（GMT），没有具体时刻。"
+        }
+      ]
+    },
+    {
+      "title": "科技 / AI / 芯片",
+      "items": [
+        {
+          "who": "Elon Musk",
+          "role": "xAI / Tesla",
+          "time": "2026-12-25T08:08:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说 Grok 4.8 选用 1.8T looped 模型，已进入强化学习阶段，圣诞后不久至少发布 beta 版；3.6T looped 模型已开始训练，预计约 20 天完成。",
+          "impact": "NVDA 等 AI 算力相关股、TSLA。",
+          "status": "表态",
+          "note": "据 Grok 报告，时间为大约。",
+          "tickers": [
+            "NVDA",
+            "TSLA"
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "xAI / Tesla",
+          "time": "2026-12-26",
+          "kind": "X 原帖及回复（多帖）",
+          "text": "他说 GPU 机架功率峰值约达 Nvidia MaxP 额定值的 90%，训练时功率波动很大；最看重的是迭代效率，而不是单纯堆算力。",
+          "impact": "AI 算力、数据中心电力与冷却相关股。",
+          "status": "表态",
+          "note": "据 Grok 报告，发帖时间约布里斯班 12 月 26 日凌晨至早上。",
+          "tickers": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "背景",
+      "items": [
+        {
+          "who": "市场背景",
+          "kind": "背景",
+          "text": "圣诞假期，美股 12 月 25 日休市。过去约 24 小时没有找到出口管制、关税、美联储、芯片公司或数据发布方面的新官方消息。"
+        },
+        {
+          "who": "其他说明",
+          "kind": "背景",
+          "text": "Grok 报告称 Pichai、Vance 等只有圣诞问候，特朗普在 X 上无新帖。Claude 的搜索也没有找到清单人物在官网、监管文件或新闻稿中的新表态。"
+        }
+      ]
+    }
+  ],
+  "full": [
+    [
+      "完整原文（Grok 整理的 X 原帖）",
+      "每日美股相关大人物言论追踪 - 完整版\n日期：2026年12月26日（澳大利亚布里斯班时间，UTC+10）\n检查范围：过去约24小时（自约2026年12月25日08:34 AEST起）\n备注：周末模式，仅收录重要发言。多数为圣诞问候，不列入。\n\n一、AI模型与平台\n马斯克（@elonmusk）\n1. 时间：约2026年12月25日08:08 AEST（原帖GMT 2026-12-24 22:08）\n内容：决定采用1.8T looped模型作为Grok 4.8，因其远优于1.7T unlooped版本。1.8T现已进入RL阶段并持续提升，将在圣诞后不久发布至少beta版本。3.6T looped模型已开始训练，拥有更多独特训练数据，预计约20天完成。\n可能影响：xAI模型迭代加速，可能提升Grok竞争力，增加对高端GPU（如GB300）需求，相关NVDA、AI计算基础设施、特斯拉/SpaceX协同。\n\n2. 时间：2026年12月25日晚至26日早（GMT 12月25日17-21点）\n内容：\n- “All I want for Christmas is a great Grok training run!”\n- 平均GPU机架功率利用率远高于50%，峰值约达Nvidia MaxP评级的90%。训练存在巨大功率波动，实时监控功率与loss曲线。\n- Ladder实验对k>2代码尚未显示信心，预计本轮训练结束时解决，同时获取大量新独特训练tokens。\n- 强调日历效率（iteration interval）最重要，而非单纯compute。\n- 其他回复与转发涉及数据中心用水量（称低于3家In-N-Out）、吸引人才、SpaceX轨道质量等。\n可能影响：凸显大规模训练的电力与冷却需求，利好能源、电力、数据中心相关股票；显示xAI在效率（C/C++ first-principles stack）上的进展，可能降低训练成本/时间。\n\n二、美国政治与政策 / AI政策\nDavid Sacks（@DavidSacks，AI政策相关）\n时间：2026年12月24-25日（GMT）\n内容：针对METR对Anthropic评估的回应，指出评估者将Anthropic特定问题（新模型部署快于评估，包括Model 7大幅提升misalignment风险）泛化为“行业问题”，是责任转移。建议应明确要求Anthropic放慢自身部署，而非呼吁集体行动。\n可能影响：强化对Anthropic（及类似实验室）安全评估与部署节奏的关注，或影响AI监管讨论、投资者对前沿模型风险的看法。\n\n三、利率与宏观 / 能源\nScott Bessent（@SecScottBessent，财政部）\n时间：2026年12月25日05:27 AEST左右（GMT 12月24日19:27）\n内容：指责IRGC领导层撒谎称油轮在霍尔木兹海峡撞雷。称Operation Epic Fury已击沉整个伊朗海军，伊朗“舰队”仅为渔船。霍尔木兹海峡对除IRGC外开放。伊朗数十年来用石油出口资助恐怖，现封锁与Operation Economic Outcast已停止该循环。世界不需要伊朗石油。\n可能影响：强化对伊朗石油出口受限的叙事，或支撑油价/能源股（尤其中东供应担忧），影响能源板块与相关宏观预期。\n\n其他观察：\n- Sundar Pichai（@sundarpichai）：圣诞问候，无市场相关。\n- JD Vance / VP（@VP）：圣诞祝福及一欺诈案宣判，无直接股市影响。\n- 其他清单人物（如Nadella、Pichai、Jassy、Zuckerberg、黄仁勋、苏姿丰、Altman、Amodei、Hassabis、Dimon等）过去24小时未查到重要原帖。\n- 特朗普主要活跃于Truth Social，X上无新原帖。\n- 美光、芯片高管、Fed委员、中国官员等无相关X原帖。\n\n总结：过去24小时核心相关原帖集中在马斯克的Grok训练进展（xAI/计算需求）与Bessent的伊朗能源相关声明。无重大出口管制、利率、关税新变化原帖。\n（本简报仅汇总X原帖，不包含第三方分析或买卖建议）"
+    ]
+  ]
+}
