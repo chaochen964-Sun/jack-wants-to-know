@@ -37,7 +37,8 @@ test("杰克关注榜：收盘价没到不出榜；写好原因的不覆盖；pe
   assert.equal(putBoard(w, { boards: [us] }, "2026-12-18"), false);
 
   const done = { id: "jack", session: "2026-12-18", gainers: [], losers: [] };
-  assert.equal(putBoard(watch(), { boards: [done, us] }, "2026-12-18"), false);
+  const w1 = watch(); w1.prices.ETH = bars(100, 106, "2026-12-16");
+  assert.equal(putBoard(w1, { boards: [done, us] }, "2026-12-18"), false); // AAA、BBB 不在榜上也不加：写好的榜不重排股票
 
   const movers = { boards: [us] };
   putBoard(watch(), movers, "2026-12-18");
@@ -55,4 +56,30 @@ test("杰克关注榜：收盘价没到不出榜；写好原因的不覆盖；pe
 
 test("杰克关注榜：交易日说明换算到布里斯班", () => {
   assert.equal(sessionLabel("2026-12-18"), "美东周五收盘，即布里斯班周六早上（澳股是周五澳交所收盘）");
+});
+
+test("杰克关注榜：写好原因后加密货币才收盘，只把漏掉的币补进榜并重新标 pending", () => {
+  const late = watch(); late.prices.ETH = bars(100, 106, "2026-12-16"); // ETH 当天的日线还没到
+  const movers = { boards: [us] };
+  putBoard(late, movers, "2026-12-18");
+  const done = movers.boards[0];
+  assert.equal(done.gainers.some((m) => m.symbol === "ETH"), false);
+  for (const m of [...done.gainers, ...done.losers]) { m.why = "写好的原因。"; delete m.pending; }
+  done.summary = "AI 分析：写好的总结。"; delete done.pending;
+  const before = structuredClone(done);
+
+  assert.equal(putBoard(late, movers, "2026-12-18"), false); // 币价没到，不动
+  const w = watch(); w.prices.AAA = bars(100, 101); // 股票收盘价之后有变，也不影响写好的榜
+  assert.equal(putBoard(w, movers, "2026-12-18"), true);
+  const b = movers.boards[0];
+  assert.equal(b.pending, true);
+  assert.deepEqual(b.gainers.map((m) => [m.symbol, m.change, Boolean(m.pending)]), [["ETH", "+6.00%", true], ["AAA", "+5.00%", false]]);
+  assert.deepEqual(b.gainers[1], before.gainers[0]);
+  assert.deepEqual(b.losers, before.losers);
+  assert.match(b.summary, /^AI 分析：写好的总结。.*以太坊（\+6\.00%）/);
+  assert.equal(movers.boards[1], us);
+
+  assert.equal(putBoard(w, movers, "2026-12-18"), false); // 等补原因期间再跑，总结和名单都不会被重出的榜盖掉
+  delete b.gainers[0].pending; delete b.pending;
+  assert.equal(putBoard(w, movers, "2026-12-18"), false); // 补完就不再改
 });

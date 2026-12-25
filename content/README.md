@@ -13,7 +13,7 @@
 | `markets/overview.json` | `public/insights-data.js` | `#markets` 市场总览（每个美股交易日收盘后更新） |
 | `markets/calendar.json` | 同上 | `#calendar` 事件日历 |
 | `markets/themes.json` | 同上 | 主题地图页面已下线，数据保留供涨跌榜和专题引用 |
-| `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源。另有 `id: "jack"` 的「杰克关注」榜（`threshold: 3.5`，不限只数）：每日看盘自选名单里当天涨跌超过 3.5% 的全部股票，名单用 `node scripts/jack-movers.mjs <美东日期>` 列出（按看盘收盘价算），每只写「是什么」和原因分析。每日看盘 Action 抓完收盘价会自动运行 `--write` 出一个 `pending: true` 的榜（原因写「稍后补上」），「杰克关注补原因」定时任务再逐只写原因并去掉 `pending`（往日记录里的也一样） |
+| `markets/movers.json` | 同上 | `#movers` 每日涨跌榜：每个市场涨跌各最多 5 只，带「是什么」介绍、AI 分析和来源。另有 `id: "jack"` 的「杰克关注」榜（`threshold: 3.5`，不限只数）：每日看盘自选名单里当天涨跌超过 3.5% 的全部股票，名单用 `node scripts/jack-movers.mjs <美东日期>` 列出（按看盘收盘价算），每只写「是什么」和原因分析。每日看盘 Action 抓完收盘价会自动运行 `--write` 出一个 `pending: true` 的榜（原因写「稍后补上」），「杰克关注补原因」定时任务再逐只写原因并去掉 `pending`（往日记录里的也一样）。比特币、以太坊按世界时零点收盘，比美股晚：写好的榜之后若漏了涨跌超过 3.5% 的币，`--write` 只把币补进去、重新标 `pending`，其他股票不动 |
 | `markets/history/<美东交易日>.json` | `public/market-history.js` | 市场总览和涨跌榜的「往日记录」：`#markets/<日期>`、`#movers/<日期>`。`npm run content` 会自动把当前总览和涨跌榜存成这一天的一份，旧日子不动；不要删除 |
 | `markets/glossary.json` | 同上 | 术语词典页面已下线，只用于专题正文里的虚线提示 |
 

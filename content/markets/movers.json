@@ -8,7 +8,7 @@
       "session": "2026-12-24",
       "sessionLabel": "美东周四收盘，即布里斯班周五早上（澳股是周四澳交所收盘）",
       "threshold": 3.5,
-      "summary": "AI 分析：自选名单里 4 只涨超 3.5%、3 只跌超 3.5%。主线只有一条，就是加密货币反弹：比特币一度突破 5 万美元，两只两倍做多的基金涨约 10%，三只做空基金相应下跌，七只里占了五只。另外两只是 Serve 机器人和 SoundHound，没有新消息，属于超跌小盘 AI 股的反弹。平安夜提前收盘、成交清淡，涨跌信号不宜看得太重。",
+      "summary": "AI 分析：自选名单里 5 只涨超 3.5%、3 只跌超 3.5%。主线只有一条，就是加密货币反弹：比特币涨 4.7%、一度突破 5 万美元，两只两倍做多的基金涨约 10%，三只做空基金相应下跌，八只里占了六只。另外两只是 Serve 机器人和 SoundHound，没有新消息，属于超跌小盘 AI 股的反弹。平安夜提前收盘、成交清淡，涨跌信号不宜看得太重。",
       "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
       "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24",
       "gainers": [
@@ -71,6 +71,24 @@
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SERV/"
+            ]
+          ]
+        },
+        {
+          "symbol": "BTC",
+          "name": "比特币",
+          "kind": "加密货币",
+          "change": "+4.66%",
+          "about": "市值最大的加密货币，2009 年上线，总量上限 2,100 万枚，没有发行公司，常被称为「数字黄金」。",
+          "why": "盘中涨到 5 万美元附近，是约两周来最高。报道归因于中美贸易休战延长到明年 7 月 10 日，以及伊朗局势缓和，美股也同步上涨。前一天现货比特币 ETF 转为净流入，但只有 1,980 万美元，圣诞节还有约 95 亿美元期权到期，波动可能放大。",
+          "sources": [
+            [
+              "Cointelegraph",
+              "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+            ],
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BTC-USD/"
             ]
           ]
         },
