@@ -1,32 +1,32 @@
 {
   "symbol": "NVDA",
-  "updated": "2026-12-17",
+  "updated": "2026-12-25",
   "about": "英伟达是全球最大的 AI 芯片公司，总部在加州圣克拉拉，1993 年由黄仁勋等人创立。主要业务分两块：数据中心（AI 训练和推理用的 GPU、Vera Rubin 等整机柜系统和网络设备，是收入的绝大部分）和图形（GeForce 游戏显卡、专业可视化 RTX 显卡）。另外还有汽车自动驾驶平台、机器人平台、Nemotron 开源模型和 AI Enterprise 软件。客户主要是云服务商、大型科技公司、服务器厂商和电脑厂商。",
   "facts": [
-    ["市值", "约 2.87 万亿美元（12月15日收盘）"],
+    ["市值", "约 3.39 万亿美元（12月23日收盘）"],
     ["CEO", "黄仁勋（11月12日辞职、11月23日被董事会复职）"],
     ["员工", "约 4.2 万人"],
     ["上市", "1999 年 1 月，纳斯达克"],
     ["行业", "半导体"],
-    ["市盈率", "约 12.8 倍（过去 12 个月，12月15日）"],
+    ["市盈率", "约 15.1 倍（过去 12 个月，12月23日）"],
     ["Beta", "2.32（波动约是大盘的 2.3 倍）"],
-    ["股息率", "约 0.84%（12月15日）"]
+    ["股息率", "约 0.71%（12月23日）"]
   ],
   "earnings": {
     "last": { "date": "2026-11-17", "text": "2027 财年第三季度：每股收益 2.68 美元，高于预期的 2.49 美元（超 7.6%）；营收 1158 亿美元，高于预期的 1093 亿美元（超 6.0%）。对应的 10-Q 季报延迟到 12 月 9 日才提交。" },
     "next": { "date": "2027-02-24", "confirmed": false, "text": "2027 财年第四季度财报（日期未经公司确认，以公司公告为准）。" }
   },
   "events": [
-    { "date": "2026-11-12", "title": "董事会就黄仁勋个人问题展开独立调查后接受其辞职，CFO 克雷斯暂任 CEO", "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline" },
-    { "date": "2026-11-23", "title": "董事会一致决定让黄仁勋复任 CEO 兼总裁", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" },
-    { "date": "2026-12-04", "title": "公司推迟提交季报 10-Q，并披露财务报告内部控制存在重大缺陷", "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/" },
-    { "date": "2026-12-09", "title": "延迟的 10-Q 季报正式提交", "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" },
-    { "date": "2026-12-15", "title": "Semafor 报道英伟达为甲骨文提供了 157 亿美元设备融资", "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/" },
-    { "date": "2026-12-16", "title": "据《华尔街日报》，纽约州总检察长调查董事会对黄仁勋事件和相关客户往来的知情情况", "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/" }
+    { "date": "2026-11-23", "title": "董事会一致决定让黄仁勋复任 CEO 兼总裁（11 月 12 日曾接受其辞职）", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm" },
+    { "date": "2026-12-16", "title": "据《华尔街日报》，纽约州总检察长调查董事会对黄仁勋事件和相关客户往来的知情情况", "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/" },
+    { "date": "2026-12-21", "title": "众议院 331 比 0 通过 AI 芯片出口管制法案，禁止向中国出售 Blackwell 芯片，送总统签署", "url": "https://thecompanychronicle.com/story/house-passes-ai-chip-export-controls-331-0-december-21-2026" },
+    { "date": "2026-12-22", "title": "标普全球把公司信用评级从 AA 下调到 AA-，展望负面，理由包括内部控制缺陷和出口管制调查", "url": "https://thecompanychronicle.com/story/sp-cuts-nvidia-credit-rating-aa-minus-negative-outlook" },
+    { "date": "2026-12-23", "title": "《纽约时报》引述知情人士称 SpaceX 明年可能购买约 2500 亿美元英伟达芯片，两家公司均未证实该数字", "url": "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23" },
+    { "date": "2026-12-24", "title": "特朗普表示会签署对华 AI 芯片出口管制法案", "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html" }
   ],
   "sources": [
-    ["Stock Analysis 英伟达概览（12月15日收盘数据）", "https://stockanalysis.com/stocks/nvda/"],
-    ["TechCrunch 事件时间线", "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"],
+    ["Stock Analysis 英伟达概览（12月23日收盘数据）", "https://stockanalysis.com/stocks/nvda/"],
+    ["MarketBeat 英伟达（12月23日收盘数据、下次财报预估日期）", "https://www.marketbeat.com/stocks/NASDAQ/NVDA/"],
     ["Quartr 公司日历", "https://quartr.com/companies/nvidia-corporation_3624"]
   ]
 }
