@@ -1,9 +1,9 @@
 {
   "symbol": "SPCX",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "SpaceX（太空探索技术公司）由马斯克 2002 年创立，总部在德州 Starbase，2026 年 6 月在纳斯达克上市。主要业务有两块：一是火箭和飞船发射服务（猎鹰 9 号、猎鹰重型、星舰和龙飞船），客户包括 NASA、美国国防部门和商业卫星公司；二是星链（Starlink）卫星宽带，面向个人、企业、航空航海和政府（Starshield），是收入的主要来源。公司旗下还有做 Grok 大模型的 AI 部门，并在推进 Starlink 手机直连业务。",
   "facts": [
-    ["市值", "约 1.82 万亿美元（12月9日）"],
+    ["市值", "约 2.11 万亿美元（12月24日收盘）"],
     ["CEO", "埃隆·马斯克（同时任董事长和首席技术官）"],
     ["员工", "约 2.2 万人"],
     ["上市", "2026 年 6 月 12 日，纳斯达克"],
@@ -15,13 +15,15 @@
     "next": { "date": "2027-02-02", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
   },
   "events": [
+    { "date": "2026-12-23", "title": "《纽约时报》引述知情人士称公司明年可能购买约 2500 亿美元英伟达芯片，两家公司均未证实该数字", "url": "https://unusualwhales.com/news/spacex-nvidia-chips-rebates-nyt-report-stock-2026-12-23" },
+    { "date": "2026-12-22", "title": "星舰第 16 次试飞首次「双回收」：助推器和飞船先后被发射塔接住，全套火箭第一次完整收回", "url": "https://finance.yahoo.com/markets/stocks/article/spacex-catches-both-starship-and-super-heavy-booster-in-major-milestone-for-space-industry-200041514.html" },
     { "date": "2026-12-16", "title": "路透报道 SpaceX 与博通合作开发自研 AI 芯片，马斯克次日否认", "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/" },
-    { "date": "2026-12-15", "title": "FAA 批准星舰第 16 次试飞，将首次尝试塔架同时回收助推器和飞船，窗口 12 月 20 日起；同日叙利亚给 Starlink 全国牌照", "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-16-2026/" },
     { "date": "2026-12-08", "title": "《纽约时报》起诉 SpaceX 旗下 AI 部门，指其用受版权保护的文章训练 Grok", "url": "https://app.bigdata.com/documents/693DF1967943864C7B3464F17305BA47?cnum=1" },
     { "date": "2026-12-08", "title": "CFO 在富国银行科技大会上称三大电信商联手阻挠 Starlink 手机业务", "url": "https://app.bigdata.com/documents/692F916047CA3B2C0108C45EAC02FE6E?cnum=1" },
     { "date": "2026-12-07", "title": "与特斯拉的合并谈判因估值谈不拢终止，CFO 称双方会继续合作", "url": "https://app.bigdata.com/documents/964DB76D21C7CF0D78CDE5944F1049EC?cnum=1" }
   ],
   "sources": [
+    ["Stock Analysis SPCX（12月24日数据）", "https://stockanalysis.com/stocks/spcx/"],
     ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
     ["Quartr 公司日历", "https://quartr.com/companies/space-exploration-technologies-corp_22710"],
     ["SpaceX 官网", "https://www.spacex.com"]

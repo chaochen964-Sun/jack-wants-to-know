@@ -1,6 +1,6 @@
 {
   "symbol": "SOXS",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index，覆盖美国上市的约 30 家大型芯片公司）当日涨跌幅的负三倍，主要靠掉期合约实现。也就是说半导体板块跌 1%，它大约涨 3%，反之亦然。因为每天重新平衡，长期持有的收益会和「负三倍」偏离很多，并且会持续损耗，只适合短线交易或对冲，不适合长期持有。",
   "facts": [
     ["发行商", "Direxion"],
@@ -9,10 +9,16 @@
     ["费率", "1.00%"],
     ["规模", "约 13.2 亿美元（12月10日数据）"],
     ["成立", "2010 年 3 月"],
-    ["最近一年", "约 -92%（截至 12月9日）"]
+    ["最近一年", "约 -92%（截至 12月9日）"],
+    ["拆股", "2026 年 7 月 15 日起 10 合 1"]
   ],
-  "events": [],
+  "events": [
+    { "date": "2026-12-24", "title": "特朗普表示会签署限制先进 AI 芯片对华出口的法案", "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/" },
+    { "date": "2026-12-22", "title": "国会通过芯片出口法案后芯片股大跌，SOXS 当天涨 13.9%", "url": "https://chipdispatch.com/articles/chip-stocks-sink-as-congress-passes-export-bill-trump-has-yet-to-back" },
+    { "date": "2026-12-17", "title": "费城半导体指数单日涨 8.65%，SOXS 当天跌 26.5%", "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026" }
+  ],
   "sources": [
+    ["Direxion 拆股公告（2026年6月10日）", "https://www.direxion.com/press-release/direxion-to-split-nine-etfs"],
     ["Bigdata.com ETF 资料（FMP）", "https://bigdata.com"],
     ["Direxion 产品页", "https://www.direxion.com/product/daily-semiconductor-bull-bear-3x-etfs"]
   ]

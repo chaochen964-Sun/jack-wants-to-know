@@ -1,30 +1,32 @@
 {
   "symbol": "PLTR",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "Palantir 是一家做大数据分析和 AI 软件的公司，总部在科罗拉多州丹佛。主要产品有给政府、军方和情报机构用的 Gotham，给企业用的 Foundry 数据平台，软件部署平台 Apollo，以及把大模型接入企业数据和流程的 AIP 人工智能平台。收入分政府和商业两块，美国政府（国防部、情报机构）是最大客户之一，近年美国企业客户增长更快。",
   "facts": [
-    ["市值", "约 4333 亿美元（12月11日）"],
+    ["市值", "约 5008 亿美元（12月23日收盘）"],
     ["CEO", "亚历克斯·卡普（Alex Karp）"],
-    ["员工", "约 4400 人"],
+    ["员工", "约 4600 人"],
     ["上市", "2020 年 9 月直接上市，现在纳斯达克交易"],
     ["行业", "软件（数据分析与 AI 平台）"],
     ["Beta", "1.64"],
-    ["市盈率", "约 127 倍（12月11日）"]
+    ["市盈率", "约 146 倍（过去 12 个月，12月23日）"]
   ],
   "earnings": {
     "last": { "date": "2026-11-02", "text": "2026 年第三季度：每股收益 0.44 美元，高于预期的 0.41 美元（超 8.3%）；营收 23.1 亿美元，高于预期的 21.8 亿美元（超 6.3%）。公司预计第四季度营收 26.49 亿至 26.53 亿美元。" },
     "next": { "date": "2027-02-01", "confirmed": false, "text": "2026 年第四季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
   },
   "events": [
+    { "date": "2026-12-23", "title": "彭博报道：法国和德国因数据主权顾虑，不肯采用其北约 Maven AI 指挥系统", "url": "https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project" },
+    { "date": "2026-12-22", "title": "获美国公民及移民服务局约 2880 万美元的一年期软件订单", "url": "https://ad-hoc-news.de/boerse/news/corporate-news/palantir-stock-wins-28-8-million-uscis-software-order/70701249" },
+    { "date": "2026-12-16", "title": "美国联邦航空局宣布有意向其授予一份单一来源合同，金额未披露", "url": "https://www.benzinga.com/markets/tech/26/12/64333783/palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand" },
     { "date": "2026-12-10", "title": "AIPCon 12 大会：和 Thinking Machines Lab 合作，把 Inkling 模型和 Tinker 微调接入 AIP", "url": "https://stockanalysis.com/news/pr/365252-palantir-and-thinking-machines-lab-partner-to-enable-commercial-customers-to-train-and-own-their-ai-models/" },
-    { "date": "2026-12-01", "title": "与意大利原料药厂 FIS（贝恩资本控股）签五年 AI 合作，用于生产计划", "url": "https://app.bigdata.com/documents/443456A123849A7897CB951CC91E92B0?cnum=1" },
     { "date": "2026-11-27", "title": "与波兰国防部签下五年约 3 亿美元合同，提供 Maven 智能系统辅助指挥决策", "url": "https://app.bigdata.com/documents/5B95A7D166B7B0AA567A4EB62D317005?cnum=1" },
     { "date": "2026-11-02", "title": "第三季度营收同比增长约 96%，美国商业收入首次超过美国政府收入", "url": "https://app.bigdata.com/documents/1ED26937DD377C2F7B3A97682E901EAE?cnum=1" }
   ],
   "sources": [
+    ["Stock Analysis PLTR（12月23日数据）", "https://stockanalysis.com/stocks/pltr/"],
     ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
     ["Quartr 公司日历", "https://quartr.com/companies/palantir-technologies-inc_3538"],
-    ["Palantir 投资者关系", "https://investors.palantir.com"],
-    ["stockanalysis.com", "https://stockanalysis.com/stocks/pltr/"]
+    ["Palantir 投资者关系", "https://investors.palantir.com"]
   ]
 }

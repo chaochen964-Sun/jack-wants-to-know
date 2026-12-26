@@ -1,18 +1,23 @@
 {
   "symbol": "SOXL",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index，覆盖英伟达、博通、AMD、美光等美国上市芯片公司）当日涨幅的三倍，通过掉期合约和直接持股实现。板块涨 1%，它大约涨 3%；跌的时候也放大三倍。因为每天重新平衡，波动大的行情里会有明显损耗，只适合短线交易，不适合长期持有。",
   "facts": [
     ["发行商", "Direxion"],
     ["跟踪指数", "ICE 半导体指数（NYSE Semiconductor Index）"],
     ["杠杆", "3 倍做多（每日）"],
-    ["费率", "0.91%"],
-    ["规模", "约 132 亿美元（12月10日数据）"],
+    ["费率", "净费率 0.75%（总费率 0.91%）"],
+    ["规模", "约 174.5 亿美元（12月23日数据）"],
     ["成立", "2010 年 3 月"],
-    ["最近一年", "约 -25%（截至 12月9日）"]
+    ["最近一年", "约 -7%（含股息，截至 12月23日）"]
   ],
-  "events": [],
+  "events": [
+    { "date": "2026-12-24", "title": "特朗普表示会签署限制先进 AI 芯片对华出口的法案", "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/" },
+    { "date": "2026-12-22", "title": "国会通过芯片出口法案后芯片股大跌，SOXL 当天跌 13.8%", "url": "https://chipdispatch.com/articles/chip-stocks-sink-as-congress-passes-export-bill-trump-has-yet-to-back" },
+    { "date": "2026-12-17", "title": "费城半导体指数单日涨 8.65%，SOXL 当天涨 25.4%", "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026" }
+  ],
   "sources": [
+    ["Stock Analysis SOXL（12月23日数据）", "https://stockanalysis.com/etf/soxl/"],
     ["Bigdata.com ETF 资料（FMP）", "https://bigdata.com"],
     ["Direxion 产品页", "https://www.direxion.com/product/daily-semiconductor-bull-bear-3x-etfs"]
   ]

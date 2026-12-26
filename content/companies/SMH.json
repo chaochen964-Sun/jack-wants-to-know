@@ -1,19 +1,25 @@
 {
   "symbol": "SMH",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "SMH 是 VanEck 发行的半导体 ETF，跟踪 MVIS 美国上市半导体 25 指数，持有约 25 只全球最大的芯片设计、制造和设备公司（包括在美国上市的台积电、阿斯麦等）。不加杠杆，做多，前几大持仓是英伟达（约 16%）、台积电（约 10%）、博通、德州仪器和 AMD，持仓比较集中。适合想长期持有整个芯片板块的投资者，但波动比大盘大。",
   "facts": [
     ["发行商", "VanEck"],
     ["跟踪指数", "MVIS US Listed Semiconductor 25"],
     ["杠杆", "无（1 倍做多）"],
     ["费率", "0.35%"],
-    ["规模", "约 535 亿美元（12月10日数据）"],
-    ["持仓", "约 27 只，前十大约占 68%"],
+    ["规模", "约 580 亿美元（12月24日数据）"],
+    ["持仓", "约 26 只，前十大约占 68%"],
     ["成立", "2011 年 12 月（现结构）"],
-    ["股息", "每年派一次，最近一年股息率约 0.3%"]
+    ["股息", "每年派一次，股息率约 0.25%（12月24日）"]
   ],
-  "events": [],
+  "events": [
+    { "date": "2026-12-24", "title": "特朗普表示会签署限制先进 AI 芯片对华出口的法案", "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/" },
+    { "date": "2026-12-22", "title": "国会通过芯片出口法案后芯片股大跌，SMH 当天跌 4.7%", "url": "https://chipdispatch.com/articles/chip-stocks-sink-as-congress-passes-export-bill-trump-has-yet-to-back" },
+    { "date": "2026-12-17", "title": "费城半导体指数单日涨 8.65%，SMH 当天涨 8.3%", "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026" }
+  ],
   "sources": [
+    ["MarketBeat SMH（12月24日收盘数据）", "https://www.marketbeat.com/stocks/NASDAQ/SMH/"],
+    ["Stock Analysis SMH（12月18日数据）", "https://stockanalysis.com/etf/smh/"],
     ["Bigdata.com ETF 资料（FMP）", "https://bigdata.com"],
     ["VanEck 产品页", "https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/"]
   ]

@@ -1,31 +1,33 @@
 {
   "symbol": "TSM",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "台积电是全球最大的晶圆代工厂，总部在台湾新竹，美股 TSM 是在纽交所交易的美国存托股（1 股 ADR 代表 5 股台股 2330）。公司不设计自己的芯片，而是按客户的设计生产，收入主要来自 3 纳米、5 纳米等先进制程和先进封装。客户包括英伟达、苹果、AMD、博通、高通等，产品用于 AI 加速器、高性能计算、手机、汽车和物联网。工厂主要在台湾，也在美国亚利桑那、日本和德国建厂。",
   "facts": [
-    ["市值", "约 1.58 万亿美元（美股 ADR，12月11日）"],
+    ["市值", "约 1.81 万亿美元（按美股 ADR 股价，12月24日收盘）"],
     ["董事长兼 CEO", "魏哲家"],
-    ["员工", "约 7.7 万人"],
+    ["员工", "约 9.1 万人"],
     ["上市", "1994 年台湾证交所，1997 年纽交所（ADR）"],
     ["行业", "半导体（晶圆代工）"],
-    ["Beta", "1.23"],
+    ["Beta", "1.24"],
     ["股息", "每季派息，最近一次每股 7 新台币（12月10日除息）"],
-    ["市盈率", "约 22.5 倍（12月11日）"]
+    ["市盈率", "约 22.4 倍（过去 12 个月，12月24日）"]
   ],
   "earnings": {
     "last": { "date": "2026-10-15", "text": "2026 年第三季度：每股收益 29.43 新台币，高于预期的 28.55 新台币（超 3.1%）；营收约 1.52 万亿新台币，高于预期的 1.46 万亿新台币（超 3.8%）。" },
     "next": { "date": "2027-01-14", "confirmed": false, "text": "2026 年第四季度法说会（台北时间下午，日期按公司日历，以公司公告为准）。" }
   },
   "events": [
+    { "date": "2026-12-24", "title": "特朗普表示会签署芯片出口法案；法案给美国盟友 150 天，让芯片设备对华销售限制与美国看齐", "url": "https://stockanalysis.com/news/trump-will-sign-chip-export-bill/" },
+    { "date": "2026-12-16", "title": "宣布在得州 Brazos 县建 2 纳米晶圆厂，估计总投资约 226 亿美元", "url": "https://www.nasdaq.com/articles/tsmc-announces-plan-build-and-operate-advanced-semiconductor-fab-texas" },
     { "date": "2026-12-10", "title": "11 月营收 5619.1 亿新台币，同比增长 63.5%，AI 需求强劲", "url": "https://www.reuters.com/world/china/tsmcs-november-revenue-jumps-635-yy-ai-demand-2026-12-10/" },
-    { "date": "2026-12-10", "title": "台股除息每股 7 新台币，当天开盘即填息", "url": "https://app.bigdata.com/documents/9B592334FB4AD7BECADB5F0E361F2559?cnum=1" },
     { "date": "2026-12-06", "title": "英国《金融时报》：台积电和 SK 海力士寻求降低对英伟达（约占两家收入五分之一）的依赖", "url": "https://app.bigdata.com/documents/64A24354D7DF1EB4583873912CCBE4B7?cnum=1" },
     { "date": "2026-12-04", "title": "在亚利桑那破土第五座晶圆厂，美国总投资承诺增至 2650 亿美元，特朗普出席", "url": "https://app.bigdata.com/documents/90A376B1851B4BC43889C06E26D64DFB?cnum=1" }
   ],
   "sources": [
+    ["MarketBeat TSM（12月24日收盘数据）", "https://www.marketbeat.com/stocks/NYSE/TSM/"],
+    ["Stock Analysis TSM（12月23日数据）", "https://stockanalysis.com/stocks/tsm/"],
     ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
     ["Quartr 公司日历", "https://quartr.com/companies/taiwan-semiconductor-manufacturing-company-limited_3677"],
-    ["台积电投资者关系", "https://investor.tsmc.com"],
-    ["stockanalysis.com", "https://stockanalysis.com/stocks/tsm/"]
+    ["台积电投资者关系", "https://investor.tsmc.com"]
   ]
 }

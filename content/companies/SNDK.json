@@ -1,28 +1,32 @@
 {
   "symbol": "SNDK",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "闪迪（Sandisk）是 NAND 闪存公司，总部在加州米尔皮塔斯，2025 年 2 月从西部数据分拆后重新独立上市。产品包括数据中心和电脑用的固态硬盘（SSD）、手机等设备里的嵌入式存储、存储卡和 U 盘，以及闪存晶圆和颗粒。收入来自数据中心、电脑厂商、手机厂商和零售消费者，近一年 AI 数据中心需求带动数据中心业务快速增长，并与多家美国云服务商签了带价格下限的长期协议。",
   "facts": [
-    ["市值", "约 1063 亿美元（12月9日）"],
+    ["市值", "约 992 亿美元（12月24日收盘）"],
     ["董事长兼 CEO", "大卫·戈克勒（David Goeckeler）"],
     ["员工", "约 1.1 万人"],
     ["上市", "2025 年 2 月分拆后在纳斯达克重新上市"],
     ["行业", "存储芯片（NAND 闪存）"],
-    ["Beta", "5.65（上市时间短、波动极大，仅供参考）"],
-    ["拆股", "2026 年 11 月 20 日起 1 拆 8"]
+    ["Beta", "6.22（上市时间短、波动极大，仅供参考）"],
+    ["拆股", "2026 年 11 月 20 日起 1 拆 8"],
+    ["市盈率", "约 5.6 倍（过去 12 个月，12月24日）"],
+    ["长期合约", "已签客户合约约 889 亿美元（截至 10月2日）"]
   ],
   "earnings": {
     "last": { "date": "2026-10-29", "text": "2027 财年第一季度（拆股前口径）：每股收益 6.19 美元，高于预期的 5.83 美元（超 6.2%）；营收 110.3 亿美元，高于预期的 107.2 亿美元（超 2.9%）。" },
     "next": { "date": "2027-01-28", "confirmed": false, "text": "2027 财年第二季度财报电话会（美东时间，日期按公司日历，以公司公告为准）。" }
   },
   "events": [
+    { "date": "2026-12-22", "title": "国会把芯片出口法案送交总统，存储股普跌，闪迪当天跌 6.0% 到 86.34 美元", "url": "https://www.trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23" },
     { "date": "2026-12-16", "title": "存储股反弹，收涨 11.9% 到 92.01 美元（美光与苹果签约、美国可能放宽对华芯片出口）", "url": "https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-17-2026/" },
     { "date": "2026-12-10", "title": "日本时事社报道长江存储计划在武汉新建四座 NAND 工厂，股价跌 8.6%", "url": "https://www.heygotrade.com/en/news/sandisk-sndk-stock-news-december-11-2026/" },
     { "date": "2026-11-19", "title": "CEO 称数据中心业务同比增长 1700%，已与 8 家客户签新协议（含 3 家美国云服务商）", "url": "https://app.bigdata.com/documents/6D2665433D3F57A2BF18C691C565FC96?cnum=1" },
-    { "date": "2026-10-29", "title": "公布季报同时宣布 1 拆 8 拆股，11 月 20 日起按拆股后价格交易", "url": "https://app.bigdata.com/documents/75BD697F886CFD768389D87E04B96741?cnum=8" },
-    { "date": "2026-10-13", "title": "推出 Guardian 系列高耐久存储卡，用于行车记录仪和家用监控", "url": "https://app.bigdata.com/documents/44BB7BE7F9FAD165219342FF504EEC3B?cnum=20" }
+    { "date": "2026-10-29", "title": "公布季报同时宣布 1 拆 8 拆股，11 月 20 日起按拆股后价格交易", "url": "https://app.bigdata.com/documents/75BD697F886CFD768389D87E04B96741?cnum=8" }
   ],
   "sources": [
+    ["MarketBeat SNDK（12月24日收盘数据）", "https://www.marketbeat.com/stocks/NASDAQ/SNDK/"],
+    ["24/7 Wall St. 闪迪合约分析（12月23日）", "https://247wallst.com/investing/2026/12/23/sandisks-contracts-nearly-match-its-market-cap-as-sndk-stock-is-down-70/"],
     ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
     ["Quartr 公司日历", "https://quartr.com/companies/sandisk-corporation_20214"],
     ["闪迪投资者关系", "https://investor.sandisk.com"]

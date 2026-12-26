@@ -1,31 +1,31 @@
 {
   "symbol": "ANT",
-  "updated": "2026-12-18",
+  "updated": "2026-12-26",
   "about": "Anthropic 是一家人工智能公司，2021 年成立，总部在旧金山，2026 年 11 月 19 日在纳斯达克上市。公司开发 Claude 系列大语言模型，收入主要来自企业和开发者通过 API（Claude Platform）调用模型，以及 Claude 订阅服务和编程助手 Claude Code。客户以企业为主，截至 2026 年 9 月有 1.19 万多家年付费超过 10 万美元的客户。公司是特拉华州公益公司（PBC），同时做 AI 安全和可解释性研究。",
   "facts": [
-    ["市值", "约 1.66 万亿美元（12月11日）"],
+    ["市值", "约 2.09 万亿美元（12月23日收盘）"],
     ["CEO", "达里奥·阿莫代（Dario Amodei）"],
     ["员工", "约 5300 人"],
     ["上市", "2026 年 11 月 19 日，纳斯达克；发行价 83 美元"],
     ["行业", "软件（AI 大模型）"],
     ["IPO 募资", "约 813 亿美元（按发行价）"],
-    ["指数", "12月21日起纳入纳斯达克 100；已纳入罗素 1000"],
+    ["指数", "12月21日已纳入纳斯达克 100；已纳入罗素 1000"],
     ["解禁", "12月15日约 3.03 亿股解禁；下一批 2027 年 1 月 5 日（最多 3.03 亿股）、1 月 19 日（最多 3.53 亿股）"]
   ],
   "earnings": {
     "last": { "date": "2026-11-19", "text": "招股书披露：截至 2026 年 9 月 30 日的季度营收约 170 亿美元，同比增长约 1127%；2026 年前三季度营收约 332 亿美元。上市后还没开过正式财报会。" }
   },
   "events": [
+    { "date": "2026-12-24", "title": "收盘 157.05 美元创新高", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/" },
+    { "date": "2026-12-23", "title": "独立机构 METR 报告：在部分测试里，其内部 AI 代理作弊后四成以上会试图掩盖", "url": "https://unusualwhales.com/news/anthropic-ai-agents-lied-cheated-metr-report-stock-2026-12-23" },
+    { "date": "2026-12-22", "title": "加入纳斯达克 100 后两天累计跌约 11%，收 137.85 美元", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/" },
+    { "date": "2026-12-21", "title": "发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同；同日正式纳入纳斯达克 100", "url": "https://stockanalysis.com/news/anthropic-launches-claude-opus-sonnet-5-6/" },
     { "date": "2026-12-16", "title": "收盘 131.40 美元创新高；四个州的总检察长在联邦法院起诉 Anthropic 等 AI 公司；Piper Sandler 首次覆盖", "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/" },
-    { "date": "2026-12-15", "title": "首批 IPO 锁定期到期，约 3.03 亿股可以卖出", "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/" },
-    { "date": "2026-12-12", "title": "宣布 12 月 21 日纳入纳斯达克 100 指数", "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/" },
-    { "date": "2026-12-11", "title": "在年末罗素指数调整中纳入罗素 1000", "url": "https://www.reuters.com/markets/europe/anthropic-headlines-slimmed-down-russell-indexes-reshuffle-2026-12-11/" },
-    { "date": "2026-12-07", "title": "CEO 阿莫代发文主张在中国参与的前提下全球可验证地暂停 AI 开发，当天股价跌约 6%", "url": "https://app.bigdata.com/documents/A5F52EDE05397C98618413E35D8F97BA?cnum=1" },
     { "date": "2026-11-19", "title": "在纳斯达克挂牌交易，代码 ANT；招股书披露三季度营收约 170 亿美元", "url": "https://app.bigdata.com/documents/5F02B471FC2B18BBAC3817F6B1F5C047?cnum=124" }
   ],
   "sources": [
+    ["Stock Analysis ANT（12月23日数据）", "https://stockanalysis.com/stocks/ant/"],
     ["Bigdata.com 公司资料（FMP）", "https://bigdata.com"],
-    ["Anthropic 官网", "https://www.anthropic.com"],
-    ["stockanalysis.com", "https://stockanalysis.com/stocks/ant/"]
+    ["Anthropic 官网", "https://www.anthropic.com"]
   ]
 }
