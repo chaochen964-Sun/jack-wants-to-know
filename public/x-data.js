@@ -2,6 +2,105 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-27",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：主要来自 Grok 收集的过去约 24 小时 X 原帖，Claude 补充搜索。周末美股休市，发言较少。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "Scott Bessent",
+            "role": "财政部长",
+            "time": "2026-12-27T03:42:00+10:00",
+            "kind": "X 原帖",
+            "text": "他说欧盟将于 2027 年 1 月 1 日全面禁止俄罗斯 LNG（液化天然气），改由美国供应，并称这是特朗普能源主导政策促成的美欧长期合作；欧盟 2027 年与俄罗斯仍有约 400 亿美元年贸易。",
+            "impact": "美国 LNG 出口商（如 Cheniere）及能源板块。",
+            "status": "已正式发布、分阶段生效",
+            "note": "据 Grok 报告，时间为大约。Claude 补充：欧盟禁止俄罗斯天然气的法规已于 2026 年 1 月正式定稿，短期 LNG 合同在 2026 年先行停止，长期 LNG 合同自 2027 年 1 月 1 日起禁止，管道气在 2027 年晚些时候停止（来源：S&P Global Commodity Insights，2026-01-26 报道）。",
+            "tickers": [
+              "LNG"
+            ]
+          },
+          {
+            "who": "Howard Lutnick",
+            "role": "商务部长",
+            "time": "2026-12-27T06:51:00+10:00",
+            "kind": "X 原帖",
+            "text": "他只引用自己 12 月 21 日的旧帖，说「Nature is healing」。",
+            "note": "据 Grok 报告，时间为大约。没有新的政策内容。"
+          },
+          {
+            "who": "JD Vance",
+            "role": "副总统",
+            "time": "2026-12-27T02:28:00+10:00",
+            "kind": "X 原帖",
+            "text": "他引用特朗普旧帖，发圣诞和新年问候。",
+            "note": "据 Grok 报告，时间为大约。没有新的政策内容。"
+          }
+        ]
+      },
+      {
+        "title": "科技 / AI / 芯片",
+        "items": [
+          {
+            "who": "Elon Musk",
+            "role": "特斯拉 / xAI / SpaceX",
+            "time": "2026-12-27T08:25:00+10:00",
+            "kind": "X 原帖（多帖）",
+            "text": "他推广特斯拉 FSD V15.2，可用 Grok 语音控制（加速、转向、目的地），并称 Grok 可以像「一组分工明确的员工」那样使用；同时为 SpaceX 超级智能团队招人。",
+            "impact": "TSLA，xAI 与特斯拉协同叙事。",
+            "status": "表态",
+            "note": "据 Grok 报告，发帖时间约 08:25 至 08:30。",
+            "tickers": [
+              "TSLA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "华尔街",
+        "items": [
+          {
+            "who": "Bill Ackman",
+            "time": "2026-12-27",
+            "kind": "X 原帖（多帖）",
+            "text": "他谈 MIT 校长与大学学术诚信。",
+            "note": "据 Grok 报告，与市场无直接关系。"
+          },
+          {
+            "who": "Ray Dalio",
+            "time": "2026-12-27T00:00:00+10:00",
+            "kind": "X 原帖",
+            "text": "他发了关于开放心态与原则的日常分享。",
+            "note": "据 Grok 报告，时间为大约。与市场无直接关系。"
+          }
+        ]
+      },
+      {
+        "title": "背景",
+        "items": [
+          {
+            "who": "官方机构",
+            "kind": "背景",
+            "text": "周末期间白宫、商务部/BIS、USTR、美联储、BLS 没有新发布，也没有新的出口管制消息。"
+          },
+          {
+            "who": "其他清单人物",
+            "kind": "背景",
+            "text": "黄仁勋、苏姿丰、美光管理层、Altman 等没有查到新的官方表态或公告。"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪｜完整版｜2026-12-27\n\n时区：Australia/Brisbane (UTC+10)\n\n检查范围：过去约24小时（自2026-12-26起）X平台原帖。周末仅收录重要相关发言。\n\n一、美国政治与政策\n\n1. 财政部部长 Scott Bessent (@SecScottBessent)\n时间：2026-12-27 约03:42（布里斯班时间）\n原帖：In 2018, President Trump repeatedly warned European leaders about relying on Russian Energy. On January 1, 2027 the EU will finally implement a full ban on Russian LNG, replacing it with supply from the USA. Ambassador White is perfectly right to highlight this long-term partnership made possible by President Trump’s energy dominance policies. The EU will still have approximately $40 billion of annual trade with the Russian Federation in 2027—almost 10x more than the United States.\n中文关键句：欧盟将于2027年1月1日全面禁止俄罗斯LNG，转而从美国进口。强调特朗普能源主导政策促成美欧长期伙伴关系。\n可能影响：利好美国LNG出口商及能源板块（如LNG、Cheniere等），强化美国能源出口叙事。\n\n2. 商务部长 Howard Lutnick (@howardlutnick)\n时间：2026-12-27 约06:51\n原帖：Nature is healing.（引用自己12月21日旧帖）\n说明：非新政策发言，周末无重要新增。\n\n3. JD Vance (@JDVance)\n时间：2026-12-27 约02:28\n原帖：focus focus focus. Merry Christmas and Happy New Year everyone（引用特朗普旧帖）\n说明：节日问候，无政策内容。\n\n二、AI模型与平台 / 科技\n\nElon Musk (@elonmusk) 多条关于Tesla FSD与Grok：\n- 时间：2026-12-27 约08:25-08:30\n关键原帖：\n\"You can do this in your Tesla\"（回应FSD V15.2语音控制Grok演示）\n\"Try the latest Tesla self-driving software!\"\n\"Use your Grok @Bot like a team of employees with specific roles\"\n\"Join the SpaceX super intelligence team...\"\n中文关键：推广Tesla FSD V15.2版本，支持通过Grok语音控制（加速、转向、目的地等），无需触控。同时招聘SpaceX AI团队。\n可能影响：正面提及特斯拉自动驾驶进展及xAI/Grok集成，利好TSLA叙事；强化xAI与Tesla协同。\n\n其他科技巨头（Nadella、Pichai、Jassy、扎克伯格、黄仁勋、苏姿丰、Altman等）及芯片、存储高管过去24小时未查到相关原帖。\n\n三、华尔街\n\n1. Bill Ackman (@BillAckman)\n多条关于MIT校长Sally Kornbluth研究数据问题、大学学术诚信等。\n说明：非直接市场相关，周末无重要金融发言。\n\n2. Ray Dalio (@RayDalio)\n时间：2026-12-27 约00:00\n原帖：关于开放心态与原则的日常分享（#principleoftheday）\n说明：非市场评论。\n\n四、其他板块（利率宏观、医药、房地产、中国政策、能源等）\n过去24小时未查到核心人物相关原帖。\n\n总结：周末主要相关发言为Bessent能源出口与Musk Tesla/Grok进展。其余清单人物无重要原帖。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-26",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：主要来自 Grok 收集的过去约 24 小时 X 原帖，Claude 补充搜索。圣诞假期，发言较少。时间为布里斯班时间，不构成买卖建议。",
