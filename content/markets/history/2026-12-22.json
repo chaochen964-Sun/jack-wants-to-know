@@ -127,7 +127,7 @@
         "session": "2026-12-22",
         "sessionLabel": "美东周二收盘，即布里斯班周三早上（澳股是周二澳交所收盘）",
         "threshold": 3.5,
-        "summary": "AI 分析：自选名单里 5 只涨超 3.5%、33 只跌超 3.5%。主线是国会通过、等特朗普签署的对华芯片出口法案：芯片、设计软件、光通信和 AI 算力股一起大跌，新思科技和 Coherent 跌超 10%。上周涨得多的太空、量子和小型 AI 股也在回吐。上涨的很少：比特币尾盘拉升带动两倍做多产品，稀土题材带动 Energy Fuels，中通快递随中概股走强。",
+        "summary": "AI 分析：自选名单里 7 只涨超 3.5%、33 只跌超 3.5%。主线是国会通过、等特朗普签署的对华芯片出口法案：芯片、设计软件、光通信和 AI 算力股一起大跌，新思科技和 Coherent 跌超 10%。上周涨得多的太空、量子和小型 AI 股也在回吐。上涨的很少：比特币尾盘拉升，带动以太坊和两倍做多产品，稀土题材带动 Energy Fuels，中通快递随中概股走强。",
         "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
         "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
         "gainers": [
@@ -178,6 +178,32 @@
             ]
           },
           {
+            "symbol": "BTC",
+            "name": "比特币",
+            "kind": "加密货币",
+            "change": "+6.67%",
+            "about": "市值最大的加密货币，2009 年上线，总量上限 2,100 万枚，没有发行公司，常被称为「数字黄金」。",
+            "why": "美东下午 3:25 左右突然拉升，24 小时涨幅一度超过 7%。报道提到 Anthropic 公布的抗量子加密研究笔记改善了情绪，但影响多大很难确定；空头被强平也推高了价格，24 小时约有 1.74 亿美元的比特币空单爆仓。",
+            "sources": [
+              [
+                "Coinpaper",
+                "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
+              ],
+              [
+                "Bitcoin Magazine",
+                "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
+              ],
+              [
+                "Finwire",
+                "https://finwire.io/news/stock-markets-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research"
+              ],
+              [
+                "Yahoo Finance 行情",
+                "https://finance.yahoo.com/quote/BTC-USD/"
+              ]
+            ]
+          },
+          {
             "symbol": "UUUU",
             "name": "Energy Fuels",
             "kind": "公司",
@@ -192,6 +218,24 @@
               [
                 "Yahoo Finance",
                 "https://finance.yahoo.com/energy/articles/uuuu-stock-gains-energy-fuels-132928030.html"
+              ]
+            ]
+          },
+          {
+            "symbol": "ETH",
+            "name": "以太坊",
+            "kind": "加密货币",
+            "change": "+3.99%",
+            "about": "市值第二大的加密货币，是以太坊区块链的原生币，用来支付链上交易和智能合约的手续费。",
+            "why": "没有查到以太坊自身的消息，主要是跟着比特币在尾盘拉升。空头被强平放大了涨幅，24 小时约有 6,360 万美元的以太坊空单爆仓。",
+            "sources": [
+              [
+                "Coinpaper",
+                "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
+              ],
+              [
+                "Yahoo Finance 行情",
+                "https://finance.yahoo.com/quote/ETH-USD/"
               ]
             ]
           },

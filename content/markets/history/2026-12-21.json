@@ -127,7 +127,7 @@
         "session": "2026-12-21",
         "sessionLabel": "美东周一收盘，即布里斯班周二早上（澳股是周一澳交所收盘）",
         "threshold": 3.5,
-        "summary": "AI 分析：自选名单里 11 只涨超 3.5%、8 只跌超 3.5%。上涨主要靠合作和合同消息：AST 太空移动被三大运营商的合资公司选中、大涨 16.8%，Vistra 有亚马逊核电合作，Cloudflare 的 AI 算力合同热度延续；中国智能车、太空和国防股也走强。下跌集中在 AI 算力（Nebius 被降级，Applied Digital、Astera Labs、Anthropic 同跌）和比特币相关产品，特朗普媒体延续合并后的跌势。",
+        "summary": "AI 分析：自选名单里 11 只涨超 3.5%、9 只跌超 3.5%。上涨主要靠合作和合同消息：AST 太空移动被三大运营商的合资公司选中、大涨 16.8%，Vistra 有亚马逊核电合作，Cloudflare 的 AI 算力合同热度延续；中国智能车、太空和国防股也走强。下跌集中在 AI 算力（Nebius 被降级，Applied Digital、Astera Labs、Anthropic 同跌）和加密货币（以太坊跌 3.5%，比特币相关产品同跌），特朗普媒体延续合并后的跌势。",
         "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
         "url": "https://chipdispatch.com/articles/anthropic-slips-4-2-in-nasdaq-100-debut-as-chip-equipment-names-fall",
         "gainers": [
@@ -464,6 +464,28 @@
               [
                 "CoinDesk 实时更新",
                 "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+              ]
+            ]
+          },
+          {
+            "symbol": "ETH",
+            "name": "以太坊",
+            "kind": "加密货币",
+            "change": "−3.54%",
+            "about": "市值第二大的加密货币，是以太坊区块链的原生币，用来支付链上交易和智能合约的手续费。",
+            "why": "没有查到单一的触发消息，主要是跟着比特币下跌：比特币当天跌破 4.5 万美元，10 年期美债收益率回到 5% 以上，压制这类资产。以太坊自己的压力是大买家 Bitmine 已接近持有总量 5% 的目标，连续 76 周的买入可能停止。",
+            "sources": [
+              [
+                "CoinDesk 实时更新",
+                "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+              ],
+              [
+                "The Block",
+                "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+              ],
+              [
+                "Yahoo Finance 行情",
+                "https://finance.yahoo.com/quote/ETH-USD/"
               ]
             ]
           }
