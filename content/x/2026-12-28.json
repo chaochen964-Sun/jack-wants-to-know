@@ -9,16 +9,27 @@
         {
           "who": "特朗普",
           "role": "总统",
-          "kind": "媒体采访",
-          "text": "参众两院已一致通过 AI 芯片对华出口管制法案。他对 NBC 说：「这个法案可能带来很多问题，但我会签。」白宫没有说哪天签。",
+          "kind": "Truth Social 发帖 / 媒体采访",
+          "text": "最新说法（美东 12 月 27 日周日，布里斯班 12 月 28 日早上）：他在 Truth Social 发文说，不会签 AI 芯片对华出口管制法案，但会让这项「误入歧途的立法」继续走下去，并称它「没有必要，严重伤害我们和中国的关系」。此前（美东 12 月 24 日）他对 NBC 说的是「这个法案可能带来很多问题，但我会签」。",
           "impact": "NVDA、AMD、AVGO、ASML 及半导体设备板块。",
-          "status": "已获国会通过，待总统签署，尚未生效",
-          "note": "据路透，签署期限约为 2027 年 1 月 1 日。来源：NBC News、Denver Gazette（12 月 24/25 日讲话，12 月 26 日报道）；Kelly Abbott AI Frontier 12 月 27 日引路透。",
+          "status": "参众两院已通过；特朗普不签也不否决，将自动成为法律，目前尚未生效",
+          "note": "Investing.com 报道预计 1 月 1 日成为法律，除非他否决。Drive 汇总整理时只收到较早的「会签」说法，改口部分是后来根据 CBS 和 Investing.com（美东 12 月 27 日）补充的。较早说法的来源：NBC News、Denver Gazette。",
           "tickers": [
             "NVDA",
             "AMD",
             "AVGO",
             "ASML"
+          ],
+          "time": "2026-12-28",
+          "links": [
+            [
+              "CBS：特朗普不签芯片出口法案，但放行",
+              "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+            ],
+            [
+              "Investing.com：特朗普不签，但让法案成为法律",
+              "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
+            ]
           ]
         },
         {
