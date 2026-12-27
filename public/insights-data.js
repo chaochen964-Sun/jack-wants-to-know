@@ -384,13 +384,13 @@ export const calendar = {
       ]
     },
     {
-      "date": "2027-01-04",
-      "brisbane": "美东 1 月 3 日前后，签署日期未定",
-      "title": "特朗普签署对华芯片出口法案（他已说会签）",
+      "date": "2027-01-01",
+      "brisbane": "美东 1 月 1 日前后，具体时刻未定",
+      "title": "对华芯片出口法案预计自动成为法律（特朗普不签）",
       "kind": "政策",
-      "why": "特朗普 12 月 24 日对 NBC 说，法案送到后就会签，不会否决。报道说法案当时还没送达；如果拖过 1 月 3 日本届国会结束仍未签，法案会作废。北京在考虑用稀土管制等反制。",
-      "source": "The Washington Sun",
-      "url": "https://www.washingtonsun.com/whitehouse/trump-chips-bill-says-sign-law",
+      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。总统有 10 天（不算周日）处理，国会仍在会期，不签也会成为法律，报道说是 1 月 1 日。要看中国是否同时公布反制，例如稀土管制。",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
       "confirmed": false,
       "tickers": [
         "NVDA",
@@ -542,6 +542,20 @@ export const calendar = {
       "confirmed": true,
       "tickers": [
         "MO"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "brisbane": "美东 1 月 1 日，具体时刻未定",
+      "title": "美国对加拿大汽车、零件和钢铁的 50% 关税期限",
+      "kind": "政策",
+      "why": "特朗普 8 月宣布从 1 月 1 日起提高到 50%，但到 12 月 26 日还没有正式命令，双方仍可能在最后达成协议。通用、福特等在加拿大生产或采购的车企成本会受影响。",
+      "source": "Daijiworld",
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1340030",
+      "confirmed": false,
+      "tickers": [
+        "GM",
+        "F"
       ]
     }
   ]
