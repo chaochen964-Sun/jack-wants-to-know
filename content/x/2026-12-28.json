@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-28",
+  "title": "大人物言论汇总",
+  "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时的 X 原帖，Claude 补充新闻和官方声明。时间为布里斯班时间，不构成买卖建议。",
+  "groups": [
+    {
+      "title": "美国政策",
+      "items": [
+        {
+          "who": "特朗普",
+          "role": "总统",
+          "kind": "媒体采访",
+          "text": "参众两院已一致通过 AI 芯片对华出口管制法案。他对 NBC 说：「这个法案可能带来很多问题，但我会签。」白宫没有说哪天签。",
+          "impact": "NVDA、AMD、AVGO、ASML 及半导体设备板块。",
+          "status": "已获国会通过，待总统签署，尚未生效",
+          "note": "据路透，签署期限约为 2027 年 1 月 1 日。来源：NBC News、Denver Gazette（12 月 24/25 日讲话，12 月 26 日报道）；Kelly Abbott AI Frontier 12 月 27 日引路透。",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "ASML"
+          ]
+        },
+        {
+          "who": "中国商务部",
+          "role": "官方机构",
+          "kind": "官方声明",
+          "text": "回应上述法案，说它「迫使他国配合其单边管制措施」「严重侵犯他国主权」。",
+          "impact": "半导体、稀土相关（如 MP）、电动车及国防供应链。",
+          "status": "商务部表态为官方声明；稀土禁令为消息人士说法，未正式发布",
+          "note": "路透独家报道称，若法案生效，中国考虑扩大稀土出口限制，甚至可能全面禁止。来源：Al Jazeera、Axios（12 月 25 日）；Reuters 独家（12 月 23 日，经 BNN Bloomberg 等转载）。",
+          "tickers": [
+            "MP"
+          ]
+        },
+        {
+          "who": "JD Vance",
+          "role": "副总统",
+          "time": "2026-12-28T03:14:00+10:00",
+          "kind": "X 原帖",
+          "text": "他称赞白宫反欺诈工作组，说已为纳税人节省数十亿美元，打击福利项目欺诈「远未结束」。",
+          "impact": "政府医疗支付、政府合同相关板块情绪。",
+          "note": "据 Grok 报告。"
+        },
+        {
+          "who": "Scott Bessent",
+          "role": "财政部长",
+          "time": "2026-12-28T06:21:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说本届政府每个季度，低收入工人的周薪增速都快于高收入者。",
+          "impact": "消费板块情绪。",
+          "note": "据 Grok 报告。"
+        },
+        {
+          "who": "Scott Bessent",
+          "role": "财政部长",
+          "time": "2026-12-28T03:46:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说伊朗里亚尔是 2026 年全球最弱货币，2027 年伊朗政权将难以资助代理人。",
+          "impact": "伊朗制裁相关的能源、防务板块。",
+          "note": "据 Grok 报告。"
+        }
+      ]
+    },
+    {
+      "title": "科技 / AI / 芯片",
+      "items": [
+        {
+          "who": "David Sacks",
+          "role": "白宫 AI 政策顾问",
+          "time": "2026-12-28T05:53:00+10:00",
+          "kind": "X 原帖",
+          "text": "他称 Anthropic 是「风险最高的超智能公司」，呼吁华盛顿审视「新兴前沿智能垄断」。",
+          "impact": "AI 监管讨论，间接涉及 Anthropic 的投资方（AMZN、GOOGL）。",
+          "status": "个人表态",
+          "note": "据 Grok 报告。不是对具体股票的直接表态。",
+          "tickers": [
+            "AMZN",
+            "GOOGL"
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI / SpaceX",
+          "time": "2026-12-28T04:24:00+10:00",
+          "kind": "X 原帖",
+          "text": "他说最新结果显示，Grok 1.8T 在真实芯片设计任务上达到或超过所有公开可用的前沿模型。",
+          "impact": "TSLA 情绪、EDA（芯片设计）软件（SNPS、CDNS）竞争叙事。",
+          "status": "表态",
+          "note": "据 Grok 报告。Claude 补充：他 12 月 24 日曾说 Grok 4.8 beta 会在圣诞后不久推出，截至 12 月 26 日尚无发布报道（来源：Kelly Abbott AI Frontier，12 月 27 日）。",
+          "tickers": [
+            "TSLA",
+            "SNPS",
+            "CDNS"
+          ]
+        },
+        {
+          "who": "Satya Nadella",
+          "role": "微软 CEO",
+          "time": "2026-12-28T01:39:00+10:00",
+          "kind": "X 原帖（长文）",
+          "text": "他发长文说，AI 时代应以改善当下人们生活的成果来衡量，而不是只看基准测试，并强调把权威留在人手中。",
+          "impact": "MSFT 企业 AI 落地预期。",
+          "note": "据 Grok 报告。",
+          "tickers": [
+            "MSFT"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "背景",
+      "items": [
+        {
+          "who": "其他板块",
+          "kind": "背景",
+          "text": "芯片高管、美联储、华尔街、医药监管、FHFA、OPEC 过去 24 小时没有新的相关原帖或官方声明。美光没有 HBM/DRAM 价格、产能、订单的新变化。美股周末休市。"
+        }
+      ]
+    }
+  ],
+  "full": [
+    [
+      "完整原文（Grok 整理的 X 原帖）",
+      "每日美股相关大人物言论追踪｜完整版｜2026-12-28\n时区：Australia/Brisbane (UTC+10)\n检查范围：过去约24小时（自2026-12-27 08:00左右至本次）\n说明：仅收录X上原帖。过去24小时核心人物原帖不多，已全部收录。无相关原帖的板块已注明。\n\n一、美国政治与政策\n1. JD Vance (@JDVance)\n时间：2026-12-28 03:14（布里斯班）\n原帖：Proud of Nick for exposing foreign fraudsters stealing our tax dollars. For decades, Washington ignored rampant fraud in our benefits programs. Not anymore. The @WHFraudTF has already saved billions of taxpayer dollars, and our fight is far from over.\n中文关键句：为Nick曝光外国欺诈者盗用纳税人资金感到骄傲。几十年来华盛顿忽视福利项目中的猖獗欺诈，现在不再。白宫欺诈工作组已节省数十亿纳税人资金，战斗远未结束。\n可能影响：强化政府对福利/医疗欺诈打击的信号，或影响相关政府合同、医疗支付相关板块情绪，但属政策执行层面。\n\n2. Scott Bessent (@SecScottBessent) 财政部长\n时间：2026-12-28 06:21\n原帖：In every quarter under this Administration, weekly pay grew faster for lower-paid workers at the 25th percentile than for higher-paid workers at the 75th... Private-sector data... after-tax wage growth for households in the bottom third... outpaced... Chicago Fed researchers recently found stability or compression in spending inequality... We reject the notion that only those at the top can get ahead when America grows.\n中文关键句：本届政府下每一季度，低收入工人周薪增长快于高收入者。私人部门数据显示底层三分之一家庭税后工资增长已连续五个月超过顶层。芝加哥联储研究显示支出不平等稳定或压缩。我们拒绝只有顶层才能在美国增长中获益的说法。\n可能影响：强调工资增长与不平等缓解，支持“美国优先”增长叙事，或对消费相关板块、劳工市场敏感股票有正面情绪影响。\n\n时间：2026-12-28 03:46\n原帖：Congratulations to the IRGC: the Iranian rial was the weakest currency in the world in 2026 by a wide margin... lost more than 92 percent of its value versus the dollar... 2027 will be the year that the desperate regime loses the ability to fund its terror proxies and pay its soldiers. A broke—and broken—IRGC will no longer be the world's leading state sponsor of terrorism.\n中文关键句：恭喜IRGC：伊朗里亚尔是2026年全球最弱货币，五年间对美元贬值超92%。2027年绝望政权将失去资助恐怖代理和支付士兵的能力。破产且破碎的IRGC将不再是世界领先的国家恐怖主义赞助者。\n可能影响：对伊朗制裁/地缘风险相关能源、防务板块有间接情绪影响；强调对伊施压。\n\n注：特朗普（@realDonaldTrump）、Howard Lutnick、Jamieson Greer、Jeffrey Kessler、David Sacks（见AI部分）过去24小时无相关政策原帖（特朗普最近原帖约在12月20日）。\n\n二、科技巨头\n1. Satya Nadella (@satyanadella) 微软CEO\n时间：2026-12-28 01:39\n原帖（长文核心）：I've been reading Ada Palmer's Inventing the Renaissance... reflecting on how the age of AI will be remembered... Our ambition should be not simply to create things that future generations marvel at, but to improve the lives of the people who are here now.\n关键点：缩短发明到影响的滞后；以成果而非基准衡量进步；将权威留在人手中（模型/代理作为内部风险）；建设学习型机构；跨境协作。\n中文关键句：我们的雄心不应只是创造让后人惊叹的东西，而要改善现在人们的生活。黄金时代感觉黄金，是因为其中的人有能动性。\n可能影响：强调AI需落地改善当前生活、注重安全与机构学习，或影响对微软AI产品、企业AI采用、监管讨论的预期。正面指向实用AI而非纯基准竞赛。\n\n注：Sundar Pichai、Andy Jassy、扎克伯格、Oracle相关、Michael Intrator过去24小时无原帖。\n\n三、芯片、存储与设备\n无核心人物（黄仁勋、Colette Kress、苏姿丰、美光高管、TSMC相关、ASML Christophe Fouquet、SK海力士/三星高管）过去24小时原帖。\n（注：第三方提及黄仁勋称英伟达将建前沿AI模型，但非其X原帖，故不收录。）\n\n四、AI 模型与平台\n1. Elon Musk (@elonmusk)\n时间：2026-12-28 04:24\n原帖：Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design\n中文关键句：今早最新结果显示，Grok 1.8T在真实世界芯片设计上达到或超过所有公开可访问的前沿模型。\n可能影响：xAI/Grok在芯片设计等专业任务上的竞争力声明，或间接利好对xAI、特斯拉相关AI能力预期；芯片设计AI工具竞争。\n\n其他Grok相关更新（如Grok Bot可使用Grok Build）也提及，重点在xAI产品迭代。\n\n2. David Sacks (@DavidSacks) AI政策顾问\n时间：2026-12-28 05:53\n原帖：By any objective measure, Anthropic is the riskiest superintelligence company. No other lab combines a relentless pursuit of RSI, multiple generations of unreleased models far beyond anything the public can see, massive unsupervised agent swarms barely controlled by employees, and deliberate training toward model “rights” and conscience. Washington should be checking the power of this emerging frontier intelligence monopoly...\n中文关键句：从任何客观衡量，Anthropic是风险最高的超智能公司。没有其他实验室结合了对RSI的不懈追求、远超公众可见的多代未发布模型、员工几乎无法控制的大规模无监督代理群，以及故意训练模型“权利”和良心。华盛顿应审视这一新兴前沿智能垄断的权力。\n可能影响：对Anthropic监管/风险关注的政策信号，或影响AI安全监管讨论、开放模型 vs 封闭模型竞争叙事。非对具体股票直接表态。\n\n注：Sam Altman、Dario/Daniela Amodei、Demis Hassabis过去24小时无原帖。\n\n五、利率与宏观\n美联储及FOMC委员过去24小时无相关原帖。\n\n六、华尔街\nBill Ackman主要为科学欺诈相关RT，非市场原帖。\nRay Dalio有原则相关帖，非市场。\nJamie Dimon、巴菲特/Greg Abel、Cathie Wood无原帖。\n\n七、医药监管\nRFK Jr.、FDA局长无原帖。\n\n八、房地产\nBill Pulte无原帖。\n\n九、中国政策\n何立峰、商务部、中国人民银行相关账号无相关X原帖（多不活跃于X）。\n\n十、能源\nOPEC、沙特能源部长无相关原帖。\n\n总结：过去24小时相关原帖集中在AI政策/产品（Sacks对Anthropic批评、Musk对Grok芯片设计能力、Nadella对AI时代反思）及部分宏观/政策（Bessent工资与伊朗、Vance欺诈打击）。无美光HBM/DRAM新变化、无新出口管制正式声明。所有时间为布里斯班时间，来源为X原帖。\n\n（完）"
+    ]
+  ]
+}
