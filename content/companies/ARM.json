@@ -1,8 +1,12 @@
 {
   "symbol": "ARM",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "Arm 是英国剑桥的芯片架构公司，软银集团持有绝大多数股份。它自己基本不卖芯片，而是把 Arm 处理器架构和设计授权给苹果、高通、英伟达、亚马逊、联发科等芯片公司，收入分两块：一次性授权费（licensing）和按芯片出货量收的版税（royalty）。全球绝大多数手机芯片用 Arm 架构，现在正扩展到数据中心服务器、电脑和汽车，并开始推出自研的 AGI CPU 芯片，Meta 是首发合作伙伴。",
   "facts": [
+    [
+      "市值",
+      "约 1974 亿美元（2026年12月24日）"
+    ],
     [
       "CEO",
       "哈斯（Rene Haas）"
@@ -20,6 +24,14 @@
       "软银集团"
     ],
     [
+      "市盈率",
+      "约 212 倍（过去 12 个月，2026年12月24日）"
+    ],
+    [
+      "Beta",
+      "约 3.98"
+    ],
+    [
       "行业",
       "半导体（芯片架构授权）"
     ]
@@ -28,13 +40,23 @@
     "last": {
       "date": "2026-11-04",
       "text": "2027 财年第二季度：营收 14.43 亿美元，同比增 27%，高于公司指引中值；调整后每股收益 0.52 美元，高于指引的 0.47 美元。授权收入 7.73 亿美元（+50%），版税收入 6.70 亿美元（+8%，低于市场预期）。第三季度指引营收约 15.4 亿美元、调整后每股收益约 0.56 美元，盘后股价一度跌超 5%。"
+    },
+    "next": {
+      "date": "2027-02-03",
+      "confirmed": false,
+      "text": "2027 财年第三季度财报（预计日期，未确认）。"
     }
   },
   "events": [
     {
+      "date": "2026-12-23",
+      "title": "提请股东批准给 CEO 哈斯约 2.73 亿美元的留任方案（股票加现金），2027 年 1 月 14 日投票；哈斯已承诺任职到 2033 年",
+      "url": "https://247wallst.com/investing/2026/12/26/linked-to-nvidias-top-job-arms-ceo-is-now-up-for-a-273-million-package/"
+    },
+    {
       "date": "2026-12-17",
-      "title": "芯片股大涨，Arm 当天涨约 8.7% 至约 176.5 美元",
-      "url": "https://www.tokenpost.com/news/investing/77185"
+      "title": "加入 Anthropic 的 AI 智能体控制机器人和工厂设备的标准，加上芯片股大涨，股价当天收涨约 12.8% 到 192.60 美元",
+      "url": "https://stockanalysis.com/news/anthropic-arm-ai-agents-devices-standard/"
     },
     {
       "date": "2026-12-14",
@@ -45,11 +67,6 @@
       "date": "2026-12-04",
       "title": "做空机构 Hunterbrook 发报告，指软银关联公司的采购虚增了 Arm 的收入增长，股价下跌",
       "url": "https://www.fool.com/investing/2026/12/06/arm-holdings-gets-hit-by-a-short-seller-here-s-what-i-m-doing-with-my-arm-stock/"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "半导体股集体抛售，Arm 盘中跌约 11%",
-      "url": "https://www.gurufocus.com/news/9240393/arm-holdings-arm-stock-falls-11-in-semiconductor-selloff"
     },
     {
       "date": "2026-11-04",
@@ -69,6 +86,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/arm/company/"
+    ],
+    [
+      "MarketBeat 行情和估值",
+      "https://www.marketbeat.com/stocks/NASDAQ/ARM/"
     ]
   ]
 }

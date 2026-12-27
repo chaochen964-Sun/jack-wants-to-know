@@ -1,11 +1,11 @@
 {
   "symbol": "CRDO",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "Credo 是高速连接芯片和线缆公司，注册在开曼群岛，主要运营在美国加州圣何塞。最主要的产品是数据中心里连接服务器和交换机的有源电缆（AEC），另外还有光模块用的 DSP 芯片、光收发器、PCIe 重定时器和 SerDes 芯片技术授权；2026 年收购了光器件公司 DustPhotonics。客户集中在少数几家超大型云厂商，前两大客户约占六成收入。",
   "facts": [
     [
       "市值",
-      "约 167 亿美元（2026年12月16日）"
+      "约 178 亿美元（2026年12月24日）"
     ],
     [
       "CEO",
@@ -24,6 +24,14 @@
       "半导体（数据中心高速连接）"
     ],
     [
+      "市盈率",
+      "约 29.7 倍（过去 12 个月，2026年12月24日）"
+    ],
+    [
+      "Beta",
+      "约 3.34"
+    ],
+    [
       "客户集中度",
       "四大客户占 84% 收入（2027 财年第一季度）"
     ]
@@ -32,9 +40,24 @@
     "last": {
       "date": "2026-12-01",
       "text": "2027 财年第二季度：营收 5.40 亿美元，同比增 101.5%，高于预期的 5.32 亿美元；调整后每股收益 1.36 美元，高于预期的 1.29 美元。第三季度指引营收 6.45–6.55 亿美元，高于预期，但调整后毛利率指引降到 65%–67%，盘后股价跌约 6%。"
+    },
+    "next": {
+      "date": "2027-03-01",
+      "confirmed": false,
+      "text": "2027 财年第三季度财报（预计日期，未确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-24",
+      "title": "任命芯片业老将理查森（Jeff Richardson）为独立董事，联合创始人Job Lam 离开董事会、转任亚太区域管理职务",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-group-holding-crdo-160752168.html"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "对华芯片法案引发抛售，光通信和连接芯片股重挫，Credo 当天跌约 7.5%",
+      "url": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/"
+    },
     {
       "date": "2026-12-17",
       "title": "光通信和连接芯片股大涨，Credo 当天涨约 15.7%",
@@ -68,6 +91,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/crdo/company/"
+    ],
+    [
+      "MarketBeat 行情和估值",
+      "https://www.marketbeat.com/stocks/NASDAQ/CRDO/"
     ]
   ]
 }

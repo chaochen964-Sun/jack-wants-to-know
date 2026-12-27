@@ -1,8 +1,12 @@
 {
   "symbol": "VST",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "维斯特拉是美国最大的独立发电和电力零售公司之一，总部在得州欧文。它拥有大量天然气、核电、煤电和太阳能储能电站，把电卖到批发电力市场，同时通过 TXU Energy 等品牌直接卖电给得州等地的家庭和企业。AI 数据中心用电需求大增，让它的核电和燃气电站更值钱，也在和数据中心签长期供电合同。2026 年 10 月完成收购 Cogentrix，新增约 5500 兆瓦燃气发电。",
   "facts": [
+    [
+      "市值",
+      "约 505 亿美元（2026年12月24日）"
+    ],
     [
       "CEO",
       "伯克（Jim Burke）"
@@ -24,12 +28,20 @@
       "71–75 亿美元（2026年11月6日）"
     ],
     [
+      "Beta",
+      "约 1.40"
+    ],
+    [
+      "股息率",
+      "约 0.62%（2026年12月24日）"
+    ],
+    [
       "2027 年调整后 EBITDA 指引",
       "77–85 亿美元（2026年11月6日首次给出）"
     ],
     [
       "市盈率",
-      "约 18.3 倍（过去 12 个月，2026年12月17日）"
+      "约 20.1 倍（过去 12 个月，2026年12月24日）"
     ]
   ],
   "earnings": {
@@ -39,6 +51,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "PJM 2029/30 年度容量拍卖中标约 12,529 兆瓦，价格为上限每兆瓦日 337.83 美元",
+      "url": "https://www.bullished.co/vistra-clears-about-12-529-megawatts-in-pjm-auction-at-337-83-per-megawatt-day-9758afd1/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "亚马逊签 20 年合同，买下宾州 Beaver Valley 核电站近 1900 兆瓦电力，并出资评估建 12 座小型堆；股价当天涨约 6.5%",
+      "url": "https://www.stocktitan.net/news/VST/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-19y5zn0xocyc.html"
+    },
     {
       "date": "2026-12-17",
       "title": "AI 电力股反弹，Vistra 当天涨约 4% 至 135.5 美元，年内仍跌约 16%",
@@ -67,6 +89,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/vst/company/"
+    ],
+    [
+      "StockAnalysis 行情和估值",
+      "https://stockanalysis.com/stocks/vst/"
     ]
   ]
 }

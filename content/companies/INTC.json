@@ -1,8 +1,12 @@
 {
   "symbol": "INTC",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "英特尔是美国老牌芯片公司，总部在加州圣克拉拉，主要设计和制造电脑和服务器用的 CPU 处理器。收入来自三块：客户端电脑芯片（酷睿等，卖给联想、戴尔、惠普等电脑厂商）、数据中心和 AI 芯片（至强服务器处理器，卖给云服务商和企业），以及给外部客户代工制造和先进封装的英特尔代工（Intel Foundry）。公司正在推进 18A、14A 等先进制程，想和台积电争夺代工生意。",
   "facts": [
+    [
+      "市值",
+      "约 3010 亿美元（2026年12月24日）"
+    ],
     [
       "CEO",
       "陈立武（Lip-Bu Tan）"
@@ -24,6 +28,10 @@
       "2024 年起暂停派息"
     ],
     [
+      "Beta",
+      "约 2.43"
+    ],
+    [
       "总部",
       "美国加州圣克拉拉"
     ]
@@ -32,18 +40,23 @@
     "last": {
       "date": "2026-10-29",
       "text": "2026 年第三季度：调整后每股收益 0.52 美元，高于预期的约 0.40 美元；营收 165 亿美元，同比增 21%，与预期的 164.8 亿美元基本持平。第四季度指引营收 150–160 亿美元、调整后每股收益 0.25 美元，低于市场预期，盘后股价跌约 21%。"
+    },
+    "next": {
+      "date": "2027-01-28",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（另有来源估计 1 月 21 日，未确认）。"
     }
   },
   "events": [
     {
-      "date": "2026-12-17",
-      "title": "日经报道英特尔与东丽工程合作定制键合设备扩充 AI 芯片封装产能，股价当天涨约 6%；同日富国银行把目标价从 80 美元降到 50 美元",
-      "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/"
+      "date": "2026-12-22",
+      "title": "路透独家：字节、阿里、腾讯承诺买超过 200 万颗英特尔 Crescent Island AI 芯片，约值 160–220 亿美元，尚未下正式订单；股价当天仍跌约 3.9%",
+      "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters"
     },
     {
-      "date": "2026-12-16",
-      "title": "坎托把目标价从 90 美元降到 60 美元，但芯片股因美中领导人谈芯片合作而反弹，英特尔涨约 3%",
-      "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/"
+      "date": "2026-12-17",
+      "title": "日经报道英特尔与东丽工程合作定制键合设备扩充 AI 芯片封装产能，股价盘中涨约 6%、收涨约 9%；同日富国银行把目标价从 80 美元降到 50 美元",
+      "url": "https://247wallst.com/investing/2026/12/17/intel-climbs-6-on-a-nikkei-report-of-a-toray-chip-packaging-deal-despite-wells-fargo-cutting-its-price-target-to-50/"
     },
     {
       "date": "2026-12-09",
@@ -78,6 +91,10 @@
     [
       "英特尔投资者关系",
       "https://www.intc.com"
+    ],
+    [
+      "MarketBeat 行情和估值",
+      "https://www.marketbeat.com/stocks/NASDAQ/INTC/"
     ]
   ]
 }

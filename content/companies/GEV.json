@@ -1,11 +1,11 @@
 {
   "symbol": "GEV",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "GE Vernova 是美国能源设备公司，2024 年 4 月从通用电气（GE）分拆上市，总部在马萨诸塞州剑桥。业务分三块：发电（燃气轮机、核电和水电设备及长期维护服务，是最大收入来源）、电网（变压器、开关设备、输配电系统和软件）、风电（陆上和海上风机）。客户是全球电力公司、电网运营商和大型用电企业。AI 数据中心带动燃气轮机和电网设备订单大增，燃气轮机工厂档期已经排到 2030 年以后。",
   "facts": [
     [
       "市值",
-      "约 1859 亿美元（2026年12月15日）"
+      "约 2154 亿美元（2026年12月24日）"
     ],
     [
       "CEO",
@@ -22,6 +22,14 @@
     [
       "在手订单",
       "1970 亿美元（2026年9月底），公司预计 2027 年至少 2500 亿美元"
+    ],
+    [
+      "市盈率",
+      "约 21.4 倍（过去 12 个月，2026年12月24日）"
+    ],
+    [
+      "Beta",
+      "约 1.38"
     ],
     [
       "回购授权",
@@ -46,13 +54,13 @@
   "events": [
     {
       "date": "2026-12-15",
-      "title": "宣布季度股息从 0.50 美元翻倍到 1.00 美元，一年内第二次翻倍",
-      "url": "https://247wallst.com/investing/2026/12/16/ge-vernova-doubles-its-dividend-for-the-second-time-in-12-months/"
+      "title": "花旗把评级上调到「买入」、目标价 988 美元；次日股价收涨约 8.6%，当周累计涨约 19%",
+      "url": "https://247wallst.com/investing/2026/12/15/ge-vernova-stock-has-40-upside-citi-says/"
     },
     {
-      "date": "2026-12-14",
-      "title": "获分析师上调评级，AI 基础设施需求看好，股价当天涨约 4%",
-      "url": "https://www.fool.com/investing/2026/12/14/why-shares-in-ge-vernova-popped-today-hint-the-ai-infrastructure-market-is-far-from-in-decline/"
+      "date": "2026-12-15",
+      "title": "季度股息从 0.50 美元翻倍到 1.00 美元，CEO 斯特拉齐克将兼任董事长",
+      "url": "https://stockanalysis.com/news/pr/370447-ge-vernova-doubles-dividend-and-appoints-ceo-scott-strazik-chair-of-the-board/"
     },
     {
       "date": "2026-12-10",
@@ -87,6 +95,10 @@
     [
       "Motley Fool",
       "https://www.fool.com/investing/2026/12/04/ge-vernova-eyes-over-usd250-billion-backlog-in-2027-could-the-stock-rally/"
+    ],
+    [
+      "MarketBeat 行情和估值",
+      "https://www.marketbeat.com/stocks/NYSE/GEV/"
     ]
   ]
 }

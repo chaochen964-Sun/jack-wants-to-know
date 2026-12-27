@@ -1,11 +1,11 @@
 {
   "symbol": "VRT",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "维谛技术是美国的数据中心基础设施公司，总部在俄亥俄州韦斯特维尔，2016 年从艾默生电气分拆独立。主要卖数据中心的电源和配电设备（UPS 不间断电源、母线槽）、散热设备（精密空调、液冷）和机柜，以及安装维护服务。客户是云服务商、托管数据中心运营商、电信和工业企业。AI 服务器耗电和发热大幅增加，带动它的订单近一年翻倍增长。",
   "facts": [
     [
       "市值",
-      "约 695 亿美元（2026年12月16日）"
+      "约 700 亿美元（2026年12月22日）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "市盈率",
-      "约 31 倍（2026年12月15日）"
+      "约 34 倍（过去 12 个月，2026年12月22日）"
     ],
     [
       "Beta",
@@ -44,12 +44,22 @@
     "last": {
       "date": "2026-10-28",
       "text": "2026 年第三季度：调整后每股收益 2.21 美元，高于预期的 1.82 美元；营收 43.1 亿美元，同比增 61%，高于预期的 37.6 亿美元；有机订单增长超过 100%。第四季度指引调整后每股收益 2.22–2.28 美元、营收 43.1–45.1 亿美元，并上调全年指引。"
+    },
+    "next": {
+      "date": "2027-02-10",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计日期，未确认）。"
     }
   },
   "events": [
     {
+      "date": "2026-12-22",
+      "title": "对华芯片法案引发科技股抛售，维谛当天跌约 6.9% 到 181.71 美元，次日反弹约 2.9%",
+      "url": "https://www.gurufocus.com/news/9267930/vrt-shares-fall-7-as-tech-selloff-hits-vertiv"
+    },
+    {
       "date": "2026-12-16",
-      "title": "科技股反弹，Vertiv 结束两天下跌，当天涨约 7%",
+      "title": "科技股反弹，Vertiv 结束两天下跌，当天收涨约 7.7%",
       "url": "https://www.gurufocus.com/news/9260124/vertiv-vrt-stock-jumps-7-as-tech-rally-snaps-twoday-slide"
     },
     {
@@ -66,11 +76,6 @@
       "date": "2026-12-04",
       "title": "科技股抛售波及 AI 基础设施股，维谛盘中跌约 8%",
       "url": "https://www.gurufocus.com/news/9240342/vertiv-vrt-shares-fall-8-as-tech-selloff-hits-ai-infrastructure-stocks"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "股价单日涨 8.1%，创 11 月 23 日以来最大涨幅",
-      "url": "https://unusualwhales.com/news/vertiv-stock-rises-biggest-gain-ai-infrastructure-2026-12-01"
     },
     {
       "date": "2026-10-28",
@@ -90,6 +95,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/vrt/company/"
+    ],
+    [
+      "StockAnalysis 行情和估值",
+      "https://stockanalysis.com/stocks/vrt/"
     ]
   ]
 }

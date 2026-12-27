@@ -1,8 +1,12 @@
 {
   "symbol": "ANET",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "Arista 网络是美国数据中心网络设备公司，总部在加州圣克拉拉，主要卖高速以太网交换机和路由器，以及配套的 EOS 网络操作系统和管理软件。最大的客户是微软、Meta 等超大型云服务商，AI 集群需要大量高速网络连接，所以 AI 业务增长很快；其余客户是大企业、金融机构和园区网络。和思科、英伟达在数据中心网络上竞争。",
   "facts": [
+    [
+      "市值",
+      "约 2963 亿美元（2026年12月24日）"
+    ],
     [
       "CEO",
       "乌拉尔（Jayshree Ullal）"
@@ -20,6 +24,14 @@
       "网络设备（数据中心交换机）"
     ],
     [
+      "市盈率",
+      "约 62.9 倍（过去 12 个月，2026年12月24日）"
+    ],
+    [
+      "Beta",
+      "约 1.60"
+    ],
+    [
       "2027 年指引",
       "营收增长 38%–40%，营业利润率约 49%（2026年12月10日）"
     ]
@@ -28,12 +40,22 @@
     "last": {
       "date": "2026-11-03",
       "text": "2026 年第三季度：营收 36.6 亿美元，同比增 58.5%，高于预期的约 36.0 亿美元；调整后每股收益 1.20 美元，高于预期的 1.07 美元。第四季度指引营收 39–40 亿美元、调整后每股收益 1.26–1.30 美元。"
+    },
+    "next": {
+      "date": "2027-02-11",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预计日期，未确认）。"
     }
   },
   "events": [
     {
+      "date": "2026-12-23",
+      "title": "摩根大通把它列入 2027 年科技股十大看好名单，瑞银也点名看好；股价涨约 2.4%，次日收在 234.54 美元",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64413312/why-is-arista-networks-stock-gaining-wednesday"
+    },
+    {
       "date": "2026-12-17",
-      "title": "AI 网络设备需求和机构买盘推动，股价涨约 4%，逼近历史高位",
+      "title": "AI 网络设备需求和机构买盘推动，股价盘中涨约 4%、收涨约 7.6%，逼近历史高位",
       "url": "https://www.tradingkey.com/news/market-movers/262353103-market-movers-anet-20261217"
     },
     {
@@ -49,11 +71,6 @@
     {
       "date": "2026-12-02",
       "title": "CEO 乌拉尔家族信托按预设计划申报再卖约 30 万股（约 6000 万美元）",
-      "url": "https://247wallst.com/investing/2026/12/03/aristas-ceo-is-selling-another-60-million-of-stock/"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "公司表示 AI 业务收入将翻倍到约 70 亿美元",
       "url": "https://247wallst.com/investing/2026/12/03/aristas-ceo-is-selling-another-60-million-of-stock/"
     },
     {
@@ -74,6 +91,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/anet/company/"
+    ],
+    [
+      "StockAnalysis 行情和估值",
+      "https://stockanalysis.com/stocks/anet/"
     ]
   ]
 }

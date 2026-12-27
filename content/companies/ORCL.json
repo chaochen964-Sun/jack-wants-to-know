@@ -1,11 +1,11 @@
 {
   "symbol": "ORCL",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "甲骨文是美国老牌企业软件公司，总部在得州奥斯汀，以 Oracle 数据库起家。收入来自三块：云服务和软件授权维护（数据库、ERP 等企业软件），云基础设施 OCI（出租 AI 算力和数据中心，是现在增长最快的部分），以及硬件和咨询服务。OCI 和 OpenAI、Meta 等签了巨额长期合同，在手订单很大，但为建数据中心大量举债和增发股票，自由现金流为负。",
   "facts": [
     [
       "市值",
-      "约 3401 亿美元（2026年12月15日）"
+      "约 3769 亿美元（2026年12月24日）"
     ],
     [
       "联席 CEO",
@@ -24,6 +24,18 @@
       "企业软件、云基础设施"
     ],
     [
+      "市盈率",
+      "约 20.5 倍（过去 12 个月，2026年12月24日）"
+    ],
+    [
+      "Beta",
+      "约 1.82"
+    ],
+    [
+      "股息率",
+      "约 1.67%（2026年12月24日）"
+    ],
+    [
       "剩余履约义务（RPO）",
       "约 6380 亿美元（2026年11月底）"
     ],
@@ -36,9 +48,24 @@
     "last": {
       "date": "2026-12-14",
       "text": "2027 财年第二季度：调整后每股收益 2.04 美元，高于预期的 1.89 美元；营收 220.9 亿美元，同比增 38%，高于预期的 213.2 亿美元。云基础设施（OCI）收入 100 亿美元，同比增 146%；剩余履约义务 6380 亿美元，环比少约 260 亿美元。第三季度指引营收增长 36%–40%，全年资本开支 900–950 亿美元。次日股价涨约 9.9%。"
+    },
+    "next": {
+      "date": "2027-03-11",
+      "confirmed": false,
+      "text": "2027 财年第三季度财报（预计日期，未确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "10-Q 披露：因美国「远程使用先进芯片」新规取消部分合同，要退还约 133 亿美元客户预付款；股价当周仍涨约 24%",
+      "url": "https://247wallst.com/investing/2026/12/18/oracle-will-refund-13-3-billion-in-customer-prepayments-after-canceling-contracts-over-new-u-s-ai-chip-export-rules/"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "联邦能源监管委员会批准给甲骨文和 OpenAI 新墨西哥数据中心园区供气的管道",
+      "url": "https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/"
+    },
     {
       "date": "2026-12-15",
       "title": "财报超预期后股价收涨 9.86% 至 108.32 美元",
@@ -48,11 +75,6 @@
       "date": "2026-12-14",
       "title": "第二季度营收和利润超预期，云收入增 80%，但剩余履约义务环比下降、自由现金流约负 244 亿美元",
       "url": "https://beinsure.com/news/oracle-stock-rises-after-q2-fy2027-earnings-beat/"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "奥本海默等多家投行下调目标价",
-      "url": "https://www.defenseworld.net/2026/12/10/oracle-nyseorcl-stock-price-target-lowered-at-oppenheimer.html"
     },
     {
       "date": "2026-12-04",
@@ -85,6 +107,10 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/orcl/company/"
+    ],
+    [
+      "MarketBeat 行情和估值",
+      "https://www.marketbeat.com/stocks/NYSE/ORCL/"
     ]
   ]
 }

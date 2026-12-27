@@ -1,11 +1,11 @@
 {
   "symbol": "SKHY",
-  "updated": "2026-12-19",
+  "updated": "2026-12-27",
   "about": "SK 海力士是韩国存储芯片公司，属于 SK 集团，总部在韩国利川，主要在韩国证券交易所交易，2026 年 7 月在美国纳斯达克发行 ADR（代码 SKHY，10 股 ADR 等于 1 股韩国普通股）。收入主要来自 DRAM 内存，尤其是给英伟达等 AI 加速器用的高带宽内存 HBM，它是 HBM 的主要供应商；其余是 NAND 闪存和固态硬盘。客户是 AI 芯片公司、云服务商、手机和电脑厂商。",
   "facts": [
     [
       "市值",
-      "约 6312 亿美元（2026年12月16日）"
+      "约 6203 亿美元（按韩国股价计算，2026年12月）"
     ],
     [
       "CEO",
@@ -36,24 +36,29 @@
   },
   "events": [
     {
+      "date": "2026-12-27",
+      "title": "宣布提前量产 8 层 HBM4E 内存（32GB），称是业内首个，原定 2027 年第一季度左右",
+      "url": "https://www.koreaherald.com/article/10980844"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "董事会批准投入 13.4 万亿韩元（约 100 亿美元）到外部 AI 和半导体基金，2027 年分期支付",
+      "url": "https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "集邦咨询预测三星 2027 年 HBM 份额将升到 40%，超过 SK 海力士",
+      "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html"
+    },
+    {
       "date": "2026-12-18",
       "title": "美光财报后股价下跌、提到中国出口限制，加上报道称阿里、字节、腾讯想减少向三星和 SK 海力士的存储订单，SKHY 盘前跌约 5%",
       "url": "https://www.benzinga.com/markets/tech/26/12/64287751/why-is-sk-hynix-stock-falling-friday"
     },
     {
-      "date": "2026-12-16",
-      "title": "科技股反弹，SKHY 当天涨约 7%",
-      "url": "https://www.gurufocus.com/news/9259679/sk-hynix-skhy-stock-jumps-7-as-chip-rally-lifts-tech-shares"
-    },
-    {
       "date": "2026-12-09",
       "title": "彭博报道：SK 海力士将保留中国工厂，同时检讨封装业务布局",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/sk-hynix-to-keep-china-plant-as-it-reviews-packaging-operations"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "美国联邦法官驳回 SK 海力士、三星、美光要求撤销 DRAM 合谋涨价集体诉讼的申请，案件继续",
-      "url": "https://finscans.com/news/2026/12/10/kessler-topaz-launches-sk-hynix-investigation-following"
     },
     {
       "date": "2026-10-28",
@@ -73,6 +78,10 @@
     [
       "GraniteShares ADR 说明",
       "https://graniteshares.com/research/sk-hynix-adr-skhy-what-the-nasdaq-listing-means-for-the-us-investors/"
+    ],
+    [
+      "CompaniesMarketCap 市值",
+      "https://companiesmarketcap.com/sk-hynix/marketcap/"
     ]
   ]
 }
