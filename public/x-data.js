@@ -2,6 +2,137 @@
 // X逼逼叨：每天早上的大人物言论汇总，最新的一天在前。
 export const days = [
   {
+    "date": "2026-12-29",
+    "title": "大人物言论汇总",
+    "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时的 X 原帖和转帖，Claude 补充新闻和官方声明。时间为布里斯班时间，不构成买卖建议。",
+    "groups": [
+      {
+        "title": "美国政策",
+        "items": [
+          {
+            "who": "特朗普",
+            "role": "总统（@POTUS 官方账号）",
+            "time": "2026-12-29T08:23:00+10:00",
+            "kind": "转发",
+            "text": "转帖白宫内容：签署 Kayleigh's Law Act of 2026、退伍军人法案（Major Richard Star Take Care of America's Veterans Act），以及对古巴政权的「精准打击」，理由是古巴的无人机和导弹能力构成威胁。",
+            "impact": "国防、地缘政治相关板块；没有关税或贸易的新发言。",
+            "note": "据 Grok 报告。Claude 补充：12 月 22 日起《纽约时报》等报道美方在加紧策划针对古巴无人机的打击；没有在官方网站核到这次行动的具体细节（NYT 报道经 Foreign Policy、Anadolu 转述，12 月 22/23 日）。"
+          },
+          {
+            "who": "美国国会 / 特朗普",
+            "role": "对华 AI 芯片出口管制法案",
+            "kind": "法案进展",
+            "text": "法案已获国会两院一致通过，特朗普 12 月 24 日前后表示会签署；汇总整理时没有找到已签署成法或在 Federal Register 刊登的记录。",
+            "impact": "NVDA、AMD、AVGO、MU 等芯片股和半导体设备股。",
+            "status": "国会两院已通过，尚未生效",
+            "note": "「会签署」是较早的说法：本站 12 月 28 日已收录他后来改口，说不会签、但会让法案继续走下去成为法律（CBS，美东 12 月 27 日）。汇总来源：Al Jazeera（12 月 25 日）、Axios（12 月 24 日）、Bloomberg Government、SCMP（12 月 25 日）。",
+            "tickers": [
+              "NVDA",
+              "AMD",
+              "AVGO",
+              "MU"
+            ],
+            "links": [
+              [
+                "CBS：特朗普不签芯片出口法案，但放行",
+                "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+              ]
+            ]
+          },
+          {
+            "who": "中国商务部",
+            "role": "官方机构",
+            "time": "2026-12-25",
+            "kind": "背景",
+            "text": "此前（12 月 22 日、25 日）就上述法案表示会坚决采取反制措施，并警告供应链混乱。",
+            "impact": "芯片股和半导体设备股。",
+            "status": "表态"
+          }
+        ]
+      },
+      {
+        "title": "科技 / AI / 芯片",
+        "items": [
+          {
+            "who": "David Sacks",
+            "role": "AI 政策负责人",
+            "time": "2026-12-29",
+            "kind": "转发",
+            "text": "转帖关于 AI 用户权利保护、国家创新文化与 AI 竞赛，以及涉及 Anthropic 的恶意软件指控的内容。",
+            "impact": "AI 监管讨论，间接影响 AI 相关科技股。",
+            "note": "据 Grok 报告，时间约 02:56–04:56，均为转帖。"
+          },
+          {
+            "who": "Elon Musk",
+            "role": "特斯拉 / xAI / SpaceX",
+            "time": "2026-12-29T02:29:00+10:00",
+            "kind": "X 原帖",
+            "text": "他说大约 3 到 4 年后，Starship 一天送入轨道的载荷，会超过地球其他所有发射一年的总量。",
+            "impact": "太空主题、SpaceX 相关。",
+            "status": "个人预测",
+            "note": "据 Grok 报告。"
+          },
+          {
+            "who": "Elon Musk",
+            "role": "特斯拉 / xAI / SpaceX",
+            "time": "2026-12-28T23:41:00+10:00",
+            "kind": "X 回复 / 转发",
+            "text": "回复用户用 Grok Bot 处理物业、账单、保险争议等复杂任务的故事；另外多次转帖 Tesla FSD / Cybercab 的正面评价。",
+            "impact": "TSLA 自动驾驶叙事、xAI。",
+            "note": "据 Grok 报告。所列时间是回复 Grok Bot 故事的时间。",
+            "tickers": [
+              "TSLA"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "美联储与华尔街",
+        "items": [
+          {
+            "who": "美联储",
+            "role": "官方账号",
+            "time": "2026-12-29",
+            "kind": "例行发布",
+            "text": "只有每周资产负债表、H.8 商业银行数据等例行发布，没有 FOMC 委员的重要发言，也没有新的政策信号。",
+            "note": "据 Grok 报告，时间约 07:18–07:32。"
+          },
+          {
+            "who": "Ray Dalio",
+            "role": "桥水基金创始人",
+            "time": "2026-12-29T07:00:00+10:00",
+            "kind": "X 原帖",
+            "text": "发了一条关于心理痛苦和开放思维的原则帖，没有市场观点。",
+            "note": "据 Grok 报告。"
+          },
+          {
+            "who": "Bill Ackman",
+            "role": "Pershing Square 创始人",
+            "kind": "转发",
+            "text": "只有转帖，涉及研究造假、抗议组织、古巴打击等，没有原创市场评论。",
+            "note": "据 Grok 报告。"
+          }
+        ]
+      },
+      {
+        "title": "背景",
+        "items": [
+          {
+            "who": "其他板块",
+            "kind": "背景",
+            "text": "科技巨头、芯片公司高管、AI 实验室负责人、RFK Jr./FDA、Pulte、中国官员、OPEC 过去 24 小时都没有查到新的重要发言或官方公告。美光没有 HBM/DRAM 价格、产能、订单的新变化。美股周一（12 月 28 日）正常交易，处在年末假期淡季。"
+          }
+        ]
+      }
+    ],
+    "full": [
+      [
+        "完整原文（Grok 整理的 X 原帖）",
+        "每日美股相关大人物言论追踪｜完整版｜2026-12-29\n\n检查时间范围：过去24小时（约2026-12-28 08:34 AEST 至 2026-12-29 08:34 AEST）\n时区：Australia/Brisbane (AEST, UTC+10)\n数据来源：仅X平台原帖及转帖，官方网站等由Claude负责。\n\n一、美国政治与政策\n1. @POTUS (President Donald J. Trump 官方账号)\n- 时间：2026-12-28 22:23 GMT (布里斯班 2026-12-29 08:23)\n  内容：多次转帖@WhiteHouse，包括签署Kayleigh’s Law Act of 2026（保护受害者）、Major Richard Star Take Care of America's Veterans Act、对古巴共产主义政权的精准打击（因无人机和导弹能力威胁）、武装部队相关内容。\n  简要说明：主要涉及国家安全、退伍军人政策及对古巴行动。可能影响国防、地缘政治相关板块，但无直接经济/关税/贸易新发言。\n  来源：X原帖转帖，非个人原创长文。\n\n2. 其他政治人物（JD Vance、Howard Lutnick、Scott Bessent、Jamieson Greer、David Sacks等）\n- 过去24小时未查到核心原帖或重要相关发言。\n- David Sacks (@DavidSacks) 有几条转帖：关于AI用户权利保护、国家创新文化与AI竞赛、以及针对Anthropic的恶意软件指控相关内容。时间约2026-12-28 16:56-18:56 GMT。\n  可能影响：AI监管与政策讨论，间接影响AI相关科技股，但均为转帖。\n\n二、科技巨头\n- Satya Nadella、Sundar Pichai、Andy Jassy、扎克伯格等过去24小时无相关原帖。\n\n三、芯片、存储与设备\n- 黄仁勋、苏姿丰、美光高管、陈立武等过去24小时无相关原帖。美光仅报HBM/DRAM等新变化，本次无。\n\n四、AI 模型与平台\n1. 马斯克 (@elonmusk)\n- 时间：2026-12-28 16:29 GMT (布里斯班 2026-12-29 02:29)\n  原帖：引用空间竞赛视频后发言：“There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year”\n  中文关键：大约3-4年后，Starship一天交付的轨道载荷将超过地球其余部分一年的总量。\n  可能影响：SpaceX相关（间接TSLA），强调运力突破，利好太空、AI计算卫星等主题。\n\n- 时间：2026-12-28 13:41 GMT (布里斯班 2026-12-28 23:41)\n  原帖：回复Grok Bot用户故事，简单回复“Grok Bot”。\n  相关：用户描述Grok Bot处理国际物业、账单、保险争议等复杂任务。\n  可能影响：xAI/Grok能力展示，利好AI应用与特斯拉相关叙事。\n\n- 其他：多次转帖Tesla FSD/Cybercab正面评价（“next level sh*t”、欧洲推广等），以及学术论文批评。\n  可能影响：TSLA自动驾驶进展正面反馈。\n\n2. 其他AI人物（Sam Altman、Dario Amodei、Demis Hassabis）过去24小时无相关原帖。\n\n五、利率与宏观\n- 美联储官方账号 (@federalreserve) 发布每周资产负债表、H.8商业银行资产数据等例行更新。\n  时间：约2026-12-28 21:18-21:32 GMT。\n  无FOMC委员个人重要发言。无新政策信号。\n\n六、华尔街\n1. Ray Dalio (@RayDalio)\n- 时间：2026-12-28 21:00 GMT (布里斯班 2026-12-29 07:00)\n  原帖：关于心理痛苦与开放思维的原则帖子（#principleoftheday），附图片。\n  另有文章链接帖。\n  可能影响：一般原则分享，无直接市场观点。\n\n2. Bill Ackman (@BillAckman)\n- 多条转帖，涉及研究数据欺诈、抗议组织、古巴打击等。无原创重要市场评论。\n\n- 其他（Jamie Dimon、巴菲特等）无相关原帖。\n\n七、医药监管\n- RFK Jr. 等过去24小时无相关原帖。\n\n八、房地产\n- Bill Pulte (@pulte) 过去24小时无相关原帖。\n\n九、中国政策\n- 无相关X原帖（何立峰等不活跃于X）。\n\n十、能源\n- 无OPEC或沙特能源部长相关原帖。\n\n总结：过去24小时核心人物原帖较少，主要为马斯克关于Starship运力与Grok的正面内容，以及特朗普官方账号的地缘政治转帖。无重大出口管制、利率、关税或公司指引新变化。周末无额外重要发言需补充。\n\n本简报仅汇总X原帖，不包含第三方分析或买卖建议。"
+      ]
+    ]
+  },
+  {
     "date": "2026-12-28",
     "title": "大人物言论汇总",
     "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时的 X 原帖，Claude 补充新闻和官方声明。时间为布里斯班时间，不构成买卖建议。",
