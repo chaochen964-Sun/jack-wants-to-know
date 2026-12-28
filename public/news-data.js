@@ -2,6 +2,54 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-cuba-chip-equipment-rebound-2026-12-28",
+    "time": "2026-12-29T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "ASML",
+      "LRCX",
+      "TER",
+      "INTC",
+      "NVDA",
+      "MU",
+      "CBRS",
+      "MRNA",
+      "DLTR",
+      "EXE",
+      "HOOD",
+      "MSTR"
+    ],
+    "lead": true,
+    "title": "美股小跌：标普跌 0.16%，空袭古巴压低情绪；芯片设备股反弹，费半由跌转涨 0.84%",
+    "summary": "美东 12 月 28 日周一，标普 500 跌 0.16% 到 7,418.97，道指跌 0.11% 到 50,481.92，纳指跌 0.38% 到 25,090.63。美军空袭古巴军事目标，加上特朗普让对华芯片出口法案不签也生效，早盘走低，之后收回大半。费城半导体指数开盘跌约 1.7%，最后涨 0.84% 到 9,825.07：阿斯麦涨 4.28%、泛林涨 3.84%，英伟达持平在 141.85 美元，美光跌 1.83%。Cerebras 跌 5.15%，因报道说 OpenAI 没达到收入目标。担心中国限制稀土反制，USA Rare Earth 涨约 13%。天然气跌约 14%，比特币回落到约 4.86 万美元。周三看美联储会议纪要。",
+    "sources": [
+      [
+        "钜亨网美股盘后",
+        "https://news.cnyes.com/news/id/6707032"
+      ],
+      [
+        "The Company Chronicle 收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+      ],
+      [
+        "TheStreet Pro 收盘整理",
+        "https://pro.thestreet.com/stock-market-today/2026-12-28"
+      ],
+      [
+        "finanzen.ch 标普 500 收盘",
+        "https://www.finanzen.ch/nachrichten/aktien/nyse-handel-s-p-500-schlussendlich-in-rot-1036854768"
+      ],
+      [
+        "finanzen.ch 纳指 100 收盘",
+        "https://www.finanzen.ch/nachrichten/aktien/zurueckhaltung-in-new-york-nasdaq-100-faellt-zum-handelsende-zurueck-1036854769"
+      ],
+      [
+        "Yahoo Finance：Cerebras 与 OpenAI",
+        "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+      ]
+    ]
+  },
+  {
     "id": "trump-wont-sign-chip-bill-becomes-law-2026-12-28",
     "time": "2026-12-28T08:15:00+10:00",
     "sector": "ai",

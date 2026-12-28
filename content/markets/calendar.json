@@ -17,68 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-18",
-      "brisbane": "早上（美东周四收盘后）",
-      "title": "美光发布季度财报",
-      "kind": "财报",
-      "why": "已公布（美东 12 月 17 日收盘后）：营收 636 亿美元创纪录、下季指引 680 亿美元，都超预期，但增速放缓、提到 NAND 需求逆风，12 月 18 日股价跌 6.22%，存储股跟跌。",
-      "source": "StockAnalysis 财报新闻",
-      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-      "confirmed": true,
-      "tickers": [
-        "MU"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "brisbane": "中午前后（时间未公布）",
-      "title": "日本央行议息结果",
-      "kind": "利率",
-      "why": "日元兑美元在 160 附近。日本央行若收紧政策、日元走强，可能引发套利交易平仓，曾多次带动美国科技股急跌。",
-      "source": "MT Newswires 外汇早报（经 Bigdata.com）",
-      "url": "https://app.bigdata.com/documents/0409746C909394C7A03B07716208F66C",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-18",
-      "brisbane": "早上（美东周四收盘后）",
-      "title": "耐克发布季度财报",
-      "kind": "财报",
-      "why": "已公布（美东 12 月 17 日收盘后）：营收降 11%，大中华区降 29%，12 月 18 日股价跌 6.65%。",
-      "source": "StockAnalysis 财报新闻",
-      "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
-      "confirmed": true,
-      "tickers": [
-        "NKE"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "brisbane": "时间未公布（美东 12 月 17 日）",
-      "title": "商务部长卢特尼克出席参议院银行委员会听证",
-      "kind": "政策",
-      "why": "已出席（美东 12 月 17 日）：卢特尼克说商务部认为英伟达芯片「不太可能」直接流入中国，没有拿出新的违规证据。市场视为解压，英伟达当天涨 11.75%，费城半导体指数涨 8.65%。",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-gain-1-5-185011319.html",
-      "confirmed": true,
-      "tickers": [
-        "NVDA"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "brisbane": "早上（美东周五全天）",
-      "title": "美股季度「四巫日」：股票期权、指数期权和期货同日到期",
-      "kind": "市场",
-      "why": "12 月 18 日（美东）是季度衍生品集中到期日，也是标普 500（加入 Cheniere、Roivant）和纳指 100（加入 Anthropic 等）调整生效前的最后一个交易日，指数基金收盘调仓，成交量通常大增、波动放大。",
-      "source": "Winus 四巫日整理（引用 Cboe、CME）",
-      "url": "https://winus.ai/blog/quadruple-witching",
-      "confirmed": true,
-      "tickers": [
-        "ANT"
-      ]
-    },
-    {
       "date": "2026-12-22",
       "brisbane": "凌晨 0:30（美东 12 月 21 日开盘前生效）",
       "title": "纳指 100 年度调整生效：Anthropic 等加入，CoreWeave 等移出",
@@ -215,22 +153,23 @@
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国 11 月商品贸易和库存初值",
       "kind": "数据",
-      "why": "用来估算第四季度 GDP，也能看出关税和 AI 设备进口的变化。",
-      "source": "Kagels Trading 经济日历",
-      "url": "https://kagels-trading.com/blog/economic-calendar/",
+      "why": "已公布：11 月商品贸易逆差扩大到 1,627 亿美元，创纪录，远高于约 1,456 亿的预期，AI 相关设备进口是主要推手。逆差扩大会拖低第四季度 GDP 估算。",
+      "source": "TheStreet Pro 收盘整理",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28",
       "confirmed": true
     },
     {
       "date": "2026-12-28",
       "title": "新加坡法院起诉英伟达前客户 Megaspeed",
       "kind": "个股",
-      "why": "两项处理犯罪所得的罪名，和英伟达芯片是否被转运到中国的调查有关。指控只针对公司，没有起诉英伟达。",
+      "why": "已起诉：Megaspeed 被控两项罪名，涉及 576 台装有英伟达芯片的服务器，价值约 1.62 亿美元。公司否认，案件延到 2 月 22 日。指控没有针对英伟达，英伟达周一收盘基本持平。",
       "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/singapore-to-charge-megaspeed-criminal-proceeds/",
+      "url": "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/",
       "confirmed": true,
       "tickers": [
         "NVDA"
-      ]
+      ],
+      "brisbane": "下午（新加坡时间周一）"
     },
     {
       "date": "2026-12-31",
@@ -270,7 +209,7 @@
       "brisbane": "美东 1 月 1 日前后，具体时刻未定",
       "title": "对华芯片出口法案预计自动成为法律（特朗普不签）",
       "kind": "政策",
-      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。总统有 10 天（不算周日）处理，国会仍在会期，不签也会成为法律，报道说是 1 月 1 日。要看中国是否同时公布反制，例如稀土管制。",
+      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。多数报道说是 1 月 1 日，也有说 1 月 2 日。生效后美国要用 90 天列出受限设备和工厂，再和荷兰、日本等盟友谈约 150 天。要看中国是否同时公布反制，例如稀土管制。",
       "source": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
       "confirmed": false,
@@ -438,6 +377,55 @@
       "tickers": [
         "GM",
         "F"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "凌晨 0:45（美东 12 月 30 日上午 9:45）",
+      "title": "美国 12 月芝加哥采购经理人指数",
+      "kind": "数据",
+      "why": "市场预期约 56，11 月是 57.4。看工厂订单有没有被加息和贸易争端拖慢。",
+      "source": "aktiencheck 道指收盘分析",
+      "url": "https://aktiencheck.de/artikel/dow-jones-analyse-des-tages-2026-12-28",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国每周初请失业金人数",
+      "kind": "数据",
+      "why": "上周 18.1 万人，低于预期。就业一直偏紧，会支持 1 月底再加息的预期。",
+      "source": "Vanderbilt Report 一周日程",
+      "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-14",
+      "brisbane": "晚上 10:00 起（美东上午 7 点起）",
+      "title": "摩根大通、摩根士丹利、花旗公布第四季度财报",
+      "kind": "财报",
+      "why": "财报季正式开始。看高利率对贷款和坏账的影响，以及 AI 公司发债给投行带来的收入。",
+      "source": "Admiral Markets 财报季日程",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027",
+      "confirmed": true,
+      "tickers": [
+        "JPM",
+        "MS",
+        "C"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "brisbane": "晚上 9:45 起（美东上午 6:45 起）",
+      "title": "美国银行、联合健康公布第四季度业绩",
+      "kind": "财报",
+      "why": "美国银行看消费者存款和信用卡还款情况；联合健康看医疗成本有没有回落，电话会在布里斯班晚上 11 点。",
+      "source": "Admiral Markets 财报季日程",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027",
+      "confirmed": true,
+      "tickers": [
+        "BAC",
+        "UNH"
       ]
     }
   ]
