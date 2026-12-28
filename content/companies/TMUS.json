@@ -1,11 +1,11 @@
 {
   "symbol": "TMUS",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "T-Mobile 美国是美国第二大无线运营商，为个人和企业提供手机通话、短信和 5G 数据服务（后付费、预付费 Metro 和批发），并销售手机、提供分期付款和保险，近年扩展家庭宽带和光纤。收入主要来自月费套餐，5G 网络覆盖领先。大股东是德国电信。",
   "facts": [
     [
       "市值",
-      "约 1747 亿美元（12月18日收盘）"
+      "约 1831 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 15.9 倍（滚动），预期约 12 倍（12月18日）"
+      "约 16.7 倍（滚动），预期约 12.6 倍（12月24日）"
     ],
     [
       "Beta",
@@ -33,13 +33,13 @@
     ],
     [
       "股息率",
-      "约 2.8%（12月18日）"
+      "约 2.7%（12月24日）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-10-28",
-      "text": "2026 年第三季度：后付费账户净增 27.4 万，每账户收入增长超过 4%，上调全年 EBITDA 和调整后自由现金流指引。"
+      "text": "2026 年第三季度：后付费账户净增 27.4 万，每账户收入增长超过 4%，上调全年 EBITDA 和调整后自由现金流指引。每股收益 3.22 美元，高于预期的 2.89 美元。"
     },
     "next": {
       "date": "2027-01-28",
@@ -48,6 +48,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-21",
+      "title": "与 AT&T、Verizon 的合资公司选 AST SpaceMobile 做首个卫星伙伴",
+      "url": "https://finance.yahoo.com/technology/articles/ast-spacemobile-shares-surge-21-155800536.html"
+    },
     {
       "date": "2026-11-03",
       "title": "Amdocs 宣布与 T-Mobile 发生软件服务纠纷",
@@ -75,7 +80,7 @@
       "https://stockanalysis.com/stocks/tmus/"
     ],
     [
-      "MarketBeat T-Mobile 概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/TMUS/"
     ]
   ]

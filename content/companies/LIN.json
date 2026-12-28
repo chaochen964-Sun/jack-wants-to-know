@@ -1,11 +1,11 @@
 {
   "symbol": "LIN",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "林德（Linde）是全球最大的工业气体公司，生产和销售氧气、氮气、氩气等空气气体，以及氢气、氦气、二氧化碳、电子特气和特种气体，并为客户设计建造气体工厂。客户遍及医疗、化工、能源、钢铁、电子半导体和食品行业，多为长期供气合同，收入稳定。",
   "facts": [
     [
       "市值",
-      "约 2269 亿美元（12月18日收盘）"
+      "约 2333 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 32.8 倍（滚动，12月18日）"
+      "约 33.8 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,7 +33,7 @@
     ],
     [
       "股息率",
-      "约 1.3%（季度股息 1.60 美元，12月18日）"
+      "约 1.3%（季度股息 1.60 美元，12月24日）"
     ]
   ],
   "earnings": {
@@ -48,6 +48,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-14",
+      "title": "氢能相关积压订单达到约 110 亿美元",
+      "url": "https://finance.yahoo.com/energy/articles/linde-lin-hydrogen-backlog-reaches-181211787.html"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "发行约 6.487 亿欧元债券",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/linde-lin-fairly-valued-648-170957582.html"
+    },
     {
       "date": "2026-10-29",
       "title": "第三季度盈利超预期，上调全年盈利展望（路透）",
@@ -74,7 +84,7 @@
       "https://stockanalysis.com/stocks/lin/"
     ],
     [
-      "MarketBeat 林德概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/LIN/"
     ]
   ]

@@ -1,11 +1,11 @@
 {
   "symbol": "DIS",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "迪士尼（Walt Disney）是全球最大的娱乐公司之一。业务分三块：娱乐（电影、电视网、Disney+ 和 Hulu 流媒体）、体育（ESPN）和体验（主题乐园、度假村、邮轮和消费品）。收入来自乐园门票和消费、流媒体订阅、广告和授权，2026 年由 Josh D'Amaro 接任 CEO。",
   "facts": [
     [
       "市值",
-      "约 2205 亿美元（12月18日收盘）"
+      "约 2328 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 22.9 倍（滚动），预期约 16.9 倍（12月18日）"
+      "约 24.2 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,10 +33,20 @@
     ],
     [
       "股息率",
-      "约 1.6%（年股息 2 美元，12月18日）"
+      "约 1.5%（年股息 2 美元，12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-23",
+      "title": "股价当天涨 2.1%、创一年新高，摩根士丹利看好其不易被 AI 取代",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "《复仇者联盟：毁灭日》北美首周末票房 3.65 亿美元创历史纪录，全球 9.77 亿美元",
+      "url": "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/"
+    },
     {
       "date": "2026-12-17",
       "title": "美国联邦通信委员会主席称，尽管法院已有裁决，对迪士尼多元化政策的调查仍继续",
@@ -56,25 +66,23 @@
       "date": "2026-12-01",
       "title": "Disney+ 与 Hulu 正式合并为一个流媒体应用",
       "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "调整流媒体工程团队，两名资深高管离职",
-      "url": "https://www.businessinsider.com/disney-shakes-up-streaming-engineering-teams-read-memo-andre-rohe-2026-12"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "联邦法官叫停 FCC 对迪士尼旗下 8 家 ABC 电视台牌照的提前审查",
-      "url": "https://stockanalysis.com/news/judge-blocks-fcc-review-abc-licenses/"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/dis/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/DIS/"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-11-17",
+      "text": "2026 财年第四季度：每股收益 1.77 美元，高于预期的 1.67 美元。"
+    },
     "next": {
       "date": "2027-02-01",
       "confirmed": false,

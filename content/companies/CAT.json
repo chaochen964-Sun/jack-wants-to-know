@@ -1,11 +1,11 @@
 {
   "symbol": "CAT",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "卡特彼勒（Caterpillar）是全球最大的工程机械和矿山设备制造商，产品包括挖掘机、装载机、矿用卡车、柴油和天然气发动机、工业燃气轮机和机车。除建筑和矿业外，它的发动机和燃气轮机（Solar Turbines）也用于数据中心备用和现场发电，受益于 AI 用电需求。收入来自设备销售、零部件和服务，以及金融业务。",
   "facts": [
     [
       "市值",
-      "约 2619 亿美元（12月18日收盘）"
+      "约 2694 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 22.5 倍（滚动），预期约 17.5 倍（12月18日）"
+      "约 23.1 倍（滚动），预期约 18 倍（12月24日）"
     ],
     [
       "Beta",
@@ -33,13 +33,13 @@
     ],
     [
       "股息率",
-      "约 1.1%（12月18日）"
+      "约 1.1%（12月24日）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-10-29",
-      "text": "2026 年第三季度盈利好于预期，但股价开盘走低。"
+      "text": "2026 年第三季度盈利好于预期，但股价开盘走低。每股收益 7.20 美元，高于预期的 7.06 美元。"
     },
     "next": {
       "date": "2027-02-04",
@@ -48,6 +48,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-26",
+      "title": "遭投资者提起证券集体诉讼，首席原告申请截止日为 2027 年 2 月 19 日",
+      "url": "https://www.globenewswire.com/news-release/2026/12/27/3427546/0/en/cat-investor-notice-caterpillar-inc-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-february-19-2027-deadline.html"
+    },
     {
       "date": "2026-11-18",
       "title": "投入 10 亿美元扩大小型设备业务（巴伦周刊）",
@@ -75,7 +80,7 @@
       "https://stockanalysis.com/stocks/cat/"
     ],
     [
-      "MarketBeat 卡特彼勒概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NYSE/CAT/"
     ]
   ]

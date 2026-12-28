@@ -1,11 +1,11 @@
 {
   "symbol": "NKE",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "耐克（Nike）是全球最大的运动鞋服公司，旗下有 Nike、Jordan 和 Converse 品牌，设计并销售运动鞋、服装和装备。通过批发给零售商和自营门店、官网及 App 直销，北美、欧洲和大中华区是主要市场。近两年销售下滑，正在推进扭转计划。",
   "facts": [
     [
       "市值",
-      "约 472 亿美元（12月18日收盘）"
+      "约 494.5 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,15 +25,15 @@
     ],
     [
       "市盈率",
-      "约 16.6 倍（滚动），预期约 26.8 倍（12月18日）"
+      "约 17.3 倍（滚动，12月24日）"
     ],
     [
       "Beta",
-      "1.03"
+      "1.02"
     ],
     [
       "股息率",
-      "约 5.2%（年股息 1.64 美元，12月18日）"
+      "约 4.9%（年股息 1.64 美元，12月24日）"
     ]
   ],
   "earnings": {
@@ -43,6 +43,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "彭博：耐克讨论结束勒布朗·詹姆斯的终身合约，已和杜兰特分手",
+      "url": "https://finance.yahoo.com/media-advertising/articles/nike-weighed-ending-lebron-james-204516384.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Williams Trading 把评级下调到卖出，目标价从 28 美元降到 21 美元",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-sell-analysts-warn-140648546.html"
+    },
     {
       "date": "2026-12-18",
       "title": "据彭博，耐克冻结招聘、削减高管差旅，承认市场份额流失",
@@ -62,22 +72,16 @@
       "date": "2026-11-19",
       "title": "宣布季度股息每股 0.41 美元",
       "url": "https://www.businesswire.com/news/home/20261119244321/en/NIKE-Inc.-Declares-0.41-Quarterly-Dividend/"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "计划一半中国市场产品在本地设计，扭转销售下滑",
-      "url": "https://www.reuters.com/business/retail-consumer/nike-aims-design-half-its-china-sportswear-products-locally-2026-11-18/"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "公布「Full Stride Ahead」计划，目标到 2031 财年新增约 50 亿美元营收",
-      "url": "https://invezz.com/news/2026/11/17/nike-outlines-5b-growth-plan-as-turnaround-faces-challenges-in-china-and-sportswear/"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/nke/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/NKE/"
     ]
   ]
 }

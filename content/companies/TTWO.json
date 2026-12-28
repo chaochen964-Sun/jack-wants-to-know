@@ -1,11 +1,11 @@
 {
   "symbol": "TTWO",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "Take-Two Interactive 是美国大型游戏公司，旗下有 Rockstar Games、2K 和 Zynga。代表作包括《侠盗猎车手》（GTA）、《荒野大镖客》、NBA 2K、《文明》、《黑手党》和多款手游。收入来自游戏销售、游戏内购和手游广告。2026 年 11 月推出的《GTA VI》首日销售额近 40 亿美元，创娱乐产品纪录。",
   "facts": [
     [
       "市值",
-      "约 434 亿美元（12月11日收盘）"
+      "约 395.5 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "GAAP 亏损；预期市盈率约 21 倍（12月11日）"
+      "GAAP 亏损，无滚动市盈率（12月24日）"
     ],
     [
       "Beta",
@@ -37,6 +37,16 @@
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-25",
+      "title": "《GTA VI》首日销售约 37.9 亿美元，但股价仍低于游戏上线前一天",
+      "url": "https://247wallst.com/investing/2026/12/25/take-two-stock-is-lower-than-the-day-before-gta-6-launch-despite-it-making-3-79-billion-on-day-one/"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "要求下架用 AI 制作的非官方《GTA VI》电脑版",
+      "url": "https://finance.yahoo.com/technology/ai/articles/two-interactive-software-ttwo-issued-231417329.html"
+    },
     {
       "date": "2026-12-11",
       "title": "《GTA VI》夺得 TGA 年度游戏大奖，估计销量约 6000 万份，股价涨约 3%",
@@ -56,17 +66,27 @@
       "date": "2026-11-21",
       "title": "《GTA VI》首日销售额 38 亿美元，创娱乐产品新纪录",
       "url": "https://www.theguardian.com/games/2026/nov/21/a-new-record-for-entertainment-grand-theft-auto-vi-sales-hit-38bn-on-first-day-of-release-developer-says"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "《GTA VI》首发日销售近 40 亿美元，预购 3250 万份",
-      "url": "https://www.wsj.com/business/media/take-twos-grand-theft-auto-vi-hits-nearly-4-billion-in-sales-on-launch-day-a1e35d15"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/ttwo/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/TTWO/"
     ]
-  ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-09",
+      "text": "2027 财年第二季度：每股收益 0.99 美元，高于预期的 0.96 美元。"
+    },
+    "next": {
+      "date": "2027-02-08",
+      "confirmed": false,
+      "text": "2027 财年第三季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

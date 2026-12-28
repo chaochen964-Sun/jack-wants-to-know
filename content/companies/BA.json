@@ -1,11 +1,11 @@
 {
   "symbol": "BA",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "波音（Boeing）是美国最大的航空航天公司，业务分为民用飞机（737、787、777 等客机）、防务太空与安全（军机、加油机、卫星、导弹防御）和全球服务（维修和零部件）。收入主要来自飞机交付，近年因 737 MAX 质量问题受到 FAA 严格监管，正在恢复产量。",
   "facts": [
     [
       "市值",
-      "约 1239 亿美元（12月18日收盘）"
+      "约 1286 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -33,10 +33,20 @@
     ],
     [
       "市盈率",
-      "约 17 倍（滚动，12月18日）"
+      "约 17.7 倍（滚动，12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-27",
+      "title": "2026 年 737 交付 500 架的目标预计达不到，三家大行下调目标价",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64442975/boeing-stock-drops-30-in-2026-why-every-rally-fails-and-what-next-in-2027"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "长荣航空再买 16 架波音 787-9，最高值 67.6 亿美元",
+      "url": "https://247wallst.com/investing/2026/12/24/boeing-stock-is-down-26-in-2026-despite-another-dreamliner-win/"
+    },
     {
       "date": "2026-12-14",
       "title": "777X 宽体机发动机修复方案未通过测试，2027 年首批交付或受影响，股价跌 5.4% 至 52 周新低",
@@ -56,16 +66,6 @@
       "date": "2026-11-23",
       "title": "获美国空军 28.2 亿美元合同，生产 15 架 KC-46A 加油机",
       "url": "https://www.tipranks.com/news/the-fly/boeing-awarded-2-82b-air-force-contract-modification-thefly-news"
-    },
-    {
-      "date": "2026-11-20",
-      "title": "美国交通部监察长将审计 FAA 对波音的监管",
-      "url": "https://www.reuters.com/business/aerospace-defense/us-transportation-dept-watchdog-audit-faa-oversight-boeing-2026-11-20/"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "民用飞机部门裁员约 2500 人（约 5%）",
-      "url": "https://www.businessinsider.com/boeing-layoffs-cut-2500-staff-read-the-memo-2026-11"
     }
   ],
   "sources": [
@@ -74,11 +74,15 @@
       "https://stockanalysis.com/stocks/ba/"
     ],
     [
-      "MarketBeat 波音概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NYSE/BA/"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-10-27",
+      "text": "2026 年第三季度：每股亏损 0.34 美元，低于预期的亏损 0.25 美元。"
+    },
     "next": {
       "date": "2027-01-26",
       "confirmed": false,

@@ -1,11 +1,11 @@
 {
   "symbol": "UAL",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "联合航空（United Airlines）是美国三大航空公司之一，以芝加哥、丹佛、休斯顿、纽瓦克、旧金山等为枢纽，国际航线网络是美国航司中最大的之一，横跨大西洋、太平洋和拉美。收入主要来自客运，另有货运和 MileagePlus 常旅客计划。",
   "facts": [
     [
       "市值",
-      "约 347 亿美元（12月18日收盘）"
+      "约 351.6 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 9.8 倍（滚动，12月18日）"
+      "约 9.9 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -48,6 +48,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-21",
+      "title": "开通旧金山直飞爱达荷瀑布航线",
+      "url": "https://www.bizjournals.com/sanfrancisco/news/2026/12/21/united-airlines-new-route-sfo-idaho-falls-ual.html"
+    },
     {
       "date": "2026-12-18",
       "title": "推出配平躺座椅和星链 Wi-Fi 的横贯美国航线新机型 Coastliner A321（1月7日首航），并启用高端支线机 CRJ450",
@@ -75,7 +80,7 @@
       "https://stockanalysis.com/stocks/ual/"
     ],
     [
-      "MarketBeat 美联航概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/UAL/"
     ]
   ]

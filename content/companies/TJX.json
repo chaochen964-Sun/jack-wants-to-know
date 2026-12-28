@@ -1,11 +1,11 @@
 {
   "symbol": "TJX",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "TJX 是美国最大的折扣服装和家居零售商，旗下有 T.J. Maxx、Marshalls、HomeGoods、Sierra，以及加拿大的 Winners 和欧洲、澳洲的 TK Maxx。它以低于百货公司的价格销售品牌服装、鞋包和家居用品，靠灵活采购品牌商的过季和多余库存获利。经济不好时往往更受消费者欢迎。",
   "facts": [
     [
       "市值",
-      "约 1514 亿美元（12月7日）"
+      "约 1527 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 25 倍（滚动，12月7日）"
+      "约 25.3 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,13 +33,18 @@
     ],
     [
       "股息率",
-      "约 1.4%（年股息 1.92 美元）"
+      "约 1.4%（年股息 1.92 美元，12月24日）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-11-18",
       "text": "2027 财年第三季度：调整后每股收益 1.34 美元，与预期持平；营收约 160 亿美元，高于预期的 158.5 亿美元；同店销售增长 4%，上调全年指引。"
+    },
+    "next": {
+      "date": "2027-02-24",
+      "confirmed": false,
+      "text": "2027 财年第四季度财报（预估日期，以公司公告为准）。"
     }
   },
   "events": [
@@ -77,6 +82,10 @@
     [
       "MarketBeat（12月7日数据）",
       "https://www.marketbeat.com/instant-alerts/analyst-wells-fargo-company-has-lowered-expectations-for-tjx-companies-nyse-tjx-stock-price-2026-12-07/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/TJX/"
     ]
   ]
 }
