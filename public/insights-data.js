@@ -1419,54 +1419,79 @@ export const movers = {
       "session": "2026-12-28",
       "sessionLabel": "美东周一收盘，即布里斯班周二早上（澳股是周一澳交所收盘）",
       "threshold": 3.5,
-      "summary": "自选名单里这天有 3 只涨超 3.5%、11 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-      "source": "每日看盘收盘价（Yahoo Finance）",
-      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "summary": "AI 分析：自选名单 3 只涨超 3.5%、11 只跌超 3.5%，主要有三条线。第一，对华芯片出口法案将不签也生效：阿斯麦因为没有担心的那么强硬而反弹，稀土股 Energy Fuels 押中国反制而上涨，百度、哔哩哔哩等中概股下跌。第二，比特币一度跌破 4.8 万美元，两倍做多的基金跌、做空的涨。第三，假期成交清淡，投资者年底获利了结，太空、量子、语音 AI 等波动大的股票跌得多，大多没有公司自身的坏消息。",
+      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+      "url": "https://unusualwhales.com/news/stock-market-close-cuba-strike-chip-export-bill-2026-12-28",
       "gainers": [
         {
           "symbol": "UUUU",
           "name": "Energy Fuels",
           "kind": "公司",
           "change": "+5.78%",
-          "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国铀和稀土生产商，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa），也用它提炼稀土。",
+          "why": "跟着稀土股一起涨。对华芯片出口法案将不签也生效，中国说会反制，投资者押注中国可能限制稀土出口，美国本土的供应商会更抢手。同行 USA Rare Earth 当天涨约 13%。出口限制目前还没有发生，这是预期推动的上涨。",
           "sources": [
+            [
+              "Benzinga：Energy Fuels 上涨",
+              "https://www.benzinga.com/trading-ideas/movers/26/12/64456186/energy-fuels-stock-gains-as-investors-weigh-risks-of-chinese-export-restrictions"
+            ],
+            [
+              "雅虎财经：稀土股大涨",
+              "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/UUUU/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ASML",
           "name": "阿斯麦",
           "kind": "公司",
           "change": "+4.28%",
-          "about": "阿斯麦是荷兰的芯片制造设备公司，总部在费尔德霍芬，是全球唯一能造 EUV 极紫外光刻机的厂商，光刻机是生产先进芯片最关键的设备。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "荷兰芯片设备公司，全球唯一能造 EUV 极紫外光刻机的厂商。",
+          "why": "特朗普说对华芯片法案他不签、但让它生效，投资者觉得没有担心的那么强硬。法案生效后美国要用 90 天列出受限设备和工厂，再和盟友谈约 150 天，荷兰政府也反对，留有协商空间。中国约占它收入两成，长期影响还不清楚。",
           "sources": [
+            [
+              "StreetInsider",
+              "https://www.streetinsider.com/Investing/ASML+shares+rise+after+Trump+declines+to+sign+chip+export+law/27516898.html"
+            ],
+            [
+              "TradingNews：芯片法案时间表",
+              "https://www.tradingnews.com/news/asml-stock-forecast-shares-rally-3-9-to-1396-1305-floor-protects-1590-usd-target"
+            ],
+            [
+              "finanzen.ch 纳指 100 收盘",
+              "https://www.finanzen.ch/nachrichten/aktien/zurueckhaltung-in-new-york-nasdaq-100-faellt-zum-handelsende-zurueck-1036854769"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/ASML/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SBIT",
           "name": "两倍做空比特币 ETF",
           "kind": "基金",
           "change": "+4.25%",
-          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做空比特币 ETF：比特币一天跌 1%，它的目标是涨约 2%。",
+          "why": "比特币下跌，做空的基金就上涨。比特币从周日的 5 万美元上方回落，周一一度跌破 4.8 万美元，报道归因于美军空袭古巴、芯片法案带来的避险情绪，以及 Mt. Gox 转移约 3.4 万枚比特币。",
           "sources": [
+            [
+              "BeInCrypto：Mt. Gox 转币",
+              "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+            ],
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SBIT/"
             ]
-          ],
-          "pending": true
+          ]
         }
       ],
       "losers": [
@@ -1475,168 +1500,248 @@ export const movers = {
           "name": "特朗普媒体",
           "kind": "公司",
           "change": "−9.18%",
-          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "特朗普媒体科技集团，运营社交平台 Truth Social 和流媒体 Truth+，12 月刚和核聚变公司 TAE Technologies 合并。",
+          "why": "没有查到当天的新坏消息，更像合并完成后抛压的延续。盘中跌到 1.82 美元，创历史新低，收 1.88 美元。报道提到它收入很少、短期资金偏紧；公司还在评估分拆或出售 Truth Social 等媒体业务，前景不清楚。",
           "sources": [
+            [
+              "GuruFocus：DJT 创历史新低",
+              "https://www.gurufocus.com/news/9273381/djt-hits-record-low-of-182-after-tae-fusion-merger"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/DJT/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BILI",
           "name": "哔哩哔哩",
           "kind": "公司",
           "change": "−8.14%",
-          "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "哔哩哔哩（B 站），中国年轻人聚集的视频社区，收入来自广告、手机游戏、直播和付费会员。",
+          "why": "没有查到公司当天的新消息，主要是跟着中概股跌：芯片法案将生效，金龙指数跌 2.77%。它跌得更多，报道认为和获利了结有关：股价从 11 月 20 日的 10.60 美元涨到上周四的 13.39 美元，涨了约 26%。12 月上海监管部门因电信诈骗风险约谈公司、CEO 卖出约 3,100 万美元股票，这些旧事也还压着股价。",
           "sources": [
+            [
+              "Tickeron：哔哩哔哩为什么跌",
+              "https://tickeron.com/blogs/why-is-bilibili-inc-bili-stock-down-5-68-today-79446/"
+            ],
+            [
+              "智通（长桥）：隔夜美股",
+              "https://longbridge.com/en/news/309912022"
+            ],
+            [
+              "路透（WHTC）：上海监管部门约谈 B 站",
+              "https://whtc.com/2026/12/11/shanghai-regulator-summons-bilibili-over-telecom-fraud-risks/"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BILI/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "PONY",
           "name": "小马智行",
           "kind": "公司",
           "change": "−6.09%",
-          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车，也做自动驾驶卡车和技术授权。",
+          "why": "没有查到公司自身的坏消息。周一港股先跌，恒生科技指数跌 3.48%，小马智行港股跌 5.34%，美股开盘后跟着走低。报道还提到年底获利了结和为抵税卖出亏损股。几位高管当天申报卖股，是为了交限制性股票的税，金额很小。",
           "sources": [
+            [
+              "Tickeron：小马智行为什么跌",
+              "https://tickeron.com/blogs/why-is-pony-ai-inc-pony-stock-down-5-92-today-79453/"
+            ],
+            [
+              "Kalkine：彭军申报卖股",
+              "https://kalkine.com/news/announcements/peng-jun-files-to-sell-145973-pony-ai-ads-for-tax-coverage"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/PONY/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "LUNR",
           "name": "Intuitive Machines",
           "kind": "公司",
           "change": "−5.56%",
-          "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国太空公司，设计和运营月球着陆器，为 NASA 和商业客户把设备送上月球。",
+          "why": "没有查到公司自身的消息，是太空股一起跌。报道说假期前后成交少、又没有新的利好，投资者年底获利了结，资金从波动大的股票撤出。同行火箭实验室跌 3.96%，AST 太空移动跌 4.78%。",
           "sources": [
+            [
+              "Tickeron：Intuitive Machines 下跌",
+              "https://tickeron.com/blogs/intuitive-machines-lunr-down-4-9-is-this-space-sell-off-a-dip-worth-watching-80145/"
+            ],
+            [
+              "长桥：太空股普跌",
+              "https://longbridge.com/en/news/309891622"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/LUNR/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ASTS",
           "name": "AST 太空移动",
           "kind": "公司",
           "change": "−4.78%",
-          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "正在建设卫星手机网络的美国公司，用大型低轨卫星直接连接普通手机，在没有基站的地方提供信号。",
+          "why": "没有查到公司自身的坏消息，原因和 Intuitive Machines 相同：成交清淡，太空股年底被获利了结。同一天有报道说，美国频谱新规提案可能给手机直连卫星多开放最多 482 兆赫，本来算好消息，但几家大运营商反对其中一部分，没能撑住股价。",
           "sources": [
+            [
+              "24/7 Wall St：AST 下跌与频谱计划",
+              "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/"
+            ],
+            [
+              "长桥：太空股普跌",
+              "https://longbridge.com/en/news/309891622"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/ASTS/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "IONQ",
           "name": "IonQ",
           "kind": "公司",
           "change": "−4.67%",
-          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国量子计算公司，用离子阱技术制造量子计算机，通过云平台和直接销售提供算力。",
+          "why": "没有查到公司自身的坏消息。报道认为它是跟着科技股被卖：芯片法案将生效，中国说会反制，虽然 IonQ 并不是芯片公司。量子股当天普遍下跌，Rigetti 盘中跌约 5%。收盘后才宣布它 1 月 4 日纳入标普中型股 400，这个消息没有反映在当天的跌幅里。",
           "sources": [
+            [
+              "Benzinga：IonQ 受芯片法案拖累",
+              "https://www.benzinga.com/trading-ideas/movers/26/12/64459072/ionq-stock-slides-on-china-chip-law-pressure"
+            ],
+            [
+              "长桥：量子股盘中下跌",
+              "https://longbridge.com/en/news/309891374"
+            ],
+            [
+              "Investing.com：标普指数成分调整",
+              "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/IONQ/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITU",
           "name": "两倍做多比特币 ETF（ProShares）",
           "kind": "基金",
           "change": "−3.98%",
-          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做多比特币 ETF，目标是每天提供比特币当日涨跌幅的两倍。",
+          "why": "跟着比特币下跌，两倍杠杆放大了跌幅。比特币周一一度跌破 4.8 万美元，原因和上面的 SBIT 相同。",
           "sources": [
+            [
+              "BeInCrypto：Mt. Gox 转币",
+              "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+            ],
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BITU/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BIDU",
           "name": "百度",
           "kind": "公司",
           "change": "−3.96%",
-          "about": "百度（Baidu）是中国最大的搜索引擎公司，正在转型为 AI 公司：业务包括搜索和在线广告、百度智能云（AI 算力和大模型服务。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "中国最大的搜索引擎公司，正在转型做 AI，业务包括搜索广告、AI 云和萝卜快跑无人驾驶出租车。",
+          "why": "没有查到公司自身的坏消息，主要是政策影响：芯片法案将收紧中国公司买先进 AI 芯片的渠道，投资者担心百度训练模型和发展 AI 云会受限。中概股当天普跌，金龙指数跌 2.77%。",
           "sources": [
+            [
+              "Tickeron：百度跌约 4%",
+              "https://tickeron.com/blogs/baidu-bidu-vs-kweb-why-a-4-slide-revives-the-single-stock-vs-china-tech-basket-debate-80147/"
+            ],
+            [
+              "智通（长桥）：隔夜美股",
+              "https://longbridge.com/en/news/309912022"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BIDU/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITX",
           "name": "两倍做多比特币 ETF",
           "kind": "基金",
           "change": "−3.85%",
-          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Volatility Shares 发行的两倍做多比特币 ETF，目标是每天提供比特币当日涨跌幅的两倍。",
+          "why": "和 BITU 一样，跟着比特币下跌，两倍杠杆放大了跌幅。",
           "sources": [
+            [
+              "BeInCrypto：Mt. Gox 转币",
+              "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+            ],
+            [
+              "The Company Chronicle 收盘报道",
+              "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/BITX/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SOUN",
           "name": "SoundHound",
           "kind": "公司",
           "change": "−3.77%",
-          "about": "SoundHound AI 是美国独立语音 AI 公司。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国语音 AI 公司，为汽车、餐厅点餐和客服中心提供语音助手和 AI 客服。",
+          "why": "没有查到公司自身的新消息。它股价低、波动大，科技股走弱时常跌得更多。报道提到的老问题还在：上季收入增长 48.5%，但毛利率从 59.3% 降到 50.3%，调整后亏损扩大，股数也在增加。",
           "sources": [
+            [
+              "24/7 Wall St：SoundHound 的分歧",
+              "https://247wallst.com/investing/2026/12/28/an-ai-analyst-just-said-avoid-soundhound-under-3-wall-street-completely-disagreed/"
+            ],
+            [
+              "MarketBeat：SoundHound 下跌",
+              "https://www.marketbeat.com/instant-alerts/price-soundhound-ai-nasdaq-soun-stock-price-down-51-time-to-sell-2026-12-28/"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/SOUN/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "AVAV",
           "name": "AeroVironment",
           "kind": "公司",
           "change": "−3.53%",
-          "about": "AeroVironment（AV）是美国国防科技公司。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国国防科技公司，生产小型无人机、弹簧刀巡飞弹、反无人机系统和激光武器，客户主要是美国国防部和盟国军队。",
+          "why": "没有查到公司自身的消息。美军空袭古巴后，无人机股早盘一度上涨，但国防股很快回落，报道说一次空袭改变不了国防预算。它过去一个月涨了约 36%，近一周已在回调，当天可能是获利了结的延续，这是 AI 的推断。",
           "sources": [
+            [
+              "雅虎财经：空袭古巴后国防股变化不大",
+              "https://finance.yahoo.com/markets/stocks/article/defense-stocks-little-changed-after-us-strikes-havana-175020293.html"
+            ],
+            [
+              "GuruFocus：AeroVironment 跌 3.5%",
+              "https://www.gurufocus.com/news/9273514/aerovironment-avav-down-35-now-undervalued"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/AVAV/"
             ]
-          ],
-          "pending": true
+          ]
         }
-      ],
-      "pending": true
+      ]
     },
     {
       "id": "us",
