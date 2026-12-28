@@ -1,6 +1,6 @@
 {
   "symbol": "ETHD",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF），目标是每天提供彭博以太坊指数当日涨跌幅的负两倍，通过以太坊期货实现，不直接持有以太币。以太坊跌 1%，它大约涨 2%；以太坊涨，它加倍亏。每天重新平衡会造成长期损耗，只适合短线交易或对冲。",
   "facts": [
     [
@@ -33,14 +33,28 @@
     ],
     [
       "最近一年",
-      "约 +5.4%（截至 10月8日，含分红）"
+      "价格约 -3.5%（截至 12月24日，未计分红）"
+    ],
+    [
+      "收盘价",
+      "48.89 美元（12月24日），一年区间 22.88–106.80 美元"
     ]
   ],
-  "events": [],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "title": "以太坊 24 小时涨约 5.6%，加密市场空头爆仓约 2.7 亿美元",
+      "url": "https://coinpaper.com/41100/crypto-market-live-bitcoin-hits-49-000-as-zcash-ethereum-and-solana-rally"
+    }
+  ],
   "sources": [
     [
       "StockAnalysis ETF 资料",
       "https://stockanalysis.com/etf/ethd/"
+    ],
+    [
+      "Yahoo Finance 行情",
+      "https://finance.yahoo.com/quote/ETHD/"
     ]
   ]
 }

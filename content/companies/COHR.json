@@ -1,11 +1,11 @@
 {
   "symbol": "COHR",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "Coherent（高意）是美国光学和激光公司，总部在宾州，前身是 II-VI，2022 年收购原 Coherent 后改用现名。它生产光模块（数据中心和通信用光收发器）、激光器、光学材料和碳化硅等，收入主要来自 AI 数据中心和通信，其次是工业激光和电子材料。AI 数据中心对高速光模块的需求是它近年股价大涨的主要原因。",
   "facts": [
     [
       "市值",
-      "约 386 亿美元（11月25日）"
+      "约 506.9 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 40 倍（滚动，11月25日）"
+      "约 53.4 倍（滚动，12月24日）"
     ],
     [
       "Beta",
-      "2.23"
+      "2.16"
     ],
     [
       "股息",
@@ -39,10 +39,20 @@
   "earnings": {
     "last": {
       "date": "2026-11-04",
-      "text": "2027 财年第一季度：调整后每股收益 1.90 美元，略低于预期的 1.97 美元；营收 23.7 亿美元，高于预期的 23 亿美元。"
+      "text": "2027 财年第一季度：营收 23.7 亿美元，同比增长约 50%；调整后每股收益 2.09 美元，高于预期的 1.80 美元（GAAP 1.90 美元）。第二季度指引营收 25.5–27.5 亿美元、调整后每股收益 2.28–2.48 美元。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-23",
+      "title": "CNBC：英伟达 2026 年至少对外投资 700 亿美元，Coherent 是被投公司之一",
+      "url": "https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "国会通过对华芯片出口法案，光通信股重挫，Coherent 当天跌 12.6%",
+      "url": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/"
+    },
     {
       "date": "2026-12-14",
       "title": "美国银行把 Coherent 评级上调为买入、目标价 325 美元，看好光互连取代数据中心铜缆",
@@ -60,8 +70,8 @@
     },
     {
       "date": "2026-11-04",
-      "title": "第一季度营收高于预期、每股收益略低于预期",
-      "url": "https://www.tipranks.com/news/the-fly/coherent-reports-q1-eps-1-90-consensus-1-97-thefly-news"
+      "title": "第一季度营收 23.7 亿美元，同比增长约 50%，调整后每股收益 2.09 美元",
+      "url": "https://www.globenewswire.com/news-release/2026/11/04/3395801/11543/en/coherent-corp-reports-first-quarter-fiscal-2027-results.html"
     }
   ],
   "sources": [
@@ -72,6 +82,14 @@
     [
       "StockAnalysis 公司资料",
       "https://stockanalysis.com/stocks/cohr/company/"
+    ],
+    [
+      "Coherent 第一季度财报",
+      "https://www.globenewswire.com/news-release/2026/11/04/3395801/11543/en/coherent-corp-reports-first-quarter-fiscal-2027-results.html"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/COHR/"
     ]
   ]
 }

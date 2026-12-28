@@ -1,11 +1,11 @@
 {
   "symbol": "NEE",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "新纪元能源（NextEra Energy）是美国市值最大的电力公司之一，总部在佛罗里达州朱诺海滩。它有两大业务：佛罗里达电力照明（FPL）是美国最大的受监管电力公司之一，靠电费收入；NextEra Energy Resources 是全球最大的风电和太阳能开发运营商之一，也有核电和储能，把电卖给电网和大企业（包括科技公司数据中心）。目前正推进约 670 亿美元合并 Dominion Energy。",
   "facts": [
     [
       "市值",
-      "约 1684 亿美元（12月14日收盘）"
+      "约 1761 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 14.5 倍（滚动，12月14日）"
+      "约 15.1 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,7 +33,7 @@
     ],
     [
       "股息率",
-      "约 3.1%（年股息 2.49 美元，12月14日）"
+      "约 3%（年股息 2.49 美元，12月24日）"
     ]
   ],
   "earnings": {
@@ -48,6 +48,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-24",
+      "title": "Ares 以每单位 11 美元现金收购 NextEra 关联的新能源电厂公司 XPLR，溢价约 100%",
+      "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html"
+    },
     {
       "date": "2026-12-08",
       "title": "与 Dominion 在南卡罗来纳达成和解，提前结束 V.C. Summer 核电附加费",
@@ -81,6 +86,10 @@
     [
       "Axios 合并听证报道",
       "https://www.axios.com/local/richmond/2026/12/01/dominion-nextera-merger-virginia-scc-electricity-bills-jobs-decision"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/NEE/"
     ]
   ]
 }

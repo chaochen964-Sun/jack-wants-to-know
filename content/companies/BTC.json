@@ -1,15 +1,15 @@
 {
   "symbol": "BTC",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "比特币是 2009 年上线的第一种加密货币，由化名中本聪的人设计，没有发行公司或央行，靠全球矿工用工作量证明（挖矿）维护账本。总量上限 2100 万枚，大约每四年新币产出减半，所以常被称为「数字黄金」，主要用途是价值储存和投机交易。美国有多只现货比特币 ETF，机构资金进出对价格影响很大，波动远大于股票。",
   "facts": [
     [
       "价格",
-      "约 46500 美元（12月20日，CoinGecko）"
+      "约 48300 美元（12月28日，CoinGecko）"
     ],
     [
       "市值",
-      "约 9360 亿美元，排名第一（12月20日）"
+      "约 9724 亿美元，排名第一（12月28日）"
     ],
     [
       "流通量",
@@ -30,6 +30,26 @@
   ],
   "events": [
     {
+      "date": "2026-12-26",
+      "title": "Coinbase 圣诞节遭黑客攻击，损失约 8600 万美元",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "比特币现货 ETF 2026 年全年净流出超过 70 亿美元（The Block 年终盘点）",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "比特币一度突破 5 万美元，为 12 月 9 日以来首次",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Strategy 连续第八周买入，花 6830 万美元买 1500 枚，总持仓升到 85.5 万枚",
+      "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
+    },
+    {
       "date": "2026-12-20",
       "title": "彭博：比特币投资者未实现亏损超过 4000 亿美元，约是 2022 年熊市高峰的两倍",
       "url": "https://www.panewslab.com/en/articles/01a292cb-c315-767a-86d4-6d0194e33863"
@@ -38,21 +58,11 @@
       "date": "2026-12-12",
       "title": "富达比特币和以太坊现货 ETF 单日合计净流出 1.644 亿美元",
       "url": "https://www.panewslab.com/en/articles/01a267f8-898d-7227-aa01-f5ad5880d801"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Coinbase：托管的比特币将在 1 月中旬前全部迁到抗量子保护",
-      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64098549/coinbase-100-of-stored-bitcoin-to-be-quantum-resistant-by-mid-january"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "有报道称 Anthropic 发现抗量子加密算法漏洞，引发加密安全担忧",
-      "url": "https://stockanalysis.com/news/cybersecurity-stocks-rally-anthropic-encryption-finding/"
     }
   ],
   "sources": [
     [
-      "CoinGecko 比特币",
+      "CoinGecko",
       "https://www.coingecko.com/en/coins/bitcoin"
     ]
   ]

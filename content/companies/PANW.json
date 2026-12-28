@@ -1,11 +1,11 @@
 {
   "symbol": "PANW",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "派拓网络（Palo Alto Networks）是全球市值最大的网络安全公司之一，总部在加州圣克拉拉。它卖下一代防火墙（硬件和虚拟版）、Prisma 云安全和 SASE 远程接入、Cortex 安全运营和 AI 安全产品，收入越来越多来自订阅，客户是大企业和政府。公司力推「平台化」，把多种安全产品打包销售，下一代安全（NGS）年度经常性收入已近 100 亿美元。",
   "facts": [
     [
       "市值",
-      "约 4002 亿美元（12月18日）"
+      "约 4113 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -40,9 +40,24 @@
     "last": {
       "date": "2026-11-18",
       "text": "2027 财年第一季度：营收 34.4 亿美元，同比增长 39%；调整后每股收益 1.05 美元（GAAP 0.57 美元），均好于预期。上调全年指引：营收 145.2–145.7 亿美元，调整后每股收益 4.26–4.30 美元。"
+    },
+    "next": {
+      "date": "2027-02-16",
+      "confirmed": false,
+      "text": "2027 财年第二季度财报（预估日期，以公司公告为准）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-23",
+      "title": "宣布收购用 AI 模拟黑客攻击的 Terra Security",
+      "url": "https://blockonomi.com/palo-alto-networks-panw-stock-climbs-as-it-buys-ai-attack-testing-firm-terra-security/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "收购 AI 代理身份安全公司 Clutch Security，报道价约 5 亿美元现金加里程碑付款",
+      "url": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities"
+    },
     {
       "date": "2026-12-18",
       "title": "富国银行目标价上调到 540 美元、美国银行恢复覆盖给买入评级，股价涨 4.6%",
@@ -72,6 +87,10 @@
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/panw/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/PANW/"
     ]
   ]
 }

@@ -1,6 +1,6 @@
 {
   "symbol": "BITX",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF，目标是每天提供比特币价格（以 CME 比特币期货滚动计算的 BTC/USD 指数）当日涨跌幅的两倍，主要持有比特币期货。比特币涨 1%，它大约涨 2%，跌也加倍。因为每天重新平衡，长期收益会偏离两倍并有损耗，费率也很高，只适合短线交易，不适合长期持有。",
   "facts": [
     [
@@ -33,14 +33,33 @@
     ],
     [
       "最近一年",
-      "约 -62.5%（截至 10月26日）"
+      "价格约 -77.5%（截至 12月24日，未计分红）"
+    ],
+    [
+      "收盘价",
+      "6.23 美元（12月24日），一年区间 4.59–34.42 美元"
     ]
   ],
-  "events": [],
+  "events": [
+    {
+      "date": "2026-12-25",
+      "title": "比特币现货 ETF 2026 年全年净流出超过 70 亿美元（The Block 年终盘点）",
+      "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "比特币一度突破 5 万美元，为 12 月 9 日以来首次",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    }
+  ],
   "sources": [
     [
       "StockAnalysis ETF 资料",
       "https://stockanalysis.com/etf/bitx/"
+    ],
+    [
+      "Yahoo Finance 行情",
+      "https://finance.yahoo.com/quote/BITX/"
     ]
   ]
 }
