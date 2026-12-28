@@ -1,11 +1,11 @@
 {
   "symbol": "WOW",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "Woolworths 是澳洲最大的超市集团，经营澳洲和新西兰的 Woolworths 超市、Countdown（新西兰），以及面向企业的批发配送（B2B）、Big W 百货等业务（W Living）。收入主要来自澳洲日常食品杂货，和 Coles 形成双寡头。",
   "facts": [
     [
       "市值",
-      "约 436 亿澳元（12月18日）"
+      "约 447 亿澳元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 40.2 倍（滚动，12月18日）"
+      "约 39.6 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,11 +33,11 @@
     ],
     [
       "股息率",
-      "约 2.6%（12月18日）"
+      "约 2.7%（12月24日）"
     ],
     [
       "股价",
-      "35.69 澳元（12月18日收盘，一个月跌约 11%）"
+      "36.60 澳元（12月24日收盘）"
     ]
   ],
   "earnings": {
@@ -52,6 +52,11 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-23",
+      "title": "竞争对手 Coles 称因 Woolworths 网络故障，两周多卖约 3.6 亿澳元",
+      "url": "https://www.fool.com.au/2026/12/23/should-i-buy-coles-shares-after-todays-trading-update/"
+    },
     {
       "date": "2026-12-16",
       "title": "确认网购服务要到新年后才分阶段恢复，门店部分商品可能缺货",
@@ -79,7 +84,7 @@
       "https://stockanalysis.com/quote/asx/WOW/"
     ],
     [
-      "Motley Fool 澳洲 Woolworths 页面（12月18日收盘）",
+      "Motley Fool 澳洲（12月24日收盘数据）",
       "https://www.fool.com.au/tickers/asx-wow/"
     ]
   ]

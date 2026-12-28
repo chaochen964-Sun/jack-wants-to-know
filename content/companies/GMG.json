@@ -1,6 +1,6 @@
 {
   "symbol": "GMG",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "古德曼集团（Goodman Group）是澳交所最大的工业地产公司，在澳新、亚洲、欧洲和美洲开发、持有和管理物流仓库和产业园，管理规模约 900 亿澳元。近年把大量土地和电力资源转向建设数据中心，在建项目中数据中心占约八成，并已入股数据中心运营商 NEXTDC，被视为澳股 AI 基建概念股。",
   "facts": [
     [
@@ -33,22 +33,27 @@
     ],
     [
       "市值",
-      "约 585 亿澳元（12月18日）"
+      "约 606 亿澳元（12月24日收盘）"
     ],
     [
       "股价",
-      "28.41 澳元（12月18日收盘）"
+      "29.41 澳元（12月24日收盘）"
     ],
     [
       "市盈率",
-      "约 21.1 倍（滚动，12月18日）"
+      "约 22.1 倍（滚动，12月24日）"
     ],
     [
       "股息率",
-      "约 1.1%（12月18日）"
+      "约 1%（12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-10",
+      "title": "与 Digital Realty 合计持有 NEXTDC 19.9% 权益",
+      "url": "https://kalkine.com.au/news/real-estate/goodman-group-asxgmg-what-follows-its-increased-interest-in-nextdc"
+    },
     {
       "date": "2026-11-04",
       "title": "第一季度更新：在建项目 197 亿澳元，数据中心占 79%，电力储备 6.6 吉瓦",
@@ -69,7 +74,7 @@
       "https://kalkinemedia.com/au/stocks/artificial-intelligence/goodman-group-asxgmg-deepens-its-data-centre-push-with-a-nextdc-stake-as-ai-infrastructure-debate-intensifies"
     ],
     [
-      "Motley Fool 澳洲 Goodman 页面（12月18日收盘）",
+      "Motley Fool 澳洲（12月24日收盘数据）",
       "https://www.fool.com.au/tickers/asx-gmg/"
     ]
   ]

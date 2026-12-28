@@ -1,11 +1,11 @@
 {
   "symbol": "BILI",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。收入来自增值服务（大会员、直播打赏）、广告、手游和电商，日活用户超过 1.2 亿。",
   "facts": [
     [
       "市值",
-      "约 52.6 亿美元（12月18日收盘）"
+      "约 53.5 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 24.9 倍（滚动，12月18日）"
+      "约 26.3 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -49,6 +49,11 @@
   },
   "events": [
     {
+      "date": "2026-12-19",
+      "title": "文件显示 CEO 陈睿卖出 250 万股，约 3095 万美元",
+      "url": "https://www.insidertrades.com/alerts/nasdaq-bili-insider-buying-and-selling-2026-12-19/"
+    },
+    {
       "date": "2026-11-24",
       "title": "第三季度营收增长 8%，广告收入增长 20%",
       "url": "https://www.globenewswire.com/news-release/2026/11/24/3409058/0/en/bilibili-inc-announces-third-quarter-2026-financial-results.html"
@@ -69,7 +74,7 @@
       "https://stockanalysis.com/stocks/bili/"
     ],
     [
-      "MarketBeat 哔哩哔哩概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/BILI/"
     ]
   ]

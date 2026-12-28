@@ -1,11 +1,11 @@
 {
   "symbol": "WES",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "威斯法默（Wesfarmers）是澳洲最大的综合企业集团之一，总部在珀斯。旗下有家装连锁 Bunnings、平价百货 Kmart 和 Target、办公用品 Officeworks、药房和健康业务（API、Priceline），以及化工、能源与化肥（WesCEF，含锂矿项目）和工业安全业务。收入主要来自澳新零售，Bunnings 是最大的利润来源。",
   "facts": [
     [
       "市值",
-      "约 832 亿澳元（12月18日）"
+      "约 856 亿澳元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 28.4 倍（滚动，12月18日）"
+      "约 29.8 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,11 +33,11 @@
     ],
     [
       "股息率",
-      "约 3.1%（12月18日）"
+      "约 3%（12月24日）"
     ],
     [
       "股价",
-      "73.34 澳元（12月18日收盘）"
+      "75.38 澳元（12月24日收盘）"
     ]
   ],
   "earnings": {
@@ -69,7 +69,7 @@
       "https://stockanalysis.com/quote/asx/WES/"
     ],
     [
-      "Motley Fool 澳洲 Wesfarmers 页面（12月18日收盘）",
+      "Motley Fool 澳洲（12月24日收盘数据）",
       "https://www.fool.com.au/tickers/asx-wes/"
     ]
   ]

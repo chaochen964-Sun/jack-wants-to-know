@@ -1,11 +1,11 @@
 {
   "symbol": "LI",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "理想汽车（Li Auto）是中国新能源汽车公司，设计、生产和销售高端智能电动车，主打家庭用户的大型 SUV 和 MPV，产品包括增程式 L 系列、纯电 MEGA 和 i 系列。收入主要来自整车销售，市场集中在中国，在纳斯达克和港交所上市。",
   "facts": [
     [
       "市值",
-      "约 121 亿美元（12月18日收盘）"
+      "约 129 亿美元（12月24日，按收盘价推算）"
     ],
     [
       "CEO",
@@ -25,15 +25,19 @@
     ],
     [
       "市盈率",
-      "亏损；预期约 65 倍（11月26日）"
+      "亏损；预期约 49 倍（12月11日）"
     ],
     [
       "Beta",
-      "0.36"
+      "0.35"
     ],
     [
       "股息",
       "不派息"
+    ],
+    [
+      "股价",
+      "12.46 美元（12月24日收盘）"
     ]
   ],
   "earnings": {
@@ -44,6 +48,26 @@
   },
   "events": [
     {
+      "date": "2026-12-24",
+      "title": "2026 年在港股回购金额首次进入前十",
+      "url": "https://www.scmp.com/business/china-business/article/3379204/tencent-leads-hong-kongs-us19-billion-buy-backs-year-share-prices-slump"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "美团创始人王兴通过家族信托卖出约 2703 万股 A 类股、套现约 1.54 亿美元",
+      "url": "https://gurufocus.com/news/9265325/li-meituan-founder-wang-xing-sells-154m-in-li-auto-stock"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "公布 2030 年海外销量目标，股价上涨",
+      "url": "https://www.ibtimes.com.au/li-auto-shares-jump-overseas-expansion-plans-1880309"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "美国众议院通过法案，拟禁止中国车辆在美销售",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+    },
+    {
       "date": "2026-11-25",
       "title": "第三季度亏损收窄，第四季度营收指引高于预期",
       "url": "https://www.tipranks.com/news/the-fly/li-auto-sees-q4-revenue-rmb-31-7b-rmb-33-1b-consensus-rmb-30-6b-thefly-news"
@@ -52,11 +76,6 @@
       "date": "2026-11-25",
       "title": "亏损收窄、销量展望偏弱，股价仍延续反弹（巴伦周刊）",
       "url": "https://www.barrons.com/articles/li-auto-earnings-stock-price-tesla-nio-1fac7658"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "公布 2026 年第三季度未经审计业绩",
-      "url": "https://stockanalysis.com/news/pr/161288-li-auto-inc-announces-unaudited-third-quarter-2026-financial-results/"
     }
   ],
   "sources": [

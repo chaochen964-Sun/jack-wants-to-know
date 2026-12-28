@@ -1,6 +1,6 @@
 {
   "symbol": "RIO",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "力拓（Rio Tinto）是全球第二大矿业公司，在澳交所、伦敦和纽交所（RIO，ADR）上市。主要业务是铁矿石（西澳皮尔巴拉，全球最大出口商之一）、铝和锂、铜（蒙古奥尤陶勒盖、美国 Kennecott 等）。收入主要来自向中国等亚洲市场出口铁矿石，派息率高。",
   "facts": [
     [
@@ -33,18 +33,28 @@
     ],
     [
       "股息率",
-      "约 5.4%（12月18日）"
+      "约 5.3%（12月24日）"
     ],
     [
       "股价",
-      "76.77 美元（美股 ADR，12月18日收盘）"
+      "78.29 美元（美股 ADR，12月24日收盘）"
     ],
     [
       "预期市盈率",
-      "约 9.8 倍（12月18日）"
+      "约 10.9 倍（12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "以 2.28 亿美元买下 Stellantis 所持阿根廷 McEwen Copper 股份，持股升至约 35.4%",
+      "url": "https://www.reuters.com/business/autos-transportation/stellantis-raises-cash-with-228-million-sale-argentina-copper-stake-rio-tinto-2026-12-22/"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "宣布 2026 年释放约 120 亿美元资本，超出 50–100 亿美元目标，并公布 2027 年产量指引",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/rio-tinto-strengthens-performance-exceeds-055600596.html"
+    },
     {
       "date": "2026-10-22",
       "title": "投资 19 亿美元开发昆士兰西开普约克 Kangwinan 铝土矿项目",
@@ -67,7 +77,7 @@
       "https://stockanalysis.com/stocks/rio/"
     ],
     [
-      "MarketBeat 力拓概览（12月18日收盘）",
+      "MarketBeat（12月24日数据）",
       "https://www.marketbeat.com/stocks/NYSE/RIO/"
     ]
   ],
