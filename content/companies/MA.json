@@ -1,11 +1,11 @@
 {
   "symbol": "MA",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "万事达（Mastercard）是全球第二大卡组织，为银行、商户、政府和企业提供支付交易处理及相关服务。它不发卡也不放贷，收入来自按交易额和笔数收取的网络费、跨境交易费，以及反欺诈、数据分析、开放银行等增值服务。",
   "facts": [
     [
       "市值",
-      "约 5761 亿美元（12月11日收盘）"
+      "约 5972 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 34.6 倍（滚动），预期约 29.7 倍（12月11日）"
+      "约 35.9 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,10 +33,20 @@
     ],
     [
       "股息率",
-      "约 0.6%（年股息 4 美元，2027 年起季度股息 1 美元）"
+      "约 0.6%（2027 年起季度股息 1 美元，12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-26",
+      "title": "欧洲支付公司 Nexi 被黑，约 4.2 万笔交易的卡资料外泄",
+      "url": "https://www.cryptika.com/nexi-confirms-hackers-stole-card-data-and-cvv-codes-in-breach-affecting-42000-transactions/"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Visa 和万事达股价双双创新高，本季各涨约 24%",
+      "url": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/"
+    },
     {
       "date": "2026-12-06",
       "title": "TD 上调万事达目标价，并把它列为 2027 年首选股之一",
@@ -56,20 +66,23 @@
       "date": "2026-11-30",
       "title": "古根海姆首次覆盖给予买入，称第三季度净收入增速加快到 14%",
       "url": "https://www.tipranks.com/news/the-fly/mastercard-initiated-with-a-buy-at-guggenheim-thefly-news"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "第三方供应商遭攻击，Visa、万事达和摩根大通部分客户数据被泄露",
-      "url": "https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/ma/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/MA/"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-10-29",
+      "text": "2026 年第三季度：调整后每股收益 5.31 美元，高于预期的 5.17 美元。"
+    },
     "next": {
       "date": "2027-01-28",
       "confirmed": false,

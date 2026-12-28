@@ -1,11 +1,11 @@
 {
   "symbol": "BAC",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "美国银行（Bank of America）是美国第二大银行，为个人、企业、机构和政府提供金融服务。四大业务：消费者银行（存款、信用卡、房贷）、全球财富与投资管理（美林、美银私人银行）、全球银行（企业贷款和投行）和全球市场（交易）。收入主要来自净利息收入和财富管理、投行、交易等手续费。",
   "facts": [
     [
       "市值",
-      "约 3215 亿美元（12月18日）"
+      "约 3274 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 11.1 倍（滚动，12月18日）"
+      "约 11.3 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,17 +33,31 @@
     ],
     [
       "股息率",
-      "约 2.7%（年股息 1.28 美元）"
+      "约 2.7%（年股息 1.28 美元，12月24日）"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-10-14",
+      "text": "2026 年第三季度：调整后每股收益 1.08 美元，低于预期的 1.10 美元。"
+    },
     "next": {
       "date": "2027-01-15",
-      "confirmed": false,
-      "text": "2026 年第四季度财报"
+      "confirmed": true,
+      "text": "2026 年第四季度财报（公司已公布日期）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "CEO 莫伊尼汉：为防范 AI 网络攻击，每季度比两个季度前多花 2 亿美元",
+      "url": "https://www.advisorhub.com/bofa-ups-ai-defense-spending-by-200-million-a-quarter-ceo-says/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "美联储把大银行附加资本要求冻结到 2027 年底，美国银行约可少留 91 亿美元资本",
+      "url": "https://thecompanychronicle.com/story/fed-gsib-surcharge-freeze-2027-bank-of-america-december-21-2026"
+    },
     {
       "date": "2026-12-18",
       "title": "印度批准美国银行收购 Jio Credit 最多 49.9% 股份（约 19 亿美元）；同日参与格芯纽约芯片厂贷款",
@@ -63,11 +77,6 @@
       "date": "2026-11-24",
       "title": "面临证券集体诉讼，首席原告申请截止日为 12月15日",
       "url": "https://www.newsfilecorp.com/release/325323/Kaplan-Fox-Alerts-Bank-of-America-Corporation-BAC-Investors-to-an-Approaching-Lead-Plaintiff-Deadline-on-December-15-2026"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "副董事长 Stewart Barry 将离职加入 Allen & Company（路透）",
-      "url": "https://www.reuters.com/business/finance/bank-america-banker-stewart-barry-join-allen-company-sources-say-2026-11-19/"
     }
   ],
   "sources": [
@@ -78,6 +87,10 @@
     [
       "MarketBeat（12月18日数据）",
       "https://www.marketbeat.com/instant-alerts/price-bank-of-america-nyse-bac-stock-jumps-1-should-you-buy-2026-12-18/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/BAC/"
     ]
   ]
 }

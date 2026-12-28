@@ -1,11 +1,11 @@
 {
   "symbol": "BRK.B",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "伯克希尔·哈撒韦（Berkshire Hathaway）是巴菲特打造的综合控股集团，BRK.B 是其 B 类股。核心业务包括保险和再保险（GEICO 等）、北美货运铁路 BNSF、电力和天然气管道公用事业（伯克希尔能源），以及众多制造、零售和服务企业；另持有苹果、美国运通、可口可乐等大量股票。2026 年起由 Greg Abel 接任 CEO；巴菲特 2026 年 9 月卸任董事长（由霍华德·巴菲特接任），12 月 1 日去世，享年 96 岁。",
   "facts": [
     [
       "市值",
-      "约 1.23 万亿美元（11月27日）"
+      "约 1.22 万亿美元（12月18日收盘）"
     ],
     [
       "CEO",
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 16.3 倍（滚动，11月27日）"
+      "约 16.1 倍（滚动，12月18日）"
     ],
     [
       "Beta",
-      "0.57"
+      "0.55"
     ],
     [
       "股息",
@@ -38,9 +38,23 @@
     [
       "董事长",
       "霍华德·巴菲特（2026 年 9 月起）"
+    ],
+    [
+      "股价",
+      "587.84 美元（B 类股，12月24日收盘）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-18",
+      "title": "12 月 16–18 日再买约 382 万股达美航空、花约 3.08 亿美元，持股增至 6961 万股",
+      "url": "https://www.investing.com/news/insider-trading-news/berkshire-hathaway-buys-3084m-in-delta-air-lines-stock-93CH-5096068"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "美联社：巴菲特遗嘱把部分财产留给家人和伯克希尔总部的老员工",
+      "url": "https://www.reuters.com/business/retail-consumer/warren-buffett-leaves-money-family-longtime-berkshire-employees-hq-ap-reports-2026-12-14/"
+    },
     {
       "date": "2026-12-01",
       "title": "巴菲特去世，享年 96 岁；次日 B 类股盘前小跌约 0.7%",
@@ -60,11 +74,6 @@
       "date": "2026-11-16",
       "title": "13F 显示第三季度增持达美航空约 12%，减持美国银行",
       "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "第四季度累计上涨约 19%，股价创历史新高",
-      "url": "https://www.cnbc.com/2026/11/14/berkshire-breaks-out-to-record-high-with-fourth-quarter-rally-reaching-19percent.html"
     }
   ],
   "sources": [

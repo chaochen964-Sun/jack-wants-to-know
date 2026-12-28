@@ -1,11 +1,11 @@
 {
   "symbol": "DASH",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "DoorDash 是美国最大的外卖和本地配送平台，连接商户、消费者和配送员，旗下还有 Wolt 和 Deliveroo 等海外平台。除餐厅外卖外，也配送生鲜、零售商品，并经营 DashPass 会员和广告业务。收入来自佣金、配送费、会员费和广告。2026 年 10 月宣布约 170 亿美元收购 Instacart。",
   "facts": [
     [
       "市值",
-      "约 773 亿美元（12月7日）"
+      "约 775.2 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 73.5 倍（滚动，12月7日）"
+      "约 73.5 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -37,6 +37,11 @@
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-24",
+      "title": "新对手逼近，DoorDash 和 Uber Eats 减免更多配送费",
+      "url": "https://www.msn.com/en-us/news/other/doordash-and-uber-eats-are-waiving-more-delivery-fees-as-new-rivals-close-in/ar-AA2kemXR"
+    },
     {
       "date": "2026-11-07",
       "title": "亚马逊与 Uber Eats 合作为 Prime 会员免费送餐，DoorDash 投资者担忧",
@@ -66,6 +71,21 @@
     [
       "MarketBeat（12月7日数据）",
       "https://www.marketbeat.com/instant-alerts/price-doordash-nasdaq-dash-stock-jumps-51-heres-what-happened-2026-12-07/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NASDAQ/DASH/"
     ]
-  ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-29",
+      "text": "2026 年第三季度：调整后每股收益 1.06 美元，高于预期的 0.81 美元。"
+    },
+    "next": {
+      "date": "2027-02-17",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

@@ -1,11 +1,11 @@
 {
   "symbol": "MS",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "摩根士丹利（Morgan Stanley）是美国大型投资银行和财富管理公司。业务分三块：机构证券（投行、股票和固定收益交易）、财富管理（包括 E*TRADE 和全美理财顾问网络）和投资管理。近年财富管理成为最大的收入来源，收入稳定性比传统投行高。",
   "facts": [
     [
       "市值",
-      "约 2620 亿美元（12月18日）"
+      "约 2636 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 13.3 倍（滚动，12月18日）"
+      "约 13.4 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,20 +33,24 @@
     ],
     [
       "股息率",
-      "约 2.7%（年股息 4.60 美元）"
+      "约 2.7%（年股息 4.60 美元，12月24日）"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-10-14",
+      "text": "2026 年第三季度：调整后每股收益 3.03 美元，高于预期的 2.93 美元。"
+    },
     "next": {
       "date": "2027-01-14",
-      "confirmed": false,
-      "text": "2026 年第四季度财报"
+      "confirmed": true,
+      "text": "2026 年第四季度财报（公司已公布日期）。"
     }
   },
   "events": [
     {
       "date": "2026-12-18",
-      "title": "奥本海默把摩根士丹利评级从跑输上调到与大盘持平，股价涨约 3.9%",
+      "title": "奥本海默把摩根士丹利评级从跑输上调到与大盘持平",
       "url": "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-nyse-ms-stock-rating-upgraded-by-oppenheimer-2026-12-18/"
     },
     {
@@ -78,6 +82,10 @@
     [
       "MarketBeat（12月18日数据）",
       "https://www.marketbeat.com/instant-alerts/analyst-morgan-stanley-nyse-ms-stock-rating-upgraded-by-oppenheimer-2026-12-18/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/MS/"
     ]
   ]
 }

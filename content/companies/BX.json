@@ -1,6 +1,6 @@
 {
   "symbol": "BX",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "黑石（Blackstone）是全球最大的另类资产管理公司，管理私募股权、房地产、私募信贷、对冲基金组合等策略，并提供资本市场服务。投资者包括养老金、主权基金、保险公司和高净值个人（如 BREIT、BCRED 等面向个人的产品）。收入来自管理费和投资业绩分成。",
   "facts": [
     [
@@ -25,11 +25,11 @@
     ],
     [
       "市盈率",
-      "约 26.6 倍（滚动），预期约 18 倍（11月6日）"
+      "约 24.8 倍（滚动，12月17日）"
     ],
     [
       "Beta",
-      "1.50"
+      "1.5"
     ],
     [
       "股息率",
@@ -37,10 +37,20 @@
     ],
     [
       "股价",
-      "约 108.9 美元（12月16日开盘），一年区间 101.7–165.1 美元"
+      "115.67 美元（12月24日收盘），一年区间约 101.7–165.1 美元"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "预告第四季度截至 12 月 22 日已实现业绩收入超过 11.75 亿美元",
+      "url": "https://tipranks.com/news/company-announcements/blackstone-announces-preliminary-realized-revenues-above-1-175-billion"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "彭博：Anthropic 正与高盛、阿波罗、黑石洽谈约 170 亿美元债务融资",
+      "url": "https://www.marketscreener.com/news/anthropic-in-talks-with-goldman-apollo-blackstone-on-17-billion-debt-deal-bloomberg-reports-ce7850dcda89f72d"
+    },
     {
       "date": "2026-12-15",
       "title": "看跌期权成交约为平均水平的 3 倍，股价接近一年低点",
@@ -60,11 +70,6 @@
       "date": "2026-11-01",
       "title": "联合加拿大机构投资者出资 31 亿美元，入股三菱商事的加拿大 LNG 项目权益 49.9%",
       "url": "https://www.businesswire.com/news/home/20261101011679/en/Blackstone-and-Leading-Canadian-Institutional-Investors-Announce-3.1B-Investment-in-Mitsubishi-Corporation%E2%80%99s-Interest-in-LNG-Canada/"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "与美银、花旗、摩根士丹利为博通 AI 算力推出 630 亿美元融资结构",
-      "url": "https://www.prnewswire.com/news-releases/bank-of-america-blackstone-citi-and-morgan-stanley-announce-landmark-63-billion-financing-structure-to-enable-ai-compute-capacity-in-partnership-with-broadcom-302919849.html"
     }
   ],
   "sources": [
@@ -75,6 +80,21 @@
     [
       "MarketBeat（12月16日数据）",
       "https://www.marketbeat.com/instant-alerts/options-stock-traders-buy-high-volume-of-blackstone-put-options-nyse-bx-2026-12-16/"
+    ],
+    [
+      "MarketBeat（12月17日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/BX/"
     ]
-  ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-22",
+      "text": "2026 年第三季度：调整后每股收益 1.32 美元，高于预期的 1.26 美元。"
+    },
+    "next": {
+      "date": "2027-01-28",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

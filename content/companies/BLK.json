@@ -1,11 +1,11 @@
 {
   "symbol": "BLK",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "贝莱德（BlackRock）是全球最大的资产管理公司，旗下有 iShares ETF 系列。客户包括养老金、保险公司、主权基金、政府和个人投资者，产品覆盖股票、债券、多资产、另类投资和私募市场，并通过 Aladdin 平台提供风险管理和投资科技服务。收入主要来自按管理资产收取的管理费和技术服务费。",
   "facts": [
     [
       "市值",
-      "约 1683 亿美元（12月17日）"
+      "约 1764 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 24.8 倍（滚动，12月17日）"
+      "约 26 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -33,17 +33,26 @@
     ],
     [
       "股息率",
-      "约 2.0%（季度股息 5.73 美元）"
+      "约 2.0%（季度股息 5.73 美元，12月24日）"
     ]
   ],
   "earnings": {
+    "last": {
+      "date": "2026-10-14",
+      "text": "2026 年第三季度：调整后每股收益 15.93 美元，高于预期的 14.32 美元。"
+    },
     "next": {
       "date": "2027-01-14",
       "confirmed": false,
-      "text": "2026 年第四季度财报（预计）"
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-25",
+      "title": "第二只亚洲私募信贷基金没有再做新交易就到期结束投资",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-blk-let-second-asia-220704049.html"
+    },
     {
       "date": "2026-12-17",
       "title": "KBW 把目标价从 1310 美元下调到 1270 美元，维持跑赢大盘",
@@ -68,11 +77,6 @@
       "date": "2026-10-21",
       "title": "推出主动管理型机器人 ETF（RBTX）",
       "url": "https://www.businesswire.com/news/home/20261021050713/en/BlackRock-Introduces-Active-Robotics-ETF-Building-on-Leadership-in-AI-Investing/"
-    },
-    {
-      "date": "2026-10-20",
-      "title": "参与竞投 Jio Platforms IPO 基石投资（CNBC）",
-      "url": "https://www.cnbc.com/2026/10/20/jio-ipo-gic-blackrock-.html"
     }
   ],
   "sources": [
@@ -83,6 +87,10 @@
     [
       "MarketBeat（12月17日数据）",
       "https://www.marketbeat.com/instant-alerts/analyst-keefe-bruyette-woods-has-lowered-expectations-for-blackrock-nyse-blk-stock-price-2026-12-17/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/BLK/"
     ]
   ]
 }

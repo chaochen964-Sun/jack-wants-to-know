@@ -1,11 +1,11 @@
 {
   "symbol": "UBER",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "优步（Uber）是全球最大的网约车和外卖平台之一，业务分三块：出行（网约车、共享单车、公共交通接驳）、配送（Uber Eats 餐饮和生鲜零售配送）和货运。收入来自每笔订单的抽成和费用，以及广告和会员（Uber One）。近年大力布局自动驾驶合作，2026 年对德国外卖公司 Delivery Hero 发起收购。",
   "facts": [
     [
       "市值",
-      "约 1318 亿美元（12月4日）"
+      "约 1259 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 38.5 倍（滚动），预期约 15.7 倍（12月4日）"
+      "约 36.5 倍（滚动，12月24日）"
     ],
     [
       "Beta",
@@ -37,10 +37,15 @@
     ],
     [
       "股价",
-      "约 60.2 美元（12月18日盘中）"
+      "61.67 美元（12月24日收盘）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-24",
+      "title": "与小马智行、Verne 在柏林合作无人驾驶出租车，2027 年初开始测试",
+      "url": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027"
+    },
     {
       "date": "2026-12-18",
       "title": "与 Darden 达成独家长期外卖合作，橄榄园等 9 个餐饮品牌 2027 年起上线 Uber Eats",
@@ -48,7 +53,7 @@
     },
     {
       "date": "2026-12-15",
-      "title": "特斯拉 Cybercab 定价引发无人驾驶竞争担忧，股价跌 3.4%、创 52 周新低",
+      "title": "特斯拉 Cybercab 定价引发无人驾驶竞争担忧，股价当天跌 4.3%、创 52 周新低",
       "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64172923/uber-stock-hits-52-week-low-amid-tesla-cybercab-pricing-concerns"
     },
     {
@@ -65,17 +70,27 @@
       "date": "2026-11-24",
       "title": "与 Nuro、Lucid 在旧金山湾区公共道路开始无人驾驶测试",
       "url": "https://www.businesswire.com/news/home/20261124557985/en/Nuro-Lucid-and-Uber-Begin-Driverless-Testing-on-Public-Roads-in-the-San-Francisco-Bay-Area/"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "与 Zipline 合作的 Uber Eats 无人机配送在休斯顿郊区商业上线",
-      "url": "https://techcrunch.com/2026/11/17/uber-and-ziplines-drone-delivery-service-takes-off-in-texas-with-dozens-of-cities-to-follow/"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/uber/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/UBER/"
     ]
-  ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-11-04",
+      "text": "2026 年第三季度：调整后每股收益 0.88 美元，高于预期的 0.86 美元。"
+    },
+    "next": {
+      "date": "2027-02-03",
+      "confirmed": false,
+      "text": "2026 年第四季度财报（预估日期，以公司公告为准）。"
+    }
+  }
 }

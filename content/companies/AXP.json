@@ -1,11 +1,11 @@
 {
   "symbol": "AXP",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "about": "美国运通（American Express）是一体化支付公司：既发行信用卡和签账卡，又运营自己的卡网络，同时提供旅行、餐饮和企业费用管理服务。业务分为美国消费者、商业服务、国际卡业务和全球商户与网络服务四块。收入来自商户手续费、卡年费和贷款利息，客户以高消费人群和企业为主。",
   "facts": [
     [
       "市值",
-      "约 2041 亿美元（12月18日收盘）"
+      "约 2056 亿美元（12月24日收盘）"
     ],
     [
       "CEO",
@@ -25,18 +25,23 @@
     ],
     [
       "市盈率",
-      "约 17.8 倍（滚动，11月27日）"
+      "约 17.3 倍（滚动，12月24日）"
     ],
     [
       "Beta",
-      "1.08"
+      "1.07"
     ],
     [
       "股息率",
-      "约 1.2%（年股息 3.80 美元）"
+      "约 1.2%（年股息 3.80 美元，12月24日）"
     ]
   ],
   "events": [
+    {
+      "date": "2026-12-25",
+      "title": "华尔街日报：高端信用卡竞争加剧，运通要付出更高成本",
+      "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5"
+    },
     {
       "date": "2026-12-14",
       "title": "股价较高点回落近 18%，但股息持续增长",
@@ -61,17 +66,27 @@
       "date": "2026-10-29",
       "title": "返现可直接存入美国运通高息储蓄和企业支票账户",
       "url": "https://www.businesswire.com/news/home/20261029771522/en/American-Express-Connects-Cash-Back-to-High-Yield-Savings-Accounts-and-Business-Checking-Accounts/"
-    },
-    {
-      "date": "2026-10-08",
-      "title": "美国货币监理署因反洗钱合规缺陷对运通银行罚款 3.5 亿美元，美联储同时下达停止令",
-      "url": "https://tickeron.com/blogs/american-express-axp-a-7-0-pullback-a-350-million-penalty-and-a-still-premium-franchise-62187/"
     }
   ],
   "sources": [
     [
       "StockAnalysis 概览",
       "https://stockanalysis.com/stocks/axp/"
+    ],
+    [
+      "MarketBeat（12月24日数据）",
+      "https://www.marketbeat.com/stocks/NYSE/AXP/"
     ]
-  ]
+  ],
+  "earnings": {
+    "last": {
+      "date": "2026-10-23",
+      "text": "2026 年第三季度：调整后每股收益 4.68 美元，高于预期的 4.50 美元。"
+    },
+    "next": {
+      "date": "2027-01-29",
+      "confirmed": true,
+      "text": "2026 年第四季度财报（公司已公布日期）。"
+    }
+  }
 }
