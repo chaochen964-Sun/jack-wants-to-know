@@ -50,6 +50,1592 @@ export const news = [
     ]
   },
   {
+    "id": "openai-q4-miss-coreweave-nebius-oracle-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "ai",
+    "tickers": [
+      "CRWV",
+      "NBIS",
+      "ORCL",
+      "CBRS",
+      "NVDA"
+    ],
+    "title": "OpenAI 没达到四季度收入目标、上季烧掉 135 亿美元：甲骨文跌 1.9%，CoreWeave 先跌后涨收高 1.3%",
+    "summary": "《金融时报》报道，OpenAI 上季烧掉 135 亿美元现金，第四季度收入落后内部目标。它到 2030 年的算力承诺约 6,000 亿美元，要靠收入快速增长来付。供应商盘前先跌：CoreWeave 一度跌约 4.6%，收盘反而涨 1.30% 到 57.79 美元；Nebius 跌 1.38%、甲骨文跌 1.94%、Cerebras 跌 5.15%。这件事重要，是因为几家算力公司的订单高度集中在 OpenAI 一家。",
+    "sources": [
+      [
+        "TIKR（雅虎）：Cerebras 与 OpenAI 烧钱",
+        "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+      ],
+      [
+        "Startup Fortune：CoreWeave 的利息账单",
+        "https://startupfortune.com/coreweave-stock-falls-as-openai-worries-put-its-huge-interest-bill-in-focus/"
+      ],
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ]
+    ],
+    "body": [
+      [
+        "谁最依赖 OpenAI",
+        "Cerebras 第三季度 34% 的收入来自 OpenAI，手上 261 亿美元合同收入里，超过 200 亿来自它的 750 兆瓦承诺。CoreWeave 和 OpenAI 的合同最多 224 亿美元，约占积压订单的六分之一。",
+        [
+          [
+            "TIKR（雅虎）：Cerebras 与 OpenAI 烧钱",
+            "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+          ],
+          [
+            "Startup Fortune：CoreWeave 的利息账单",
+            "https://startupfortune.com/coreweave-stock-falls-as-openai-worries-put-its-huge-interest-bill-in-focus/"
+          ]
+        ]
+      ],
+      [
+        "CoreWeave 的压力在利息",
+        "它上季收入 36.6 亿美元，一年前是 13.7 亿；但净利息支出 8.46 亿，净亏 7.09 亿。总债务接近 469 亿美元，公司预计本季利息升到 10.5 亿到 11.5 亿。财务总监预计 2028 年上半年才有调整后净利润。",
+        [
+          [
+            "Startup Fortune：CoreWeave 的利息账单",
+            "https://startupfortune.com/coreweave-stock-falls-as-openai-worries-put-its-huge-interest-bill-in-focus/"
+          ]
+        ]
+      ],
+      [
+        "收购的猜想",
+        "The Information 的一篇评论说 CoreWeave 可能成为收购目标，微软和私募基金是可能的买家。这只是评论文章的看法，没有公司证实。",
+        [
+          [
+            "Investrade 12 月 28 日市场回顾",
+            "https://investrade.com/market-review-december-28-2026"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "TIKR（雅虎）：Cerebras 与 OpenAI 烧钱",
+            "https://finance.yahoo.com/markets/stocks/articles/cerebras-sinks-9-openai-reported-154041051.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "pentagon-removes-cxmt-memory-stocks-2026-12-29",
+    "time": "2026-12-29T00:41:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "MU",
+      "SNDK",
+      "SKHY",
+      "WDC",
+      "STX"
+    ],
+    "title": "五角大楼把长鑫存储移出「中国军方企业」名单：美光一度跌超 4%，收跌 1.8%；SK 海力士跌 2.4%",
+    "summary": "美国国防部周一公开的文件，把中国最大 DRAM 厂长鑫存储移出 1260H 名单，正式刊登日是 12 月 29 日。长鑫 6 月 10 日才被列入，这次的法律依据是 8 月 18 日禾赛诉国防部案的上诉判决。投资者担心中国内存更容易卖出去，美光开盘跌超 4%，收盘跌 1.83% 到 746.26 美元；SK 海力士跌 2.37%，闪迪盘中低开后收涨 0.27%。",
+    "sources": [
+      [
+        "Chip Dispatch：长鑫移出 1260H 名单",
+        "https://chipdispatch.com/articles/pentagon-removes-cxmt-from-1260h-list-memory-stocks-fall"
+      ],
+      [
+        "雅虎财经 12 月 28 日实时盘面",
+        "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+      ],
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ]
+    ],
+    "body": [
+      [
+        "这份名单是什么",
+        "1260H 名单列的是美国国防部认定和中国军方有关的公司。被列入不等于全面制裁，但会影响国防采购和美国客户的合作意愿。移出名单让长鑫少一个名声上的障碍。",
+        [
+          [
+            "Chip Dispatch：长鑫移出 1260H 名单",
+            "https://chipdispatch.com/articles/pentagon-removes-cxmt-from-1260h-list-memory-stocks-fall"
+          ]
+        ]
+      ],
+      [
+        "时间点很特别",
+        "同一个周末，特朗普刚说让对华芯片法案自动生效。一边收紧 AI 芯片，一边给中国内存厂松绑，方向并不一致。对美光来说，中期要看长鑫的产能和价格，短期 HBM 仍供不应求。最后这句是根据近期报道的分析。",
+        [
+          [
+            "Chip Dispatch：长鑫移出 1260H 名单",
+            "https://chipdispatch.com/articles/pentagon-removes-cxmt-from-1260h-list-memory-stocks-fall"
+          ],
+          [
+            "雅虎财经 12 月 28 日实时盘面",
+            "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "Chip Dispatch：长鑫移出 1260H 名单",
+            "https://chipdispatch.com/articles/pentagon-removes-cxmt-from-1260h-list-memory-stocks-fall"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "singapore-megaspeed-charged-576-servers-2026-12-29",
+    "time": "2026-12-28T15:53:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "DELL"
+    ],
+    "title": "新加坡正式起诉英伟达前客户 Megaspeed：576 台 H800 服务器、约 1.62 亿美元，戴尔机器占 512 台",
+    "summary": "Megaspeed 周一在新加坡被控两项罪名，涉嫌和 Aperia International 合谋，把 576 台装有英伟达 H800 芯片的服务器转给 Superphi。其中戴尔 512 台、约 1.428 亿美元，华硕 64 台、约 1,904 万美元，时间在 2024 年上半年。每项罪名最高罚 100 万新元或涉案金额的两倍，取较高者。公司否认，案件延到 2 月 22 日。指控不针对英伟达，英伟达收盘持平在 141.85 美元。",
+    "sources": [
+      [
+        "StockAnalysis：新加坡起诉 Megaspeed",
+        "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/"
+      ],
+      [
+        "AI News 12 月 28 日汇总",
+        "https://aienews.org/digest/2026-12-28"
+      ]
+    ]
+  },
+  {
+    "id": "sk-hynix-shbm-3d-dram-samples-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "ai",
+    "tickers": [
+      "SKHY",
+      "MU",
+      "NVDA"
+    ],
+    "title": "SK 海力士计划 2027 年拿出「sHBM」样品：把内存直接叠在 GPU 上，数据通道目标是 HBM4 的 34 倍以上",
+    "summary": "《韩国经济日报》周一报道，SK 海力士给 3D 堆叠内存取名 sHBM，2027 年要出样品，并已为清州 P&T6 封装厂订设备。业界目标是超过 7 万条数据通道，现在一颗 HBM4 只有 2,048 条。三星的同类产品叫 zHBM，美光叫 vHBM，商用估计要到 2030 年左右。这会让内存厂从供应商变成 GPU 设计的一部分，混合键合设备也会跟着受益。",
+    "sources": [
+      [
+        "长桥：SK 海力士 sHBM 计划",
+        "https://longbridge.com/en/news/309883749"
+      ]
+    ]
+  },
+  {
+    "id": "tencent-enflame-chips-322m-2026-12-29",
+    "time": "2026-12-28T23:52:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "腾讯前 11 个月向燧原买了 3.22 亿美元 AI 芯片和服务，占燧原销售的 86%，比它去年全年收入多一倍多",
+    "summary": "国产 AI 芯片公司燧原披露，腾讯今年前 11 个月采购约 21.7 亿元人民币。双方拟议的新协议会约定到 2027 年底的加速卡数量，并保证交货到 2028 年底，1 月 12 日股东投票。燧原前九个月收入 23.3 亿元，是去年同期的四倍多，但仍亏 7.54 亿元。中国大厂把订单转给国产芯片，说明就算美国以后放松，英伟达也未必能全部拿回市场。",
+    "sources": [
+      [
+        "TNW：腾讯采购燧原芯片",
+        "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+      ]
+    ]
+  },
+  {
+    "id": "goldman-spacex-245-starship-reuse-2026-12-29",
+    "time": "2026-12-28T19:38:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "SPCX"
+    ],
+    "title": "高盛重申买入 SpaceX、目标 245 美元，比现价高约六成：最近两次星舰每次运力约等于 10 次猎鹰 9 号",
+    "summary": "高盛维持 SpaceX 买入评级和 245 美元的 12 个月目标价，说潜在涨跌比约 5 比 1。理由是星舰第 16 次试飞助推器和飞船都被发射塔接住，还放出 24 颗新一代星链 V3 卫星。第 17 次试飞最早 2027 年 1 月从佛州肯尼迪航天中心起飞。股价没有跟着涨，周一跌 0.44% 到 154.47 美元。",
+    "sources": [
+      [
+        "Benzinga：高盛看 SpaceX",
+        "https://www.benzinga.com/news/space/26/12/64444348/top-analyst-says-spcx-stock-could-rally-60-as-elon-musks-spacex-pulls-off-historic-starship-double-catch-bringing-full-rocket-reusability-closer"
+      ],
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ]
+    ]
+  },
+  {
+    "id": "amazon-meta-openai-shopping-agents-2026-12-29",
+    "time": "2026-12-28T10:36:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AMZN",
+      "META"
+    ],
+    "title": "亚马逊据报在谈让 Meta 和 OpenAI 的 AI 助手直接进来购物，此前一直把外部机器人挡在门外",
+    "summary": "《金融时报》12 月 25 日报道、PYMNTS 周一跟进：亚马逊正和 Meta、OpenAI 谈，让它们的购物助手接入自己的商店。亚马逊去年 11 月还为类似的事告过 Perplexity。它要权衡的是广告：一年超过 700 亿美元的广告收入靠真人浏览页面。PYMNTS 调查说，用 AI 购物的人里近 58% 通常在亚马逊下单。亚马逊周一跌 0.06% 到 274.04 美元。",
+    "sources": [
+      [
+        "PYMNTS：亚马逊或对外部购物助手开门",
+        "https://pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents"
+      ]
+    ]
+  },
+  {
+    "id": "apple-best-mag7-2026-2026-12-29",
+    "time": "2026-12-29T02:27:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "AAPL"
+    ],
+    "title": "苹果今年涨约 27%，是七巨头里最好的：现金流创 1,360 亿美元纪录，但毛利率要被内存涨价拖累",
+    "summary": "Benzinga 整理，苹果 2026 财年自由现金流 1,360 亿美元、增近 38%，回购 860 亿，资本开支反而降近三成到 90 亿。微软、谷歌、亚马逊、Meta 和甲骨文前九个月合计回购不到 140 亿。风险是内存涨价：本季毛利率指引只有 45% 到 46%，市盈率约 37 倍。周一股价跌 0.55% 到 343.76 美元，离 52 周高点 360.83 美元约 5%。",
+    "sources": [
+      [
+        "Benzinga：苹果周一走势",
+        "https://www.benzinga.com/markets/tech/26/12/64455573/whats-going-on-with-apple-stock-monday-3"
+      ]
+    ]
+  },
+  {
+    "id": "nvidia-lt-india-gigawatt-ai-factory-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "ai",
+    "tickers": [
+      "NVDA"
+    ],
+    "title": "印度 L&T 要建吉瓦级「AI 工厂」，用英伟达平台；英伟达本月已投 21.86 亿卢比、拿下 14% 股份",
+    "summary": "印度工程巨头 Larsen & Toubro 说，要通过新平台 LTN Compute 建吉瓦级 AI 数据中心，服务云巨头、企业和 AI 实验室，用英伟达的 DSX 平台。英伟达 12 月初投了 21.86 亿卢比，占 LTN 14.04%，L&T 旗下 Vyoma.AI 占 85.96%。报道没有给完工时间和总投资。对英伟达来说，中国市场收窄后，印度这类「主权算力」是新的需求来源。",
+    "sources": [
+      [
+        "Analytics India Magazine：L&T 的 AI 工厂",
+        "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia"
+      ]
+    ]
+  },
+  {
+    "id": "erste-upgrades-broadcom-buy-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "ai",
+    "tickers": [
+      "AVGO"
+    ],
+    "title": "博通获 Erste 从「持有」上调到「买入」，股价涨 1.4% 到 404.12 美元，走势强过英伟达和 AMD",
+    "summary": "奥地利 Erste Group 把博通评级从持有上调到买入，汇总里没有写目标价。周一芯片股先跌后涨，博通收涨 1.44% 到 404.12 美元，AMD 涨 0.63%，英伟达持平。费城半导体指数涨 0.84%。这只是一家机构的看法，当天板块反弹也有超跌回补的成分。",
+    "sources": [
+      [
+        "EverHint：12 月 28 日分析师评级",
+        "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/"
+      ],
+      [
+        "The Company Chronicle：收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+      ]
+    ]
+  },
+  {
+    "id": "us-strikes-havana-f35-2026-12-29",
+    "time": "2026-12-28T22:13:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX",
+      "LMT",
+      "RTX"
+    ],
+    "title": "美军 F-35 空袭哈瓦那军事设施和船厂，1961 年以来对古巴最大行动；俄罗斯谴责，民主党要推战争权力决议",
+    "summary": "特朗普周一早上宣布，美军空袭古巴「进攻性无人机和导弹项目」，摧毁哈瓦那港一处军事设施和船厂，没有地面部队。他说目前没有计划再打，但古巴报复就可能改变。防长说由 F-35 执行。标普盘中一度跌约 0.7%，收盘只跌 0.16%。避险没有推高黄金，反而因美元走强跌约 1.2%。众议院民主党领袖说下周会推动决议，限制进一步行动。",
+    "sources": [
+      [
+        "雅虎财经：美国空袭古巴",
+        "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
+      ],
+      [
+        "路透（雅虎）：古巴空袭压低风险偏好",
+        "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ],
+      [
+        "SquawkNews 12 月 28 日快讯",
+        "https://squawknews.com/brief/livecast/2026-12-28"
+      ]
+    ],
+    "body": [
+      [
+        "争议在哪里",
+        "白宫说是眼前的威胁。但报道说，不少分析人士和防务专家不认同古巴无人机能直接威胁美国本土。俄罗斯称这是「无端侵略」。美国从今年 1 月起几乎完全禁止石油运往古巴。",
+        [
+          [
+            "雅虎财经：美国空袭古巴",
+            "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
+          ],
+          [
+            "SquawkNews 12 月 28 日快讯",
+            "https://squawknews.com/brief/livecast/2026-12-28"
+          ]
+        ]
+      ],
+      [
+        "市场为什么不太怕",
+        "古巴对全球石油供应影响小，布油盘中冲高后回落，2 月合约结算 90.15 美元，跌 0.72%；WTI 79.89 美元，跌 1.29%。受影响较直接的是邮轮和航空股。",
+        [
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ],
+      [
+        "接下来看什么",
+        "一看古巴会不会报复，二看国会的战争权力决议，三看周三美联储纪要会不会把注意力拉回利率。",
+        [
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "雅虎财经：美国空袭古巴",
+            "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "goods-deficit-record-dallas-fed-negative-2026-12-29",
+    "time": "2026-12-28T23:30:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "SPY",
+      "QQQ"
+    ],
+    "title": "美国 11 月商品贸易逆差 1,627 亿美元，远超预期；达拉斯联储制造业指数转负到 -1.9",
+    "summary": "11 月商品贸易逆差从 10 月的约 1,497 亿美元扩大到 1,627 亿，市场预期约 1,464 亿到 1,472 亿。批发库存只增 0.2%，低于预期的 0.6%。12 月达拉斯联储制造业指数从 6.8 跌到 -1.9，预期是 +5，也是 4 月以来第一次为负。逆差扩大会拖低第四季度 GDP 估算，工厂数据也开始显出加息的压力。",
+    "sources": [
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ],
+      [
+        "长桥：天然气跌 15%，科技股回落",
+        "https://longbridge.com/en/news/309901697"
+      ],
+      [
+        "SquawkNews 12 月 28 日快讯",
+        "https://squawknews.com/brief/livecast/2026-12-28"
+      ]
+    ]
+  },
+  {
+    "id": "jan-hike-odds-88-weak-auctions-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "world",
+    "tickers": [
+      "QQQ",
+      "SPY"
+    ],
+    "title": "市场押美联储 1 月再加息的概率升到 88%，创新高；十年期收益率仍在 5.04%，美元一年涨约 8%",
+    "summary": "周一市场对 1 月加息的押注升到 88%。690 亿美元两年期国债拍卖后，两年期收益率约 4.86%，五年期约 4.88%，十年期 5.04%，三十年期 5.44%。美元指数涨 0.32% 到 106.40，今年涨约 8%。美元兑日元升到约 162.6。利率高、美元强，会压低黄金和成长股估值，也让海外收入换算后变少。布里斯班周四清晨 5 点公布 12 月会议纪要。",
+    "sources": [
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ],
+      [
+        "长桥：天然气跌 15%，科技股回落",
+        "https://longbridge.com/en/news/309901697"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ],
+    "body": [
+      [
+        "为什么纪要重要",
+        "12 月加息后，利率区间是 4.00% 到 4.25%。纪要会显示官员之间有多少分歧。如果多数人仍担心通胀，1 月加息的押注会更牢；如果有人担心就业转弱，成长股可能先松一口气。这是根据公开数据的分析。",
+        [
+          [
+            "Investrade 12 月 28 日市场回顾",
+            "https://investrade.com/market-review-december-28-2026"
+          ],
+          [
+            "长桥：天然气跌 15%，科技股回落",
+            "https://longbridge.com/en/news/309901697"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "Investrade 12 月 28 日市场回顾",
+            "https://investrade.com/market-review-december-28-2026"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "taiwan-china-respond-chip-law-2026-12-29",
+    "time": "2026-12-28T18:29:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "TSM",
+      "NVDA"
+    ],
+    "title": "特朗普发文称台湾是中国的一部分，又说芯片法案可能引发台海战争；台湾回应互不隶属，中国说会坚决反制",
+    "summary": "特朗普解释为什么不签芯片法案时，在社交平台发文称台湾是中国的一部分。Axios 报道，一封替他发给共和党议员的信说，法案会让中国攻打台湾变得「不可避免」。台湾外交部周一回应，两岸互不隶属。中国外交部要求美国听取各方意见，此前商务部说法案生效就会反制。台积电美股收盘几乎没动，报 348.03 美元。",
+    "sources": [
+      [
+        "TNW：特朗普不签芯片法案与台湾",
+        "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+      ],
+      [
+        "SquawkNews 12 月 28 日快讯",
+        "https://squawknews.com/brief/livecast/2026-12-28"
+      ],
+      [
+        "Investrade 12 月 28 日市场回顾",
+        "https://investrade.com/market-review-december-28-2026"
+      ]
+    ]
+  },
+  {
+    "id": "hormuz-tanker-hit-iran-conditions-2026-12-29",
+    "time": "2026-12-29T02:50:00+10:00",
+    "sector": "world",
+    "tickers": [
+      "XOM",
+      "CVX"
+    ],
+    "title": "又一艘油轮在霍尔木兹外行时被不明物击中；伊朗开出七个条件，特朗普说「等等看」，油价反而收跌",
+    "summary": "英国海事机构周一通报，一艘驶出霍尔木兹海峡的油轮被不明物体击中。伊朗官方电视台说，美国满足七个条件，才会开始谈判并重新开放海峡；外长说要求没满足就不谈。特朗普说美国现在没有和伊朗打仗，在「等等看」。油市更看重明年供应过剩，WTI 收跌 1.29%。能源股仍走强：雪佛龙涨 1.66%，埃克森涨 0.77%。",
+    "sources": [
+      [
+        "SquawkNews 12 月 28 日快讯",
+        "https://squawknews.com/brief/livecast/2026-12-28"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ]
+  },
+  {
+    "id": "asia-kospi-chip-selloff-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "world",
+    "tickers": [
+      "SKHY",
+      "BABA",
+      "TSM"
+    ],
+    "title": "亚洲周一先挨打：韩国 KOSPI 跌约 2.1%、恒指跌约 1.5%，日经跌 0.5%；欧洲反而小涨",
+    "summary": "芯片法案的消息周末出来后，亚洲市场最先反应。韩国 KOSPI 收 5,139.09 点，跌约 2.1%；恒生指数跌约 1.4% 到 1.6%；日经跌约 0.5%，上证跌约 0.1%。欧洲随后稳住：德国 DAX 涨 0.57%，法国 CAC 40 涨 0.23%，英国休市。韩国跌得最多，因为内存股在指数里比重很大，同时受法案和长鑫消息影响。",
+    "sources": [
+      [
+        "SquawkNews 12 月 28 日快讯",
+        "https://squawknews.com/brief/livecast/2026-12-28"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ]
+  },
+  {
+    "id": "natgas-crash-14pct-warm-january-2026-12-29",
+    "time": "2026-12-29T06:14:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "EXE",
+      "EQT",
+      "VST",
+      "NRG",
+      "CEG"
+    ],
+    "title": "天然气一天跌约 14%，跌破 3 美元，2 月以来最惨：气象模型砍掉 1 月取暖需求，电力股也跟着软",
+    "summary": "周末气象模型大幅下调 1 月取暖需求，1 月期货盘中跌到约 2.92 美元，跌幅约 15%，是 2 月 2 日以来最大单日跌幅。3 月和 4 月合约的价差翻负，说明市场不再担心冬末缺气。Expand Energy 跌 4.39%、EQT 跌 3.61%。发电股也弱：星座能源跌 1.99%、NRG 跌 1.58%、Vistra 跌 0.50%。气价低，批发电价往往跟着低。",
+    "sources": [
+      [
+        "NGI：天然气期货崩跌",
+        "https://naturalgasintel.com/news/natural-gas-futures-crater-as-warm-january-forecasts-flip-widow-maker-spread/"
+      ],
+      [
+        "长桥：天然气跌 15%，科技股回落",
+        "https://longbridge.com/en/news/309901697"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ],
+    "body": [
+      [
+        "对电力股是好是坏",
+        "要分开看。核电厂卖电价格跟着气价走，成本却不变，所以气价跌对星座能源偏负面。燃气电厂的燃料便宜了，但电价也低，影响要看利差。这是一般规律，报道没有说这就是当天下跌的原因。",
+        [
+          [
+            "NGI：天然气期货崩跌",
+            "https://naturalgasintel.com/news/natural-gas-futures-crater-as-warm-january-forecasts-flip-widow-maker-spread/"
+          ],
+          [
+            "长桥：天然气跌 15%，科技股回落",
+            "https://longbridge.com/en/news/309901697"
+          ]
+        ]
+      ],
+      [
+        "需求端没有消失",
+        "分析机构 Gelber 说，液化天然气出口仍吸走美国很大一部分产量，但不足以抵消暖冬预期。NGI 的模型估计最近一周库存减少 940 亿立方英尺。",
+        [
+          [
+            "NGI：天然气期货崩跌",
+            "https://naturalgasintel.com/news/natural-gas-futures-crater-as-warm-january-forecasts-flip-widow-maker-spread/"
+          ],
+          [
+            "长桥：天然气跌 15%，科技股回落",
+            "https://longbridge.com/en/news/309901697"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "NGI：天然气期货崩跌",
+            "https://naturalgasintel.com/news/natural-gas-futures-crater-as-warm-january-forecasts-flip-widow-maker-spread/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "us-datacenter-permits-2080-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "power",
+    "tickers": [
+      "EQIX",
+      "AMZN",
+      "MSFT"
+    ],
+    "title": "美国今年批出 2,080 张数据中心许可，增 83%；弗州占一半，最忙的县已暂停表决新项目",
+    "summary": "MLQ.ai 统计到 12 月 24 日，今年数据中心许可 2,080 张，去年 1,138 张，2023 年只有 164 张。弗吉尼亚 1,024 张，得州 374 张，亚利桑那 309 张。拿得最多的是亚马逊云 281 张、Equinix 128 张、微软 102 张。劳登县一县就有 674 张，县政府已决定最多暂停 12 个月，涉及 33 个申请。10 月数据中心建设支出折合一年 1,052 亿美元，增 94%。",
+    "sources": [
+      [
+        "Tom's Hardware：数据中心许可增 83%",
+        "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects"
+      ]
+    ],
+    "body": [
+      [
+        "为什么重要",
+        "许可是最早的先行指标，之后才是供电、设备和施工订单。数量还在猛增，对电气设备商是好消息；但最热的地方开始踩刹车，项目会往别的州分散，手上已有土地和电力的公司更值钱。后半句是分析，不是报道原话。",
+        [
+          [
+            "Tom's Hardware：数据中心许可增 83%",
+            "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "Tom's Hardware：数据中心许可增 83%",
+            "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-permits-jumped-83-percent-to-2-080-in-2026-tracker-says-nearly-half-were-in-virginia-where-the-busiest-county-has-paused-votes-on-new-projects"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "new-york-datacenter-1m-per-mw-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "power",
+    "tickers": [
+      "GOOGL",
+      "AMZN",
+      "MSFT",
+      "META"
+    ],
+    "title": "纽约州新法细节：超大数据中心每兆瓦至少付 100 万美元给社区，2040 年前七成用电要来自可再生能源",
+    "summary": "纽约州长 12 月 24 日签署的《负责任数据中心发展法》，更多条款周一披露。超大规模数据中心每兆瓦至少交 100 万美元给社区投资基金，20 兆瓦以上的要在 2040 年前用 70% 可再生能源，大型设施取消州销售税优惠。36 兆瓦以上的项目，要在每个社区开至少两次听证会，还要签有约束力的协议。如果别的州照学，建数据中心的成本会上升。",
+    "sources": [
+      [
+        "Environment+Energy Leader：纽约数据中心法",
+        "https://www.environmentenergyleader.com/articles/45719-new-york-data-center-law-1m-per-megawatt"
+      ]
+    ]
+  },
+  {
+    "id": "con-edison-beats-constellation-nrg-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "power",
+    "tickers": [
+      "CEG",
+      "NRG",
+      "SO"
+    ],
+    "title": "今年电力股大反转：传统电网公司 Con Edison 涨约 19%，AI 热门的星座能源跌 21%、NRG 跌 31%",
+    "summary": "按 12 月 24 日收盘算，纽约电网公司 Con Edison 今年涨 18.9%，接近 2014 年以来最好的一年；星座能源跌 20.6%，NRG 跌 31.3%，去年 NRG 还涨了 76.5%。发电股受政策打击：1 月政府要求 PJM 紧急拍卖，星座能源一天跌 9.8%；11 月得州选举后 NRG 一天跌 13.5%。不过 12 月两只已分别反弹 17.1% 和 13.9%。NRG 预期市盈率约 11 倍，Con Edison 约 18 倍。",
+    "sources": [
+      [
+        "24/7 Wall St：Con Edison 与发电股",
+        "https://247wallst.com/investing/2026/12/28/con-edison-stock-is-having-its-best-year-since-2014-while-constellation-and-nrg-sink"
+      ]
+    ]
+  },
+  {
+    "id": "gev-vertiv-bloom-2027-backlog-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "power",
+    "tickers": [
+      "GEV",
+      "VRT",
+      "BE",
+      "VST"
+    ],
+    "title": "三只 AI 用电股看订单：GE Vernova 积压 1,970 亿美元、增 46%；Bloom 估值仍远高于 Vistra",
+    "summary": "Motley Fool 周一点名 2027 年三只电力设备股。GE Vernova 前九个月电力订单增 128%，积压订单 1,970 亿美元。维谛技术 2025 年底积压 150 亿美元，一年翻倍多。Bloom Energy 预计今年收入至少 44 亿美元。另一篇对比说，Bloom 预期市盈率约 61 倍，Vistra 只有约 16 倍，后者 55% 的核电已签给 Meta 和微软。周一 GE Vernova 涨 0.29%、维谛涨 1.09%、Bloom 涨 0.81%。两篇都是个人观点文章。",
+    "sources": [
+      [
+        "Motley Fool：三只电力股",
+        "https://www.fool.com/investing/2026/12/28/ai-is-gobbling-up-electricity-3-power-and-utility-stocks-to-buy-for-2027/"
+      ],
+      [
+        "Motley Fool：Bloom 对比 Vistra",
+        "https://www.fool.com/coverage/better-buy/2026/12/28/bloom-energy-vs-vistra-which-energy-stock-is-a-better-buy-for-2027/"
+      ]
+    ]
+  },
+  {
+    "id": "akkuyu-nuclear-physical-startup-2026-12-29",
+    "time": "2026-12-28T19:05:00+10:00",
+    "sector": "power",
+    "tickers": [
+      "CEG",
+      "GEV"
+    ],
+    "title": "土耳其第一座核电站开始启动：俄罗斯承建、四台机组共 4,800 兆瓦，预计明年三四月间首次发电",
+    "summary": "俄罗斯国家原子能公司周一说，土耳其阿库尤核电站一号机组开始物理启动，首次发电预计在 2027 年 3 月底或 4 月初，比最早计划的 2023 年晚很多。四台机组全部投产后，约供应土耳其一成用电，2010 年批准时估价 200 亿美元。土耳其目标是 2035 年核电 7.2 吉瓦、2050 年 20 吉瓦。对美股没有直接影响，但说明各国重启核电，工期拖延仍是最大风险。",
+    "sources": [
+      [
+        "POWER 杂志：阿库尤核电站启动",
+        "https://www.powermag.com/russian-group-begins-bringing-turkiyes-first-nuclear-power-plant-online/"
+      ]
+    ]
+  },
+  {
+    "id": "mt-gox-moves-34358-btc-2026-12-29",
+    "time": "2026-12-28T19:04:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "BTC",
+      "BITX",
+      "BITU",
+      "BITI",
+      "SBIT",
+      "COIN"
+    ],
+    "title": "Mt. Gox 沉寂半年后转出 34,358 枚比特币、约 16.6 亿美元：还没进交易所，比特币一度跌破 4.8 万",
+    "summary": "破产交易所 Mt. Gox 周一把几乎全部剩余的比特币转到八个新钱包，约值 16.6 亿美元。截至报道时，这些币都没有动，也没有送进交易所。还债期限已延到 2027 年 10 月 31 日，到 12 月初约四分之三已经还完。比特币当时约 47,975 美元，一天跌 3.3%，美股收盘后回到约 4.86 万。两倍做多的 BITX 跌 3.85%，两倍做空的 SBIT 涨 4.25%。",
+    "sources": [
+      [
+        "BeInCrypto：Mt. Gox 的 34,358 枚比特币去向",
+        "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ],
+    "body": [
+      [
+        "转账等于要卖吗",
+        "不一定。大额转移可能是整理钱包，也可能是为还债做准备。以前还债是经 Kraken 和 Bitstamp 发给债权人。债权人拿到币后可能卖，也可能留着。真正的信号是币有没有进交易所。",
+        [
+          [
+            "BeInCrypto：Mt. Gox 的 34,358 枚比特币去向",
+            "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+          ]
+        ]
+      ],
+      [
+        "下跌不只因为它",
+        "同一天还有空袭古巴、芯片法案和美元走强。2024 年 7 月开始还债时，比特币曾明显下跌，所以市场对这个名字特别敏感。",
+        [
+          [
+            "BeInCrypto：Mt. Gox 的 34,358 枚比特币去向",
+            "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+          ],
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "BeInCrypto：Mt. Gox 的 34,358 枚比特币去向",
+            "https://beincrypto.com/mt-gox-bitcoin-transfer-new-wallets/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "strategy-sells-300m-stock-no-btc-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "crypto",
+    "tickers": [
+      "MSTR",
+      "BTC"
+    ],
+    "title": "Strategy 上周卖股票筹 3 亿美元，却一枚比特币都没买：2.43 亿拿去回购优先股，股价跌 3.5%",
+    "summary": "Strategy 向美国证监会报告，12 月 21 日到 27 日卖出约 487 万股普通股，净得 3 亿美元；同时花 2.426 亿回购 STRC 优先股。没有买也没有卖比特币，持仓仍是 85.5 万枚，均价 75,340 美元，总成本 644.2 亿。按约 4.86 万美元的币价，账面亏损约 229 亿美元。公司另有 36.4 亿美元储备，用来付优先股股息。连续买入停下来，说明它现在更重视稳住优先股。",
+    "sources": [
+      [
+        "SEC 文件：Strategy 8-K（12 月 28 日）",
+        "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+      ],
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ]
+    ],
+    "body": [
+      [
+        "怎么算出账面亏损",
+        "85.5 万枚乘以约 4.86 万美元，约值 415.5 亿美元；减去成本 644.2 亿，差约 229 亿。币价每变 1,000 美元，这个数字就变约 8.6 亿。",
+        [
+          [
+            "SEC 文件：Strategy 8-K（12 月 28 日）",
+            "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+          ],
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ],
+      [
+        "为什么回购优先股",
+        "回购能减少以后要付的股息，也能撑住优先股价格。代价是普通股越发越多，每股分到的比特币变少。剩余授权还有 7.225 亿美元可回购优先股、10 亿可回购普通股。",
+        [
+          [
+            "SEC 文件：Strategy 8-K（12 月 28 日）",
+            "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "SEC 文件：Strategy 8-K（12 月 28 日）",
+            "https://www.sec.gov/Archives/edgar/data/1050446/000119312526509243/mstr-20261228.htm"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "google-gemini-encryption-guardrails-2026-12-29",
+    "time": "2026-12-28T05:32:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "GOOGL",
+      "BTC"
+    ],
+    "title": "谷歌给最新 Gemini 加锁：不准帮人破解常用加密算法，写进使用政策；改用抗量子加密不受影响",
+    "summary": "TechCrunch 报道，谷歌为 Gemini 的 Carbon 和 Neon 两个模型加了防护，拒绝帮忙攻破广泛使用的加密方法，也更新了使用政策。把程序改成抗量子加密、用加密库保护软件仍然可以。谷歌承认可能误拒一些正常请求。背景是本月 Anthropic 和 OpenAI 的加密研究曾引发加密币大跌，多家公司随后承诺加快换用抗量子加密。",
+    "sources": [
+      [
+        "TechCrunch：谷歌防止 Gemini 削弱加密",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ]
+    ]
+  },
+  {
+    "id": "china-banks-cyber-budget-up-2026-12-29",
+    "time": "2026-12-28T21:11:00+10:00",
+    "sector": "crypto",
+    "tickers": [
+      "CRWD",
+      "PANW",
+      "FTNT",
+      "ZS"
+    ],
+    "title": "被 AI 黑客吓到：工行、农行、建行明年网络安全预算据报多花 10%–15%，还要为抗量子加密掏钱",
+    "summary": "路透报道，三家中国大型国有银行 2027 年网安支出约增 10% 到 15%；其中一家今年只增不到 5%。另一家没具名的银行，想把 AI 安全预算提高一半以上。起因是圣诞周 AI 辅助的黑客攻进和 50 多家支付公司有关的账户。一家大行预计每年花超过 5,000 万元做抗量子加密。中国银行多半买国产产品，对 CrowdStrike、派拓的直接订单有限，但反映全球银行都在加预算。",
+    "sources": [
+      [
+        "TNW：中国银行加码网络安全",
+        "https://thenextweb.com/news/china-banks-cybersecurity-ai-hackers-payment-firms"
+      ]
+    ]
+  },
+  {
+    "id": "lido-moves-260k-eth-contractor-breach-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "crypto",
+    "tickers": [
+      "ETH",
+      "ETHD"
+    ],
+    "title": "以太坊质押平台 Lido 急搬约 4 亿美元 ETH：一家承包商被入侵，用户本金没有损失",
+    "summary": "Lido 把约 26 万枚以太坊从承包商 Launchnodes 转给其他运营商，占它质押总量近 3%。Launchnodes 12 月 23 日发现问题后关掉受影响系统，搬迁约需 17 天。期间少赚和罚款估计约 421 枚 ETH，约 65 万美元，不到整个池子一天的收益。Lido 说没有签名密钥外泄的迹象，质押的币也只能提回 Lido 合约。怎么被入侵，要等事后报告。",
+    "sources": [
+      [
+        "CoinDesk：Lido 转移 4 亿美元以太坊",
+        "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      ]
+    ]
+  },
+  {
+    "id": "bitmine-6117k-eth-5pct-supply-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "crypto",
+    "tickers": [
+      "BMNR",
+      "ETH"
+    ],
+    "title": "BitMine 手握 611.7 万枚以太坊、占总供应约 5%，但上周只买 1,106 枚，反而花 2,696 万回购股票",
+    "summary": "BitMine 周一公布，截至 12 月 27 日持有 6,117,059 枚 ETH，按每枚 1,570 美元算，加上现金和投资共约 101 亿美元。上周只多买 1,106 枚，却花 2,696 万美元回购约 200 万股，均价 13.48 美元。它质押了约 523 万枚，全部质押后一年收益估计 2.47 亿美元。和 Strategy 一样，最大的买家放慢了买币，加密币少了一股支撑。数字来自公司自己的公告。",
+    "sources": [
+      [
+        "Chainwire：BitMine 持仓公告",
+        "https://chainwire.org/2026/12/28/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-10-1-billion/"
+      ],
+      [
+        "KuCoin：BitMine 增持 1,106 枚",
+        "https://www.kucoin.com/news/flash/bitmine-increased-its-eth-holdings-by-1-106-bringing-the-total-to-6-117-million-eth-which-accounts-for-5-of-the-total-eth-supply"
+      ]
+    ]
+  },
+  {
+    "id": "four-bank-laggards-2027-rebound-2026-12-29",
+    "time": "2026-12-28T23:23:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "WFC",
+      "BAC",
+      "GS",
+      "C"
+    ],
+    "title": "大银行今年全落后：富国跌 13%、美国银行跌 12%、高盛跌 6%；文章认为花旗明年翻身的路最清楚",
+    "summary": "24/7 Wall St 整理，标普今年涨约 8%，四家大行都在跌：富国 -13.31%、美国银行 -11.92%、高盛 -5.61%、花旗 -2.23%。但业绩并不差：高盛上季每股赚 17.01 美元，预期 13.65；美国银行预计 2027 年净利息收入增 8% 以上。花旗股价只有账面价值约 0.96 倍，文章认为它反弹条件最好。周一高盛收 817.37 美元、跌 0.22%，美国银行跌 0.46%。",
+    "sources": [
+      [
+        "24/7 Wall St（雅虎）：四只落后的金融股",
+        "https://finance.yahoo.com/markets/stocks/articles/4-p-500-financial-dividend-132301885.html"
+      ]
+    ],
+    "body": [
+      [
+        "各家的弱点",
+        "美国银行上季有 12 亿美元监管费用。富国第二季净息差从 2.68% 降到 2.43%。花旗把墨西哥 Banamex 分拆出去，2027 年初账面会出现约 90 亿美元亏损，标题会很难看。",
+        [
+          [
+            "24/7 Wall St（雅虎）：四只落后的金融股",
+            "https://finance.yahoo.com/markets/stocks/articles/4-p-500-financial-dividend-132301885.html"
+          ]
+        ]
+      ],
+      [
+        "下个考验",
+        "摩根大通、摩根士丹利和花旗 1 月 14 日公布业绩，美国银行 1 月 15 日。要看交易收入能不能撑住，以及利率再升会不会让坏账增加。最后一句是分析。",
+        [
+          [
+            "24/7 Wall St（雅虎）：四只落后的金融股",
+            "https://finance.yahoo.com/markets/stocks/articles/4-p-500-financial-dividend-132301885.html"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "24/7 Wall St（雅虎）：四只落后的金融股",
+            "https://finance.yahoo.com/markets/stocks/articles/4-p-500-financial-dividend-132301885.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "corebridge-equitable-index-exit-2026-12-29",
+    "time": "2026-12-29T08:32:00+10:00",
+    "sector": "finance",
+    "tickers": [
+      "CRBG",
+      "EQH"
+    ],
+    "title": "保险业大合并接近完成：Corebridge 正在收尾对 Equitable 的收购，Equitable 1 月 4 日退出标普中型股 400",
+    "summary": "标普指数公司周一收盘后说，Equitable Holdings 会在 1 月 4 日开盘前退出标普中型股 400，原因是 Corebridge Financial 对它的收购正在完成。空出的位置由量子计算公司 IonQ 补上。指数公司通常在交易确定后才换人，所以这也是并购快落地的信号。跟踪这个指数的基金要卖出 Equitable、买入 IonQ。",
+    "sources": [
+      [
+        "Investing.com：标普指数成分调整",
+        "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+      ]
+    ]
+  },
+  {
+    "id": "states-oppose-dave-bank-charter-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "finance",
+    "tickers": [
+      "DAVE",
+      "SOFI"
+    ],
+    "title": "16 位州检察长联手反对预支现金应用 Dave 开银行；StoneX 把目标价从 475 砍到 380 美元，仍说买入",
+    "summary": "马里兰、加州等 15 州和华盛顿特区的检察长，要求联邦监管机构拒绝 Dave 的全国银行牌照申请。Dave 11 月向货币监理署和联邦存款保险公司提交申请。司法部 2024 年 12 月告过它，指预支现金广告误导、费用不透明。StoneX 周一下调目标价，但维持买入。同业 Enova 和 OppFi 已撤回类似申请，说明金融科技公司想拿牌照并不容易。",
+    "sources": [
+      [
+        "路透（Daily Record）：各州反对 Dave 牌照",
+        "https://thedailyrecord.com/2026/12/28/md-states-dave-bank-charter/"
+      ],
+      [
+        "EverHint：12 月 28 日分析师评级",
+        "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/"
+      ]
+    ]
+  },
+  {
+    "id": "sec-broker-crypto-haircut-20pct-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "finance",
+    "tickers": [
+      "SCHW",
+      "IBKR",
+      "COIN",
+      "HOOD"
+    ],
+    "title": "美国证监会提案让券商更容易持有加密币：资本折扣定 20%，合规稳定币只要 2%，代币化股票和普通股一样 15%",
+    "summary": "CoinDesk 周一解读证监会 12 月 8 日的提案，目前在 60 天征求意见期内。券商持有合格加密币，算资本时打 20% 折扣；合规稳定币 2%；由发行公司自己推出的代币化股票是 15%，和普通股一样。例如持有 100 万美元稳定币，只扣 2 万美元资本。通过后，嘉信、盈透等券商提供加密服务的成本会降低。但不是证券的加密币，仍不受 SIPC 投资者保护。",
+    "sources": [
+      [
+        "CoinDesk：证监会券商资本规则提案",
+        "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
+      ]
+    ]
+  },
+  {
+    "id": "polymarket-61-accounts-cuba-strike-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "finance",
+    "tickers": [
+      "HOOD"
+    ],
+    "title": "空袭古巴前，61 个新开账户在 Polymarket 押中：下注约 1.7 万美元，预计赚约 14.3 万",
+    "summary": "BETINT Analytics 的报告说，61 个新注册账户在空袭前押「美国会攻击古巴」，合计投入约 1.7 万美元，预计获利约 14.3 万。Polymarket 说自己遵守法律。报告没有证明有人泄密，但预测市场的内幕问题会再受关注。美国最高法院 1 月 9 日讨论是否受理预测市场案。有预测市场业务的 Robinhood 周一跌 3.67%，报道归因于比特币下跌，不是这件事。",
+    "sources": [
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ],
+      [
+        "The Company Chronicle：61 个新账户押注",
+        "https://thecompanychronicle.com/story/polymarket-61-new-accounts-cuba-strike-bets-betint-december-28-2026"
+      ]
+    ]
+  },
+  {
+    "id": "golden-dragon-falls-bilibili-8pct-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "uschina",
+    "tickers": [
+      "BILI",
+      "BIDU",
+      "BABA",
+      "LI",
+      "TME",
+      "YMM",
+      "PDD",
+      "JD"
+    ],
+    "title": "中概股普跌：金龙指数跌 2.77%，哔哩哔哩跌 8.1%、百度跌 4%、理想跌 3.5%、阿里跌 2.4%；京东小涨",
+    "summary": "芯片法案将生效，中概股周一跑输大盘，纳斯达克金龙中国指数跌 2.77%。哔哩哔哩收 12.30 美元，跌 8.14%，盘前报道提到以后更难买到美国 AI 芯片；百度跌 3.96%，理想跌 3.45%，腾讯音乐跌 2.55%，满帮跌 2.42%，阿里跌 2.38% 到 83.26 美元。逆势的是京东涨 0.37%、百胜中国涨 0.57%。跌得多的多半和 AI 算力有关，消费股比较稳。",
+    "sources": [
+      [
+        "智通（长桥）：隔夜美股",
+        "https://longbridge.com/en/news/309912022"
+      ],
+      [
+        "Benzinga：哔哩哔哩等盘前下跌",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64446708/bilibili-strive-anthropic-and-other-big-stocks-moving-lower-in-mondays-pre-market-session"
+      ]
+    ],
+    "body": [
+      [
+        "为什么哔哩哔哩跌最多",
+        "报道没有提到公司自己的坏消息。盘前它已跌约 5.8%，理由是芯片限制，以及 DeepSeek、月之暗面改用华为芯片，让人担心技术路线分裂。收盘跌幅继续扩大，也可能和节日成交少有关，这一点是分析。",
+        [
+          [
+            "Benzinga：哔哩哔哩等盘前下跌",
+            "https://www.benzinga.com/trading-ideas/movers/26/12/64446708/bilibili-strive-anthropic-and-other-big-stocks-moving-lower-in-mondays-pre-market-session"
+          ]
+        ]
+      ],
+      [
+        "接下来看什么",
+        "法案预计 1 月 1 日前后成为法律，要看中国怎么反制。中国草拟的 AI 法也在这周审议，最快 2027 年底通过。",
+        [
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "智通（长桥）：隔夜美股",
+            "https://longbridge.com/en/news/309912022"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "jd-magazine-luiza-minority-stake-2026-12-29",
+    "time": "2026-12-29T05:35:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "JD",
+      "BABA",
+      "PDD"
+    ],
+    "title": "京东据报要入股巴西零售商 Magazine Luiza：买少数股权，对方股价一度涨逾 4%",
+    "summary": "巴西《经济价值报》引述没具名的消息人士说，京东正在谈买 Magazine Luiza 的少数股权，高盛替卖方顾问，美国银行替京东顾问。消息出来后，Magazine Luiza 由跌转涨超过 4%。京东美股收 27.42 美元，涨 0.37%，是周一少数上涨的中概股。京东此前已拿下德国电器零售商 Ceconomy，多走一步就是拉美。双方还没有官宣，价格和比例都不清楚。",
+    "sources": [
+      [
+        "Investing.com（雅虎）：京东洽购 Magazine Luiza 股份",
+        "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html"
+      ],
+      [
+        "Nasdaq：京东取得 Ceconomy 多数股权",
+        "https://www.nasdaq.com/articles/jdcom-secures-majority-stake-ceconomy-after-takeover-offer"
+      ]
+    ],
+    "body": [
+      [
+        "为什么去巴西",
+        "国内电商竞争激烈、增长放慢，买当地已有门店和仓库的公司，比从零开始快。京东在欧洲也用同样的办法。这是分析，报道没有写京东的说法。",
+        [
+          [
+            "Investing.com（雅虎）：京东洽购 Magazine Luiza 股份",
+            "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html"
+          ],
+          [
+            "Nasdaq：京东取得 Ceconomy 多数股权",
+            "https://www.nasdaq.com/articles/jdcom-secures-majority-stake-ceconomy-after-takeover-offer"
+          ]
+        ]
+      ],
+      [
+        "风险",
+        "少数股权意味着没有控制权。巴西利率、汇率和当地竞争都会影响回报。谈判也可能谈不成。这同样是分析。",
+        [
+          [
+            "Investing.com（雅虎）：京东洽购 Magazine Luiza 股份",
+            "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "Investing.com（雅虎）：京东洽购 Magazine Luiza 股份",
+            "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "xpeng-turing-chip-external-supply-2026-12-29",
+    "time": "2026-12-28T11:40:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "XPEV"
+    ],
+    "title": "小鹏芯片公司开始对外卖：图灵芯片给均胜旗下公司等做域控制器，瞄准无人重卡",
+    "summary": "小鹏的芯片子公司 Xenith 周一和两家伙伴签约，其中 Joynext 是均胜电子子公司，要用图灵芯片开发域控制器和 L4 级重卡方案。单颗图灵芯片有效算力 750 TOPS，能在车上跑 300 亿参数的模型，已用在小鹏全系、人形机器人和大众在中国的几款车上。何小鹏说，2027 年起要把卖车和对企业合作结合起来。36 氪之前报道，芯片业务正准备分拆并对外融资。",
+    "sources": [
+      [
+        "CnEVPost：小鹏芯片对外供货",
+        "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/"
+      ]
+    ]
+  },
+  {
+    "id": "nio-nwm3-800k-users-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "uschina",
+    "tickers": [
+      "NIO"
+    ],
+    "title": "蔚来向 80 多万车主推送世界模型 3.0：城区领航最高 100 公里，复杂路况人工接管少四成",
+    "summary": "蔚来周一开始推送 NWM 3.0，连 2022 年交付的 ET7 也能升级。公司说，车辆控制延迟比上一代降 54%，复杂场景接管次数降 40%，训练数据多 7 倍。城区辅助驾驶限速提高到每小时 100 公里。11 月的使用量是 1 月的五倍。老车型用英伟达 Orin X，新车型用自研芯片。自研芯片越多，越不怕美国限制。数据来自公司，没有第三方验证。",
+    "sources": [
+      [
+        "CnEVPost：蔚来推送 NWM 3.0",
+        "https://cnevpost.com/2026/12/28/nio-system-updates-nwm-3-0/"
+      ]
+    ]
+  },
+  {
+    "id": "leapmotor-1-million-2026-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "uschina",
+    "tickers": [
+      "LI",
+      "NIO",
+      "XPEV",
+      "STLA"
+    ],
+    "title": "零跑今年卖破 100 万辆，中国造车新势力第一家；明年要卖 140 万，压力落在理想、蔚来、小鹏身上",
+    "summary": "零跑提前完成 2026 年 100 万辆目标，12 月前 28 天至少交付 11.55 万辆，又创单月纪录。去年全年是 59.7 万辆，2019 年只有 1,139 辆。国内销量增 46% 以上，海外增 240% 以上，出口超过 22 万辆。售价 10 万元以上的车占七成多。Stellantis 是它的股东和海外伙伴。理想周一美股跌 3.45%，和大盘中概下跌同步，不能都算在零跑头上。",
+    "sources": [
+      [
+        "CnEVPost：零跑年销破百万",
+        "https://cnevpost.com/2026/12/28/leapmotor-hits-1-million-annual-sales-target-eyes-1-4-million-2027/"
+      ]
+    ]
+  },
+  {
+    "id": "china-ai-law-draft-81-articles-2026-12-29",
+    "time": "2026-12-28T18:46:00+10:00",
+    "sector": "uschina",
+    "tickers": [
+      "BABA",
+      "BIDU"
+    ],
+    "title": "中国第一部 AI 法草案进入一审：81 条，对「重点 AI」另立规矩；这周不会表决，估计 2027 年底前通过",
+    "summary": "全国人大常委会周一开始审议 AI 法草案，会议开到周四。草案共 81 条，对「重点 AI」有特别要求，但报道说定义、罚款金额和生效日期都还没公开。法案一般要三读，观察机构 NPC Observer 预计还有两轮公开征求意见，2027 年底前通过。对阿里、百度来说，规则清楚有助长期投入，但合规成本会上升。2023 年以来学者已写过十个版本。",
+    "sources": [
+      [
+        "TNW：中国 AI 法草案一审",
+        "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai"
+      ]
+    ]
+  },
+  {
+    "id": "ionq-joins-sp-midcap-400-2026-12-29",
+    "time": "2026-12-29T08:32:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "IONQ",
+      "QNT"
+    ],
+    "title": "IonQ 将在 1 月 4 日纳入标普中型股 400，盘后涨 1.8%；白天刚跌 4.7% 到 29.57 美元",
+    "summary": "标普指数公司美东周一收盘后宣布，IonQ 从 1 月 4 日开盘前起加入标普中型股 400，取代正被收购的 Equitable。跟踪指数的基金一般在前一个交易日收盘买入，也就是美东 12 月 31 日，布里斯班 1 月 1 日早上 7:00。盘后 IonQ 涨约 1.8%。正常交易时段它跌 4.67%，同行 Quantinuum 盘中跌近 8%。注意，这是中型股指数，不是标普 500。",
+    "sources": [
+      [
+        "Investing.com：标普指数成分调整",
+        "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+      ],
+      [
+        "长桥：天然气跌 15%，科技股回落",
+        "https://longbridge.com/en/news/309901697"
+      ],
+      [
+        "Benzinga：IonQ 受芯片法案拖累",
+        "https://www.benzinga.com/trading-ideas/movers/26/12/64459072/ionq-stock-slides-on-china-chip-law-pressure"
+      ]
+    ],
+    "body": [
+      [
+        "同一批还有谁",
+        "标普 500 加入从 Flex 分拆的 Axiom Solutions，移出汽车零件商 Aptiv，也是 1 月 4 日生效。Aptiv 1 月 5 日降到标普小型股 600。这几家都不在杰克的名单里。",
+        [
+          [
+            "Investing.com：标普指数成分调整",
+            "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+          ]
+        ]
+      ],
+      [
+        "调仓日怎么算",
+        "1 月 1 日周五美股休市，所以 1 月 4 日前的最后一个交易日是 12 月 31 日周四。这个日期是按指数基金的一般做法推算，公告只写了生效日。",
+        [
+          [
+            "Investing.com：标普指数成分调整",
+            "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+          ]
+        ]
+      ],
+      [
+        "纳入不等于变好",
+        "指数基金会被动买入，但影响通常是短期的。IonQ 仍在亏损，周一下跌的报道归因于芯片法案和成长股被抛售。",
+        [
+          [
+            "Benzinga：IonQ 受芯片法案拖累",
+            "https://www.benzinga.com/trading-ideas/movers/26/12/64459072/ionq-stock-slides-on-china-chip-law-pressure"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "Investing.com：标普指数成分调整",
+            "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "rare-earth-energy-fuels-mp-jump-2026-12-29",
+    "time": "2026-12-29T05:15:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "UUUU",
+      "MP",
+      "USAR",
+      "CRML"
+    ],
+    "title": "稀土股大涨：Energy Fuels 涨 5.8%、USA Rare Earth 涨 13%、Critical Metals 涨 19%，押中国会限制出口",
+    "summary": "芯片法案将生效，中国说会反制，路透上周报道中国在考虑稀土出口禁令。Energy Fuels 收 7.14 美元涨 5.78%，USA Rare Earth 涨 13.1%，Critical Metals 涨 19.4%，MP Materials 盘中涨幅从约 7% 缩到 2% 多。国际能源署数据显示，中国占全球稀土精炼 91%、永磁体 94%。美国国防部 1 月 1 日起还禁止承包商买含中国稀土的磁铁。",
+    "sources": [
+      [
+        "雅虎财经：稀土股大涨与历史教训",
+        "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+      ],
+      [
+        "24/7 Wall St：MP 和 USA Rare Earth 上涨",
+        "https://247wallst.com/investing/2026/12/28/mp-materials-climbs-5-and-usa-rare-earth-jumps-10-after-trump-says-hell-let-the-china-chip-export-bill-become-law-without-his-signature/"
+      ],
+      [
+        "路透（雅虎）：古巴空袭压低风险偏好",
+        "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+      ]
+    ],
+    "body": [
+      [
+        "历史的教训",
+        "2025 年 10 月中国收紧稀土时，MP 几天内创新高；后来贸易休战，股价跌掉一半以上。更早的 Molycorp 2015 年破产，稀土 ETF 从 2011 年高点跌约九成。",
+        [
+          [
+            "雅虎财经：稀土股大涨与历史教训",
+            "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+          ]
+        ]
+      ],
+      [
+        "接下来看什么",
+        "中国暂停的较严出口规定 1 月 10 日到期，是最近的观察点。如果中国不动手，这类靠消息涨的股票可能很快吐回去；彭博行业研究也提醒，大量投资可能造成供应过剩。",
+        [
+          [
+            "雅虎财经：稀土股大涨与历史教训",
+            "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "雅虎财经：稀土股大涨与历史教训",
+            "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "ast-spacemobile-slides-fcc-spectrum-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "growth",
+    "tickers": [
+      "ASTS",
+      "TMUS",
+      "SPCX"
+    ],
+    "title": "AST 太空移动再跌 4.8% 到 26.50 美元，今年跌约 63%；美国频谱新规可能多放出 482 兆赫",
+    "summary": "AST 周一没有自己的坏消息，却跟着高风险成长股下跌。联邦通信委员会的提案可能给手机直连卫星多开放最多 482 兆赫频谱，但 AT&T、Verizon 和 T-Mobile 反对其中有争议的 290 兆赫，怕干扰 5G，意见期到 2 月 19 日。好消息是，三家运营商的合资公司 12 月 21 日选 AST 做首个卫星伙伴。分析师估计 2028 年收入 16.7 亿美元，2025 年只有 7,090 万；去年自由现金流为负 11.4 亿。",
+    "sources": [
+      [
+        "24/7 Wall St：AST 下跌与频谱计划",
+        "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/"
+      ]
+    ]
+  },
+  {
+    "id": "soundhound-target-1117-vs-255-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "growth",
+    "tickers": [
+      "SOUN",
+      "CRNC"
+    ],
+    "title": "SoundHound 跌到 2.55 美元，分析师平均目标却是 11.17 美元；收入增 48%，亏损也在扩大",
+    "summary": "SoundHound 周一再跌 3.77% 到 2.55 美元，今年到 12 月 24 日已跌 73%。八位分析师里六位说买入，平均目标价 11.17 美元。上季收入 6,243 万美元、增 48.5%，创纪录，公司预计 2027 年收入 3.5 亿到 4 亿。问题是毛利率从 59.3% 降到 50.3%，调整后亏损扩大到 2,066 万，股数今年增约 9%。同类的 Cerence 有 8,450 万自由现金流，周一涨 1.41% 到 7.89 美元。",
+    "sources": [
+      [
+        "24/7 Wall St：SoundHound 的分歧",
+        "https://247wallst.com/investing/2026/12/28/an-ai-analyst-just-said-avoid-soundhound-under-3-wall-street-completely-disagreed/"
+      ]
+    ]
+  },
+  {
+    "id": "pony-ai-insiders-file-tax-sales-2026-12-29",
+    "time": "2026-12-29T07:26:00+10:00",
+    "sector": "growth",
+    "tickers": [
+      "PONY"
+    ],
+    "title": "小马智行跌 6.1% 到 2.86 美元：几位高管申报卖股，用来交限制性股票的税",
+    "summary": "小马智行 CEO 彭军周一申报拟卖约 14.6 万股，约值 44.4 万美元，股票来自当天归属的限制性股票，标题写明是为了交税。CTO 楼天城和高管张宁也有类似申报，分别约 13 万股和 1.6 万股。金额很小，不像看坏公司。股价收 2.855 美元，跌 6.09%，更可能是跟着中概股和无人车股一起跌；没有查到明确的公司坏消息。",
+    "sources": [
+      [
+        "Kalkine：彭军申报卖股",
+        "https://kalkine.com/news/announcements/peng-jun-files-to-sell-145973-pony-ai-ads-for-tax-coverage"
+      ],
+      [
+        "Kalkine：楼天城申报卖股",
+        "https://kalkine.com/news/announcements/lou-tiancheng-files-to-sell-130382-pony-ai-ads-for-tax-cover"
+      ],
+      [
+        "Kalkine：张宁申报卖股",
+        "https://kalkine.com/news/announcements/pony-ai-officer-zhang-ning-files-to-sell-15590-ads-for-tax"
+      ]
+    ]
+  },
+  {
+    "id": "unitedhealth-surgery-partners-28-bid-2026-12-29",
+    "time": "2026-12-28T23:31:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "UNH",
+      "SGRY"
+    ],
+    "title": "联合健康出价每股最多 30 美元抢购手术中心 Surgery Partners，对方同意谈；原买家只出 25 美元",
+    "summary": "Surgery Partners 周一说，特别委员会认为联合健康的主动报价「有合理可能」成为更优方案，可以开始谈。联合健康出每股 28 美元现金，另加最多 2 美元附带付款；现有的 HealthSpan Partners 协议是每股 25 美元，含债务最多约 60 亿美元。28 美元比 10 月 23 日未受影响的股价高约 78%。联合健康收 355.21 美元，涨 1.39%，是道指涨得较多的一只。",
+    "sources": [
+      [
+        "路透（雅虎）：Surgery Partners 称联合健康报价可能更优",
+        "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+      ],
+      [
+        "Quartz：Surgery Partners 可与联合健康谈判",
+        "https://qz.com/surgery-partners-unitedhealth-takeover-bid-talks-122826"
+      ]
+    ],
+    "body": [
+      [
+        "还没有定",
+        "董事会目前仍支持 HealthSpan，协议继续有效。股东 1 月 25 日投票，持股 39% 的贝恩资本态度很关键。",
+        [
+          [
+            "路透（雅虎）：Surgery Partners 称联合健康报价可能更优",
+            "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+          ]
+        ]
+      ],
+      [
+        "联合健康想要什么",
+        "门诊手术比住院便宜，买下手术中心能让旗下 Optum 控制更多医疗成本。风险是反垄断：监管机构一直盯着它一边卖保险、一边开诊所。这段是分析，不是报道原话。",
+        [
+          [
+            "路透（雅虎）：Surgery Partners 称联合健康报价可能更优",
+            "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "路透（雅虎）：Surgery Partners 称联合健康报价可能更优",
+            "https://finance.yahoo.com/markets/stocks/articles/surgery-partners-says-unitedhealth-bid-133137029.html"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "jnj-completes-ollin-2-2b-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "general",
+    "tickers": [
+      "JNJ"
+    ],
+    "title": "强生完成 22 亿美元收购眼药公司 Ollin：拿到三期新药，要挑战罗氏的 Vabysmo",
+    "summary": "强生周一宣布完成收购 Ollin Biosciences，首付 22 亿美元，之后按监管和销售进度再付款；11 月宣布时总价最高约 33 亿。核心是 OLN324，同时针对 VEGF 和 Ang2 两个目标，正在做三期试验，治疗湿性黄斑变性和糖尿病黄斑水肿。罗氏的 Vabysmo 是同类药，市场很大。强生收 259.13 美元，涨 0.53%。新药还没获批，回报要看试验结果。",
+    "sources": [
+      [
+        "Eyewire：强生完成收购 Ollin",
+        "https://eyewire.news/news/johnson-johnson-completes-22-billion-acquisition-of-ollin-biosciences"
+      ],
+      [
+        "CNBC：强生最多 33 亿美元买 Ollin",
+        "https://www.cnbc.com/2026/11/16/jj-strikes-deal-for-eye-disease-biotech-ollin-biosciences.html"
+      ]
+    ]
+  },
+  {
+    "id": "uber-same-value-as-waymo-2026-12-29",
+    "time": "2026-12-28",
+    "sector": "general",
+    "tickers": [
+      "UBER",
+      "GOOGL",
+      "TSLA"
+    ],
+    "title": "Uber 市值约 1,259 亿美元，只和 Waymo 最近一轮估值一样；它每周 3.12 亿单，Waymo 92.5 万单",
+    "summary": "24/7 Wall St 指出，Uber 按 12 月 24 日收盘市值 1,259 亿美元，和 Waymo 2 月融资时的 1,260 亿几乎一样。Uber 上季总预订额 598 亿、增 20%，预期市盈率约 15 倍，过去三年平均约 24 倍。市场怕无人车抢生意：富国银行预计 Waymo 和特斯拉在美国打车的份额，会从今年的 2% 升到 2028 年的 13%。Uber 周一再跌 1.31% 到 60.86 美元，今年跌约四分之一。",
+    "sources": [
+      [
+        "24/7 Wall St：Waymo 估值追上 Uber",
+        "https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/"
+      ]
+    ],
+    "body": [
+      [
+        "看多的理由",
+        "上季自由现金流 25 亿美元，股价只有自由现金流的 12 倍左右。CEO 9 月自己花约 1,000 万美元买股。平台上的无人车今年底约 700 辆，明年要超过 2,000 辆。",
+        [
+          [
+            "24/7 Wall St：Waymo 估值追上 Uber",
+            "https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/"
+          ]
+        ]
+      ],
+      [
+        "看空的理由",
+        "Waymo 计划 2028 年 1 月在奥斯汀和亚特兰大改用自己的应用，少了一个合作伙伴。富国 12 月 11 日把 Uber 降到中性，目标价从 87 降到 64 美元。",
+        [
+          [
+            "24/7 Wall St：Waymo 估值追上 Uber",
+            "https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/"
+          ]
+        ]
+      ],
+      [
+        "提醒",
+        "以上根据公开报道整理，不构成投资建议。",
+        [
+          [
+            "24/7 Wall St：Waymo 估值追上 Uber",
+            "https://247wallst.com/investing/2026/12/28/waymos-last-valuation-now-matches-all-of-uber-time-to-buy-uber-stock/"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "trump-media-record-low-tae-merger-2026-12-29",
+    "time": "2026-12-29T04:55:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "DJT"
+    ],
+    "title": "特朗普媒体跌 9.2% 收 1.88 美元，盘中 1.82 创历史新低：和核聚变公司 TAE 合并后，今年已跌逾 86%",
+    "summary": "特朗普媒体科技周一盘中跌到 1.82 美元，收 1.88 美元，跌 9.18%。本月它和核聚变公司 TAE Technologies 完成合并，董事会还要研究把 Truth Social 等媒体业务分拆或卖掉。GuruFocus 统计，过去一年收入只有约 651 万美元，流动比率 0.74，短期资金偏紧。报道没有指出当天的新坏消息，跌势是合并后抛压的延续。",
+    "sources": [
+      [
+        "GuruFocus：DJT 创历史新低",
+        "https://www.gurufocus.com/news/9273381/djt-hits-record-low-of-182-after-tae-fusion-merger"
+      ]
+    ]
+  },
+  {
+    "id": "cruise-airlines-fall-cuba-airspace-2026-12-29",
+    "time": "2026-12-28T23:33:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "RCL",
+      "CCL",
+      "NCLH",
+      "DAL",
+      "UAL",
+      "AAL"
+    ],
+    "title": "空袭古巴打到邮轮和航空：挪威邮轮跌约 3%、皇家加勒比跌 2.3%；美国航空取消当天全部古巴航班",
+    "summary": "邮轮股盘前跌约 4%，收盘收窄：挪威邮轮跌约 3.1%，皇家加勒比跌约 2.3%，嘉年华跌约 1.9%。美国航管局禁止本国航空公司飞古巴空域到美东下午 2 点，美国航空取消当天所有古巴航班。达美收 83.58 美元、跌 0.80%，联合航空跌 0.18%。其实美国邮轮 2019 年 6 月起就不停古巴，影响主要是担心加勒比海旅客变少，不是直接损失。",
+    "sources": [
+      [
+        "The Company Chronicle：邮轮股下跌",
+        "https://thecompanychronicle.com/story/cruise-stocks-fall-cuba-strike-december-28-2026"
+      ],
+      [
+        "The Company Chronicle：收盘报道",
+        "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+      ],
+      [
+        "雅虎财经 12 月 28 日实时盘面",
+        "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+      ]
+    ]
+  },
+  {
+    "id": "amc-record-christmas-6-2m-2026-12-29",
+    "time": "2026-12-28T21:55:00+10:00",
+    "sector": "general",
+    "tickers": [
+      "AMC",
+      "DIS",
+      "WBD",
+      "SONY"
+    ],
+    "title": "AMC 影院圣诞收入创历史纪录：四天超过 620 万人次，两个周末合计 1,500 万；靠《复仇者联盟》和《沙丘》",
+    "summary": "AMC 说，平安夜、圣诞节和节后一天的全球收入都创同日纪录，12 月 24 日到 27 日超过 620 万人次。上一个周末还有 900 多万人次，是公司 106 年来收入最高的四天周末。带动的是迪士尼《复仇者联盟：毁灭日》、华纳《沙丘 3》和索尼《勇敢者的游戏》新片。迪士尼周一仍跌 0.71% 到 135.30 美元，说明票房好消息早已反映在股价里，后半句是分析。",
+    "sources": [
+      [
+        "Business Wire（雅虎）：AMC 圣诞纪录",
+        "https://finance.yahoo.com/media-advertising/articles/amc-theatres-celebrates-record-breaking-115500647.html"
+      ]
+    ]
+  },
+  {
+    "id": "coke-target-raised-pepsi-downgraded-2026-12-29",
+    "time": "2026-12-29",
+    "sector": "general",
+    "tickers": [
+      "KO",
+      "PEP"
+    ],
+    "title": "可口可乐和百事分道：Freedom Broker 把可乐目标价升到 97 美元，百事降到「持有」；可乐涨 0.8%",
+    "summary": "Freedom Broker 把可口可乐目标价从 89 美元升到 97 美元，评级不变；同时把百事从买入降到持有。周一资金偏向防守股，必需消费品板块涨约 0.4%，是表现最好的板块之一，可口可乐收 94.86 美元，涨 0.84%。按新目标价算，可乐只剩约 2% 的空间，说明分析师看好公司，但也认为股价已经不便宜。最后一句是计算和分析。",
+    "sources": [
+      [
+        "EverHint：12 月 28 日分析师评级",
+        "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/"
+      ],
+      [
+        "长桥：天然气跌 15%，科技股回落",
+        "https://longbridge.com/en/news/309901697"
+      ]
+    ]
+  },
+  {
     "id": "trump-wont-sign-chip-bill-becomes-law-2026-12-28",
     "time": "2026-12-28T08:15:00+10:00",
     "sector": "ai",
