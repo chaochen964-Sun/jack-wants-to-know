@@ -1400,6 +1400,232 @@ export const movers = {
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-28",
+      "sessionLabel": "美东周一收盘，即布里斯班周二早上（澳股是周一澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "自选名单里这天有 3 只涨超 3.5%、11 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "source": "每日看盘收盘价（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "gainers": [
+        {
+          "symbol": "UUUU",
+          "name": "Energy Fuels",
+          "kind": "公司",
+          "change": "+5.78%",
+          "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/UUUU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ASML",
+          "name": "阿斯麦",
+          "kind": "公司",
+          "change": "+4.28%",
+          "about": "阿斯麦是荷兰的芯片制造设备公司，总部在费尔德霍芬，是全球唯一能造 EUV 极紫外光刻机的厂商，光刻机是生产先进芯片最关键的设备。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ASML/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SBIT",
+          "name": "两倍做空比特币 ETF",
+          "kind": "基金",
+          "change": "+4.25%",
+          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SBIT/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体",
+          "kind": "公司",
+          "change": "−9.18%",
+          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/DJT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BILI",
+          "name": "哔哩哔哩",
+          "kind": "公司",
+          "change": "−8.14%",
+          "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BILI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行",
+          "kind": "公司",
+          "change": "−6.09%",
+          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/PONY/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "LUNR",
+          "name": "Intuitive Machines",
+          "kind": "公司",
+          "change": "−5.56%",
+          "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/LUNR/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST 太空移动",
+          "kind": "公司",
+          "change": "−4.78%",
+          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ASTS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "kind": "公司",
+          "change": "−4.67%",
+          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/IONQ/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITU",
+          "name": "两倍做多比特币 ETF（ProShares）",
+          "kind": "基金",
+          "change": "−3.98%",
+          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BIDU",
+          "name": "百度",
+          "kind": "公司",
+          "change": "−3.96%",
+          "about": "百度（Baidu）是中国最大的搜索引擎公司，正在转型为 AI 公司：业务包括搜索和在线广告、百度智能云（AI 算力和大模型服务。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BIDU/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BITX",
+          "name": "两倍做多比特币 ETF",
+          "kind": "基金",
+          "change": "−3.85%",
+          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BITX/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "−3.77%",
+          "about": "SoundHound AI 是美国独立语音 AI 公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOUN/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "AVAV",
+          "name": "AeroVironment",
+          "kind": "公司",
+          "change": "−3.53%",
+          "about": "AeroVironment（AV）是美国国防科技公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/AVAV/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "pending": true
+    },
+    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
