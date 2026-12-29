@@ -1,15 +1,15 @@
 {
   "symbol": "SOUN",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "SoundHound AI 是美国独立语音 AI 公司，为汽车、电视、物联网设备、餐厅点餐和客服中心提供语音助手和 AI 客服代理（Houndify 平台、SoundHound Amelia）。客户包括车企、电视厂商、餐饮连锁、银行和政府，收入增长快但尚未盈利。",
   "facts": [
     [
       "市值",
-      "约 13.3 亿美元（12月18日收盘）"
+      "约 12.5 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "2.72 美元（12月18日收盘）"
+      "2.55 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -43,7 +43,7 @@
   "earnings": {
     "last": {
       "date": "2026-11-05",
-      "text": "2026 年第三季度：营收 6243 万美元，同比增长 48.5%，略高于预期的 6218 万美元；每股亏损 0.05 美元，与预期持平。"
+      "text": "2026 年第三季度：营收创纪录 6243 万美元，同比增长 48.5%；GAAP 每股亏损 0.10 美元，调整后每股亏损 0.05 美元，亏损小于市场预期；毛利率从 59.3% 降到 50.3%。公司目标是 2027 年下半年实现持续的调整后 EBITDA 盈利。"
     },
     "next": {
       "date": "2027-02-25",
@@ -53,9 +53,9 @@
   },
   "events": [
     {
-      "date": "2026-12-18",
-      "title": "科技股反弹带动股价单日涨约 10%",
-      "url": "https://seekingalpha.com/news/4684095-tech-rally-fuels-10-gain-in-soundhound-ai"
+      "date": "2026-12-28",
+      "title": "今年股价跌约七成，分析师看法分歧大：平均目标价仍远高于现价",
+      "url": "https://247wallst.com/investing/2026/12/28/an-ai-analyst-just-said-avoid-soundhound-under-3-wall-street-completely-disagreed/"
     },
     {
       "date": "2026-12-18",
@@ -69,7 +69,7 @@
     },
     {
       "date": "2026-11-05",
-      "title": "公布 2026 年第三季度业绩",
+      "title": "第三季度营收创纪录，目标 2027 年下半年持续实现调整后 EBITDA 盈利",
       "url": "https://stockanalysis.com/filings/SOUN/3942656/"
     },
     {
@@ -80,8 +80,12 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/SOUN/"
+    ],
+    [
+      "SoundHound 第三季度财报",
+      "https://www.nasdaq.com/press-release/soundhound-ai-reports-record-q3-revenue-and-guides-sustained-adjusted-ebitda"
     ],
     [
       "StockAnalysis 概览",

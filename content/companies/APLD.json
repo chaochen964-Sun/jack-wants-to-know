@@ -1,15 +1,15 @@
 {
   "symbol": "APLD",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区），长期租给 CoreWeave 和超大规模云厂商，另有为加密矿企供电托管的业务。收入来自数据中心租金和托管费，扩张主要靠举债和股权融资。",
   "facts": [
     [
       "市值",
-      "约 37 亿美元（12月18日收盘）"
+      "约 36 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "12.28 美元（12月18日收盘）"
+      "11.91 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -46,31 +46,31 @@
       "text": "2027 财年第一季度：营收约 3.419 亿美元，同比增长 322%；调整后每股亏损 0.01 美元，远好于预期的亏损 0.30 美元；调整后 EBITDA 6440 万美元。"
     },
     "next": {
-      "date": "2027-01-06",
-      "confirmed": false,
-      "text": "2027 财年第二季度财报（日期为市场估计，未经公司确认）。"
+      "date": "2027-01-07",
+      "confirmed": true,
+      "text": "2027 财年第二季度财报，美股收盘后公布，美东下午 5 点电话会；市场预期营收约 1.691 亿美元、每股亏损约 0.27 美元。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-23",
+      "title": "数据中心股反弹，当天收涨 8.4% 到 11.58 美元，前一天因融资压力刚跌 6.2%",
+      "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "宣布 1 月 7 日公布第二财季业绩",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425902/0/en/applied-digital-sets-fiscal-second-quarter-2027-conference-call-for-thursday-january-7-2027-at-5-00-p-m-eastern-time.html"
+    },
     {
       "date": "2026-12-19",
       "title": "摩根士丹利给出 22 美元目标价",
       "url": "https://www.americanbankingnews.com/?p=31268708"
     },
     {
-      "date": "2026-12-02",
-      "title": "董事 Douglas Miller 买入 2 万股",
-      "url": "https://www.insidertrades.com/alerts/nasdaq-apld-insider-buying-and-selling-2026-12-02/"
-    },
-    {
       "date": "2026-11-26",
       "title": "签下最大一笔租约：与超大规模云厂商签 18 年、150 兆瓦租约，总值约 54 亿美元，同时增加融资",
       "url": "https://www.minichart.com.sg/2026/11/26/mc-hkex-2b529f5a6c35f0ecb64057004695bbb5-applied-digital-apld-8-k-new-18-year-150-mw-lease-increased-2-5b-equity-commitment-300m-bridge-loan/"
-    },
-    {
-      "date": "2026-10-24",
-      "title": "联合创始人在股价跌至一年低点时买入约 670 万美元股票",
-      "url": "https://www.barrons.com/articles/applied-digital-stock-insider-buying-20bfc2c5"
     },
     {
       "date": "2026-10-06",
@@ -85,8 +85,12 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/APLD/"
+    ],
+    [
+      "Benzinga：第二财季预期",
+      "https://www.benzinga.com/markets/tech/26/12/64426754/whats-going-on-with-applied-digital-stock-thursday"
     ],
     [
       "Applied Digital 第一财季业绩",

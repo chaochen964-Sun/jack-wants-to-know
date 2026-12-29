@@ -1,15 +1,15 @@
 {
   "symbol": "ASTS",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。与 AT&T、Verizon、沃达丰等运营商合作，按收入分成。目前仍处于发射卫星、建设网络阶段，营收很小、持续亏损，股价对发射进度非常敏感。",
   "facts": [
     [
       "市值",
-      "约 110 亿美元（12月18日收盘）"
+      "约 103 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "28.12 美元（12月18日收盘）"
+      "26.50 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -47,7 +47,7 @@
   "earnings": {
     "last": {
       "date": "2026-11-09",
-      "text": "2026 年第三季度：营收 4230 万美元，同比增长约 187%，但低于预期；每股亏损 0.44 美元，差于预期的亏损 0.41 美元，股价下跌。"
+      "text": "2026 年第三季度：营收 4230 万美元，同比增长约 187%，但低于预期；每股亏损 0.44 美元，差于预期的亏损 0.41 美元，次日股价收跌 8.7%。"
     },
     "next": {
       "date": "2027-03-01",
@@ -57,14 +57,24 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "美国频谱新规提案可能给手机直连卫星多开放最多 482 兆赫，但股价当天仍跌 4.8%",
+      "url": "https://247wallst.com/investing/2026/12/28/ast-spacemobile-slides-5-despite-an-fcc-plan-that-could-open-up-to-482-mhz-more-spectrum-for-satellite-to-phone-service/"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "AT&T、Verizon、T-Mobile 合资公司选它做首个卫星伙伴（非排他的初步协议，预计 2027 年商用），股价收涨 16.8%",
+      "url": "https://www.marketbeat.com/articles/ast-spacemobile-gets-a-stronger-signal-from-americas-big-3-carriers/"
+    },
+    {
       "date": "2026-12-18",
       "title": "首席会计官宣布辞职",
       "url": "https://www.tipranks.com/news/company-announcements/ast-spacemobile-chief-accounting-officer-announces-resignation"
     },
     {
-      "date": "2026-12-11",
-      "title": "发射延误拖累，股价一个月跌 28%、今年以来跌 67%",
-      "url": "https://247wallst.com/investing/2026/12/11/ast-spacemobile-is-down-28-in-a-month-and-67-this-year-as-launch-delays-weigh-what-will-it-take-to-get-asts-stock-back-to-30"
+      "date": "2026-12-16",
+      "title": "与 AT&T 完成 FirstNet 应急网络和卫星之间的通话、数据切换",
+      "url": "https://www.heygotrade.com/en/news/ast-spacemobile-asts-stock-news-december-18-2026/"
     },
     {
       "date": "2026-12-07",
@@ -79,7 +89,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/ASTS/"
     ],
     [

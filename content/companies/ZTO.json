@@ -1,11 +1,11 @@
 {
   "symbol": "ZTO",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "中通快递（ZTO Express）是中国包裹量最大的快递公司，市场份额约 20%，采用加盟网点 + 自营干线运输和分拣中心的模式，另做快运、仓储和国际货代。收入主要来自向加盟网点收取的分拣和运输费，在纽交所和港交所上市。",
   "facts": [
     [
       "股价",
-      "20.88 美元（12月中旬收盘，约 12月14日前后）"
+      "21.12 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -25,7 +25,7 @@
     ],
     [
       "市盈率",
-      "约 11 倍（滚动，12月中旬）"
+      "约 11.3 倍（滚动，按12月28日收盘价）"
     ],
     [
       "Beta",
@@ -33,16 +33,26 @@
     ],
     [
       "股息率",
-      "约 1.8%（12月中旬）"
+      "约 1.8%（按12月28日收盘价）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-11-17",
-      "text": "2026 年第三季度：每股收益 0.48 美元，略高于预期的 0.47 美元；营收同比增长约 21%，高于预期；包裹量 102 亿件，市场份额 20.1%；零售包裹增长 57%。"
+      "text": "2026 年第三季度：每股收益 0.48 美元，略高于预期的 0.47 美元；营收约 21.4 亿美元，同比增长约 21%，高于预期的 20.8 亿美元；包裹量 102 亿件，市场份额 20.1%；零售包裹增长 57%。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-22",
+      "title": "中概股逆市上涨，中通当天收涨 3.9% 到 21.01 美元",
+      "url": "https://www.gurufocus.com/news/9268290/zto-express-cayman-zto-up-39-and-still-undervalued"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "披露：Pzena 三季度减持 23.9%，仍持有约 557 万股",
+      "url": "https://www.dailypolitical.com/2026/12/18/zto-express-cayman-inc-zto-shares-sold-by-pzena-investment-management-llc.html"
+    },
     {
       "date": "2026-11-24",
       "title": "国盛证券给出「买入」评级",
@@ -57,12 +67,17 @@
       "date": "2026-11-17",
       "title": "第三季度营收增长 21%，市场份额升至 20.1%",
       "url": "https://zto.investorroom.com/2026-11-17-ZTO-Reports-Third-Quarter-2026-Unaudited-Financial-Results"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "高盛把评级从「买入」下调到「中性」，目标价从 25 美元降到 22 美元",
+      "url": "https://www.dailypolitical.com/2026/12/18/zto-express-cayman-inc-zto-shares-sold-by-pzena-investment-management-llc.html"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
-      "https://www.marketbeat.com/stocks/NYSE/ZTO/"
+      "GuruFocus：中通估值（12月22日）",
+      "https://www.gurufocus.com/news/9268290/zto-express-cayman-zto-up-39-and-still-undervalued"
     ],
     [
       "GuruFocus：中通第三季度业绩会",

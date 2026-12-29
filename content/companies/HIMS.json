@@ -1,15 +1,15 @@
 {
   "symbol": "HIMS",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Hims & Hers 是美国线上医疗健康平台，用户通过网站和 App 问诊持牌医生，购买处方药和非处方药，涵盖脱发、性健康、减肥（GLP-1 类药物）、皮肤护理、心理健康和男性睾酮治疗等，并拓展到海外。收入主要来自订阅制处方服务。",
   "facts": [
     [
       "市值",
-      "约 31 亿美元（12月18日收盘）"
+      "约 30 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "13.32 美元（12月18日收盘）"
+      "12.83 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -53,19 +53,24 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "股价比历史高点跌约 81%，约 27% 的流通股被做空",
+      "url": "https://247wallst.com/investing/2026/12/28/hims-hers-is-down-81-from-its-high-and-27-of-the-float-is-betting-on-more-pain/"
+    },
+    {
       "date": "2026-12-18",
       "title": "律所 Kahn Swick & Foti 宣布调查公司高管和董事",
       "url": "https://www.prnewswire.com/news-releases/hims--hers-health-investigation-initiated-kahn-swick--foti-llc-investigates-the-officers-and-directors-of-hims--hers-health-inc---hims-302972077.html"
     },
     {
       "date": "2026-12-17",
-      "title": "诺和诺德减重药 Glemway 获 FDA 批准后上架 Hims & Hers 平台",
-      "url": "https://www.businesswire.com/news/home/20261217279285/en/hims-hers-adds-novos-glemway%c2%ae-to-weight-loss-offering-following-fda-approval/"
+      "title": "减重服务接入苹果健康（Apple Health）数据",
+      "url": "https://news.hims.com/newsroom/hims-hers-integrates-apple-health-to-deliver-smarter-access-to-personal-weight-loss-care"
     },
     {
       "date": "2026-12-17",
-      "title": "男性健康新品：每日软糖和按需口腔喷雾两种 ED 治疗",
-      "url": "https://www.businesswire.com/news/home/20261217253747/en/hims-expands-erectile-dysfunction-care-with-new-daily-tropical-gummy-and-on-demand-oral-spray/"
+      "title": "诺和诺德减重药 Glemway 获 FDA 批准后上架 Hims & Hers 平台",
+      "url": "https://www.businesswire.com/news/home/20261217279285/en/hims-hers-adds-novos-glemway%c2%ae-to-weight-loss-offering-following-fda-approval/"
     },
     {
       "date": "2026-11-09",
@@ -76,16 +81,11 @@
       "date": "2026-10-23",
       "title": "请求法官驳回 FTC 关于订阅扣费和用户数据的诉讼",
       "url": "https://www.tipranks.com/news/hims-hers-asks-judge-to-toss-ftc-lawsuit-over-subscription-payments-and-user-data"
-    },
-    {
-      "date": "2026-10-21",
-      "title": "推出注射和口服睾酮治疗，是最大的男性健康新品",
-      "url": "https://www.businesswire.com/news/home/20261021048006/en/Hims-Expands-Testosterone-Care-with-Injectable-and-Oral-TRT-Its-Largest-Men%E2%80%99s-Health-Launch-to-Date/"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/HIMS/"
     ],
     [

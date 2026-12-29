@@ -1,15 +1,15 @@
 {
   "symbol": "INDI",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件，包括雷达、超声波传感器、摄像头处理器和光子器件。客户主要是汽车一级供应商和车企，营收在增长但仍亏损。",
   "facts": [
     [
       "市值",
-      "约 4.2 亿美元（12月18日收盘）"
+      "约 3.9 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "1.74 美元（12月18日收盘）"
+      "1.63 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -53,6 +53,16 @@
   },
   "events": [
     {
+      "date": "2026-12-14",
+      "title": "股价当天收跌 13.6%，报道没有查到公司自身的原因",
+      "url": "https://www.gurufocus.com/news/9255260/indie-semiconductor-indi-stock-is-down-139-today"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "向新员工授予入职股权激励",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-11-indie-announces-new-employee-inducement-grants"
+    },
+    {
       "date": "2026-12-01",
       "title": "完成收购艾迈斯欧司朗（ams-OSRAM）的无晶圆 CMOS 图像传感器业务",
       "url": "https://www.marketscreener.com/news/indie-semiconductor-inc-completed-the-acquisition-of-fabless-cmos-image-sensor-group-from-ams-osr-ce7851dcd988f225"
@@ -75,7 +85,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12月21日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/INDI/"
     ],
     [

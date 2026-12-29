@@ -1,15 +1,15 @@
 {
   "symbol": "SERV",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来，用自动驾驶小车在洛杉矶、迈阿密、芝加哥等城市为 Uber Eats 和 DoorDash 配送外卖。英伟达和 Uber 是股东。收入很小，主要来自配送服务和品牌广告，仍处于扩张车队阶段。",
   "facts": [
     [
       "市值",
-      "约 1.8 亿美元（12月中旬）"
+      "约 1.95 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "2.08 美元（12月中旬收盘）"
+      "2.22 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -43,10 +43,20 @@
   "earnings": {
     "last": {
       "date": "2026-11-05",
-      "text": "2026 年第三季度：营收 284 万美元，高于预期的 165 万美元；每股亏损 0.50 美元；全年营收指引上调至 1200 万美元。"
+      "text": "2026 年第三季度：营收 284 万美元，同比增长 313%；GAAP 每股亏损 0.68 美元，略好于预期的亏损 0.70 美元，调整后每股亏损 0.51 美元；全年营收指引上调至 1200 万美元。"
+    },
+    "next": {
+      "date": "2027-03-11",
+      "confirmed": false,
+      "text": "下次财报（日期为市场估计，未经公司确认）。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-15",
+      "title": "内部人士 Touraj Parang 卖出约 1.3 万股",
+      "url": "https://www.insidertrades.com/alerts/nasdaq-serv-insider-buying-and-selling-2026-12-15/"
+    },
     {
       "date": "2026-12-11",
       "title": "与 T-Mobile 签多年战略合作，配送机器人接入其 5G 网络",
@@ -75,7 +85,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/SERV/"
     ],
     [

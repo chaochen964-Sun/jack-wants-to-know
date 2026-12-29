@@ -1,15 +1,15 @@
 {
   "symbol": "NET",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Cloudflare 是美国云网络与安全公司，在全球数百个城市运营边缘网络。主要产品包括 CDN 加速、DDoS 防护、网页应用防火墙、机器人管理、API 安全、零信任办公网络，以及面向开发者的 Workers 边缘计算和 AI 推理平台。收入主要来自企业订阅，客户从个人网站到大型企业和政府。",
   "facts": [
     [
       "市值",
-      "约 1341 亿美元（12月18日收盘）"
+      "约 1411 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "374.04 美元（12月18日收盘）"
+      "393.82 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -33,7 +33,7 @@
     ],
     [
       "Beta",
-      "1.30"
+      "1.29"
     ],
     [
       "股息",
@@ -53,9 +53,14 @@
   },
   "events": [
     {
-      "date": "2026-12-19",
-      "title": "分析师把目标价上调到 410 美元",
-      "url": "https://www.americanbankingnews.com/?p=31268684"
+      "date": "2026-12-23",
+      "title": "公司称 12 月以来网络攻击应急求助增加 3000%，AI 让攻击更快",
+      "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "股价收涨 6.2% 到 398 美元、盘中创历史新高，Stifel 把目标价提到 410 美元",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64350240/cloudflare-stock-hits-52-week-high-whats-going-on"
     },
     {
       "date": "2026-12-14",
@@ -68,11 +73,6 @@
       "url": "https://www.businesswire.com/news/home/20261113819679/en/Cloudflare-Placed-in-2026-Gartner%C2%AE-Magic-Quadrant%E2%84%A2-for-Edge-Distribution-Platforms/"
     },
     {
-      "date": "2026-11-12",
-      "title": "与英伟达、AMD、英特尔、谷歌、Meta 等加入 SGLang 开源 AI 推理联盟",
-      "url": "https://www.businesswire.com/news/home/20261112052367/en/LMSYS-Org-Launches-SGLang-Consortium-with-NVIDIA-AMD-Intel-Google-Meta-Cloudflare-Modal-and-RadixArk-to-Advance-Open-Source-AI-Inference/"
-    },
-    {
       "date": "2026-11-05",
       "title": "第三季度营收增长 39% 并上调全年指引，股价大涨（华尔街日报）",
       "url": "https://www.wsj.com/business/earnings/cloudflare-stock-surges-on-lifted-full-year-outlook-third-quarter-revenue-growth-984186bf"
@@ -80,7 +80,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/NET/"
     ],
     [

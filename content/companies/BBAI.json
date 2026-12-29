@@ -1,15 +1,15 @@
 {
   "symbol": "BBAI",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。客户以美国政府和军方为主，收入来自政府合同，规模较小、尚未盈利，股价波动很大。",
   "facts": [
     [
       "市值",
-      "约 8.9 亿美元（12月18日收盘）"
+      "约 8.0 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "1.84 美元（12月18日收盘，当天涨 15%）"
+      "1.65 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -38,12 +38,16 @@
     [
       "股息",
       "不派息"
+    ],
+    [
+      "在手订单",
+      "3.301 亿美元（2026 年 9 月 30 日）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-10-27",
-      "text": "2026 年第三季度：营收 4360 万美元，同比增长 31%，并上调全年营收指引；每股亏损 0.19 美元，差于预期的亏损 0.06 美元。"
+      "text": "2026 年第三季度：营收 4360 万美元，同比增长 31%；每股亏损 0.19 美元，差于预期的亏损 0.06 美元；全年营收指引上调至 1.5–1.65 亿美元。"
     },
     "next": {
       "date": "2027-03-01",
@@ -53,13 +57,18 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "报道称今年二季度以来拿下 25 份以上新合同、总值超 2.25 亿美元，包括两份服务美国海关与边境保护局的五年期分包合同",
+      "url": "https://www.el-fondo.com/en/news/bigbearai-lands-over-225m-in-new-federal-contracts"
+    },
+    {
       "date": "2026-12-18",
       "title": "股价近三个月跌约 43%，市场关注其现金消耗和机场安检新认证能否带来订单",
       "url": "https://finance.yahoo.com/technology/ai/articles/bbai-dips-42-9-3-163600259.html"
     },
     {
       "date": "2026-11-27",
-      "title": "1240 万份认股权证临近到期，股价盘前涨超 5%",
+      "title": "1240 万份认股权证将在 12 月 7 日到期，股价当天收涨 6.9%",
       "url": "https://www.tipranks.com/news/bigbear-ai-stock-bbai-jumps-over-5-in-pre-market-as-12-4m-warrants-near-expiration"
     },
     {
@@ -75,8 +84,12 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/BBAI/"
+    ],
+    [
+      "El Fondo：联邦合同",
+      "https://www.el-fondo.com/en/news/bigbearai-lands-over-225m-in-new-federal-contracts"
     ],
     [
       "StockAnalysis 概览",

@@ -1,15 +1,15 @@
 {
   "symbol": "GRAB",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Grab 是东南亚最大的超级应用，总部在新加坡，在 8 个国家提供网约车、外卖（GrabFood）、生鲜和商品配送（GrabMart），以及支付、贷款和数字银行等金融服务。收入来自出行和配送抽成、广告和金融服务，2025 年起实现盈利。",
   "facts": [
     [
       "市值",
-      "约 112 亿美元（12月18日收盘）"
+      "约 111 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "2.72 美元（12月18日收盘）"
+      "2.71 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "市盈率",
-      "约 54 倍（滚动），预期约 20.9 倍（12月18日收盘）"
+      "约 54 倍（滚动），预期约 20.9 倍（12月28日收盘）"
     ],
     [
       "Beta",
@@ -53,6 +53,16 @@
   },
   "events": [
     {
+      "date": "2026-12-22",
+      "title": "宣布新加坡平台费 1 月 1 日起上调：打车加 0.20 新元到 1.40，外卖加 0.10 新元到 0.70，用来分担司机公积金等成本",
+      "url": "https://news.jkn.co.kr/editions/english/post/1191024"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "首席财务官 Peter Oey 按预设计划卖出 5 万股，约 13.75 万美元",
+      "url": "https://www.insidertrades.com/alerts/nasdaq-grab-insider-buying-and-selling-2026-12-18/"
+    },
+    {
       "date": "2026-12-08",
       "title": "内部人士 Steven Tishman 买入 3.6 万股",
       "url": "https://www.insidertrades.com/alerts/nasdaq-grab-insider-buying-and-selling-2026-12-08/"
@@ -70,7 +80,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/GRAB/"
     ],
     [

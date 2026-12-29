@@ -1,15 +1,15 @@
 {
   "symbol": "CRNC",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来，为全球大部分主要车企提供车载语音助手、语音识别、自然语言理解、语音合成和生成式 AI（Cerence xUI），装在数亿辆汽车上。收入来自按车收取的授权费和云服务订阅，客户集中在车企。",
   "facts": [
     [
       "市值",
-      "约 4.2 亿美元（12月18日收盘）"
+      "约 3.7 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "9.04 美元（12月18日收盘）"
+      "7.89 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "预期市盈率",
-      "约 15.6 倍（12月18日收盘）"
+      "约 13.6 倍（按12月28日收盘价）"
     ],
     [
       "Beta",
@@ -42,16 +42,21 @@
   ],
   "earnings": {
     "last": {
-      "date": "2026-11-18",
-      "text": "2026 财年第四季度：营收 6290 万美元，低于预期；GAAP 每股收益 0.04 美元，低于预期的 0.09 美元；全年营收创纪录，因新财年展望较好，股价上涨。"
+      "date": "2026-12-01",
+      "text": "2026 财年第四季度：营收 6290 万美元，同比增长 4%，略低于预期的 6383 万美元；GAAP 每股收益 0.04 美元，调整后每股亏损 0.02 美元；全年营收约 3.12 亿美元，增长 24%。新财年营收指引 3.1–3.3 亿美元，次日股价收涨 9.1%。"
     },
     "next": {
       "date": "2027-02-03",
       "confirmed": false,
-      "text": "2026 财年第一季度财报（日期为市场估计，未经公司确认）。"
+      "text": "2027 财年第一季度财报（日期为市场估计，未经公司确认）；公司指引营收 6200–6600 万美元。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-21",
+      "title": "前英特尔高管 Christine Boles 加入董事会（12 月 16 日生效）",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425077/0/en/cerence-ai-adds-technology-industry-leader-christine-boles-to-its-board-of-directors.html"
+    },
     {
       "date": "2026-12-17",
       "title": "推出基于英伟达 DRIVE AGX Thor「AI 盒子」的车载语音和视觉 xUI 平台",
@@ -63,14 +68,9 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/cerence-ai-advances-production-grade-130000763.html"
     },
     {
-      "date": "2026-11-18",
-      "title": "第四财季每股收益不及预期，但新财年展望带动股价上涨",
-      "url": "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-cerence-q4-2026-stock-jumps-on-outlook-despite-eps-miss-93CH-4989183"
-    },
-    {
-      "date": "2026-10-19",
-      "title": "在 Frost Radar 车载 AI 助手评估中位列增长和创新双领先",
-      "url": "https://www.globenewswire.com/news-release/2026/10/19/3383501/0/en/cerence-ai-named-growth-and-innovation-index-leader-in-frost-radar-for-ai-powered-in-car-assistants.html"
+      "date": "2026-12-01",
+      "title": "2026 财年营收增长 24%，新财年指引 3.1–3.3 亿美元",
+      "url": "https://stockhouse.com/news/press-releases/2026/12/01/cerence-ai-s-fy26-revenue-grows-24-and-operating-cash-flow-climbs-43-fy27-guides"
     },
     {
       "date": "2026-10-15",
@@ -80,7 +80,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12月15日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/CRNC/"
     ],
     [

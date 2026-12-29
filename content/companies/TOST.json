@@ -1,15 +1,15 @@
 {
   "symbol": "TOST",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Toast 是美国餐厅云软件和支付平台，为餐厅提供收银 POS 系统、在线点餐、外卖、工资、库存管理和 AI 助手 Toast IQ，并扩展到零售和便利店。收入主要来自按交易额收取的支付处理费，以及软件订阅费，客户主要是美国中小餐厅。",
   "facts": [
     [
       "市值",
-      "约 172 亿美元（12月18日收盘）"
+      "约 177 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "33.09 美元（12月18日收盘）"
+      "34.05 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,11 +29,11 @@
     ],
     [
       "市盈率",
-      "约 36 倍（滚动），预期约 24.7 倍（12月18日收盘）"
+      "约 37.4 倍（滚动），预期约 25.4 倍（按12月28日收盘价）"
     ],
     [
       "Beta",
-      "1.66"
+      "1.65"
     ],
     [
       "股息",
@@ -43,7 +43,7 @@
   "earnings": {
     "last": {
       "date": "2026-11-03",
-      "text": "2026 年第三季度：营收同比增长约 21%，符合预期；每股收益 0.29 美元，低于预期的 0.37 美元，财报后股价下跌；全年调整后 EBITDA 指引上调至 8.4–8.5 亿美元。"
+      "text": "2026 年第三季度：营收同比增长约 21%，符合预期；每股收益 0.29 美元，低于预期的 0.37 美元；全年调整后 EBITDA 指引上调至 8.4–8.5 亿美元，次日股价收涨 5.5%。"
     },
     "next": {
       "date": "2027-02-11",
@@ -54,12 +54,22 @@
   "events": [
     {
       "date": "2026-12-17",
+      "title": "披露一名董事卖出约 141 万美元股票",
+      "url": "https://www.insidertrades.com/alerts/nyse-tost-insider-buying-and-selling-2026-12-17/"
+    },
+    {
+      "date": "2026-12-17",
       "title": "Vertex Hospitality 再把 33 家门店换成 Toast，合作门店达 200 家",
       "url": "https://www.verdictfoodservice.com/news/toast-expands-partnership-with-vertex-hospitality-group/"
     },
     {
+      "date": "2026-12-03",
+      "title": "与酒店管理公司 Hotel Equities 合作，把餐饮系统铺到其管理的美国酒店",
+      "url": "https://www.gurufocus.com/news/9237554/toast-tost-expands-into-hotel-operators-through-hotel-equities-deal"
+    },
+    {
       "date": "2026-11-03",
-      "title": "第三季度营收符合预期但股价下跌，上调全年 EBITDA 指引",
+      "title": "第三季度营收符合预期，上调全年 EBITDA 指引",
       "url": "https://stockstory.org/us/stocks/nyse/tost/news/earnings/toasts-nysetost-q3-2026-earnings-results-revenue-in-line-with-expectations-but-stock-drops"
     },
     {
@@ -75,7 +85,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/TOST/"
     ],
     [

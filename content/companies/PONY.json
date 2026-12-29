@@ -1,15 +1,15 @@
 {
   "symbol": "PONY",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。与丰田合作量产 Robotaxi，与 Uber 合作进军海外（包括伦敦）。2024 年在纳斯达克上市，营收快速增长但仍亏损。",
   "facts": [
     [
       "市值",
-      "约 12.5 亿美元（12月18日收盘）"
+      "约 12.4 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "2.87 美元（12月18日收盘）"
+      "2.86 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -48,24 +48,29 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "CEO 彭军等高管申报卖股，用来交限制性股票的税；股价当天收跌 6.1%",
+      "url": "https://kalkine.com/news/announcements/peng-jun-files-to-sell-145973-pony-ai-ads-for-tax-coverage"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "与 Uber、Verne 宣布进入柏林，2027 年初开始测试，已拿到德国全国有效的 L4 测试许可",
+      "url": "https://thenextweb.com/news/pony-ai-verne-uber-berlin-robotaxi-tests-2027"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "与 Verne 把萨格勒布车内无安全员试运营扩大到 100 多公里道路，股价当天收涨 8%",
+      "url": "https://shattered.io/pony-ai-verne-zagreb-fully-driverless-robotaxi-100-km-400-km-mid-2027-dec-21/"
+    },
+    {
       "date": "2026-12-02",
       "title": "与 Bolt 合作，在西班牙马拉加推出全无人驾驶出行服务",
       "url": "https://www.marketscreener.com/news/pony-ai-bolt-brings-fully-autonomous-mobility-solutions-to-m-laga-ce7851dcdf8ef621"
     },
     {
-      "date": "2026-11-30",
-      "title": "获准在长沙开展 Robotaxi 道路测试",
-      "url": "https://stockanalysis.com/news/pr/280766-pony-ai-secures-regulatory-approval-to-begin-robotaxi-on-road-testing-in-china-s-changsha/"
-    },
-    {
       "date": "2026-11-18",
       "title": "第三季度营收增长 75%，Robotaxi 收入增长 165%",
       "url": "https://stockanalysis.com/news/pr/4229-pony-ai-inc-reports-third-quarter-2026-financial-results-total-revenues-up-75-2-yoy-to-us-44-6-million-with-robotaxi-services-revenues-growing-by-165-4-yoy/"
-    },
-    {
-      "date": "2026-11-15",
-      "title": "与丰田用第七代 bZ4X Robotaxi 推出全无人商业服务",
-      "url": "https://stockanalysis.com/news/pr/274278-pony-ai-and-toyota-launch-fully-driverless-commercial-services-with-gen-7-bz4x-robotaxi/"
     },
     {
       "date": "2026-10-08",
@@ -75,7 +80,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12月18日数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/PONY/"
     ],
     [

@@ -1,15 +1,15 @@
 {
   "symbol": "LUNR",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Intuitive Machines 是美国太空公司，设计和运营月球着陆器（IM 系列），为 NASA 和商业客户运送载荷到月球表面，并提供月球数据传输网络和太空基础设施服务。2026 年收购卫星制造商 Lanteris 后订单大增。收入主要来自 NASA 等政府合同。",
   "facts": [
     [
       "市值",
-      "约 25 亿美元（12月18日收盘）"
+      "约 22 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "10.82 美元（12月18日收盘）"
+      "9.52 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -43,14 +43,19 @@
   "earnings": {
     "last": {
       "date": "2026-11-12",
-      "text": "2026 年第三季度：营收创纪录 2.69 亿美元，高于预期的 2.46 亿美元；每股亏损 0.02 美元，好于预期的亏损 0.10 美元，并实现正现金流；在手订单约 19 亿美元，股价当天涨约 14%。"
+      "text": "2026 年第三季度：营收创纪录 2.69 亿美元，高于预期的 2.46 亿美元；每股亏损 0.02 美元，好于预期的亏损 0.10 美元，并实现正现金流；在手订单约 19 亿美元，股价当天收涨 7%。"
     }
   },
   "events": [
     {
-      "date": "2026-12-19",
-      "title": "股价今年以来仍下跌约 33%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/intuitive-machines-down-33-2026-190710537.html"
+      "date": "2026-12-23",
+      "title": "前诺斯罗普·格鲁曼首席财务官 David Keffer 加入董事会，董事会扩到 7 人",
+      "url": "https://www.gurufocus.com/news/9269190/intuitive-machines-lunr-adds-exnorthrop-cfo-to-board"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "对手 Voyager 拿下 NASA 约 1.6 亿美元月球着陆器合同，Intuitive Machines 当天收跌 9%",
+      "url": "https://www.gurufocus.com/news/9267789/voyg-surges-on-160m-nasa-lunar-lander-contract"
     },
     {
       "date": "2026-12-10",
@@ -59,13 +64,13 @@
     },
     {
       "date": "2026-11-12",
-      "title": "第三季度营收、利润、现金流和订单均创纪录，股价大涨",
+      "title": "第三季度营收、现金流和订单均创纪录，股价当天收涨 7%",
       "url": "https://www.investing.com/news/company-news/intuitive-machines-q3-2026-slides-record-revenue-19b-backlog-93CH-5022363"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/LUNR/"
     ],
     [

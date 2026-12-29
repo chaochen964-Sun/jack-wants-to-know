@@ -1,8 +1,16 @@
 {
   "symbol": "PAYO",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Payoneer 是跨境支付金融科技公司，为全球中小企业、跨境电商卖家和自由职业者提供多币种账户、收付款、换汇、营运资金贷款和员工薪酬管理。收入来自交易手续费和客户资金利息。2026 年 6 月支付公司 Nuvei 同意以每股 7.40 美元现金（约 27.5 亿美元）收购它，交易完成后将退市。",
   "facts": [
+    [
+      "市值",
+      "约 24.6 亿美元（按12月28日收盘价）"
+    ],
+    [
+      "股价",
+      "7.22 美元（12月28日收盘）"
+    ],
     [
       "CEO",
       "John Caplan"
@@ -29,16 +37,25 @@
     ],
     [
       "Beta",
-      "0.88"
+      "0.96"
+    ],
+    [
+      "市盈率",
+      "约 51.6 倍（滚动，按12月28日收盘价）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-11-05",
-      "text": "2026 年第三季度：营收 2.769 亿美元，同比增长 2%，低于预期；摊薄每股收益 0.04 美元，与去年持平；B2B 交易量 50 亿美元，增长 59%。"
+      "text": "2026 年第三季度：营收 2.769 亿美元，同比增长 2%；摊薄每股收益 0.04 美元，与去年持平，低于预期的 0.05 美元；B2B 交易量 50 亿美元，增长 59%。"
     }
   },
   "events": [
+    {
+      "date": "2026-11-23",
+      "title": "获美国货币监理署（OCC）有条件批准设立信托银行 PAYO Digital Bank，计划发行稳定币 PAYO-USD",
+      "url": "https://www.bankingdive.com/news/payoneer-gets-conditional-approval-trust-bank-occ-payo-digital/875506/"
+    },
     {
       "date": "2026-11-05",
       "title": "第三季度营收增长 2%，B2B 交易量增长 59%",
@@ -61,6 +78,10 @@
     }
   ],
   "sources": [
+    [
+      "Daily Political：估值数据（12 月）",
+      "https://www.dailypolitical.com/2026/12/16/payoneer-global-inc-nasdaqpayo-stock-has-consensus-price-target-of-7-46-according-to-brokerages.html"
+    ],
     [
       "StockTitan 第三季度财报",
       "https://www.stocktitan.net/news/PAYO/payoneer-reports-third-quarter-2026-financial-efpmdxntau3k.html"

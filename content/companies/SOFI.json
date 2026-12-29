@@ -1,15 +1,15 @@
 {
   "symbol": "SOFI",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "SoFi Technologies 是美国数字银行和金融科技公司，持有全国性银行牌照，通过 App 提供个人贷款、学生贷款再融资、房贷、存款、投资和信用卡等服务，会员上千万。另有 Galileo 和 Technisys 技术平台，为其他金融机构提供支付和核心银行系统。收入来自贷款利息、贷款出售和平台服务费。",
   "facts": [
     [
       "市值",
-      "约 170 亿美元（12月18日收盘）"
+      "约 171 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "13.13 美元（12月18日收盘）"
+      "13.15 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "市盈率",
-      "约 23.9 倍（滚动，12月18日收盘）"
+      "约 23.9 倍（滚动），预期约 14.8 倍（12月28日收盘）"
     ],
     [
       "Beta",
@@ -43,7 +43,7 @@
   "earnings": {
     "last": {
       "date": "2026-10-27",
-      "text": "2026 年第三季度：每股收益 0.18 美元，高于预期的 0.17 美元；调整后营收同比增长 44%，调整后 EBITDA 利润率创纪录 34%。"
+      "text": "2026 年第三季度：每股收益 0.18 美元，高于预期的 0.17 美元；营收同比增长 44%，净利润增长 73% 到 2.41 亿美元；调整后 EBITDA 利润率创纪录 34%。"
     },
     "next": {
       "date": "2027-01-29",
@@ -52,6 +52,16 @@
     }
   },
   "events": [
+    {
+      "date": "2026-12-28",
+      "title": "统计：CEO Anthony Noto 今年五次买入约 13 万股、共约 225 万美元，目前账面亏约 23%",
+      "url": "https://247wallst.com/investing/2026/12/28/sofis-ceo-bought-2-25-million-on-the-way-down-and-hes-down-23/"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "今年股价跌约一半，但被 Motley Fool 分析师列入 2027 年超跌关注名单",
+      "url": "https://www.fool.com/investing/2026/12/24/3-stocks-down-49-or-more-in-2026-that-i-m-buying-for-2027/"
+    },
     {
       "date": "2026-12-18",
       "title": "EDX Markets 与 SoFi 合作，上线 SoFiUSD 稳定币、支持代币化存款",
@@ -63,11 +73,6 @@
       "url": "https://www.businesswire.com/news/home/20261119103666/en/From-Side-Quest-to-Financial-Strategy-SoFi-Study-Reveals-How-Crypto-Is-Becoming-Part-of-the-Bigger-Financial-Picture/"
     },
     {
-      "date": "2026-11-13",
-      "title": "旗下 SFYI 基金宣布月度分配",
-      "url": "https://stockanalysis.com/news/pr/3249-sofi-announces-monthly-distributions-on-sfyi-2-00/"
-    },
-    {
       "date": "2026-10-27",
       "title": "第三季度业绩会",
       "url": "https://stockanalysis.com/stocks/sofi/transcripts/718307-q3-2026/"
@@ -75,7 +80,7 @@
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NASDAQ/SOFI/"
     ],
     [

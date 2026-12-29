@@ -1,15 +1,15 @@
 {
   "symbol": "UUUU",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "Energy Fuels 是美国最大的铀生产商之一，在犹他州运营美国唯一全面运行的常规铀加工厂（White Mesa），同时生产钒、稀土（包括重稀土氧化物）和重矿砂，在澳洲、马达加斯加和巴西有矿砂和稀土项目。收入来自铀和稀土销售，受核电和美国关键矿产政策推动。",
   "facts": [
     [
       "市值",
-      "约 15.7 亿美元（12月18日收盘）"
+      "约 18.9 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "5.91 美元（12月18日收盘）"
+      "7.14 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -48,13 +48,23 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "美国对华芯片法案将生效，市场押注中国限制稀土出口，股价当天收涨 5.8%",
+      "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "路透称中国考虑扩大稀土出口管制，股价当天收涨 7.6%",
+      "url": "https://www.fool.com/investing/2026/12/23/why-energy-fuels-stock-popped-on-wednesday/"
+    },
+    {
       "date": "2026-12-17",
       "title": "律所就 VAC 收购的信息披露展开投资者调查",
       "url": "https://www.globenewswire.com/news-release/2026/12/17/3423309/0/en/energy-fuels-uuuu-investor-alert-johnson-fistel-continues-investigation-into-disclosures-surrounding-proposed-vac-acquisition.html"
     },
     {
       "date": "2026-12-16",
-      "title": "与德国、荷兰政府和欧洲企业签谅解备忘录，计划把德国稀土磁体产能翻倍；同时提交收购德国磁体厂 VAC（约 14 亿美元现金加股票，最早 2027 年一季度完成）的备考财务",
+      "title": "与德国、荷兰政府和欧洲企业签谅解备忘录，计划把德国稀土磁体产能翻倍；同时提交收购德国磁体厂 VAC（约 7.18 亿美元现金加 6585 万股新股，最早 2027 年一季度完成）的备考财务",
       "url": "https://www.heygotrade.com/en/news/energy-fuels-vac-acquisition-pro-forma-financials/"
     },
     {
@@ -63,20 +73,19 @@
       "url": "https://www.gurufocus.com/news/9173771/energy-fuels-inc-uuuu-reports-q3-revenue-beat-despite-eps-miss"
     },
     {
-      "date": "2026-10-27",
-      "title": "澳洲 Donald 稀土和矿砂项目取得政府融资重要进展",
-      "url": "https://www.prnewswire.com/news-releases/donald-rare-earth-and-mineral-sands-project-achieves-major-government-financing-milestone-302920145.html"
-    },
-    {
       "date": "2026-10-15",
-      "title": "宣布 5 亿美元按市价增发（ATM）计划，股价跌近 10%",
+      "title": "宣布 5 亿美元按市价增发（ATM）计划",
       "url": "https://www.gurufocus.com/news/9123599/energy-fuels-uuuu-shares-drop-nearly-10-after-500m-atm-equity-program-announcement"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSEAMERICAN/UUUU/"
+    ],
+    [
+      "Zacks：VAC 收购条款（12月28日）",
+      "https://finance.yahoo.com/energy/articles/vac-acquisition-transform-energy-fuels-133300134.html"
     ],
     [
       "Energy Fuels 第三季度财报",

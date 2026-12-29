@@ -1,15 +1,15 @@
 {
   "symbol": "EDU",
-  "updated": "2026-12-21",
+  "updated": "2026-12-29",
   "about": "新东方（New Oriental）是中国最大的民办教育公司，提供出国考试培训、留学咨询、成人和大学生课程、素质教育和教材，并通过东方甄选做直播电商。2021 年「双减」后停掉义务教育学科培训，转型后业务恢复增长。财年截至每年 5 月 31 日。",
   "facts": [
     [
       "市值",
-      "约 70 亿美元（12月18日收盘）"
+      "约 69 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "45.19 美元（12月18日收盘）"
+      "44.81 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "市盈率",
-      "约 14.1 倍（滚动，12月18日收盘）"
+      "约 14.0 倍（滚动，按12月28日收盘价）"
     ],
     [
       "Beta",
@@ -37,21 +37,31 @@
     ],
     [
       "股息率",
-      "约 3.4%（12月18日收盘）"
+      "约 3.5%（按12月28日收盘价）"
     ]
   ],
   "earnings": {
     "last": {
       "date": "2026-10-28",
-      "text": "2027 财年第一季度（截至 8 月 31 日）：营收 18.75 亿美元，同比增长 23.1%，高于预期；但美股盘前大跌超过 13%。"
+      "text": "2027 财年第一季度（截至 8 月 31 日）：营收 18.75 亿美元，同比增长 23.1%，高于预期；但美股当天收跌 12.5%。"
     },
     "next": {
       "date": "2027-01-27",
-      "confirmed": false,
-      "text": "2027 财年第二季度（截至 11 月 30 日）财报（日期为市场估计，未经公司确认）。"
+      "confirmed": true,
+      "text": "2027 财年第二季度（截至 11 月 30 日）财报，美股开盘前公布，美东上午 8 点电话会。"
     }
   },
   "events": [
+    {
+      "date": "2026-12-29",
+      "title": "公司确认 1 月 27 日公布第二财季业绩",
+      "url": "https://investor.neworiental.org/news-releases/news-release-details/new-oriental-report-second-quarter-2027-financial-results"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Weiss Ratings 把评级下调到「持有」",
+      "url": "https://www.americanbankingnews.com/?p=31266348"
+    },
     {
       "date": "2026-12-16",
       "title": "高盛给出「买入」评级",
@@ -63,30 +73,24 @@
       "url": "https://www.insidertrades.com/alerts/nyse-edu-insider-buying-and-selling-2026-12-01/"
     },
     {
-      "date": "2026-11-19",
-      "title": "国泰海通给出「买入」评级",
-      "url": "https://www.theglobeandmail.com/investing/markets/stocks/EDU/pressreleases/8892741/new-oriental-education-technology-group-n1u0-receives-a-buy-from-guotai-haitong/"
-    },
-    {
       "date": "2026-11-13",
       "title": "召开年度股东大会",
       "url": "https://www.prnewswire.com/news-releases/new-oriental-to-hold-annual-general-meeting-on-november-13-2026-302902285.html"
     },
     {
       "date": "2026-10-28",
-      "title": "第一财季营收增长 23%，股价盘前仍大跌 13%",
+      "title": "第一财季营收增长 23%，股价当天仍收跌 12.5%",
       "url": "https://finance.biggo.com/news/a1b4f69e-8774-49b1-8827-431d33ae0148"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "公布截至 8 月 31 日的第一财季业绩",
-      "url": "https://www.nasdaq.com/press-release/new-oriental-announces-results-first-fiscal-quarter-ended-august-31-2026-2026-10-28"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/EDU/"
+    ],
+    [
+      "新东方：第二财季财报日期",
+      "https://investor.neworiental.org/news-releases/news-release-details/new-oriental-report-second-quarter-2027-financial-results"
     ],
     [
       "StockAnalysis 概览",

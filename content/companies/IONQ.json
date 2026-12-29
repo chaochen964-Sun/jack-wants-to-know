@@ -1,15 +1,15 @@
 {
   "symbol": "IONQ",
-  "updated": "2026-12-21",
-  "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力，并通过一系列收购扩展到量子网络、量子安全通信和量子传感。客户包括政府、科研机构和企业，2026 年营收高速增长并实现盈利。",
+  "updated": "2026-12-29",
+  "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力，并通过一系列收购扩展到量子网络、量子安全通信和量子传感。客户包括政府、科研机构和企业，2026 年营收高速增长，但经营层面仍亏损。",
   "facts": [
     [
       "市值",
-      "约 159 亿美元（12月18日收盘）"
+      "约 128 亿美元（按12月28日收盘价）"
     ],
     [
       "股价",
-      "36.82 美元（12月18日收盘，当天涨 11.4%）"
+      "29.57 美元（12月28日收盘）"
     ],
     [
       "CEO",
@@ -29,7 +29,7 @@
     ],
     [
       "市盈率",
-      "约 136 倍（滚动，12月18日收盘）"
+      "约 110 倍（滚动，按12月28日收盘价）"
     ],
     [
       "Beta",
@@ -53,6 +53,16 @@
   },
   "events": [
     {
+      "date": "2026-12-28",
+      "title": "标普宣布 IonQ 1 月 4 日开盘前纳入标普中型股 400（不是标普 500）",
+      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "为现有股东登记转售约 345 万股，股价当天收跌 9.7%",
+      "url": "https://gazewire.com/economy/capital-markets/ionq-falls-9-as-resale-filing-adds-a-supply-overhang-to-chip-policy-selloff"
+    },
+    {
       "date": "2026-12-18",
       "title": "获美国空军研究实验室 750 万美元量子网络资金，量子股反弹，股价当天涨约 11%",
       "url": "https://www.fool.com/investing/2026/12/18/why-ionq-quantum-stock-popped-today/"
@@ -63,24 +73,14 @@
       "url": "https://stockanalysis.com/news/pr/353245-ionq-selected-for-uk-s-proqure-national-quantum-computing-program-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs/"
     },
     {
-      "date": "2026-11-13",
-      "title": "宣布高管团队调整",
-      "url": "https://stockanalysis.com/news/pr/293689-ionq-announces-executive-leadership-evolution/"
-    },
-    {
       "date": "2026-11-05",
       "title": "第三季度营收创纪录并上调全年指引",
       "url": "https://stockanalysis.com/news/pr/292181-ionq-announces-record-3q26-revenues-and-raises-fy2026-guidance-to-505-515-million-as-backlog-grows-to-1-2-billion/"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "完成收购网络安全公司 Elisity",
-      "url": "https://stockanalysis.com/news/pr/291961-ionq-completes-acquisition-of-elisity-extending-quantum-security-for-enterprises-and-government/"
     }
   ],
   "sources": [
     [
-      "MarketBeat 概览（12月18日收盘数据）",
+      "MarketBeat 概览（12 月下旬数据）",
       "https://www.marketbeat.com/stocks/NYSE/IONQ/"
     ],
     [
