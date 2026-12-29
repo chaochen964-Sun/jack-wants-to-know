@@ -17,35 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-22",
-      "brisbane": "凌晨 0:30（美东 12 月 21 日开盘前生效）",
-      "title": "纳指 100 年度调整生效：Anthropic 等加入，CoreWeave 等移出",
-      "kind": "个股",
-      "why": "已生效：加入 Anthropic、通用汽车、希尔顿、金佰利和 Medline，移出 CoreWeave、微芯科技、DexCom、Alnylam 和 Old Dominion。首日通用汽车涨 7.44%，Anthropic 跌 4.24%。",
-      "source": "StockTitan 纳指 100 调整整理",
-      "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
-      "confirmed": true,
-      "tickers": [
-        "ANT",
-        "CRWV"
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "brisbane": "早上（美东 12 月 21 日）",
-      "title": "美国众议院通过对华芯片出口管制法案，送总统签署",
-      "kind": "政策",
-      "why": "已通过：参议院周日全票、众议院周一 331 比 0 通过，收紧先进 AI 芯片和芯片制造设备对华销售。中国商务部警告会反制，12 月 22 日费城半导体指数跌 4.57%。接下来看特朗普是否签署，白宫还没有表态。",
-      "source": "Axios：众议院通过芯片出口管制",
-      "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
-      "confirmed": true,
-      "tickers": [
-        "NVDA",
-        "ASML",
-        "AMD"
-      ]
-    },
-    {
       "date": "2026-12-23",
       "brisbane": "晚上 11:30",
       "title": "美国 11 月 PCE 物价、个人收支、第三季度 GDP 终值和耐用品订单",
@@ -176,7 +147,7 @@
       "brisbane": "清晨 5:00",
       "title": "美联储 12 月会议纪要",
       "kind": "利率",
-      "why": "纽约时间 12 月 30 日下午 2 点发布，看官员内部对加息或降息的分歧。",
+      "why": "纽约时间 12 月 30 日下午 2 点发布。十年期收益率已站上 5%，市场估 1 月再加息的概率约八到九成，要看官员对继续加息有多大共识。",
       "source": "美联储 FOMC 日程",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "confirmed": true
@@ -286,7 +257,7 @@
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国 12 月非农就业报告",
       "kind": "数据",
-      "why": "1 月底美联储议息前最重要的就业数据；就业太强会推高再加息的预期。",
+      "why": "1 月底美联储议息前最重要的就业数据。早期预测是新增约 7 万人、失业率 4.1%；就业太强会推高再加息的预期。",
       "source": "EconGlance 经济日历",
       "url": "https://econglance.com/economic-calendar",
       "confirmed": true
@@ -306,7 +277,7 @@
       "brisbane": "下午 3:30（美东凌晨 0:30）",
       "title": "台积电公布 12 月营收",
       "kind": "个股",
-      "why": "可以算出第四季度总营收，是 AI 芯片需求最早的硬数据之一。正式季报预计 1 月下旬，日期还没确认。",
+      "why": "可以算出第四季度总营收，是 AI 芯片需求最早的硬数据之一。正式季报说明会在 1 月 14 日。",
       "source": "CM Elite Group 整理的台积电日程",
       "url": "https://www.cmelitegroup.com/knowledge-hub/tsmc-earnings-date/",
       "confirmed": true,
@@ -402,7 +373,7 @@
     {
       "date": "2027-01-14",
       "brisbane": "晚上 10:00 起（美东上午 7 点起）",
-      "title": "摩根大通、摩根士丹利、花旗公布第四季度财报",
+      "title": "摩根大通、富国银行、摩根士丹利、花旗公布第四季度财报",
       "kind": "财报",
       "why": "财报季正式开始。看高利率对贷款和坏账的影响，以及 AI 公司发债给投行带来的收入。",
       "source": "Admiral Markets 财报季日程",
@@ -410,6 +381,7 @@
       "confirmed": true,
       "tickers": [
         "JPM",
+        "WFC",
         "MS",
         "C"
       ]
@@ -440,6 +412,75 @@
       "tickers": [
         "IONQ"
       ]
+    },
+    {
+      "date": "2027-01-04",
+      "brisbane": "晚上（美东 1 月 4 日开盘前生效）",
+      "title": "Flex 分拆的 Axiom 加入标普 500，取代 Aptiv",
+      "kind": "个股",
+      "why": "标普指数公司 12 月 28 日公布。跟踪标普 500 的基金要买入 Axiom、卖出 Aptiv，多半在 12 月 31 日收盘前后完成。同一天 IonQ 进入标普中型股 400。",
+      "source": "Investing.com：标普指数成分调整",
+      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
+      "confirmed": true,
+      "tickers": [
+        "IONQ"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "brisbane": "晚上 11:15（美东上午 8:15）",
+      "title": "美国 12 月 ADP 私营就业",
+      "kind": "数据",
+      "why": "早期预测是新增约 4 万人，是周五非农就业报告前的参考。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-07",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 11 月贸易收支和每周初请失业金人数",
+      "kind": "数据",
+      "why": "贸易逆差早期预测约 1,184 亿美元。11 月商品逆差已创纪录，AI 设备进口是主要推手，逆差扩大会拖低第四季度 GDP。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-14",
+      "brisbane": "下午 4:00（台湾时间下午 2 点）",
+      "title": "台积电第四季度业绩说明会",
+      "kind": "财报",
+      "why": "公司指引是营收 523 亿至 543 亿美元、毛利率 65% 至 67%。最要看 2027 年资本开支和 AI 芯片需求，会影响英伟达、博通和设备股。",
+      "source": "Admiral Markets 1 月 11–15 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
+      "confirmed": true,
+      "tickers": [
+        "TSM",
+        "NVDA",
+        "AVGO",
+        "ASML"
+      ]
+    },
+    {
+      "date": "2027-01-14",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 12 月 PPI 批发物价",
+      "kind": "数据",
+      "why": "比 CPI 晚一天。11 月环比降 0.1%、同比涨 5.7%，看企业成本压力有没有回落。",
+      "source": "Admiral Markets 1 月 11–15 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-15",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 12 月零售销售",
+      "kind": "数据",
+      "why": "11 月环比零增长。这份数据能看出圣诞季消费有没有被高利率和高物价压住。",
+      "source": "Admiral Markets 1 月 11–15 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
+      "confirmed": true
     }
   ]
 }

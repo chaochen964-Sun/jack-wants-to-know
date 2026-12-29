@@ -1,0 +1,535 @@
+{
+  "session": "2026-12-29",
+  "overview": {
+    "asOf": "2026-12-29",
+    "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
+    "groups": [
+      {
+        "id": "equities",
+        "title": "股市",
+        "items": [
+          {
+            "name": "标普 500",
+            "value": "7,393.40",
+            "change": "-0.34%",
+            "asOf": "2026-12-29",
+            "why": "跌约 26 点，连跌两天，约六成成分股下跌。十年期收益率站上 5%，大型科技股又回落；50 日均线跌破 200 日均线（俗称「死亡交叉」），是 2025 年 4 月以来第一次。能源最强，通信服务最弱。",
+            "source": "aktiencheck 标普 500 收盘分析",
+            "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+          },
+          {
+            "name": "纳斯达克综合指数",
+            "value": "24,936.33",
+            "change": "-0.61%",
+            "asOf": "2026-12-29",
+            "why": "跌约 154 点，失守 25,000 点。Alphabet 披露两款 Gemini 模型的代码被黑客复制，跌 1.59%；Meta 跌 0.97%，英伟达跌 1.23%。纳指 100 跌 0.60% 到 27,755.77。",
+            "source": "钜亨网美股盘后",
+            "url": "https://news.cnyes.com/news/id/6708224"
+          },
+          {
+            "name": "道琼斯工业指数",
+            "value": "50,455.94",
+            "change": "-0.05%",
+            "asOf": "2026-12-29",
+            "why": "跌约 26 点，几乎持平。思科涨约 2%、创 52 周新高，抵消了英伟达等科技股的下跌。",
+            "source": "Yahoo Finance / 美联社",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+          },
+          {
+            "name": "费城半导体指数 SOX",
+            "value": "9,634.80",
+            "change": "-1.94%",
+            "asOf": "2026-12-29",
+            "why": "跌约 190 点，把周一的涨幅全吐回去。美光跌 4.54% 最重，应用材料跌 1.96%，台积电 ADR 跌 1.56%，博通跌 1.52%。对华芯片出口法案 1 月 1 日前后生效，存储芯片涨价也在放慢。",
+            "source": "钜亨网美股盘后",
+            "url": "https://news.cnyes.com/news/id/6708224"
+          }
+        ]
+      },
+      {
+        "id": "rates",
+        "title": "利率",
+        "items": [
+          {
+            "name": "美国 10 年期国债收益率",
+            "value": "约 5.07%",
+            "change": "约 +3 个基点",
+            "asOf": "2026-12-29",
+            "why": "盘中到过 5.105%，是 12 月 4 日以来最高。440 亿美元 7 年期国债拍卖需求偏弱，前一天的 2 年期和 5 年期拍卖也偏弱。2 年期约 4.87%。",
+            "source": "investingLive 美洲盘总结",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+          }
+        ]
+      },
+      {
+        "id": "fx",
+        "title": "汇率",
+        "items": [
+          {
+            "name": "澳元兑美元 AUD/USD",
+            "value": "约 0.6495",
+            "change": "约 -0.25%",
+            "asOf": "2026-12-29",
+            "why": "又回到 0.65 下方。美元指数涨约 0.36% 到 106.8，市场押美联储继续加息；中美贸易争端和霍尔木兹油轮遇袭也压着澳元。",
+            "source": "investingLive 美洲盘总结",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+          }
+        ]
+      },
+      {
+        "id": "commodities",
+        "title": "大宗商品",
+        "items": [
+          {
+            "name": "布伦特原油",
+            "value": "约 87.2 美元/桶",
+            "change": "约 -0.9%",
+            "asOf": "2026-12-29",
+            "why": "3 月合约收 87.18 美元；2 月合约结算 89.37 美元，跌 0.9%。WTI 2 月合约结算 78.93 美元，跌 1.2%，连跌四天。霍尔木兹仍有船只遇袭，但中东原油照常运出，年底成交又清淡。",
+            "source": "Rigzone 原油结算",
+            "url": "https://www.rigzone.com/news/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article"
+          },
+          {
+            "name": "黄金",
+            "value": "约 3,542 美元/盎司",
+            "change": "约 -1.4%",
+            "asOf": "2026-12-29",
+            "why": "收益率站上 5%、美元走强，持有黄金的成本变高，盖过了避险需求。（尾盘现货价格）",
+            "source": "investingLive 美洲盘总结",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+          }
+        ]
+      },
+      {
+        "id": "crypto",
+        "title": "加密货币",
+        "items": [
+          {
+            "name": "比特币 BTC",
+            "value": "约 4.8 万美元（美股收盘前后）",
+            "change": "约 -1% 至 -2%",
+            "asOf": "2026-12-29",
+            "why": "跟着科技股走弱，收益率上升也压着没有利息的资产。investingLive 尾盘报 47,890 美元，CoinGecko 收盘后约 48,217 美元。",
+            "source": "CoinGecko；investingLive",
+            "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+          }
+        ]
+      }
+    ]
+  },
+  "movers": {
+    "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
+    "boards": [
+      {
+        "id": "us",
+        "title": "美股 · 标普 500",
+        "universe": "标普 500 成分股",
+        "session": "2026-12-29",
+        "sessionLabel": "美东周二下午 4 点收盘，即布里斯班周三早上 7 点",
+        "index": "标普 500 当天 -0.34%（收 7,393.40）",
+        "summary": "AI 分析：十年期收益率站上 5%，大型科技股拖着指数小跌。半导体最弱，费城半导体指数跌 1.94%，美光连跌七天，原因是存储芯片涨价放慢、中国对手被松绑、对华芯片法案即将生效。资金转向两处：谷歌 Gemini 代码被盗和怀俄明州因黑客攻击进入紧急状态，带动网络安全股；原油下跌时炼油股反而上涨。莫德纳则是打赢官司的单独行情。",
+        "source": "aktiencheck 标普 500 收盘分析；TheStreet Pro、钜亨网核对",
+        "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026",
+        "gainers": [
+          {
+            "symbol": "MRNA",
+            "name": "莫德纳 Moderna",
+            "kind": "公司",
+            "change": "+6.89%",
+            "about": "美国 mRNA 疫苗和药物公司，正在从新冠疫苗转向癌症和罕见病药物。",
+            "why": "联邦上诉法院判它赢：卖给美国政府的新冠疫苗受政府承包商法律保护，不用再付给 Arbutus 和 Genevant 最多 13 亿美元，约等于公司现金和短期投资的四分之一。周一刚跌 6%，也有反弹成分。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/moderna-soars-7-appeals-court-165409950.html"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "OKTA",
+            "name": "Okta",
+            "kind": "公司",
+            "change": "+5.00%",
+            "about": "美国最大的独立身份管理公司，帮企业管理员工和客户的登录与权限。",
+            "why": "没有查到公司自身的消息，是网络安全股一起涨。怀俄明州因持续数周的 AI 黑客攻击宣布紧急状态，谷歌又披露 Gemini 代码被盗，而且黑客用的是员工账号，正好对上它做的登录和身份管理。",
+            "sources": [
+              [
+                "The Motley Fool",
+                "https://www.fool.com/investing/2026/12/29/why-okta-stock-rallied-on-tuesday/"
+              ],
+              [
+                "Unusual Whales：Alphabet 8-K",
+                "https://unusualwhales.com/news/alphabet-8-k-material-cybersecurity-incident-gemini-testing-environment-2026-12-29"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "AKAM",
+            "name": "Akamai 阿卡迈",
+            "kind": "公司",
+            "change": "+4.02%",
+            "about": "美国网络基础设施公司，做内容分发网络（让网站和视频加载更快）、网络安全和云计算服务。",
+            "why": "没有查到公司自身的消息。它有不少收入来自网络安全，当天谷歌披露 Gemini 代码被盗，网络安全股普遍上涨，它跟着受益。",
+            "sources": [
+              [
+                "TheStreet Pro 收盘整理",
+                "https://pro.thestreet.com/stock-market-today/2026-12-29"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "VLO",
+            "name": "瓦莱罗能源 Valero",
+            "kind": "公司",
+            "change": "+3.18%",
+            "about": "美国最大的独立炼油公司之一，把原油加工成汽油、柴油和航空燃油。",
+            "why": "没有查到公司自身的消息，三大炼油股一起涨约 3%。可能的解释是原油连跌四天、成品油还贵，炼油的差价变大。能源也是当天标普最强的板块，涨约 1.3%。",
+            "sources": [
+              [
+                "TheStreet Pro 收盘整理",
+                "https://pro.thestreet.com/stock-market-today/2026-12-29"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "PSX",
+            "name": "菲利普斯 66 Phillips 66",
+            "kind": "公司",
+            "change": "+3.11%",
+            "about": "美国炼油公司，也做油气管道、化工和加油站油品批发。",
+            "why": "没有查到公司自身的消息，三大炼油股一起涨约 3%。可能的解释是原油连跌四天、成品油还贵，炼油的差价变大。能源也是当天标普最强的板块，涨约 1.3%。它第三季度每桶炼油利润创下 38 美元纪录。",
+            "sources": [
+              [
+                "24/7 Wall St.",
+                "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "MU",
+            "name": "美光",
+            "kind": "公司",
+            "change": "-4.54%",
+            "about": "美国最大的存储芯片公司，做 DRAM、NAND 闪存和 AI 用的高带宽内存（HBM）。",
+            "why": "连跌七天。TrendForce 预计第一季度传统 DRAM 合约价只涨 3% 到 8%，涨价明显放慢；五角大楼又把中国对手长鑫存储移出军方企业名单，市场担心竞争加剧。公司本季营收指引仍是约 680 亿美元。",
+            "sources": [
+              [
+                "GuruFocus / Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+              ],
+              [
+                "GlobalEye24：连跌七天",
+                "https://globaleye24.com/news/micron-falls-for-seventh-straight-day-after-cxmt-delisting-7557"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "RDDT",
+            "name": "Reddit",
+            "kind": "公司",
+            "change": "-3.93%",
+            "about": "美国大型论坛社区网站，靠广告和数据授权（卖给 AI 公司训练）赚钱。",
+            "why": "没有明显的新坏消息。当天社交媒体和广告股一起走弱；CEO 按预定计划卖出约 196 万美元股票的文件刚公开，Truist 把目标价从 210 降到 174 美元（仍是买入），和谷歌的内容授权续约也还没谈定。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64481031/reddit-stock-moves-lower-whats-going-on"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "TER",
+            "name": "泰瑞达 Teradyne",
+            "kind": "公司",
+            "change": "-3.40%",
+            "about": "做半导体测试设备和工业机器人的公司，AI 芯片和存储芯片测试是重点业务。",
+            "why": "没有查到公司自身的消息。周一刚跟着芯片设备股反弹，周二费城半导体指数跌 1.94%，涨幅又吐了回去。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ],
+              [
+                "钜亨网美股盘后",
+                "https://news.cnyes.com/news/id/6708224"
+              ]
+            ]
+          },
+          {
+            "symbol": "UBER",
+            "name": "优步 Uber",
+            "kind": "公司",
+            "change": "-3.29%",
+            "about": "全球最大的网约车和外卖平台之一，靠每笔订单抽成赚钱。",
+            "why": "沙特王国控股披露，11 月 18 日到 12 月 28 日卖出 12 家公司的部分股份，共约 20.7 亿美元，其中有 Uber。市场本来就担心 Waymo 和特斯拉的无人出租车抢生意，节日成交少又放大了跌幅。",
+            "sources": [
+              [
+                "The National",
+                "https://www.thenationalnews.com/business/markets/2026/12/29/kingdom-holding-sells-2-billion-in-global-stocks-including-citi-meta-and-uber/"
+              ],
+              [
+                "PrimeXBT",
+                "https://primexbt.com/news/uber-shares-fall-as-kingdom-holding-discloses-partial-stake-sale/"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ]
+            ]
+          },
+          {
+            "symbol": "PODD",
+            "name": "英速乐 Insulet",
+            "kind": "公司",
+            "change": "-3.10%",
+            "about": "美国医疗器械公司，做 Omnipod 无管胰岛素泵，给糖尿病患者用。",
+            "why": "没有查到明确的坏消息。当天只有和恩智浦延长芯片供应合同的公告，看不出是利空。它是标普 500 今年表现最差的股票之一，可能有年底卖出的压力。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ],
+              [
+                "Kalkine",
+                "https://kalkine.com/news/healthcare/why-insulet-nasdaqpodd-is-among-the-sp-500s-toughest-performers-of-2026"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ndx",
+        "title": "美股 · 纳斯达克 100",
+        "universe": "纳斯达克 100 成分股",
+        "session": "2026-12-29",
+        "sessionLabel": "美东周二下午 4 点收盘，即布里斯班周三早上 7 点",
+        "index": "纳斯达克 100 当天 -0.60%（收 27,755.77）",
+        "summary": "AI 分析：跌得最多的五只全在 AI 硬件和算力这条线上：Astera Labs、美光、Arm、泰瑞达和 Nebius。对华芯片法案即将生效，存储涨价放慢，加上 OpenAI 没达到收入目标的报道还在发酵，投资者继续减少 AI 押注。涨的一边以网络安全为主：谷歌 Gemini 代码被盗后，飞塔、派拓和卖安全产品的思科一起涨，派拓盘中创新高。",
+        "source": "finanzen.net 纳指 100 收盘；钜亨网、aktiencheck 核对",
+        "url": "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145",
+        "gainers": [
+          {
+            "symbol": "MRNA",
+            "name": "莫德纳 Moderna",
+            "kind": "公司",
+            "change": "+6.89%",
+            "about": "美国 mRNA 疫苗和药物公司，正在从新冠疫苗转向癌症和罕见病药物。",
+            "why": "联邦上诉法院判它赢：卖给美国政府的新冠疫苗受政府承包商法律保护，不用再付给 Arbutus 和 Genevant 最多 13 亿美元，约等于公司现金和短期投资的四分之一。周一刚跌 6%，也有反弹成分。",
+            "sources": [
+              [
+                "Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/moderna-soars-7-appeals-court-165409950.html"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "FTNT",
+            "name": "飞塔 Fortinet",
+            "kind": "公司",
+            "change": "+2.57%",
+            "about": "美国网络安全公司，以防火墙起家，卖安全硬件和订阅服务。",
+            "why": "没有查到公司自身的消息，跟着网络安全股一起涨，收盘价创历史新高。起因是谷歌披露 Gemini 代码被盗，以及怀俄明州因黑客攻击宣布紧急状态。",
+            "sources": [
+              [
+                "Benzinga 当日市场报道",
+                "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "CSCO",
+            "name": "思科",
+            "kind": "公司",
+            "change": "+2.08%",
+            "about": "全球最大的网络设备公司，卖交换机、路由器和网络安全产品。",
+            "why": "没有当天的公司公告。它也卖网络安全产品，跟着板块上涨并创 52 周新高。AI 数据中心的网络订单今年推着股价走，年内已涨约 76%，涨幅居道指第一。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64487303/cisco-stock-hits-new-52-week-high-whats-going-on"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "PANW",
+            "name": "派拓网络 Palo Alto",
+            "kind": "公司",
+            "change": "+1.52%",
+            "about": "全球市值最大的网络安全公司之一，卖防火墙、云安全和安全运营平台。",
+            "why": "盘中创历史新高，主要是网络安全股整体上涨。公司收购 Terra Security，补上用 AI 模拟攻击的能力；Citizens 上周把目标价从 415 上调到 525 美元。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64485861/palo-alto-networks-stock-hits-record-high-whats-driving-the-rally"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "ADSK",
+            "name": "Autodesk",
+            "kind": "公司",
+            "change": "+1.52%",
+            "about": "设计软件公司，产品有 AutoCAD、Revit 等，用于建筑、工程和制造设计。",
+            "why": "没有查到公司自身的消息。当天芯片股普跌，它只是小幅走强；涨幅不大也能排进前列，说明纳指 100 里上涨的力度有限。",
+            "sources": [
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          }
+        ],
+        "losers": [
+          {
+            "symbol": "ALAB",
+            "name": "Astera Labs",
+            "kind": "公司",
+            "change": "-5.31%",
+            "about": "美国芯片设计公司，专做 AI 服务器里让 GPU、CPU 和内存高速传数据的连接芯片。",
+            "why": "没有查到公司自身的坏消息。对华芯片出口法案 1 月 1 日前后生效，做 AI 连接芯片的公司跌得最重，SiTime、MACOM 也大跌。它波动本来就大，现价比 6 月高点低约六成。",
+            "sources": [
+              [
+                "Benzinga",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64491607/astera-labs-stock-slides-ahead-of-new-us-chip-export-curbs-whats-going-on"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "MU",
+            "name": "美光",
+            "kind": "公司",
+            "change": "-4.54%",
+            "about": "美国最大的存储芯片公司，做 DRAM、NAND 闪存和 AI 用的高带宽内存（HBM）。",
+            "why": "连跌七天。TrendForce 预计第一季度传统 DRAM 合约价只涨 3% 到 8%，涨价明显放慢；五角大楼又把中国对手长鑫存储移出军方企业名单，市场担心竞争加剧。公司本季营收指引仍是约 680 亿美元。",
+            "sources": [
+              [
+                "GuruFocus / Yahoo Finance",
+                "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
+              ],
+              [
+                "GlobalEye24：连跌七天",
+                "https://globaleye24.com/news/micron-falls-for-seventh-straight-day-after-cxmt-delisting-7557"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "ARM",
+            "name": "Arm",
+            "kind": "公司",
+            "change": "-3.92%",
+            "about": "英国芯片架构公司，把处理器设计授权给手机和服务器芯片厂收取版税，也开始自己做 AI 处理器。",
+            "why": "没有查到公司自身的新坏消息，主要是跟着芯片股下跌。它的估值很高，市盈率约 207 倍，市场担心 AI 花费和出口管制时更容易被卖；成交量比平时低约六成。",
+            "sources": [
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-arm-nasdaq-arm-stock-price-down-39-whats-next-2026-12-29/"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "TER",
+            "name": "泰瑞达 Teradyne",
+            "kind": "公司",
+            "change": "-3.40%",
+            "about": "做半导体测试设备和工业机器人的公司，AI 芯片和存储芯片测试是重点业务。",
+            "why": "没有查到公司自身的消息。周一刚跟着芯片设备股反弹，周二费城半导体指数跌 1.94%，涨幅又吐了回去。",
+            "sources": [
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          },
+          {
+            "symbol": "NBIS",
+            "name": "Nebius",
+            "kind": "公司",
+            "change": "-2.93%",
+            "about": "总部在荷兰的 AI 云计算公司，自建数据中心、买英伟达 GPU，再把算力租给 AI 公司。",
+            "why": "Cantor Fitzgerald 把评级从增持降到中性，因为新泽西和宾州的数据中心延误，怀疑它能不能做到 2027 年 120 亿至 130 亿美元的营收指引。明年 400 亿美元以上的建设开支也要靠融资；OpenAI 没达到收入目标，也让人担心租算力的需求。",
+            "sources": [
+              [
+                "MarketBeat",
+                "https://www.marketbeat.com/instant-alerts/price-nebius-group-nasdaq-nbis-stock-price-down-29-following-analyst-downgrade-2026-12-29/"
+              ],
+              [
+                "Journalarta",
+                "https://journalarta.com/en/2026/12/29/nebius-stock-sheds-11-6-in-five-sessions-as-data-center-delays-hang-over-ai-growth/"
+              ],
+              [
+                "finanzen.net 纳指 100 收盘",
+                "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

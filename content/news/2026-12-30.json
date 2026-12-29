@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "id": "us-close-yields-5pct-gemini-hack-micron-2026-12-29",
+      "time": "2026-12-30T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "MU",
+        "GOOGL",
+        "NVDA",
+        "AVGO",
+        "ALAB",
+        "ARM",
+        "TER",
+        "NBIS",
+        "OKTA",
+        "FTNT",
+        "CSCO",
+        "PANW",
+        "MRNA",
+        "UBER",
+        "RDDT",
+        "IONQ"
+      ],
+      "lead": true,
+      "title": "美股连跌两天：标普跌 0.34%，十年期收益率站上 5%；美光跌 4.5%、费半跌 1.94%，网络安全股逆势涨",
+      "summary": "美东 12 月 29 日周二，标普 500 跌 0.34% 到 7,393.40，纳指跌 0.61% 到 24,936.33，道指跌 0.05% 到 50,455.94。十年期收益率盘中到 5.105%，7 年期国债拍卖需求偏弱。费城半导体指数跌 1.94% 到 9,634.80，吐回周一涨幅：美光跌 4.54%、连跌七天，Astera Labs 跌 5.31%，英伟达跌 1.23% 到 140.11 美元。Alphabet 披露两款 Gemini 模型的代码被黑客复制，跌 1.59%；网络安全股因此上涨，Okta 涨 5.00%、飞塔涨 2.57%。莫德纳打赢专利官司，涨 6.89%。标普 50 日均线跌破 200 日均线，是 2025 年 4 月以来第一次。布里斯班周四清晨 5 点看美联储会议纪要。",
+      "sources": [
+        [
+          "钜亨网美股盘后",
+          "https://news.cnyes.com/news/id/6708224"
+        ],
+        [
+          "aktiencheck 标普 500 收盘分析",
+          "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
+        ],
+        [
+          "finanzen.net 纳指 100 收盘",
+          "https://www.finanzen.net/nachricht/aktien/schwache-performance-in-new-york-nasdaq-100-notiert-zum-ende-des-dienstagshandels-im-minus-16137145"
+        ],
+        [
+          "TheStreet Pro 收盘整理",
+          "https://pro.thestreet.com/stock-market-today/2026-12-29"
+        ],
+        [
+          "Unusual Whales：Alphabet 8-K",
+          "https://unusualwhales.com/news/alphabet-8-k-material-cybersecurity-incident-gemini-testing-environment-2026-12-29"
+        ],
+        [
+          "investingLive 美洲盘总结",
+          "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
+        ]
+      ]
+    }
+  ]
+}

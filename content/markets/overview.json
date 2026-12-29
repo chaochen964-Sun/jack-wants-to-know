@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "note": "每个美股交易日收盘后更新的快照，不是实时行情。数值来自公开报道，不同数据源可能有小差异；需要精确数字请点「核对」看原始来源。",
   "groups": [
     {
@@ -8,39 +8,39 @@
       "items": [
         {
           "name": "标普 500",
-          "value": "7,418.97",
-          "change": "-0.16%",
-          "asOf": "2026-12-28",
-          "why": "跌约 12 点，盘中一度跌 0.7% 后收回大半，245 只上涨、252 只下跌。周末前后两件事压低情绪：美军空袭古巴军事目标，特朗普让对华芯片出口法案不签也生效。能源最强，通信服务最弱。",
-          "source": "TheStreet Pro 收盘整理",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+          "value": "7,393.40",
+          "change": "-0.34%",
+          "asOf": "2026-12-29",
+          "why": "跌约 26 点，连跌两天，约六成成分股下跌。十年期收益率站上 5%，大型科技股又回落；50 日均线跌破 200 日均线（俗称「死亡交叉」），是 2025 年 4 月以来第一次。能源最强，通信服务最弱。",
+          "source": "aktiencheck 标普 500 收盘分析",
+          "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-29-12-2026"
         },
         {
           "name": "纳斯达克综合指数",
-          "value": "25,090.63",
-          "change": "-0.38%",
-          "asOf": "2026-12-28",
-          "why": "跌约 97 点。Alphabet、Meta 各跌约 1%，特斯拉跌 1.95%，苹果和微软各跌约 0.6%；另有报道说 OpenAI 没达到季度目标，加重对 AI 花费的担心。纳指 100 跌 0.28% 到 27,924.63。",
+          "value": "24,936.33",
+          "change": "-0.61%",
+          "asOf": "2026-12-29",
+          "why": "跌约 154 点，失守 25,000 点。Alphabet 披露两款 Gemini 模型的代码被黑客复制，跌 1.59%；Meta 跌 0.97%，英伟达跌 1.23%。纳指 100 跌 0.60% 到 27,755.77。",
           "source": "钜亨网美股盘后",
-          "url": "https://news.cnyes.com/news/id/6707032"
+          "url": "https://news.cnyes.com/news/id/6708224"
         },
         {
           "name": "道琼斯工业指数",
-          "value": "50,481.92",
-          "change": "-0.11%",
-          "asOf": "2026-12-28",
-          "why": "跌约 57 点，盘中最多跌 229 点。11 只上涨、19 只下跌：雪佛龙涨 1.66%、联合健康涨 1.39%，IBM 跌 0.96%。",
-          "source": "aktiencheck 道指收盘分析",
-          "url": "https://aktiencheck.de/artikel/dow-jones-analyse-des-tages-2026-12-28"
+          "value": "50,455.94",
+          "change": "-0.05%",
+          "asOf": "2026-12-29",
+          "why": "跌约 26 点，几乎持平。思科涨约 2%、创 52 周新高，抵消了英伟达等科技股的下跌。",
+          "source": "Yahoo Finance / 美联社",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
         },
         {
           "name": "费城半导体指数 SOX",
-          "value": "9,825.07",
-          "change": "+0.84%",
-          "asOf": "2026-12-28",
-          "why": "开盘跌约 1.7%，尾盘转涨。上周跌得多的设备股反弹：阿斯麦涨 4.28%、泛林涨 3.84%、应用材料涨 2.17%。博通涨 1.44%，英伟达基本持平在 141.85 美元，美光跌 1.83%。",
+          "value": "9,634.80",
+          "change": "-1.94%",
+          "asOf": "2026-12-29",
+          "why": "跌约 190 点，把周一的涨幅全吐回去。美光跌 4.54% 最重，应用材料跌 1.96%，台积电 ADR 跌 1.56%，博通跌 1.52%。对华芯片出口法案 1 月 1 日前后生效，存储芯片涨价也在放慢。",
           "source": "钜亨网美股盘后",
-          "url": "https://news.cnyes.com/news/id/6707032"
+          "url": "https://news.cnyes.com/news/id/6708224"
         }
       ]
     },
@@ -50,12 +50,12 @@
       "items": [
         {
           "name": "美国 10 年期国债收益率",
-          "value": "约 5.03%–5.04%",
-          "change": "大致持平",
-          "asOf": "2026-12-28",
-          "why": "节日周变动很小。2 年期和 5 年期国债拍卖需求偏弱，2 年期收益率约 4.85%。市场等周三的美联储 12 月会议纪要。",
-          "source": "TheStreet Pro 收盘整理",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+          "value": "约 5.07%",
+          "change": "约 +3 个基点",
+          "asOf": "2026-12-29",
+          "why": "盘中到过 5.105%，是 12 月 4 日以来最高。440 亿美元 7 年期国债拍卖需求偏弱，前一天的 2 年期和 5 年期拍卖也偏弱。2 年期约 4.87%。",
+          "source": "investingLive 美洲盘总结",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
         }
       ]
     },
@@ -65,12 +65,12 @@
       "items": [
         {
           "name": "澳元兑美元 AUD/USD",
-          "value": "约 0.651",
-          "change": "大致持平",
-          "asOf": "2026-12-28",
-          "why": "盘中一度跌到 0.650 附近，后来收回。美元指数涨约 0.3%，古巴局势和中美芯片争端让投资者偏向避险；澳洲当天补休节礼日，本地消息少。",
-          "source": "Babypips 外汇市场总结",
-          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+          "value": "约 0.6495",
+          "change": "约 -0.25%",
+          "asOf": "2026-12-29",
+          "why": "又回到 0.65 下方。美元指数涨约 0.36% 到 106.8，市场押美联储继续加息；中美贸易争端和霍尔木兹油轮遇袭也压着澳元。",
+          "source": "investingLive 美洲盘总结",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
         }
       ]
     },
@@ -80,21 +80,21 @@
       "items": [
         {
           "name": "布伦特原油",
-          "value": "约 88.0 美元/桶",
-          "change": "约 -0.3%",
-          "asOf": "2026-12-28",
-          "why": "3 月合约约 87.99 美元；2 月合约结算 90.15 美元，跌 0.7%。WTI 2 月合约结算 79.89 美元，跌 1.3%。空袭古巴只让油价短暂跳涨，因为对供应影响小；美元走强、明年供应过剩的预期压价。",
+          "value": "约 87.2 美元/桶",
+          "change": "约 -0.9%",
+          "asOf": "2026-12-29",
+          "why": "3 月合约收 87.18 美元；2 月合约结算 89.37 美元，跌 0.9%。WTI 2 月合约结算 78.93 美元，跌 1.2%，连跌四天。霍尔木兹仍有船只遇袭，但中东原油照常运出，年底成交又清淡。",
           "source": "Rigzone 原油结算",
-          "url": "https://www.rigzone.com/news/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article"
+          "url": "https://www.rigzone.com/news/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article"
         },
         {
           "name": "黄金",
-          "value": "约 3,603 美元/盎司",
-          "change": "约 -1.2%",
-          "asOf": "2026-12-28",
-          "why": "美元走强，加上市场押注美联储还会加息，盖过了避险需求。（期货收盘附近价格）",
-          "source": "钜亨网美股盘后",
-          "url": "https://news.cnyes.com/news/id/6707032"
+          "value": "约 3,542 美元/盎司",
+          "change": "约 -1.4%",
+          "asOf": "2026-12-29",
+          "why": "收益率站上 5%、美元走强，持有黄金的成本变高，盖过了避险需求。（尾盘现货价格）",
+          "source": "investingLive 美洲盘总结",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
         }
       ]
     },
@@ -104,12 +104,12 @@
       "items": [
         {
           "name": "比特币 BTC",
-          "value": "约 4.86 万美元（美股收盘前后）",
-          "change": "约 -2%（24 小时）",
-          "asOf": "2026-12-28",
-          "why": "周日还在 5 万美元上方，周一一度跌破 4.8 万美元。报道归因于美军空袭古巴、芯片法案生效带来的避险情绪，以及 Mt. Gox 钱包转移约 3.4 万枚比特币。",
-          "source": "CoinGecko；Babypips",
-          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+          "value": "约 4.8 万美元（美股收盘前后）",
+          "change": "约 -1% 至 -2%",
+          "asOf": "2026-12-29",
+          "why": "跟着科技股走弱，收益率上升也压着没有利息的资产。investingLive 尾盘报 47,890 美元，CoinGecko 收盘后约 48,217 美元。",
+          "source": "CoinGecko；investingLive",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/"
         }
       ]
     }
