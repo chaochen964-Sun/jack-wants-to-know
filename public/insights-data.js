@@ -599,6 +599,22 @@ export const calendar = {
       "source": "Admiral Markets 1 月 11–15 日一周前瞻",
       "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
       "confirmed": true
+    },
+    {
+      "date": "2027-02-10",
+      "brisbane": "凌晨（美东 2 月 9 日，具体时间未公布）",
+      "title": "五家 AI 公司 CEO 到美国众议院作证",
+      "kind": "政策",
+      "why": "马斯克、奥特曼（OpenAI）、扎克伯格（Meta）、皮查伊（谷歌）和 Amodei（Anthropic）一起出席。民主党想推动模型上线前审查和数据中心用电披露。",
+      "source": "Unite.AI：五位 AI 公司 CEO 出席听证",
+      "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/",
+      "confirmed": true,
+      "tickers": [
+        "GOOGL",
+        "META",
+        "ANT",
+        "SPCX"
+      ]
     }
   ]
 };
