@@ -127,114 +127,139 @@
         "session": "2026-12-30",
         "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
         "threshold": 3.5,
-        "summary": "自选名单里这天有 7 只涨超 3.5%、9 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-        "source": "每日看盘收盘价（Yahoo Finance）",
-        "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+        "summary": "AI 分析：这天 7 只涨超 3.5%、9 只跌超 3.5%。涨的一边主要是网络安全：谷歌 Gemini 代码被盗后，SentinelOne、Cloudflare、Okta 和 Zscaler 连涨第二天；IonQ 靠指数基金买盘再涨。跌的一边有三条线：美联储会议纪要偏向继续加息，靠借钱扩张的 Applied Digital、CoreWeave 和亏损的小型 AI 股被卖；对华芯片法案即将生效，芯片股续跌，三倍做多和做空基金把它放大；特朗普媒体则因法官质疑付费看总统发文而大跌。",
+        "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+        "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
         "gainers": [
           {
             "symbol": "S",
             "name": "SentinelOne",
             "kind": "公司",
             "change": "+7.74%",
-            "about": "SentinelOne 是美国网络安全公司，总部在加州，2021 年上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国网络安全公司，用 AI 帮企业和政府发现、拦截电脑和云端的攻击，收入几乎都来自订阅。",
+            "why": "没有查到公司自身的消息，是网络安全股连涨第二天。谷歌披露两款 Gemini 模型的代码被黑客复制，市场预期企业会多花钱防黑客，Rubrik 同一天也涨约 10%。它盘中一度涨约 11.5%，收盘时涨幅收窄，两天合计涨约 13%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/S/"
+                "Chip Dispatch：SentinelOne 两天大涨",
+                "https://chipdispatch.com/articles/sentinelone-jumps-17-in-two-days-on-google-gemini-code-theft"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "IONQ",
             "name": "IonQ",
             "kind": "公司",
             "change": "+5.83%",
-            "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国量子计算公司，用离子阱技术造量子计算机，通过亚马逊、微软等云平台出租算力，也直接卖给政府和企业。",
+            "why": "延续周二的涨势：它 1 月 4 日开盘前纳入标普中型股 400，跟踪指数的基金要在生效前买进。当天成交超过 6,000 万股，比三个月平均多约 128%。同行 Rigetti 跌 0.85%、D-Wave 跌 2.00%，说明主要是指数买盘，不是整个量子板块上涨。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/IONQ/"
+                "Motley Fool：IonQ 12 月 30 日",
+                "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-ionq-rises-defying-the-broader-market-s-decline/"
+              ],
+              [
+                "标普指数公司公告",
+                "https://press.spglobal.com/2026-12-28-C-O-R-R-E-C-T-I-O-N-S-P-Dow-Jones-Indices"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "NET",
             "name": "Cloudflare",
             "kind": "公司",
             "change": "+4.90%",
-            "about": "Cloudflare 是美国云网络与安全公司，在全球数百个城市运营边缘网络。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国云网络与安全公司，帮网站加速、挡黑客攻击，也给开发者提供边缘计算和 AI 推理平台。",
+            "why": "没有查到公司自身的重大消息，跟着网络安全股一起涨。起因是谷歌 Gemini 代码被盗，市场更担心 AI 黑客攻击。它一开盘就突破周二留下的 52 周高点 403.26 美元；有分析师把它列为 2027 年看好的股票，也可能有帮助。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/NET/"
+                "Benzinga：Cloudflare 上涨",
+                "https://www.benzinga.com/markets/tech/26/12/64500128/why-is-cloudflare-stock-gaining-wednesday"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "OKTA",
             "name": "Okta",
             "kind": "公司",
             "change": "+4.76%",
-            "about": "Okta 是美国最大的独立身份管理公司，总部在旧金山，2017 年上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国最大的独立身份管理公司，帮企业管理员工和客户的登录与权限。",
+            "why": "谷歌披露两款 Gemini 模型的代码被黑客复制后，网络安全股连涨第二天。黑客用的是员工账号，正好对上它做的登录和身份管理，市场预期企业会多花钱。盘中一度涨近 9%，创 52 周新高，收盘时涨幅收窄。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/OKTA/"
+                "The Motley Fool",
+                "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/"
+              ],
+              [
+                "aktiencheck 标普 500 收盘分析",
+                "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-30-12-2026"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SOXS",
             "name": "三倍做空半导体 ETF",
             "kind": "基金",
             "change": "+4.70%",
-            "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Direxion 发行的三倍做空半导体 ETF：每天追求 ICE 半导体指数当日涨跌幅的负三倍，芯片股跌它就涨，只适合短线。",
+            "why": "它是反向基金，涨是因为芯片股跌。当天费城半导体指数跌 1.49%，英伟达跌 2.46%，应用材料跌 2.32%，美光跌 1.98%。对华芯片出口法案即将生效，美联储会议纪要又偏向继续加息，早盘的反弹没守住。",
             "sources": [
+              [
+                "钜亨网美股盘后",
+                "https://news.cnyes.com/news/id/6709348"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/SOXS/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BILI",
             "name": "哔哩哔哩",
             "kind": "公司",
             "change": "+4.04%",
-            "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "中国年轻人集中的视频社区（B 站），收入来自会员和直播、广告、手机游戏。",
+            "why": "没有查到公司自身的消息，比较像超跌反弹：它周一跌约 8%、周二又跌约 5%，周三只收回一部分。中概股当天涨跌不一，拼多多跌约 2.4%，京东跌 0.54%，看不出板块一起回暖。",
             "sources": [
+              [
+                "MarketBeat：哔哩哔哩高开",
+                "https://www.marketbeat.com/instant-alerts/price-bilibili-nasdaq-bili-shares-gap-up-whats-next-2026-12-30/"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/BILI/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ZS",
             "name": "Zscaler",
             "kind": "公司",
             "change": "+3.64%",
-            "about": "Zscaler 是美国云安全公司，总部在加州圣何塞，2018 年上市。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国云安全公司，让员工不用传统 VPN、通过云端安全地上网和使用公司内部系统，正被 CrowdStrike 收购。",
+            "why": "主要跟着 CrowdStrike 走：收购是全股票方式，每股 Zscaler 换 1.135 股 CrowdStrike，后者当天涨 3.41%。背后是谷歌 Gemini 代码被盗带动的网络安全股上涨。没有查到它当天的新公告。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ZS/"
+                "GuruFocus：Zscaler 跟着 CrowdStrike 走",
+                "https://www.gurufocus.com/news/9275780/why-zscaler-stock-now-moves-almost-in-step-with-crowdstrike"
+              ],
+              [
+                "Kalkine：1.135 换股比例",
+                "https://kalkine.com/news/technology/how-a-1135-share-exchange-ratio-ties-zscaler-nasdaqzs-to-crowdstrikes-swings-on-the-nasdaq-100"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           }
         ],
         "losers": [
@@ -243,138 +268,176 @@
             "name": "特朗普媒体",
             "kind": "公司",
             "change": "−11.20%",
-            "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "特朗普媒体科技集团，运营社交平台 Truth Social 和流媒体 Truth+，持有比特币等数字资产，12 月刚和核聚变公司 TAE 合并。",
+            "why": "联邦法官 Oetken 认定，付费提早看到特朗普在 Truth Social 上的发文「很可能违宪」。这项收费每月 10 万美元，而公司过去 12 个月收入只有约 650 万美元，所以影响不小。法官还没有下令停止，要双方再交书面意见。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/DJT/"
+                "GuruFocus：特朗普媒体下跌",
+                "https://www.gurufocus.com/news/9275683/trump-media-djt-stock-is-down-77-today-judge-rules-against-paid-post-access"
+              ],
+              [
+                "WHAV / 美联社 12 月 30 日摘要",
+                "https://whav.net/2026/12/30/dec-30-national-world-news-summary/"
+              ],
+              [
+                "24/7 Wall St.：特朗普媒体",
+                "https://247wallst.com/investing/2026/12/30/trump-media-stock-is-sliding-8-today-and-has-lost-87-this-year-could-djt-become-a-sub-1-stock-in-2027/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "BBAI",
             "name": "BigBear.ai",
             "kind": "公司",
             "change": "−7.06%",
-            "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国 AI 决策软件公司，为国防和国家安全、供应链物流、机场和边境安检提供 AI 分析。",
+            "why": "没有查到当天的公司消息。它周二刚涨约 3%，之前有美国国务院约 4,808 万美元合作协议的利好，周三像是获利了结。公司还在烧钱、可能增发股票，美联储纪要偏鹰时，这类亏损小公司跌得更重，小型股 ETF（IWM）当天跌 1.5%。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/BBAI/"
+                "Tickeron：BigBear.ai 下跌",
+                "https://tickeron.com/blogs/why-is-bigbear-ai-holdings-bbai-stock-down-5-29-today-82527/"
+              ],
+              [
+                "The Inference：国务院协议",
+                "https://theinference.org/article/state-department-obligates-48-1-million-to-bigbear-ai-for-chip-supply-chain-tracking"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "APLD",
             "name": "Applied Digital",
             "kind": "公司",
             "change": "−6.42%",
-            "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国 AI 数据中心开发商，在北达科他州等地建机房，长期租给 CoreWeave 等云计算公司。",
+            "why": "没有查到当天的公司消息，是出租算力和机房的公司一起跌，CoreWeave 和 Nebius 也下跌。它靠大量借钱扩建，负债是股东权益的 3.9 倍；十年期收益率在 5% 以上，美联储又偏向继续加息，借钱成本更高。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/APLD/"
+                "MarketBeat：Applied Digital 下跌",
+                "https://www.marketbeat.com/instant-alerts/price-applied-digital-nasdaq-apld-stock-price-down-64-heres-what-happened-2026-12-30/"
+              ],
+              [
+                "Tickeron：CoreWeave 与同行下跌",
+                "https://tickeron.com/blogs/why-is-coreweave-crwv-stock-down-4-89-today-82576/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SERV",
             "name": "Serve 机器人",
             "kind": "公司",
             "change": "−5.24%",
-            "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国人行道配送机器人公司，用自动驾驶小车在洛杉矶、迈阿密等城市送外卖，还在亏损。",
+            "why": "没有查到公司自身的消息，像是把周二约 3% 的反弹吐回去。它是股价不到 3 美元的小公司，成交少，波动本来就大；约 37% 的流通股被借来做空。美联储纪要偏鹰，小型股当天跌得比大盘多。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/SERV/"
+                "Tickeron：Serve Robotics 下跌",
+                "https://tickeron.com/blogs/why-is-serve-robotics-serv-stock-down-5-68-today-82481/"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SOUN",
             "name": "SoundHound",
             "kind": "公司",
             "change": "−4.85%",
-            "about": "SoundHound AI 是美国独立语音 AI 公司。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国语音 AI 公司，给汽车、餐厅点餐和客服中心提供语音助手和 AI 客服，收入增长快但还在亏损。",
+            "why": "没有查到公司自身的消息。它把周二 5.10% 的反弹全部吐回，收盘价回到周一的 2.55 美元。美联储纪要偏鹰，还在亏损的小型 AI 股一起走弱，BigBear.ai 和 Serve 机器人也跌超 5%。",
             "sources": [
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/SOUN/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ASTS",
             "name": "AST 太空移动",
             "kind": "公司",
             "change": "−4.84%",
-            "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "正在建卫星手机网络：用大型低轨卫星直接连普通手机，和 AT&T、Verizon 等运营商合作，还在亏损。",
+            "why": "没有查到当天的新利空，是合作利好继续消退。12 月 21 日它因三大运营商选它做卫星伙伴涨近 17%，但只是原则上同意，正式合同还没签，涨幅已经吐回。市场更担心 40.8 亿美元长期负债、增发股票，以及约 45 颗卫星要到 2027 年年中才能到位。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/ASTS/"
+                "Benzinga：AST 吐回涨幅",
+                "https://www.benzinga.com/trading-ideas/movers/26/12/64504439/ast-spacemobile-stock-erases-17-carrier-deal-rally-whats-going-on"
+              ],
+              [
+                "24/7 Wall St.：AST 太空移动",
+                "https://247wallst.com/investing/2026/12/30/ast-spacemobile-is-down-7-today-and-66-this-year-as-its-carrier-deal-rally-fades-what-will-it-take-to-get-asts-stock-back-to-30/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "SOXL",
             "name": "三倍做多半导体 ETF",
             "kind": "基金",
             "change": "−4.78%",
-            "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "Direxion 发行的三倍做多半导体 ETF：每天追求 ICE 半导体指数当日涨跌幅的三倍，涨跌都会放大，只适合短线。",
+            "why": "芯片股下跌被它放大约三倍。当天费城半导体指数跌 1.49%，英伟达跌 2.46%，应用材料跌 2.32%，美光跌 1.98%，原因和上面的三倍做空基金一样：对华芯片法案即将生效，美联储又偏向继续加息。",
             "sources": [
+              [
+                "钜亨网美股盘后",
+                "https://news.cnyes.com/news/id/6709348"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/SOXL/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "CRWV",
             "name": "CoreWeave",
             "kind": "公司",
             "change": "−4.68%",
-            "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "美国 AI 算力出租公司，大量买英伟达芯片、建机房，再按多年合同租给微软、OpenAI、Meta 等客户。",
+            "why": "没有查到当天的公司消息，是租算力的公司一起被卖。它负债约 470 亿美元，利率越高压力越大；本周又有报道说大客户 OpenAI 没达到第四季度内部目标。年底为抵税卖出亏损股，也可能加重跌幅。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/CRWV/"
+                "Tickeron：CoreWeave 下跌",
+                "https://tickeron.com/blogs/why-is-coreweave-crwv-stock-down-4-89-today-82576/"
+              ],
+              [
+                "24/7 Wall St.：OpenAI 未达目标",
+                "https://247wallst.com/investing/2026/12/28/nebius-and-coreweave-fall-4-as-openai-reportedly-misses-its-internal-fourth-quarter-target-and-burns-billions-in-cash/"
+              ],
+              [
+                "Unusual Whales 收盘报道",
+                "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "PONY",
             "name": "小马智行",
             "kind": "公司",
             "change": "−3.94%",
-            "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
-            "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+            "about": "中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车，也做自动驾驶卡车和技术授权，还在亏损。",
+            "why": "没有查到公司自身的坏消息，盘中创 52 周新低。当天反而有好消息：它的叫车应用注册用户突破 200 万，但没能止跌。它连跌三天，拼多多等中概股当天也偏弱，更像是资金继续离开还在亏损的小型中概股，这一点是推测。",
             "sources": [
               [
-                "Yahoo Finance 行情",
-                "https://finance.yahoo.com/quote/PONY/"
+                "Investing.com：小马智行创 52 周新低",
+                "https://www.investing.com/news/company-news/pony-ai-stock-hits-52week-low-at-266-usd-93CH-5107619"
+              ],
+              [
+                "Benzinga：注册用户破 200 万",
+                "https://www.benzinga.com/markets/tech/26/12/64499975/pony-ai-took-7-years-to-reach-1-million-registrations-then-9-months-to-double"
               ]
-            ],
-            "pending": true
+            ]
           }
-        ],
-        "pending": true
+        ]
       },
       {
         "id": "us",
