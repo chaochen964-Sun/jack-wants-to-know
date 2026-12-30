@@ -2,6 +2,262 @@
   "note": "每个交易日收盘后整理一次：指数成分股里涨得最多和跌得最多的各 5 只；「杰克关注」是每日看盘自选名单里涨跌超过 3.5% 的全部股票。涨跌幅来自公开收盘汇总；「为什么」是 AI 根据当天公开报道做的分析，不一定是唯一原因，点来源可以核对。",
   "boards": [
     {
+      "id": "jack",
+      "title": "杰克关注",
+      "universe": "每日看盘自选名单（涨跌超过 3.5%）",
+      "session": "2026-12-30",
+      "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
+      "threshold": 3.5,
+      "summary": "自选名单里这天有 7 只涨超 3.5%、9 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
+      "source": "每日看盘收盘价（Yahoo Finance）",
+      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "gainers": [
+        {
+          "symbol": "S",
+          "name": "SentinelOne",
+          "kind": "公司",
+          "change": "+7.74%",
+          "about": "SentinelOne 是美国网络安全公司，总部在加州，2021 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/S/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "IONQ",
+          "name": "IonQ",
+          "kind": "公司",
+          "change": "+5.83%",
+          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/IONQ/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "NET",
+          "name": "Cloudflare",
+          "kind": "公司",
+          "change": "+4.90%",
+          "about": "Cloudflare 是美国云网络与安全公司，在全球数百个城市运营边缘网络。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/NET/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "OKTA",
+          "name": "Okta",
+          "kind": "公司",
+          "change": "+4.76%",
+          "about": "Okta 是美国最大的独立身份管理公司，总部在旧金山，2017 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/OKTA/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOXS",
+          "name": "三倍做空半导体 ETF",
+          "kind": "基金",
+          "change": "+4.70%",
+          "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOXS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BILI",
+          "name": "哔哩哔哩",
+          "kind": "公司",
+          "change": "+4.04%",
+          "about": "哔哩哔哩（Bilibili，B 站）是中国年轻人最集中的视频社区，提供用户原创视频、直播、手机游戏、漫画和付费课程。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BILI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ZS",
+          "name": "Zscaler",
+          "kind": "公司",
+          "change": "+3.64%",
+          "about": "Zscaler 是美国云安全公司，总部在加州圣何塞，2018 年上市。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ZS/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "DJT",
+          "name": "特朗普媒体",
+          "kind": "公司",
+          "change": "−11.20%",
+          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/DJT/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "BBAI",
+          "name": "BigBear.ai",
+          "kind": "公司",
+          "change": "−7.06%",
+          "about": "BigBear.ai 是美国 AI 决策智能公司，为国防和国家安全、供应链物流、机场和边境（Pangiam 人脸识别和安检威胁识别）提供 AI 分析软件。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BBAI/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "APLD",
+          "name": "Applied Digital",
+          "kind": "公司",
+          "change": "−6.42%",
+          "about": "Applied Digital 是美国 AI 数据中心开发商，在北达科他州等地建设和运营高性能计算（HPC）数据中心（Polaris Forge 园区）。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/APLD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SERV",
+          "name": "Serve 机器人",
+          "kind": "公司",
+          "change": "−5.24%",
+          "about": "Serve Robotics 是美国人行道配送机器人公司，从 Uber 的 Postmates 分拆而来。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SERV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOUN",
+          "name": "SoundHound",
+          "kind": "公司",
+          "change": "−4.85%",
+          "about": "SoundHound AI 是美国独立语音 AI 公司。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOUN/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ASTS",
+          "name": "AST 太空移动",
+          "kind": "公司",
+          "change": "−4.84%",
+          "about": "AST SpaceMobile 正在建设天基蜂窝宽带网络：用大型低轨卫星直接连接普通智能手机，在没有地面基站覆盖的地方提供手机信号和上网。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ASTS/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "SOXL",
+          "name": "三倍做多半导体 ETF",
+          "kind": "基金",
+          "change": "−4.78%",
+          "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/SOXL/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "CRWV",
+          "name": "CoreWeave",
+          "kind": "公司",
+          "change": "−4.68%",
+          "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/CRWV/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "PONY",
+          "name": "小马智行",
+          "kind": "公司",
+          "change": "−3.94%",
+          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
+          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/PONY/"
+            ]
+          ],
+          "pending": true
+        }
+      ],
+      "pending": true
+    },
+    {
       "id": "us",
       "title": "美股 · 标普 500",
       "universe": "标普 500 成分股",
