@@ -17,65 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-23",
-      "brisbane": "晚上 11:30",
-      "title": "美国 11 月 PCE 物价、个人收支、第三季度 GDP 终值和耐用品订单",
-      "kind": "数据",
-      "why": "已公布：11 月 PCE 同比 3.8%（预期 3.7%），核心 3.4%，是三年来最高；第三季度 GDP 增长 4.3%，耐用品订单降 1.6%。期货市场估计 1 月再加息的概率约 83%。",
-      "source": "aktiencheck 道指收盘分析",
-      "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-23-12-2026-nvidia-disney-caterpillar-salesforce",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-23",
-      "brisbane": "晚上 10:30 前后（美东 12 月 22 日开盘前）",
-      "title": "Paychex 发布季度财报",
-      "kind": "财报",
-      "why": "已公布：第二财季营收 16.26 亿美元，增 4%；调整后每股收益 1.30 美元，增 3%。全年营收增幅指引维持 5%–6%，每股收益增幅下限从 7% 提到 8%。",
-      "source": "Paychex 公告",
-      "url": "https://www.globenewswire.com/news-release/2026/12/22/3425943/0/en/paychex-reports-second-quarter-fiscal-2027-results.html",
-      "confirmed": true,
-      "tickers": [
-        "PAYX"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "brisbane": "凌晨 1:00（美东 12 月 22 日上午 10 点）",
-      "title": "美国 12 月世界大型企业联合会消费者信心指数",
-      "kind": "数据",
-      "why": "已公布：12 月降到 92.2，远低于约 101.5 的预期（11 月修正为 102.4）；预期分项 73.8，低于常和衰退风险联系的 80。经济学家提到股市下跌、加息、物价和就业转弱。",
-      "source": "StockAnalysis",
-      "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-23",
-      "brisbane": "时间未公布（美东 12 月 22 日）",
-      "title": "美国最大电网 PJM 公布 2029/30 年度容量拍卖结果",
-      "kind": "政策",
-      "why": "已公布：价格又顶到上限每兆瓦日 337.83 美元，容量比可靠性要求少 16,313 兆瓦，缺口是前两次的两倍多，用电增长主要来自数据中心。发电商的待命收入有保障，但供电缺口可能引来更多政策干预。",
-      "source": "PJM 公告",
-      "url": "https://www.prnewswire.com/news-releases/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply-302973983.html",
-      "confirmed": true,
-      "tickers": [
-        "VST",
-        "CEG",
-        "NRG"
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "brisbane": "晚上 11:30（美东 12 月 23 日上午 8:30，因圣诞提前一天）",
-      "title": "美国每周初请失业金人数",
-      "kind": "数据",
-      "why": "已公布：18.1 万人，低于预期的 19 万，和前一周持平，就业市场仍然偏紧，支持 1 月再加息的预期。",
-      "source": "aktiencheck 道指收盘分析",
-      "url": "https://aktiencheck.de/artikel/dow-jones-check-handelsschluss-24-12-2026-salesforce-cisco-ibm-home-depot-amazon",
-      "confirmed": true,
-      "tickers": []
-    },
-    {
       "date": "2026-12-24",
       "brisbane": "凌晨 1:00（美东 12 月 23 日上午 10 点）",
       "title": "美国 11 月新屋销售",
@@ -147,10 +88,83 @@
       "brisbane": "清晨 5:00",
       "title": "美联储 12 月会议纪要",
       "kind": "利率",
-      "why": "纽约时间 12 月 30 日下午 2 点发布。十年期收益率已站上 5%，市场估 1 月再加息的概率约八到九成，要看官员对继续加息有多大共识。",
-      "source": "美联储 FOMC 日程",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "why": "已公布：几乎所有官员认为之后可能还要加息，多数人说通胀降到 2% 的进展停住了，少数人还提过一次加 50 个基点。没有承诺 1 月就加，市场估概率约 85%。标普 500 当天跌 0.84%。",
+      "source": "investingLive 美洲盘总结",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
       "confirmed": true
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "凌晨 0:45（美东 12 月 30 日上午 9:45）",
+      "title": "美国 12 月芝加哥采购经理人指数",
+      "kind": "数据",
+      "why": "市场预期约 56，11 月是 57.4。看工厂订单有没有被加息和贸易争端拖慢。",
+      "source": "aktiencheck 道指收盘分析",
+      "url": "https://aktiencheck.de/artikel/dow-jones-analyse-des-tages-2026-12-28",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国每周初请失业金人数",
+      "kind": "数据",
+      "why": "上周 18.1 万人，低于预期。就业一直偏紧，会支持 1 月底再加息的预期。",
+      "source": "Vanderbilt Report 一周日程",
+      "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/",
+      "confirmed": true
+    },
+    {
+      "date": "2026-12-31",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国每周初请失业金人数（年底）",
+      "kind": "数据",
+      "why": "预期约 19 万人，前一周 18.1 万。人数仍低说明就业偏紧，会支持 1 月再加息。",
+      "source": "ZeroHedge 本周日程",
+      "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-01",
+      "brisbane": "美东 1 月 1 日前后，具体时刻未定",
+      "title": "对华芯片出口法案预计自动成为法律（特朗普不签）",
+      "kind": "政策",
+      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。多数报道说是 1 月 1 日，也有说 1 月 2 日。生效后美国要用 90 天列出受限设备和工厂，再和荷兰、日本等盟友谈约 150 天。要看中国是否同时公布反制，例如稀土管制。",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "confirmed": false,
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SNPS",
+        "ASML"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "brisbane": "美东 1 月 1 日，具体时刻未定",
+      "title": "美国对加拿大汽车、零件和钢铁的 50% 关税期限",
+      "kind": "政策",
+      "why": "特朗普 8 月宣布从 1 月 1 日起提高到 50%，但到 12 月 26 日还没有正式命令，双方仍可能在最后达成协议。通用、福特等在加拿大生产或采购的车企成本会受影响。",
+      "source": "Daijiworld",
+      "url": "https://daijiworld.com/news/newsDisplay?newsID=1340030",
+      "confirmed": false,
+      "tickers": [
+        "GM",
+        "F"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "brisbane": "早上 7:00（美东 12 月 31 日周四收盘）",
+      "title": "IonQ 纳入标普中型股 400：指数基金预计买入",
+      "kind": "个股",
+      "why": "标普指数公司美东 12 月 28 日公布，1 月 4 日开盘前生效，IonQ 取代 Equitable。1 月 1 日美股休市，所以跟踪基金多半在 12 月 31 日收盘前后买入；这个买入日是按一般做法推算的。",
+      "source": "Investing.com：标普指数成分调整",
+      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
+      "confirmed": false,
+      "tickers": [
+        "IONQ"
+      ]
     },
     {
       "date": "2027-01-02",
@@ -176,19 +190,16 @@
       ]
     },
     {
-      "date": "2027-01-01",
-      "brisbane": "美东 1 月 1 日前后，具体时刻未定",
-      "title": "对华芯片出口法案预计自动成为法律（特朗普不签）",
-      "kind": "政策",
-      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。多数报道说是 1 月 1 日，也有说 1 月 2 日。生效后美国要用 90 天列出受限设备和工厂，再和荷兰、日本等盟友谈约 150 天。要看中国是否同时公布反制，例如稀土管制。",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
-      "confirmed": false,
+      "date": "2027-01-04",
+      "brisbane": "晚上（美东 1 月 4 日开盘前生效）",
+      "title": "Flex 分拆的 Axiom 加入标普 500，取代 Aptiv",
+      "kind": "个股",
+      "why": "标普指数公司 12 月 28 日公布。跟踪标普 500 的基金要买入 Axiom、卖出 Aptiv，多半在 12 月 31 日收盘前后完成。同一天 IonQ 进入标普中型股 400。",
+      "source": "Investing.com：标普指数成分调整",
+      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
+      "confirmed": true,
       "tickers": [
-        "NVDA",
-        "AMD",
-        "SNPS",
-        "ASML"
+        "IONQ"
       ]
     },
     {
@@ -240,6 +251,16 @@
       "confirmed": true
     },
     {
+      "date": "2027-01-06",
+      "brisbane": "晚上 11:15（美东上午 8:15）",
+      "title": "美国 12 月 ADP 私营就业",
+      "kind": "数据",
+      "why": "早期预测是新增约 4 万人，是周五非农就业报告前的参考。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
+    },
+    {
       "date": "2027-01-07",
       "brisbane": "早上（美东 1 月 6 日收盘后）",
       "title": "星座品牌（Corona 啤酒）发布季度财报",
@@ -251,6 +272,26 @@
       "tickers": [
         "STZ"
       ]
+    },
+    {
+      "date": "2027-01-07",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 11 月贸易收支和每周初请失业金人数",
+      "kind": "数据",
+      "why": "贸易逆差早期预测约 1,184 亿美元。11 月商品逆差已创纪录，AI 设备进口是主要推手，逆差扩大会拖低第四季度 GDP。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
+    },
+    {
+      "date": "2027-01-07",
+      "brisbane": "晚上 11:30（美东上午 8:30）",
+      "title": "美国 11 月贸易逆差和每周初请失业金",
+      "kind": "数据",
+      "why": "逆差预测约 1,184 亿美元，前值 1,203 亿；AI 设备进口多会拉大逆差。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
     },
     {
       "date": "2027-01-08",
@@ -286,6 +327,31 @@
       ]
     },
     {
+      "date": "2027-01-09",
+      "brisbane": "凌晨（美东 1 月 8 日）",
+      "title": "美国最高法院讨论是否受理预测市场案",
+      "kind": "政策",
+      "why": "三份上诉请求涉及 Kalshi、Robinhood 和 Crypto.com，核心是体育预测合约归联邦还是归各州管。这天只是闭门讨论，是否受理会在之后公布，具体时间未定。",
+      "source": "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
+      "url": "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html",
+      "confirmed": true,
+      "tickers": [
+        "HOOD",
+        "IBKR",
+        "CME"
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "brisbane": "凌晨 1:00（美东 1 月 8 日上午 10 点）",
+      "title": "美国 1 月密歇根大学消费者信心",
+      "kind": "数据",
+      "why": "预测 55.8，前值 55.7，看高物价和高利率下消费者的信心和通胀预期。",
+      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
+      "confirmed": true
+    },
+    {
       "date": "2027-01-13",
       "brisbane": "凌晨 1:00 电话会（美东 1 月 12 日上午 10 点）",
       "title": "达美航空公布第四季度和全年业绩",
@@ -309,68 +375,6 @@
       "confirmed": true
     },
     {
-      "date": "2027-01-09",
-      "brisbane": "凌晨（美东 1 月 8 日）",
-      "title": "美国最高法院讨论是否受理预测市场案",
-      "kind": "政策",
-      "why": "三份上诉请求涉及 Kalshi、Robinhood 和 Crypto.com，核心是体育预测合约归联邦还是归各州管。这天只是闭门讨论，是否受理会在之后公布，具体时间未定。",
-      "source": "Yahoo Finance / Cryptonews：最高法院将审议三份请求",
-      "url": "https://finance.yahoo.com/markets/options/articles/supreme-court-weigh-kalshi-robinhood-161253368.html",
-      "confirmed": true,
-      "tickers": [
-        "HOOD",
-        "IBKR",
-        "CME"
-      ]
-    },
-    {
-      "date": "2027-01-15",
-      "brisbane": "期限在英国时间 1 月 15 日，具体时刻未查到",
-      "title": "奥驰亚和日本烟草收购帝国烟草：正式出价期限",
-      "kind": "个股",
-      "why": "报价每股 40 英镑、约 385 亿美元。两家要在这天之前正式出价或宣布退出，之前也可能提前公布或申请延期。",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
-      "confirmed": true,
-      "tickers": [
-        "MO"
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "brisbane": "美东 1 月 1 日，具体时刻未定",
-      "title": "美国对加拿大汽车、零件和钢铁的 50% 关税期限",
-      "kind": "政策",
-      "why": "特朗普 8 月宣布从 1 月 1 日起提高到 50%，但到 12 月 26 日还没有正式命令，双方仍可能在最后达成协议。通用、福特等在加拿大生产或采购的车企成本会受影响。",
-      "source": "Daijiworld",
-      "url": "https://daijiworld.com/news/newsDisplay?newsID=1340030",
-      "confirmed": false,
-      "tickers": [
-        "GM",
-        "F"
-      ]
-    },
-    {
-      "date": "2026-12-31",
-      "brisbane": "凌晨 0:45（美东 12 月 30 日上午 9:45）",
-      "title": "美国 12 月芝加哥采购经理人指数",
-      "kind": "数据",
-      "why": "市场预期约 56，11 月是 57.4。看工厂订单有没有被加息和贸易争端拖慢。",
-      "source": "aktiencheck 道指收盘分析",
-      "url": "https://aktiencheck.de/artikel/dow-jones-analyse-des-tages-2026-12-28",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-31",
-      "brisbane": "晚上 11:30（美东上午 8:30）",
-      "title": "美国每周初请失业金人数",
-      "kind": "数据",
-      "why": "上周 18.1 万人，低于预期。就业一直偏紧，会支持 1 月底再加息的预期。",
-      "source": "Vanderbilt Report 一周日程",
-      "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/",
-      "confirmed": true
-    },
-    {
       "date": "2027-01-14",
       "brisbane": "晚上 10:00 起（美东上午 7 点起）",
       "title": "摩根大通、富国银行、摩根士丹利、花旗公布第四季度财报",
@@ -385,66 +389,6 @@
         "MS",
         "C"
       ]
-    },
-    {
-      "date": "2027-01-15",
-      "brisbane": "晚上 9:45 起（美东上午 6:45 起）",
-      "title": "美国银行、联合健康公布第四季度业绩",
-      "kind": "财报",
-      "why": "美国银行看消费者存款和信用卡还款情况；联合健康看医疗成本有没有回落，电话会在布里斯班晚上 11 点。",
-      "source": "Admiral Markets 财报季日程",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027",
-      "confirmed": true,
-      "tickers": [
-        "BAC",
-        "UNH"
-      ]
-    },
-    {
-      "date": "2027-01-01",
-      "brisbane": "早上 7:00（美东 12 月 31 日周四收盘）",
-      "title": "IonQ 纳入标普中型股 400：指数基金预计买入",
-      "kind": "个股",
-      "why": "标普指数公司美东 12 月 28 日公布，1 月 4 日开盘前生效，IonQ 取代 Equitable。1 月 1 日美股休市，所以跟踪基金多半在 12 月 31 日收盘前后买入；这个买入日是按一般做法推算的。",
-      "source": "Investing.com：标普指数成分调整",
-      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
-      "confirmed": false,
-      "tickers": [
-        "IONQ"
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "brisbane": "晚上（美东 1 月 4 日开盘前生效）",
-      "title": "Flex 分拆的 Axiom 加入标普 500，取代 Aptiv",
-      "kind": "个股",
-      "why": "标普指数公司 12 月 28 日公布。跟踪标普 500 的基金要买入 Axiom、卖出 Aptiv，多半在 12 月 31 日收盘前后完成。同一天 IonQ 进入标普中型股 400。",
-      "source": "Investing.com：标普指数成分调整",
-      "url": "https://www.investing.com/news/stock-market-news/axiom-solutions-to-join-sp-500-as-ionq-enters-midcap-400-in-index-reshuffle-5105351",
-      "confirmed": true,
-      "tickers": [
-        "IONQ"
-      ]
-    },
-    {
-      "date": "2027-01-06",
-      "brisbane": "晚上 11:15（美东上午 8:15）",
-      "title": "美国 12 月 ADP 私营就业",
-      "kind": "数据",
-      "why": "早期预测是新增约 4 万人，是周五非农就业报告前的参考。",
-      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
-      "confirmed": true
-    },
-    {
-      "date": "2027-01-07",
-      "brisbane": "晚上 11:30（美东上午 8:30）",
-      "title": "美国 11 月贸易收支和每周初请失业金人数",
-      "kind": "数据",
-      "why": "贸易逆差早期预测约 1,184 亿美元。11 月商品逆差已创纪录，AI 设备进口是主要推手，逆差扩大会拖低第四季度 GDP。",
-      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
-      "confirmed": true
     },
     {
       "date": "2027-01-14",
@@ -471,6 +415,33 @@
       "source": "Admiral Markets 1 月 11–15 日一周前瞻",
       "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
       "confirmed": true
+    },
+    {
+      "date": "2027-01-15",
+      "brisbane": "期限在英国时间 1 月 15 日，具体时刻未查到",
+      "title": "奥驰亚和日本烟草收购帝国烟草：正式出价期限",
+      "kind": "个股",
+      "why": "报价每股 40 英镑、约 385 亿美元。两家要在这天之前正式出价或宣布退出，之前也可能提前公布或申请延期。",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
+      "confirmed": true,
+      "tickers": [
+        "MO"
+      ]
+    },
+    {
+      "date": "2027-01-15",
+      "brisbane": "晚上 9:45 起（美东上午 6:45 起）",
+      "title": "美国银行、联合健康公布第四季度业绩",
+      "kind": "财报",
+      "why": "美国银行看消费者存款和信用卡还款情况；联合健康看医疗成本有没有回落，电话会在布里斯班晚上 11 点。",
+      "source": "Admiral Markets 财报季日程",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027",
+      "confirmed": true,
+      "tickers": [
+        "BAC",
+        "UNH"
+      ]
     },
     {
       "date": "2027-01-15",

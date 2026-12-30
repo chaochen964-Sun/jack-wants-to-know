@@ -2,6 +2,59 @@
 export const sectors = [["ai","半导体与 AI"],["world","宏观与国际"],["power","电力与周边"],["crypto","加密与网安"],["finance","金融"],["uschina","美中股"],["growth","潜力股"],["general","综合"]];
 export const news = [
   {
+    "id": "us-close-hawkish-minutes-dow-50000-2026-12-30",
+    "time": "2026-12-31T07:00:00+10:00",
+    "sector": "ai",
+    "tickers": [
+      "NVDA",
+      "MU",
+      "AMAT",
+      "LRCX",
+      "META",
+      "GOOGL",
+      "OKTA",
+      "CRWD",
+      "FTNT",
+      "PANW",
+      "DDOG",
+      "ABT",
+      "SKYD",
+      "LEN",
+      "NBIS",
+      "CEG",
+      "SPCX"
+    ],
+    "lead": true,
+    "title": "美股连跌三天：美联储纪要偏鹰，道指跌破 5 万点；英伟达跌 2.5%、费半跌 1.49%，网络安全股再涨",
+    "summary": "美东 12 月 30 日周三，标普 500 跌 0.84% 到 7,331.44，纳指跌 0.83% 到 24,729.82，道指跌 0.98% 到 49,962.51。美联储 12 月会议纪要显示，几乎所有官员认为之后可能还要加息，市场估 1 月加息概率约 85%；十年期收益率约 5.06%。费城半导体指数跌 1.49% 到 9,491.35：英伟达跌 2.46% 到 136.67 美元，应用材料跌 2.32%，美光跌 1.98%。谷歌代码被盗的影响还在，Okta 涨 4.76%，CrowdStrike 涨 3.41%。SpaceX 跌 2.27%，《纽约时报》报道它的工程师用 Anthropic 的模型帮忙训练 Grok，马斯克否认部分内容。WTI 原油跌 3.3% 到 76.36 美元。12 月 31 日正常交易，1 月 1 日休市。",
+    "sources": [
+      [
+        "钜亨网美股盘后",
+        "https://news.cnyes.com/news/id/6709348"
+      ],
+      [
+        "aktiencheck 标普 500 收盘分析",
+        "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-30-12-2026"
+      ],
+      [
+        "finanzen.ch 纳指 100 收盘",
+        "https://www.finanzen.ch/nachrichten/aktien/schwache-performance-in-new-york-nasdaq-100-verliert-letztendlich-1036856906"
+      ],
+      [
+        "TheStreet Pro 收盘整理",
+        "https://pro.thestreet.com/stock-market-today/2026-12-30"
+      ],
+      [
+        "investingLive 美洲盘总结",
+        "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+      ],
+      [
+        "Yahoo Finance / 美联社",
+        "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+      ]
+    ]
+  },
+  {
     "id": "us-close-yields-5pct-gemini-hack-micron-2026-12-29",
     "time": "2026-12-30T07:00:00+10:00",
     "sector": "ai",
