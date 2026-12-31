@@ -1447,7 +1447,7 @@ export const movers = {
       "session": "2026-12-30",
       "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
       "threshold": 3.5,
-      "summary": "AI 分析：这天 7 只涨超 3.5%、9 只跌超 3.5%。涨的一边主要是网络安全：谷歌 Gemini 代码被盗后，SentinelOne、Cloudflare、Okta 和 Zscaler 连涨第二天；IonQ 靠指数基金买盘再涨。跌的一边有三条线：美联储会议纪要偏向继续加息，靠借钱扩张的 Applied Digital、CoreWeave 和亏损的小型 AI 股被卖；对华芯片法案即将生效，芯片股续跌，三倍做多和做空基金把它放大；特朗普媒体则因法官质疑付费看总统发文而大跌。",
+      "summary": "AI 分析：这天 7 只涨超 3.5%、9 只跌超 3.5%。涨的一边主要是网络安全：谷歌 Gemini 代码被盗后，SentinelOne、Cloudflare、Okta 和 Zscaler 连涨第二天；IonQ 靠指数基金买盘再涨。跌的一边有三条线：美联储会议纪要偏向继续加息，靠借钱扩张的 Applied Digital、CoreWeave 和亏损的小型 AI 股被卖；对华芯片法案即将生效，芯片股续跌，三倍做多和做空基金把它放大；特朗普媒体则因法官质疑付费看总统发文而大跌。另外，比特币（+3.97%）、以太坊（+3.80%）收盘较晚，刚补进榜，原因稍后补上。",
       "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
       "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
       "gainers": [
@@ -1558,6 +1558,36 @@ export const movers = {
               "https://finance.yahoo.com/quote/BILI/"
             ]
           ]
+        },
+        {
+          "symbol": "BTC",
+          "name": "比特币",
+          "kind": "加密货币",
+          "change": "+3.97%",
+          "about": "比特币是 2009 年上线的第一种加密货币，由化名中本聪的人设计，没有发行公司或央行，靠全球矿工用工作量证明（挖矿）维护账本。",
+          "why": "原因分析稍后补上：加密货币的日收盘价比美股晚几个小时，刚补进榜。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/BTC-USD/"
+            ]
+          ],
+          "pending": true
+        },
+        {
+          "symbol": "ETH",
+          "name": "以太坊",
+          "kind": "加密货币",
+          "change": "+3.80%",
+          "about": "以太坊是 2015 年上线的区块链平台，原生币叫以太币（ETH），市值仅次于比特币。",
+          "why": "原因分析稍后补上：加密货币的日收盘价比美股晚几个小时，刚补进榜。",
+          "sources": [
+            [
+              "Yahoo Finance 行情",
+              "https://finance.yahoo.com/quote/ETH-USD/"
+            ]
+          ],
+          "pending": true
         },
         {
           "symbol": "ZS",
@@ -1757,7 +1787,8 @@ export const movers = {
             ]
           ]
         }
-      ]
+      ],
+      "pending": true
     },
     {
       "id": "us",
