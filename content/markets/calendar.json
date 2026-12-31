@@ -17,26 +17,6 @@
       ]
     },
     {
-      "date": "2026-12-24",
-      "brisbane": "凌晨 1:00（美东 12 月 23 日上午 10 点）",
-      "title": "美国 11 月新屋销售",
-      "kind": "数据",
-      "why": "已公布：年化 56.2 万套，比上月降 11.1%，远低于约 65 万套的预期，是 2022 年 9 月以来最低，高房贷利率明显压住了买房需求。",
-      "source": "Unusual Whales 收盘报道",
-      "url": "https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-24",
-      "brisbane": "早上（美东 12 月 23 日）",
-      "title": "中美贸易休战延长六个月，到 2027 年 7 月 10 日",
-      "kind": "政策",
-      "why": "已公布：财政部长贝森特和贸易代表格里尔宣布延期，原定 1 月 10 日到期。关税和稀土出口管制暂时不会升级，稀土股 MP Materials 从盘中涨超 10% 转为收跌约 1.9%。芯片出口法案仍可能引来中方反制。",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html",
-      "confirmed": true
-    },
-    {
       "date": "2026-12-25",
       "brisbane": "清晨 4:00（美东 12 月 24 日下午 1 点）",
       "title": "美股平安夜提前收盘，圣诞节休市一天",
@@ -98,9 +78,9 @@
       "brisbane": "凌晨 0:45（美东 12 月 30 日上午 9:45）",
       "title": "美国 12 月芝加哥采购经理人指数",
       "kind": "数据",
-      "why": "市场预期约 56，11 月是 57.4。看工厂订单有没有被加息和贸易争端拖慢。",
-      "source": "aktiencheck 道指收盘分析",
-      "url": "https://aktiencheck.de/artikel/dow-jones-analyse-des-tages-2026-12-28",
+      "why": "已公布：53.9，低于约 56 的预期，也低于 11 月的 57.4。仍在 50 以上，表示还在扩张，但明显放慢。",
+      "source": "Advisor Perspectives",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/30/chicago-pmi-december-2026",
       "confirmed": true
     },
     {
@@ -108,29 +88,19 @@
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国每周初请失业金人数",
       "kind": "数据",
-      "why": "上周 18.1 万人，低于预期。就业一直偏紧，会支持 1 月底再加息的预期。",
-      "source": "Vanderbilt Report 一周日程",
-      "url": "https://vanderbiltreport.com/week-ahead-december-28-2026-january-3-2027/",
-      "confirmed": true
-    },
-    {
-      "date": "2026-12-31",
-      "brisbane": "晚上 11:30（美东上午 8:30）",
-      "title": "美国每周初请失业金人数（年底）",
-      "kind": "数据",
-      "why": "预期约 19 万人，前一周 18.1 万。人数仍低说明就业偏紧，会支持 1 月再加息。",
-      "source": "ZeroHedge 本周日程",
-      "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply",
+      "why": "已公布：18.8 万人，比前一周修正后的 18.2 万多，和预期的 18.5 万至 19 万差不多。就业仍偏紧，支持 1 月底再加息的预期。",
+      "source": "StockTitan 12 月 31 日盘面",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
       "confirmed": true
     },
     {
       "date": "2027-01-01",
       "brisbane": "美东 1 月 1 日前后，具体时刻未定",
-      "title": "对华芯片出口法案预计自动成为法律（特朗普不签）",
+      "title": "对华芯片出口法案自动成为法律（特朗普不签）",
       "kind": "政策",
-      "why": "特朗普 12 月 27 日改口：不签，但会让法案生效。多数报道说是 1 月 1 日，也有说 1 月 2 日。生效后美国要用 90 天列出受限设备和工厂，再和荷兰、日本等盟友谈约 150 天。要看中国是否同时公布反制，例如稀土管制。",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "why": "报道说 1 月 1 日生效。每次违规罚款从约 37.4 万提高到 120 万美元，英伟达 Blackwell 芯片不能卖到中国。中国外交部说会采取坚决反制，路透报道中方在考虑限制稀土出口。",
+      "source": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/penalties-jump-to-1-2-million-as-ai-chip-export-law-takes-effect-without-trump-s",
       "confirmed": false,
       "tickers": [
         "NVDA",
@@ -164,6 +134,20 @@
       "confirmed": false,
       "tickers": [
         "IONQ"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "brisbane": "美东 1 月 1 日起",
+      "title": "美国对进口精炼铜征收 15% 关税",
+      "kind": "政策",
+      "why": "特朗普 12 月 30 日签署，2028 年升到 30%。纽约铜价 12 月 31 日涨约 10%，自由港涨 12.5%；用铜多的空调、电气设备公司成本可能上升。",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers",
+      "confirmed": true,
+      "tickers": [
+        "FCX",
+        "SCCO"
       ]
     },
     {
@@ -284,16 +268,6 @@
       "confirmed": true
     },
     {
-      "date": "2027-01-07",
-      "brisbane": "晚上 11:30（美东上午 8:30）",
-      "title": "美国 11 月贸易逆差和每周初请失业金",
-      "kind": "数据",
-      "why": "逆差预测约 1,184 亿美元，前值 1,203 亿；AI 设备进口多会拉大逆差。",
-      "source": "Admiral Markets 1 月 4–8 日一周前瞻",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
-      "confirmed": true
-    },
-    {
       "date": "2027-01-08",
       "brisbane": "晚上 11:30（美东上午 8:30）",
       "title": "美国 12 月非农就业报告",
@@ -350,6 +324,21 @@
       "source": "Admiral Markets 1 月 4–8 日一周前瞻",
       "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027",
       "confirmed": true
+    },
+    {
+      "date": "2027-01-12",
+      "brisbane": "1 月 12 日至 15 日（美国时间 1 月 11 日至 14 日）",
+      "title": "摩根大通医疗健康大会",
+      "kind": "个股",
+      "why": "医药行业年初最重要的会议，礼来、强生、艾伯维这类大药厂常在这时更新业绩展望、新药进度或宣布收购。",
+      "source": "Admiral Markets 1 月 11–15 日一周前瞻",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-11-15-january-2027-us-cpi-banks-tsmc",
+      "confirmed": true,
+      "tickers": [
+        "LLY",
+        "JNJ",
+        "ABBV"
+      ]
     },
     {
       "date": "2027-01-13",

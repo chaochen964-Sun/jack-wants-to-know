@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "id": "us-close-final-day-oil-iran-copper-2026-12-31",
+      "time": "2027-01-01T07:00:00+10:00",
+      "sector": "ai",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "AMD",
+        "AVGO",
+        "ANT",
+        "NBIS",
+        "CRWV",
+        "FCX",
+        "SCCO",
+        "UAL",
+        "CCL",
+        "NCLH",
+        "XOM",
+        "CVX",
+        "MSTR",
+        "IONQ"
+      ],
+      "lead": true,
+      "title": "2026 年最后一天美股四连跌：油价大涨，标普跌 0.9%；费半跌 1.6%，美光连跌九天，Anthropic 跌 5.7%",
+      "summary": "美东 12 月 31 日周四，标普 500 跌 0.90% 到 7,265.61，纳指跌 0.96% 到 24,493.17，道指跌 0.88% 到 49,520.78；全年分别涨 6.1%、5.4% 和 3.0%。《纽约时报》报道特朗普在考虑再次大规模打击伊朗，布伦特原油涨 7.13% 到 90.33 美元，十年期收益率升到约 5.2%，航空和邮轮股大跌。费城半导体指数跌 1.60% 到 9,339.92：美光跌 2.61%，英伟达跌 1.33%，博通跌 1.74%。Anthropic 跌 5.65% 到 144.70 美元，1 月 5 日有大批解禁。美国从 1 月 1 日起对精炼铜征 15% 关税，自由港涨 12.53%。1 月 1 日休市，下周一（1 月 4 日）恢复交易。",
+      "sources": [
+        [
+          "Yahoo Finance / 美联社",
+          "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+        ],
+        [
+          "钜亨网美股盘后",
+          "https://news.cnyes.com/news/id/6710487"
+        ],
+        [
+          "StockTitan 12 月 31 日盘面",
+          "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+        ],
+        [
+          "aktiencheck 标普 500 收盘分析",
+          "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-31-12-2026"
+        ],
+        [
+          "finanzen.net 纳指 100 收盘",
+          "https://www.finanzen.net/nachricht/aktien/nasdaq-100-handel-aktuell-nasdaq-100-verbucht-schlussendlich-verluste-16140032"
+        ],
+        [
+          "TheStreet Pro 收盘整理",
+          "https://pro.thestreet.com/stock-market-today/2026-12-31"
+        ],
+        [
+          "Unusual Whales 收盘报道",
+          "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+        ]
+      ]
+    }
+  ]
+}
