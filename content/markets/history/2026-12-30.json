@@ -127,7 +127,7 @@
         "session": "2026-12-30",
         "sessionLabel": "美东周三收盘，即布里斯班周四早上（澳股是周三澳交所收盘）",
         "threshold": 3.5,
-        "summary": "AI 分析：这天 7 只涨超 3.5%、9 只跌超 3.5%。涨的一边主要是网络安全：谷歌 Gemini 代码被盗后，SentinelOne、Cloudflare、Okta 和 Zscaler 连涨第二天；IonQ 靠指数基金买盘再涨。跌的一边有三条线：美联储会议纪要偏向继续加息，靠借钱扩张的 Applied Digital、CoreWeave 和亏损的小型 AI 股被卖；对华芯片法案即将生效，芯片股续跌，三倍做多和做空基金把它放大；特朗普媒体则因法官质疑付费看总统发文而大跌。另外，比特币（+3.97%）、以太坊（+3.80%）收盘较晚，刚补进榜，原因稍后补上。",
+        "summary": "AI 分析：这天 9 只涨超 3.5%、9 只跌超 3.5%。涨的一边主要是网络安全：谷歌 Gemini 代码被盗后，SentinelOne、Cloudflare、Okta 和 Zscaler 连涨第二天；IonQ 靠指数基金买盘再涨。跌的一边有三条线：美联储会议纪要偏向继续加息，靠借钱扩张的 Applied Digital、CoreWeave 和亏损的小型 AI 股被卖；对华芯片法案即将生效，芯片股续跌，三倍做多和做空基金把它放大；特朗普媒体则因法官质疑付费看总统发文而大跌。比特币（+3.97%）和以太坊（+3.80%）在美股收盘后大涨，因为「防量子」升级更接近共识，加上空头被强平。",
         "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
         "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30",
         "gainers": [
@@ -244,30 +244,44 @@
             "name": "比特币",
             "kind": "加密货币",
             "change": "+3.97%",
-            "about": "比特币是 2009 年上线的第一种加密货币，由化名中本聪的人设计，没有发行公司或央行，靠全球矿工用工作量证明（挖矿）维护账本。",
-            "why": "原因分析稍后补上：加密货币的日收盘价比美股晚几个小时，刚补进榜。",
+            "about": "2009 年上线的第一种加密货币，总量有上限，没有发行公司，靠全球矿工维护账本。",
+            "why": "涨幅大多出现在周三美股收盘之后：下午 4 点约 4.82 万美元，晚上 8 点已超过 5.16 万（日收盘按世界时零点，也就是美东晚上 7 点算，约 4.99 万）。CoinDesk 说两派开发者对「防量子」升级大致达成共识；24 小时内约 6 亿美元的加密货币做空仓位被强平，又推了一把。也有媒体说找不到明确的起因。",
             "sources": [
+              [
+                "Benzinga：加密货币 12 月 30 日晚",
+                "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16"
+              ],
+              [
+                "The Company Chronicle：比特币重上 5.1 万美元",
+                "https://thecompanychronicle.com/story/bitcoin-reclaims-51000-late-rally-no-clear-trigger-december-30-2026"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/BTC-USD/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ETH",
             "name": "以太坊",
             "kind": "加密货币",
             "change": "+3.80%",
-            "about": "以太坊是 2015 年上线的区块链平台，原生币叫以太币（ETH），市值仅次于比特币。",
-            "why": "原因分析稍后补上：加密货币的日收盘价比美股晚几个小时，刚补进榜。",
+            "about": "市值第二大的加密货币，它的区块链可以运行各种应用，比如稳定币和去中心化金融。",
+            "why": "没有查到以太坊自身的明确利好，主要跟着比特币涨，当晚冲到约 1,650 美元，近四周新高。做空的人被迫平仓也推高了价格。",
             "sources": [
+              [
+                "Benzinga：加密货币 12 月 30 日晚",
+                "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16"
+              ],
+              [
+                "The Company Chronicle：比特币重上 5.1 万美元",
+                "https://thecompanychronicle.com/story/bitcoin-reclaims-51000-late-rally-no-clear-trigger-december-30-2026"
+              ],
               [
                 "Yahoo Finance 行情",
                 "https://finance.yahoo.com/quote/ETH-USD/"
               ]
-            ],
-            "pending": true
+            ]
           },
           {
             "symbol": "ZS",
@@ -467,8 +481,7 @@
               ]
             ]
           }
-        ],
-        "pending": true
+        ]
       },
       {
         "id": "us",

@@ -1436,114 +1436,143 @@ export const movers = {
       "session": "2026-12-31",
       "sessionLabel": "美东周四收盘，即布里斯班周五早上（澳股是周四澳交所收盘）",
       "threshold": 3.5,
-      "summary": "自选名单里这天有 7 只涨超 3.5%、8 只跌超 3.5%（按每日看盘收盘价算）。逐只的原因分析稍后补上。",
-      "source": "每日看盘收盘价（Yahoo Finance）",
-      "url": "https://finance.yahoo.com/markets/stocks/most-active/",
+      "summary": "AI 分析：这天 7 只涨超 3.5%、8 只跌超 3.5%，有四条线。一是比特币在周三美股收盘后大涨，两倍做多基金周四补涨，做空基金下跌。二是美国突然对精炼铜征 15% 关税，南方铜业跟着铜价涨。三是报道说特朗普考虑再打伊朗，油价和收益率大涨，联合航空和靠借钱扩张的 CoreWeave 下跌。四是芯片和 AI 继续弱，三倍做多和做空基金把它放大，Anthropic 还有安全投入和解禁的压力。indie 半导体、小马智行和特朗普媒体没有查到新利好，更像跌深后的反弹。",
+      "source": "每日看盘收盘价（Yahoo Finance）；原因见每只股票的来源",
+      "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31",
       "gainers": [
         {
           "symbol": "INDI",
           "name": "indie 半导体",
           "kind": "公司",
           "change": "+10.19%",
-          "about": "indie Semiconductor 是美国汽车芯片公司，设计用于高级驾驶辅助（ADAS）、自动驾驶、车内监控、车联网和电动化的芯片和软件。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国汽车芯片公司，做辅助驾驶用的雷达、摄像头和超声波传感器芯片，客户主要是汽车零部件商和车企，目前还在亏损。",
+          "why": "没有查到公司自身的消息，而且当天芯片股整体在跌（费城半导体指数跌 1.60%），它是逆势涨。它周三刚跌 3.09%，股价只有 1.7 美元左右，几分钱的变动就是很大的百分比；比较像年底低价小盘股的反弹，这一点是推测。",
           "sources": [
+            [
+              "钜亨网美股盘后",
+              "https://news.cnyes.com/news/id/6710487"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/INDI/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "PONY",
           "name": "小马智行",
           "kind": "公司",
           "change": "+5.97%",
-          "about": "小马智行（Pony.ai）是中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车（Robotaxi）服务，并做自动驾驶卡车物流和技术授权。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "中国自动驾驶公司，在北京、上海、广州、深圳运营无人驾驶出租车，也做自动驾驶卡车和技术授权。",
+          "why": "没有查到当天的新消息。它周三跌 3.94%，盘中创 52 周新低，周四更像跌深后的反弹，MarketBeat 说盘中成交量比平时少。中概股当天也多数上涨，哔哩哔哩涨 2.89%，理想涨 2.39%。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/PONY/"
+              "MarketBeat：小马智行上涨",
+              "https://www.marketbeat.com/instant-alerts/price-pony-ai-nasdaq-pony-shares-up-47-whats-next-2026-12-31/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "DJT",
           "name": "特朗普媒体",
           "kind": "公司",
           "change": "+5.85%",
-          "about": "特朗普媒体科技集团（Trump Media & Technology Group）运营社交平台 Truth Social、流媒体 Truth+ 和金融服务品牌 …",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "特朗普媒体科技集团，运营社交平台 Truth Social 和流媒体 Truth+，持有比特币等数字资产，12 月 16 日刚和核聚变公司 TAE 合并。",
+          "why": "没有查到新的利好，更像大跌后的反弹：周三因为法官质疑「付费抢先看总统发文」跌了 11.20%，创历史新低。就算涨了这一天，全年仍跌约 87%。",
           "sources": [
+            [
+              "24/7 Wall St.：DJT 反弹",
+              "https://247wallst.com/investing/2026/12/31/trump-media-is-up-4-today-but-still-down-87-in-2026-after-the-nuclear-fusion-pivot-what-will-it-take-to-get-djt-stock-back-to-2/"
+            ],
             [
               "Yahoo Finance 行情",
               "https://finance.yahoo.com/quote/DJT/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SOXS",
           "name": "三倍做空半导体 ETF",
           "kind": "基金",
           "change": "+5.02%",
-          "about": "SOXS 是 Direxion 发行的三倍做空半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Direxion 发行的三倍做空半导体 ETF，跟踪 ICE 半导体指数：芯片股一天跌 1%，它大约涨 3%。每天重新平衡，长期持有会有损耗。",
+          "why": "芯片股继续跌，它就反着涨。费城半导体指数跌 1.60%，美光连跌九天，英伟达跌 1.33%；对华芯片出口法案 1 月 1 日生效，十年期收益率又升到约 5.2%。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SOXS/"
+              "钜亨网美股盘后",
+              "https://news.cnyes.com/news/id/6710487"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SCCO",
           "name": "南方铜业",
           "kind": "公司",
           "change": "+4.53%",
-          "about": "南方铜业（Southern Copper）是全球最大的铜矿公司之一，在墨西哥和秘鲁经营大型铜矿、冶炼厂和精炼厂，拥有业内最大的铜储量之一。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "全球最大的铜矿公司之一，在墨西哥和秘鲁开矿、冶炼。",
+          "why": "特朗普签令，1 月 1 日起对进口精炼铜征 15% 关税，2028 年升到 30%，纽约铜价当天涨约 10%。它的矿主要在墨西哥和秘鲁，不像自由港（涨 12.53%）那样在美国本土大量产铜，所以跟涨但涨得少。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SCCO/"
+              "Benzinga：铜关税谁受益谁受损",
+              "https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers"
+            ],
+            [
+              "Invezz：铜关税与矿业股",
+              "https://invezz.com/news/2026/12/31/trumps-surprise-copper-tariffs-send-mining-stocks-soaring/"
+            ],
+            [
+              "StockTitan 12 月 31 日盘面",
+              "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITX",
           "name": "两倍做多比特币 ETF",
           "kind": "基金",
           "change": "+4.26%",
-          "about": "BITX 是 Volatility Shares 发行的两倍做多比特币 ETF。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Volatility Shares 发行的两倍做多比特币 ETF，主要持有比特币期货：比特币一天涨 1%，它大约涨 2%。每天重新平衡，长期持有会有损耗。",
+          "why": "主要是补涨。比特币在周三美股收盘后才从约 4.82 万美元冲到 5.16 万，基金要到周四开盘才能反映。起因是开发者对「防量子」升级更接近共识，加上做空仓位被强平。周四油价和收益率大涨，比特币回到约 4.92 万美元，涨幅缩小了。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BITX/"
+              "The Company Chronicle：比特币重上 5.1 万美元",
+              "https://thecompanychronicle.com/story/bitcoin-reclaims-51000-late-rally-no-clear-trigger-december-30-2026"
+            ],
+            [
+              "Benzinga：加密货币 12 月 30 日晚",
+              "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16"
+            ],
+            [
+              "Motley Fool：加密货币 12 月 31 日",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "BITU",
           "name": "两倍做多比特币 ETF（ProShares）",
           "kind": "基金",
           "change": "+4.00%",
-          "about": "BITU 是 ProShares 发行的两倍做多比特币 ETF（ProShares Ultra Bitcoin），目标是每天提供彭博比特币指数当日涨跌幅的两倍。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做多比特币 ETF，跟踪彭博比特币指数：比特币一天涨 1%，它大约涨 2%。",
+          "why": "原因和 BITX 一样：补上比特币周三美股收盘后的那波大涨，周四又因油价和收益率上升回吐了一部分。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/BITU/"
+              "The Company Chronicle：比特币重上 5.1 万美元",
+              "https://thecompanychronicle.com/story/bitcoin-reclaims-51000-late-rally-no-clear-trigger-december-30-2026"
+            ],
+            [
+              "Motley Fool：加密货币 12 月 31 日",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
             ]
-          ],
-          "pending": true
+          ]
         }
       ],
       "losers": [
@@ -1552,123 +1581,162 @@ export const movers = {
           "name": "Cerence",
           "kind": "公司",
           "change": "−6.05%",
-          "about": "Cerence 是汽车语音 AI 公司，从 Nuance 分拆而来。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "车载语音 AI 公司，给车企提供语音助手和语音识别，按车收授权费。",
+          "why": "当天公司向美国证交会披露：法律总顾问兼首席行政官 Jennifer Salinas 年底离职；同时给营收主管和产品技术主管各最多 500 万美元留任奖金，要达到业绩等条件才拿得到。没有报道直接说股价因此下跌，但这是当天能查到的唯一公司消息；大盘走弱也有影响。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/CRNC/"
+              "Investing.com：高管离职与留任协议",
+              "https://www.investing.com/news/sec-filings/cerence-announces-executive-resignation-and-new-retention-agreements-93CH-5108752"
+            ],
+            [
+              "The Inference：留任奖金",
+              "https://theinference.org/article/cerence-commits-up-to-5-million-each-to-keep-its-product-and-revenue-chiefs"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ANT",
           "name": "Anthropic",
           "kind": "公司",
           "change": "−5.65%",
-          "about": "Anthropic 是一家人工智能公司，2021 年成立，总部在旧金山，2026 年 11 月 19 日在纳斯达克上市。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 公司，做 Claude 系列模型，2026 年 11 月 19 日在纳斯达克上市，收入主要来自企业客户和开发者。",
+          "why": "有几个原因叠在一起。CEO Amodei 说 1 月会把更多研究人员调去做安全，哪怕拖慢模型开发；有用户指控 Claude 桌面版把聊天标题传给防欺诈公司 Sift，另一位开发者的检查没有发现标题外传，截至报道时公司没有公开回应；另外 1 月 5 日最多 3.03 亿股解禁。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ANT/"
+              "Yahoo Finance",
+              "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
+            ],
+            [
+              "StockAnalysis",
+              "https://stockanalysis.com/news/anthropic-claude-desktop-sift-chat-titles/"
+            ],
+            [
+              "finanzen.net 纳指 100 收盘",
+              "https://www.finanzen.net/nachricht/aktien/nasdaq-100-handel-aktuell-nasdaq-100-verbucht-schlussendlich-verluste-16140032"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SOXL",
           "name": "三倍做多半导体 ETF",
           "kind": "基金",
           "change": "−4.86%",
-          "about": "SOXL 是 Direxion 发行的三倍做多半导体 ETF，目标是每天提供 ICE 半导体指数（NYSE Semiconductor Index。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "Direxion 发行的三倍做多半导体 ETF，跟踪 ICE 半导体指数：芯片股一天涨 1%，它大约涨 3%，跌也放大三倍。",
+          "why": "和 SOXS 相反：费城半导体指数跌 1.60%，它把跌幅放大到约三倍。美光连跌九天，对华芯片出口法案 1 月 1 日生效，高收益率也压着芯片股。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SOXL/"
+              "钜亨网美股盘后",
+              "https://news.cnyes.com/news/id/6710487"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "IONQ",
           "name": "IonQ",
           "kind": "公司",
           "change": "−4.22%",
-          "about": "IonQ 是美国量子计算公司，用离子阱技术制造量子计算机，通过 AWS Braket、Azure Quantum 等云平台和直接销售提供算力。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国量子计算公司，用离子阱技术造量子计算机，通过云平台和直接销售提供算力。",
+          "why": "没有查到公司自身的利空。它前两天因为要加入标普中型股 400 指数而大涨，1 月 4 日开盘前生效，周四是生效前最后一个交易日。指数基金的买盘差不多到头，加上大盘走弱，比较像提前买的人获利了结，这一点是推测。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/IONQ/"
+              "MarketBeat：IonQ 下跌",
+              "https://www.marketbeat.com/instant-alerts/price-ionq-nyse-ionq-stock-falls-42-heres-what-happened-2026-12-31/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+            ],
+            [
+              "标普指数公司公告（TradingView）",
+              "https://www.tradingview.com/news/prnewswire:6a35c83f2f16d:0-flex-set-to-join-s-p-500-ionq-to-join-s-p-midcap-400-others-to-join-s-p-smallcap-600/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "UAL",
           "name": "联合航空",
           "kind": "公司",
           "change": "−4.21%",
-          "about": "联合航空（United Airlines）是美国三大航空公司之一，以芝加哥、丹佛、休斯顿、纽瓦克、旧金山等为枢纽，国际航线网络是美国航司中最大的之一。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国三大航空公司之一，国际长途航线多。",
+          "why": "油价大涨会推高航空燃油费。德意志银行估算，燃油价格每变动 10%，会影响它 2027 年每股收益约 3.50 美元。它周三才因油价下跌上涨，这次全部吐回。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/UAL/"
+              "Benzinga：油价与航空、邮轮股",
+              "https://www.benzinga.com/trading-ideas/movers/26/12/64539225/energy-stocks-climb-cruise-lines-and-airlines-sink-as-oil-spikes-on-iran-report"
+            ],
+            [
+              "aktiencheck 标普 500 收盘分析",
+              "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-31-12-2026"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "CRWV",
           "name": "CoreWeave",
           "kind": "公司",
           "change": "−4.18%",
-          "about": "CoreWeave 是美国最大的「新云」AI 算力公司，总部在新泽西州利文斯顿，原本做以太坊挖矿，后来转型。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "美国 AI 算力公司，买英伟达 GPU、建数据中心，再租给 AI 公司。",
+          "why": "没有查到当天的新利空。市场担心它借太多钱：9 月底总负债约 875 亿美元，股东权益只有约 40 亿，投资人 Steve Eisman 12 月 18 日还说它最终可能破产。周四收益率大涨，借钱扩张的公司更吃亏，同行 Nebius 也跌 2.56%。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/CRWV/"
+              "MarketBeat：CoreWeave 下跌",
+              "https://www.marketbeat.com/instant-alerts/price-coreweave-nasdaq-crwv-stock-price-down-42-heres-why-2026-12-31/"
+            ],
+            [
+              "24/7 Wall St.",
+              "https://247wallst.com/investing/2026/12/31/big-short-investor-steve-eisman-warned-coreweave-could-go-bankrupt-today-the-stock-is-sliding-4-deepening-its-28-loss-for-2026/"
+            ],
+            [
+              "Unusual Whales 收盘报道",
+              "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "SBIT",
           "name": "两倍做空比特币 ETF",
           "kind": "基金",
           "change": "−3.80%",
-          "about": "SBIT 是 ProShares 发行的两倍做空比特币 ETF（ProShares UltraShort Bitcoin）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做空比特币 ETF：比特币一天涨 1%，它大约跌 2%。每天重新平衡，长期持有会有损耗。",
+          "why": "和 BITX 相反：比特币在周三美股收盘后大涨，周四虽然回落，仍比周三美股收盘时高，所以做空基金下跌。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/SBIT/"
+              "The Company Chronicle：比特币重上 5.1 万美元",
+              "https://thecompanychronicle.com/story/bitcoin-reclaims-51000-late-rally-no-clear-trigger-december-30-2026"
+            ],
+            [
+              "Motley Fool：加密货币 12 月 31 日",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
             ]
-          ],
-          "pending": true
+          ]
         },
         {
           "symbol": "ETHD",
           "name": "两倍做空以太坊 ETF",
           "kind": "基金",
           "change": "−3.51%",
-          "about": "ETHD 是 ProShares 发行的两倍做空以太坊 ETF（ProShares UltraShort Ether ETF）。",
-          "why": "原因分析稍后补上：收盘价刚到，AI 会在一两个小时内查当天的公开报道写好。",
+          "about": "ProShares 发行的两倍做空以太坊 ETF，用以太坊期货实现：以太坊一天涨 1%，它大约跌 2%。",
+          "why": "以太坊周三晚上跟着比特币冲到约 1,650 美元，近四周新高，周四回落到约 1,587 美元，但仍高于周三美股收盘时的水平，所以做空基金下跌。FXStreet 认为这波上涨主要是空头平仓，不是新买盘。",
           "sources": [
             [
-              "Yahoo Finance 行情",
-              "https://finance.yahoo.com/quote/ETHD/"
+              "Benzinga：加密货币 12 月 30 日晚",
+              "https://www.benzinga.com/crypto/cryptocurrency/26/12/64522248/bitcoin-ethereum-xrp-dogecoin-crypto-market-16"
+            ],
+            [
+              "FXStreet：以太坊",
+              "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-on-chain-activity-stabilizes-as-traders-book-profits-202612311808"
+            ],
+            [
+              "Motley Fool：加密货币 12 月 31 日",
+              "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
             ]
-          ],
-          "pending": true
+          ]
         }
-      ],
-      "pending": true
+      ]
     },
     {
       "id": "us",
