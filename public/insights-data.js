@@ -292,6 +292,20 @@ export const calendar = {
       ]
     },
     {
+      "date": "2027-01-03",
+      "brisbane": "时间待定",
+      "title": "伊朗在德黑兰招待五国外长，谈降低紧张局势",
+      "kind": "政策",
+      "why": "卡塔尔、土耳其、沙特、埃及和巴基斯坦外长预计出席。特朗普正在考虑是否再打伊朗，会议结果会影响布里斯班周一早上 9 点重开的油市。",
+      "source": "Global Oil Shock",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+      "confirmed": false,
+      "tickers": [
+        "XOM",
+        "CVX"
+      ]
+    },
+    {
       "date": "2027-01-04",
       "brisbane": "晚上（美东 1 月 4 日开盘前生效）",
       "title": "Flex 分拆的 Axiom 加入标普 500，取代 Aptiv",
