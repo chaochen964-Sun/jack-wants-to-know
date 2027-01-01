@@ -1,0 +1,147 @@
+{
+  "date": "2027-01-02",
+  "title": "大人物言论汇总",
+  "intro": "合并汇总（Claude + Grok）：Grok 收集过去约 24 小时的 X 原帖，Claude 补充芯片出口管制法案和公司新闻报道。时间为布里斯班时间，不构成买卖建议。",
+  "groups": [
+    {
+      "title": "美国政策",
+      "items": [
+        {
+          "who": "美国国会",
+          "role": "对华 AI 芯片出口管制法案",
+          "kind": "法案",
+          "text": "《Export Controls Modernization Act of 2026》（S.6088）12 月 21 日获国会一致通过，并送总统签署。法案要求 BIS 在签署后 60 天内出远程访问规则、90 天内列出关键制造设备、1 年内给出口芯片加防转移机制。",
+          "impact": "NVDA、AMD、AVGO、美光等芯片股，以及 AMAT、LRCX、KLAC、ASML 等设备股。",
+          "status": "已通过国会，是否签署/生效待 Federal Register 或白宫确认",
+          "note": "由 Claude 补充。律所 Sidley 的解读没有确认已签署，也没写统一生效日。有新闻汇总称「先进 AI 芯片出口管制 1 月 2 日生效」，但没找到官方原文确认。来源：Sidley（2026-12）；Particle News（2027-01-01，经 Slicast）。",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "MU",
+            "AMAT",
+            "LRCX",
+            "KLAC",
+            "ASML"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "科技 / AI / 芯片",
+      "items": [
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI",
+          "time": "2027-01-02T08:31:00+10:00",
+          "kind": "X 原帖",
+          "text": "Grok 5 Beta 测试用户从 1000 扩到 1 万，bug 每天多次修复，本周晚些时候改进游戏画面和声音。",
+          "impact": "TSLA、AI 相关板块情绪。",
+          "note": "据 Grok 报告。",
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI",
+          "time": "2027-01-02T05:53:00+10:00",
+          "kind": "X 原帖",
+          "text": "X 平台 2026 年每日用户活跃秒数创纪录，达 5630 亿，比 2025 年增长 55%。",
+          "impact": "TSLA 及马斯克生态相关情绪（X 未上市）。",
+          "note": "据 Grok 报告。",
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI",
+          "time": "2027-01-02T05:46:00+10:00",
+          "kind": "X 原帖",
+          "text": "Optimus 机器人动作约每 55 毫秒执行一次，视觉处理延迟约 110 毫秒（AI4 芯片两块 SoC 流水线处理）。",
+          "impact": "TSLA 人形机器人叙事。",
+          "note": "据 Grok 报告。",
+          "tickers": [
+            "TSLA"
+          ]
+        },
+        {
+          "who": "Elon Musk",
+          "role": "特斯拉 / xAI",
+          "time": "2027-01-01",
+          "kind": "新闻报道",
+          "text": "新闻报道说 Epoch AI 把 SpaceX/xAI 的 Colossus 2 排为第一大 AI 算力集群，比 OpenAI Stargate 高 45%，马斯克回应说这个数还算少了。",
+          "note": "由 Claude 补充。来源：Yahoo Finance（2027-01-01，经 Slicast 汇总）。"
+        },
+        {
+          "who": "NVIDIA",
+          "role": "公司消息",
+          "time": "2027-01-01",
+          "kind": "新闻报道",
+          "text": "多家媒体报道 NVIDIA 将以 129 亿美元收购 Hugging Face，并投资三星电机扩产 AI 基板（金额报道不一：1.1 万亿日元 / 61 亿美元）。",
+          "impact": "NVDA、AI 软件与封装基板供应链。",
+          "status": "媒体报道，尚未见 NVIDIA 官方新闻稿",
+          "note": "由 Claude 补充，不是高管原话。来源：EE Times（2027-01-01）等。",
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "who": "Broadcom / Oracle",
+          "role": "公司消息",
+          "time": "2027-01-01",
+          "kind": "新闻报道",
+          "text": "报道称 Broadcom 拿到 Oracle 约 157 亿美元定制芯片订单；另有报道称 Oracle 可能为 OpenAI 相关芯片借款最多 160 亿美元。",
+          "impact": "AVGO、ORCL、NVDA。",
+          "status": "媒体报道，未见两家公司官方公告",
+          "note": "由 Claude 补充，不是当事人原话。来源：24/7 Wall St.（2027-01-01）等。",
+          "tickers": [
+            "AVGO",
+            "ORCL",
+            "NVDA"
+          ]
+        },
+        {
+          "who": "SK hynix",
+          "role": "存储芯片公司",
+          "time": "2026-12-27",
+          "kind": "公司公告",
+          "text": "宣布开始量产 HBM4E（8 层，32GB），首批供客户认证，还不是大规模出货。",
+          "impact": "美光 MU（HBM 竞争）及其杠杆 ETF MUU。",
+          "status": "已宣布量产，客户认证阶段",
+          "note": "由 Claude 补充。消息直接作用于 MU，MUU 日内涨跌不是固定 2 倍。来源：Korea Times、Korea JoongAng Daily（2026-12-27）。",
+          "tickers": [
+            "MU",
+            "MUU"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "背景",
+      "items": [
+        {
+          "who": "美国官方机构",
+          "kind": "背景",
+          "text": "美国元旦休市，美联储、白宫、商务部、USTR 过去 24 小时没有查到新的官方发布。"
+        },
+        {
+          "who": "其他人物和板块",
+          "kind": "背景",
+          "text": "特朗普、Vance、Lutnick、Bessent、黄仁勋、苏姿丰、美联储官员、Dimon、Ackman 等，过去 24 小时没有查到重要的市场相关原帖。美光高管没有关于 HBM/DRAM 新变化的原帖。",
+          "note": "据 Grok 报告。",
+          "tickers": [
+            "MU"
+          ]
+        }
+      ]
+    }
+  ],
+  "full": [
+    [
+      "完整原文（Grok 整理的 X 原帖）",
+      "每日美股相关大人物言论追踪｜完整版｜2027-01-02\n\n时区：Australia/Brisbane (UTC+10)\n检查范围：过去24小时（约2027-01-01 08:34 至 2027-01-02 08:34 布里斯班时间）\n说明：周末仅收录重要发言。本简报聚焦X平台原帖。\n\n========================================\n四、AI 模型与平台\n========================================\n\n【马斯克（Elon Musk，重点 xAI 与特斯拉）】\n\n1. 时间：2027-01-02 08:31 布里斯班时间（原帖 GMT 2027-01-01 22:31）\n 来源：@elonmusk 原帖\n 原帖内容：Grok 5 Beta now expanding from 1k to 10k users. We appreciate all the critical feedback! Bug fixes are landing many times per day. \nImprovements are in work across the board. Better game graphics and sound landing later this week.\n 中文关键：Grok 5 Beta 现从1000用户扩展至1万用户。感谢所有关键反馈！Bug修复每天多次上线。全面改进正在推进中。本周晚些时候将推出更好的游戏图形和声音。\n 简要说明可能影响：显示xAI Grok 5测试规模快速扩大，反馈循环加速，利好xAI进展叙事，可能带动特斯拉（TSLA）及AI相关板块情绪。\n\n2. 时间：2027-01-02 05:53 布里斯班时间（原帖 GMT 2027-01-01 19:53）\n 来源：@elonmusk 原帖（含图片）\n 原帖内容：𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!\n 中文关键：𝕏 在2026年以创纪录的5630亿每日用户活跃秒数结束，较2025年增长55%！\n 简要说明可能影响：X平台用户活跃度显著提升，强化平台价值，间接利好特斯拉生态及社交媒体相关预期。\n\n3. 时间：2027-01-02 05:46 布里斯班时间（原帖 GMT 2027-01-01 19:46）\n 来源：@elonmusk 原帖\n 原帖内容：Although action is taken every ~55ms, Optimus latency for vision processing is ~110ms, as the neural net processing is pipelined from AI4 SoCA to SoCB\n 中文关键：虽然动作每约55毫秒执行一次，但Optimus的视觉处理延迟约为110毫秒，因为神经网络处理从AI4 SoCA管道传输至SoCB。\n 简要说明可能影响：披露特斯拉Optimus机器人视觉处理技术细节，展示低延迟优化进展，利好TSLA人形机器人长期叙事。\n\n其他相关：马斯克引用/转发Neuralink团队长文，强调从1名参与者增至30+、关键试验进展及2027加速预期。为引用内容，非纯原帖。\n\n========================================\n其他板块\n========================================\n\n一、美国政治与政策：未查到特朗普、JD Vance、Howard Lutnick、Scott Bessent、Jamieson Greer、David Sacks等重要原帖（部分仅转发或无关内容）。\n二、科技巨头：Satya Nadella、Sundar Pichai、Andy Jassy、扎克伯格等未发帖。\n三、芯片、存储与设备：黄仁勋、苏姿丰等未有重要原帖（Lisa Su仅新年快乐）。美光高管无HBM/DRAM相关新变化原帖。\n五、利率与宏观：美联储及FOMC委员无相关原帖。\n六、华尔街：Jamie Dimon、巴菲特相关、Bill Ackman、Ray Dalio、Cathie Wood无重要市场相关原帖（部分仅转发或日常）。\n七至十、医药、房地产、中国政策、能源：未查到清单人物重要原帖。\n\n总结：过去24小时核心人物重要原帖主要集中在马斯克关于Grok 5扩展、X平台数据及Optimus技术细节。其余板块无显著相关发言。\n（注：所有内容基于X搜索，不包含第三方分析或"
+    ]
+  ]
+}
